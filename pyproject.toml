@@ -41,7 +41,7 @@ test-command = "pytest -q {project}/tests/python {project}/tests/numerical"
 skip = ["*-musllinux_*", "pp*", "*-win32", "*_i686"]
 
 [tool.cibuildwheel.linux]
-environment = { SKBUILD_CMAKE_DEFINE = "MDDSP_ENABLE_CUDA=OFF", PIP_ONLY_BINARY = "scipy" }
+environment = { SKBUILD_CMAKE_DEFINE = "MDDSP_ENABLE_CUDA=OFF", PIP_ONLY_BINARY = "numpy,scipy" }
 
 [tool.cibuildwheel.macos]
 environment = { SKBUILD_CMAKE_DEFINE = "MDDSP_ENABLE_CUDA=OFF", MACOSX_DEPLOYMENT_TARGET = "11.0" }
