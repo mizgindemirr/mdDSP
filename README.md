@@ -106,6 +106,15 @@ int main() {
 See the [quick-start guide](docs/guide/quickstart.md) and [examples](examples/)
 for more usage examples.
 
+### Validated examples
+
+FFT analysis, digital filtering and a spectrogram computed with mdDSP and
+compared with NumPy and SciPy: [examples/validation](examples/validation/).
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mizgindemirr/mdDSP/blob/main/examples/validation/spectrogram.ipynb)
+
+![Spectrogram of a 100 Hz to 3 kHz sweep computed with mdDSP](examples/validation/spectrogram.png)
+
 ## Design and performance
 
 mdDSP separates transform planning from execution, supports reusable
