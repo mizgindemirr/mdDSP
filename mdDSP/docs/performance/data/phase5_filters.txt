@@ -1,0 +1,22 @@
+# build: Release, flags: /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG; 11 batches of >= 2.0 ms
+
+## filter throughput, float32 (block of 65536 samples)
+FIR    8 taps        1.464 ns/sample     682.9 Msamples/s
+FIR   32 taps        1.908 ns/sample     524.1 Msamples/s
+FIR  128 taps        3.747 ns/sample     266.9 Msamples/s
+FIR  512 taps       11.470 ns/sample      87.2 Msamples/s
+SOS  1 sections      2.290 ns/sample     436.7 Msamples/s
+SOS  2 sections      2.635 ns/sample     379.6 Msamples/s
+SOS  4 sections      2.734 ns/sample     365.7 Msamples/s
+SOS  8 sections      5.461 ns/sample     183.1 Msamples/s
+
+## filter throughput, float64 (block of 65536 samples)
+FIR    8 taps        1.452 ns/sample     688.5 Msamples/s
+FIR   32 taps        2.147 ns/sample     465.8 Msamples/s
+FIR  128 taps        5.589 ns/sample     178.9 Msamples/s
+FIR  512 taps       22.490 ns/sample      44.5 Msamples/s
+SOS  1 sections      2.292 ns/sample     436.3 Msamples/s
+SOS  2 sections      2.648 ns/sample     377.6 Msamples/s
+SOS  4 sections      2.734 ns/sample     365.7 Msamples/s
+SOS  8 sections      5.463 ns/sample     183.0 Msamples/s
+# sink (ignore): 0

@@ -1,0 +1,395 @@
+﻿2026-12-17T17:25:13.1259532Z Current runner version: '2.338.2'
+2026-12-17T17:25:13.1284344Z ##[group]Runner Image Provisioner
+2026-12-17T17:25:13.1286213Z Hosted Compute Agent
+2026-12-17T17:25:13.1286879Z Version: 20261111.635
+2026-12-17T17:25:13.1287640Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-17T17:25:13.1288520Z Build Date: 2026-11-11T01:49:01Z
+2026-12-17T17:25:13.1289394Z Worker ID: {f40d59cd-3f7f-48dd-854f-39ba990ac5e8}
+2026-12-17T17:25:13.1290330Z Region: eastus2
+2026-12-17T17:25:13.1290987Z Cloud: Azure
+2026-12-17T17:25:13.1291703Z ##[endgroup]
+2026-12-17T17:25:13.1293960Z ##[group]Operating System
+2026-12-17T17:25:13.1294909Z Ubuntu
+2026-12-17T17:25:13.1295548Z 24.04.5
+2026-12-17T17:25:13.1296147Z LTS
+2026-12-17T17:25:13.1296825Z ##[endgroup]
+2026-12-17T17:25:13.1297543Z ##[group]Runner Image
+2026-12-17T17:25:13.1298283Z Image: ubuntu-24.04
+2026-12-17T17:25:13.1299041Z Version: 20261129.29.1
+2026-12-17T17:25:13.1300503Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-17T17:25:13.1302665Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-17T17:25:13.1304111Z ##[endgroup]
+2026-12-17T17:25:13.1305718Z ##[group]GITHUB_TOKEN Permissions
+2026-12-17T17:25:13.1308728Z Contents: read
+2026-12-17T17:25:13.1309543Z Metadata: read
+2026-12-17T17:25:13.1310204Z ##[endgroup]
+2026-12-17T17:25:13.1312921Z Secret source: Actions
+2026-12-17T17:25:13.1314333Z Cache mode: write
+2026-12-17T17:25:13.1315303Z Prepare workflow directory
+2026-12-17T17:25:13.1704483Z Prepare all required actions
+2026-12-17T17:25:13.1789941Z Getting action download info
+2026-12-17T17:25:13.4537670Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-17T17:25:13.7204471Z Complete job name: C++ ubuntu-24.04 clang-tsan RelWithDebInfo
+2026-12-17T17:25:13.8204852Z ##[group]Run actions/checkout@v7
+2026-12-17T17:25:13.8205986Z with:
+2026-12-17T17:25:13.8206501Z   repository: mizgin8240/OpenDSP
+2026-12-17T17:25:13.8209849Z   token: ***
+2026-12-17T17:25:13.8210220Z   ssh-strict: true
+2026-12-17T17:25:13.8210582Z   ssh-user: git
+2026-12-17T17:25:13.8210951Z   persist-credentials: true
+2026-12-17T17:25:13.8211349Z   clean: true
+2026-12-17T17:25:13.8211717Z   sparse-checkout-cone-mode: true
+2026-12-17T17:25:13.8212137Z   fetch-depth: 1
+2026-12-17T17:25:13.8212487Z   fetch-tags: false
+2026-12-17T17:25:13.8212959Z   show-progress: true
+2026-12-17T17:25:13.8213324Z   lfs: false
+2026-12-17T17:25:13.8213834Z   submodules: false
+2026-12-17T17:25:13.8214272Z   set-safe-directory: true
+2026-12-17T17:25:13.8214687Z   allow-unsafe-pr-checkout: false
+2026-12-17T17:25:13.8215378Z ##[endgroup]
+2026-12-17T17:25:14.0998275Z Syncing repository: mizgin8240/OpenDSP
+2026-12-17T17:25:14.1000832Z ##[group]Getting Git version info
+2026-12-17T17:25:14.1002009Z Working directory is '/home/runner/work/OpenDSP/OpenDSP'
+2026-12-17T17:25:14.1182226Z [command]/usr/bin/git version
+2026-12-17T17:25:14.1199580Z git version 2.56.1
+2026-12-17T17:25:14.1233601Z ##[endgroup]
+2026-12-17T17:25:14.1256873Z Temporarily overriding HOME='/home/runner/work/_temp/9ad8df16-65bb-40eb-b22c-34cdbe1dad02' before making global git config changes
+2026-12-17T17:25:14.1259517Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-17T17:25:14.1261447Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+2026-12-17T17:25:14.1265684Z Deleting the contents of '/home/runner/work/OpenDSP/OpenDSP'
+2026-12-17T17:25:14.1267513Z ##[group]Determining repository object format
+2026-12-17T17:25:14.1269364Z ##[endgroup]
+2026-12-17T17:25:14.1270801Z ##[group]Initializing the repository
+2026-12-17T17:25:14.1272446Z [command]/usr/bin/git init /home/runner/work/OpenDSP/OpenDSP
+2026-12-17T17:25:14.1421666Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-17T17:25:14.2328458Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-17T17:25:14.2380536Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-17T17:25:14.2382950Z hint: call:
+2026-12-17T17:25:14.2384582Z hint:
+2026-12-17T17:25:14.2385732Z hint: 	git config --global init.defaultBranch <name>
+2026-12-17T17:25:14.2387303Z hint:
+2026-12-17T17:25:14.2388826Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-17T17:25:14.2390846Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-17T17:25:14.2392423Z hint:
+2026-12-17T17:25:14.2393890Z hint: 	git branch -m <name>
+2026-12-17T17:25:14.2395131Z hint:
+2026-12-17T17:25:14.2396666Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-17T17:25:14.2399913Z Initialized empty Git repository in /home/runner/work/OpenDSP/OpenDSP/.git/
+2026-12-17T17:25:14.2404133Z [command]/usr/bin/git remote add origin https://github.com/mizgin8240/OpenDSP
+2026-12-17T17:25:14.2410188Z ##[endgroup]
+2026-12-17T17:25:14.2411932Z ##[group]Disabling automatic garbage collection
+2026-12-17T17:25:14.2413866Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-17T17:25:14.2417475Z ##[endgroup]
+2026-12-17T17:25:14.2419567Z ##[group]Setting up auth
+2026-12-17T17:25:14.2420670Z Removing SSH command configuration
+2026-12-17T17:25:14.2422439Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-17T17:25:14.2427331Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-17T17:25:14.2460240Z Removing HTTP extra header
+2026-12-17T17:25:14.2463937Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-17T17:25:14.2509126Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-17T17:25:14.2845048Z Removing includeIf entries pointing to credentials config files
+2026-12-17T17:25:14.2847236Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-17T17:25:14.2851646Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-17T17:25:14.3184241Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-375c8c2c-89c7-447f-897c-e67766f83d0b.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-17T17:25:14.3188586Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path /home/runner/work/_temp/git-credentials-375c8c2c-89c7-447f-897c-e67766f83d0b.config
+2026-12-17T17:25:14.3193017Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-375c8c2c-89c7-447f-897c-e67766f83d0b.config
+2026-12-17T17:25:14.3219267Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-375c8c2c-89c7-447f-897c-e67766f83d0b.config
+2026-12-17T17:25:14.3264496Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-375c8c2c-89c7-447f-897c-e67766f83d0b.config
+2026-12-17T17:25:14.3305831Z ##[endgroup]
+2026-12-17T17:25:14.3307444Z ##[group]Fetching the repository
+2026-12-17T17:25:14.3312681Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +3fc29e198d145e79e88c7133b2f534895dc06754:refs/remotes/pull/1/merge
+2026-12-17T17:25:15.0732463Z From https://github.com/mizgin8240/OpenDSP
+2026-12-17T17:25:15.0735656Z  * [new ref]         3fc29e198d145e79e88c7133b2f534895dc06754 -> pull/1/merge
+2026-12-17T17:25:15.0740551Z ##[endgroup]
+2026-12-17T17:25:15.0742109Z ##[group]Determining the checkout info
+2026-12-17T17:25:15.0744354Z ##[endgroup]
+2026-12-17T17:25:15.0747325Z [command]/usr/bin/git sparse-checkout disable
+2026-12-17T17:25:15.0810662Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-17T17:25:15.0851835Z ##[group]Checking out the ref
+2026-12-17T17:25:15.0855717Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/1/merge
+2026-12-17T17:25:15.2249992Z Note: switching to 'refs/remotes/pull/1/merge'.
+2026-12-17T17:25:15.2251644Z 
+2026-12-17T17:25:15.2253257Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-17T17:25:15.2255473Z changes and commit them, and you can discard any commits you make in this
+2026-12-17T17:25:15.2258804Z state without impacting any branches by switching back to a branch.
+2026-12-17T17:25:15.2259653Z 
+2026-12-17T17:25:15.2260319Z If you want to create a new branch to retain commits you create, you may
+2026-12-17T17:25:15.2261724Z do so (now or later) by using -c with the switch command. Example:
+2026-12-17T17:25:15.2262667Z 
+2026-12-17T17:25:15.2263110Z   git switch -c <new-branch-name>
+2026-12-17T17:25:15.2264197Z 
+2026-12-17T17:25:15.2264626Z Or undo this operation with:
+2026-12-17T17:25:15.2265254Z 
+2026-12-17T17:25:15.2265630Z   git switch -
+2026-12-17T17:25:15.2266143Z 
+2026-12-17T17:25:15.2266937Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-17T17:25:15.2268086Z 
+2026-12-17T17:25:15.2269409Z HEAD is now at 3fc29e1 Merge c708cf8e5b9f3d4fe33c72dd4e66de9c580c999a into b1922dd700581f2f8daa2162d8b2b796e3708f48
+2026-12-17T17:25:15.2273564Z ##[endgroup]
+2026-12-17T17:25:15.2312342Z [command]/usr/bin/git log -1 --format=%H
+2026-12-17T17:25:15.2361627Z 3fc29e198d145e79e88c7133b2f534895dc06754
+2026-12-17T17:25:15.2657853Z ##[group]Run echo "runner.os=Linux runner.arch=X64 uname -m=$(uname -m)"
+2026-12-17T17:25:15.2659522Z echo "runner.os=Linux runner.arch=X64 uname -m=$(uname -m)"
+2026-12-17T17:25:15.2661278Z if [ -n "$CXX" ]; then "$CXX" --version | head -1; "$CXX" -dumpmachine; else cl 2>&1 | head -1; fi
+2026-12-17T17:25:15.2662858Z if [ -n "" ] && [ "X64" != "ARM64" ]; then
+2026-12-17T17:25:15.2664089Z   echo "expected an arm64 runner, got X64"; exit 1
+2026-12-17T17:25:15.2665084Z fi
+2026-12-17T17:25:15.2665896Z # Thread limits (CI-015: a test starts 4096 workers).
+2026-12-17T17:25:15.2666971Z case "Linux" in
+2026-12-17T17:25:15.2668371Z   macOS) sysctl hw.ncpu kern.num_taskthreads kern.num_threads kern.maxproc 2>/dev/null || true ;;
+2026-12-17T17:25:15.2670777Z   Linux) echo "nproc=$(nproc) threads-max=$(cat /proc/sys/kernel/threads-max) pid_max=$(cat /proc/sys/kernel/pid_max)" ;;
+2026-12-17T17:25:15.2672863Z   *) echo "NUMBER_OF_PROCESSORS=${NUMBER_OF_PROCESSORS:-?}" ;;
+2026-12-17T17:25:15.2674065Z esac
+2026-12-17T17:25:15.2674896Z echo "ulimit -u: $(ulimit -u 2>/dev/null || echo n/a)"
+2026-12-17T17:25:15.2720446Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-17T17:25:15.2721535Z env:
+2026-12-17T17:25:15.2722119Z   CXX: clang++-18
+2026-12-17T17:25:15.2722742Z ##[endgroup]
+2026-12-17T17:25:15.2922301Z runner.os=Linux runner.arch=X64 uname -m=x86_64
+2026-12-17T17:25:18.7007882Z Ubuntu clang version 18.1.3 (1ubuntu1)
+2026-12-17T17:25:18.8128551Z x86_64-pc-linux-gnu
+2026-12-17T17:25:18.8197083Z nproc=2 threads-max=56152 pid_max=4194304
+2026-12-17T17:25:18.8214871Z ulimit -u: 28076
+2026-12-17T17:25:18.8256622Z ##[group]Run printf '%s\n' '#include <thread>' '#include <atomic>' 'int main(){std::atomic<int> n{0};' \
+2026-12-17T17:25:18.8257239Z printf '%s\n' '#include <thread>' '#include <atomic>' 'int main(){std::atomic<int> n{0};' \
+2026-12-17T17:25:18.8257730Z   'std::thread t([&]{n++;}); n++; t.join(); return n.load()==2 ? 0 : 1;}' > "$RUNNER_TEMP/tsan_smoke.cpp"
+2026-12-17T17:25:18.8258247Z "$CXX" -std=c++20 -fsanitize=thread -g -O1 "$RUNNER_TEMP/tsan_smoke.cpp" -o "$RUNNER_TEMP/tsan_smoke"
+2026-12-17T17:25:18.8258947Z echo "vm.mmap_rnd_bits=$(sysctl -n vm.mmap_rnd_bits 2>/dev/null || sudo sysctl -n vm.mmap_rnd_bits)"
+2026-12-17T17:25:18.8259400Z if ! "$RUNNER_TEMP/tsan_smoke" 2> "$RUNNER_TEMP/tsan_smoke.err"; then
+2026-12-17T17:25:18.8259712Z   cat "$RUNNER_TEMP/tsan_smoke.err"
+2026-12-17T17:25:18.8260048Z   if grep -q "unexpected memory mapping" "$RUNNER_TEMP/tsan_smoke.err"; then
+2026-12-17T17:25:18.8260415Z     sudo sysctl -w vm.mmap_rnd_bits=28
+2026-12-17T17:25:18.8260679Z     "$RUNNER_TEMP/tsan_smoke"
+2026-12-17T17:25:18.8260903Z   else
+2026-12-17T17:25:18.8261072Z     exit 1
+2026-12-17T17:25:18.8261250Z   fi
+2026-12-17T17:25:18.8261414Z fi
+2026-12-17T17:25:18.8261589Z echo "TSan runtime OK"
+2026-12-17T17:25:18.8298439Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-17T17:25:18.8298733Z env:
+2026-12-17T17:25:18.8298899Z   CXX: clang++-18
+2026-12-17T17:25:18.8299095Z ##[endgroup]
+2026-12-17T17:25:24.0692291Z vm.mmap_rnd_bits=28
+2026-12-17T17:25:24.0839923Z TSan runtime OK
+2026-12-17T17:25:24.0901976Z ##[group]Run python3 -m pip install ninja || python -m pip install ninja
+2026-12-17T17:25:24.0902458Z python3 -m pip install ninja || python -m pip install ninja
+2026-12-17T17:25:24.0939239Z shell: /usr/bin/bash -e {0}
+2026-12-17T17:25:24.0939473Z ##[endgroup]
+2026-12-17T17:25:25.5978831Z Defaulting to user installation because normal site-packages is not writeable
+2026-12-17T17:25:26.5595077Z Collecting ninja
+2026-12-17T17:25:26.5954927Z   Downloading ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.4 kB)
+2026-12-17T17:25:26.6065598Z Downloading ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (183 kB)
+2026-12-17T17:25:26.6227427Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 183.4/183.4 kB 12.3 MB/s eta 0:00:00
+2026-12-17T17:25:26.8139476Z Installing collected packages: ninja
+2026-12-17T17:25:26.8255163Z Successfully installed ninja-1.13.2
+2026-12-17T17:25:26.8992727Z ##[group]Run cmake -S . -B build -G Ninja -DOPENDSP_ENABLE_CUDA=OFF -DCMAKE_BUILD_TYPE=RelWithDebInfo -DOPENDSP_WARNINGS_AS_ERRORS=ON -DOPENDSP_BUILD_BENCHMARKS=ON -DOPENDSP_SANITIZE=thread
+2026-12-17T17:25:26.8993987Z cmake -S . -B build -G Ninja -DOPENDSP_ENABLE_CUDA=OFF -DCMAKE_BUILD_TYPE=RelWithDebInfo -DOPENDSP_WARNINGS_AS_ERRORS=ON -DOPENDSP_BUILD_BENCHMARKS=ON -DOPENDSP_SANITIZE=thread
+2026-12-17T17:25:26.9031790Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-17T17:25:26.9032085Z env:
+2026-12-17T17:25:26.9032254Z   CC: clang-18
+2026-12-17T17:25:26.9032426Z   CXX: clang++-18
+2026-12-17T17:25:26.9032600Z ##[endgroup]
+2026-12-17T17:25:28.1173050Z -- The CXX compiler identification is Clang 18.1.3
+2026-12-17T17:25:28.2746247Z -- Detecting CXX compiler ABI info
+2026-12-17T17:25:28.7002084Z -- Detecting CXX compiler ABI info - done
+2026-12-17T17:25:28.7114155Z -- Check for working CXX compiler: /usr/bin/clang++-18 - skipped
+2026-12-17T17:25:28.7174116Z -- Detecting CXX compile features
+2026-12-17T17:25:28.7241332Z -- Detecting CXX compile features - done
+2026-12-17T17:25:28.8034110Z -- Performing Test OPENDSP_SIZED_DEALLOCATION_BY_DEFAULT
+2026-12-17T17:25:28.8622568Z -- Performing Test OPENDSP_SIZED_DEALLOCATION_BY_DEFAULT - Failed
+2026-12-17T17:25:28.8623461Z -- Performing Test OPENDSP_SIZED_DEALLOCATION_WITH_FLAG
+2026-12-17T17:25:28.9905602Z -- Performing Test OPENDSP_SIZED_DEALLOCATION_WITH_FLAG - Success
+2026-12-17T17:25:28.9924684Z -- OpenDSP allocation tests: sized deallocation enabled with -fsized-deallocation
+2026-12-17T17:25:29.6717402Z -- The C compiler identification is Clang 18.1.3
+2026-12-17T17:25:29.7041951Z -- Detecting C compiler ABI info
+2026-12-17T17:25:29.8029170Z -- Detecting C compiler ABI info - done
+2026-12-17T17:25:29.8157992Z -- Check for working C compiler: /usr/bin/clang-18 - skipped
+2026-12-17T17:25:29.8160979Z -- Detecting C compile features
+2026-12-17T17:25:29.8166954Z -- Detecting C compile features - done
+2026-12-17T17:25:29.8548352Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+2026-12-17T17:25:29.9655534Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+2026-12-17T17:25:29.9784358Z -- Found Threads: TRUE
+2026-12-17T17:25:30.0585631Z -- Configuring done (2.5s)
+2026-12-17T17:25:30.1010698Z -- Generating done (0.0s)
+2026-12-17T17:25:30.1014861Z -- Build files have been written to: /home/runner/work/OpenDSP/OpenDSP/build
+2026-12-17T17:25:30.1116897Z ##[group]Run cmake --build build
+2026-12-17T17:25:30.1117169Z cmake --build build
+2026-12-17T17:25:30.1154121Z shell: /usr/bin/bash -e {0}
+2026-12-17T17:25:30.1154350Z ##[endgroup]
+2026-12-17T17:25:32.7365009Z [1/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dft.cpp.o
+2026-12-17T17:25:35.1314905Z [2/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_scalar.cpp.o
+2026-12-17T17:25:36.8922055Z [3/93] Building CXX object src/CMakeFiles/opendsp.dir/core/thread_pool.cpp.o
+2026-12-17T17:25:38.2526328Z [4/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/fft.cpp.o
+2026-12-17T17:25:40.4072067Z [5/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/real_fft.cpp.o
+2026-12-17T17:25:41.6584939Z [6/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/stft.cpp.o
+2026-12-17T17:25:43.4425153Z [7/93] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/windows.cpp.o
+2026-12-17T17:25:43.8710066Z [8/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dct.cpp.o
+2026-12-17T17:25:46.1644923Z [9/93] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/generate.cpp.o
+2026-12-17T17:25:47.5990170Z [10/93] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/convolution.cpp.o
+2026-12-17T17:25:49.9494860Z [11/93] Building CXX object src/CMakeFiles/opendsp.dir/filters/filter.cpp.o
+2026-12-17T17:25:51.4100492Z [12/93] Building CXX object src/CMakeFiles/opendsp.dir/filters/design.cpp.o
+2026-12-17T17:25:52.4134983Z [13/93] Building CXX object src/CMakeFiles/opendsp.dir/filters/analysis.cpp.o
+2026-12-17T17:25:53.0095388Z [14/93] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+2026-12-17T17:25:54.3101335Z [15/93] Building CXX object src/CMakeFiles/opendsp.dir/filters/fft_filter.cpp.o
+2026-12-17T17:25:54.5345240Z [16/93] Building CXX object src/CMakeFiles/opendsp.dir/filters/fir_kernels_avx2.cpp.o
+2026-12-17T17:25:56.3819943Z [17/93] Building CXX object src/CMakeFiles/opendsp.dir/spectral/psd.cpp.o
+2026-12-17T17:25:57.4184989Z [18/93] Building CXX object src/CMakeFiles/opendsp.dir/audio/resample.cpp.o
+2026-12-17T17:25:59.3471296Z [19/93] Building CXX object src/CMakeFiles/opendsp.dir/backends/cuda.cpp.o
+2026-12-17T17:25:59.6429305Z [20/93] Building CXX object src/CMakeFiles/opendsp.dir/audio/features.cpp.o
+2026-12-17T17:26:01.0412647Z [21/93] Building CXX object src/CMakeFiles/opendsp.dir/adaptive/adaptive.cpp.o
+2026-12-17T17:26:03.6765034Z [22/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_avx2.cpp.o
+2026-12-17T17:26:06.0656166Z [23/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_avx512.cpp.o
+2026-12-17T17:26:07.0835356Z [24/93] Building CXX object src/CMakeFiles/opendsp.dir/tuning/fft_cost_model.cpp.o
+2026-12-17T17:26:07.5510510Z [25/93] Linking CXX static library lib/libgtest.a
+2026-12-17T17:26:09.7675139Z [26/93] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+2026-12-17T17:26:10.1615179Z [27/93] Building CXX object tests/alloc/counter/CMakeFiles/opendsp_alloc_counter.dir/alloc_counter_sanitizer.cpp.o
+2026-12-17T17:26:10.5804951Z [28/93] Building CXX object src/CMakeFiles/opendsp.dir/graph/graph.cpp.o
+2026-12-17T17:26:10.6705894Z [29/93] Linking CXX static library src/libopendsp.a
+2026-12-17T17:26:12.6244262Z [30/93] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
+2026-12-17T17:26:14.1397400Z [31/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_aligned_allocator.cpp.o
+2026-12-17T17:26:15.3716235Z [32/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_unit_root.cpp.o
+2026-12-17T17:26:22.6086133Z [33/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_dft.cpp.o
+2026-12-17T17:26:23.6785397Z [34/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_real_fft.cpp.o
+2026-12-17T17:26:30.0568242Z [35/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_windows.cpp.o
+2026-12-17T17:26:31.8188113Z [36/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_fft.cpp.o
+2026-12-17T17:26:32.5705128Z [37/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_convolution.cpp.o
+2026-12-17T17:26:39.6284669Z [38/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_stft.cpp.o
+2026-12-17T17:26:42.5005048Z [39/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_spectral.cpp.o
+2026-12-17T17:26:44.6835154Z [40/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_filters.cpp.o
+2026-12-17T17:26:48.9484956Z [41/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_fft_any_length.cpp.o
+2026-12-17T17:26:50.0764433Z [42/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_generate_dct.cpp.o
+2026-12-17T17:26:51.3865921Z [43/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_streaming.cpp.o
+2026-12-17T17:26:57.0245759Z [44/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_simd.cpp.o
+2026-12-17T17:26:57.9535145Z [45/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_audio_adaptive.cpp.o
+2026-12-17T17:26:58.2740272Z [46/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_threads.cpp.o
+2026-12-17T17:27:04.8654990Z [47/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_cuda.cpp.o
+2026-12-17T17:27:06.1826709Z [48/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_rows.cpp.o
+2026-12-17T17:27:06.7480869Z [49/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_graph.cpp.o
+2026-12-17T17:27:10.1466915Z [50/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_phase92.cpp.o
+2026-12-17T17:27:11.7013933Z [51/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_concurrency.cpp.o
+2026-12-17T17:27:16.5962221Z [52/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_guard_pages.cpp.o
+2026-12-17T17:27:18.0173955Z [53/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_phase98_concurrency.cpp.o
+2026-12-17T17:27:18.1014847Z [54/93] Linking CXX static library lib/libgmock.a
+2026-12-17T17:27:20.3105676Z [55/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_phase98.cpp.o
+2026-12-17T17:27:20.3954916Z [56/93] Linking CXX static library lib/libgtest_main.a
+2026-12-17T17:27:20.9055690Z [57/93] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o
+2026-12-17T17:27:24.5485272Z [58/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_fft.cpp.o
+2026-12-17T17:27:27.1963206Z [59/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o
+2026-12-17T17:27:28.2814801Z [60/93] Building CXX object tests/unit/CMakeFiles/opendsp_alloc_tests.dir/__/alloc/test_allocations.cpp.o
+2026-12-17T17:27:29.1475813Z [61/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_filters.dir/fuzz_filters.cpp.o
+2026-12-17T17:27:31.8323167Z [62/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_resample.dir/fuzz_resample.cpp.o
+2026-12-17T17:27:32.3755473Z [63/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_filters.dir/fuzz_driver.cpp.o
+2026-12-17T17:27:34.5963940Z [64/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_resample.dir/fuzz_driver.cpp.o
+2026-12-17T17:27:34.6825065Z [65/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_rows.dir/fuzz_rows.cpp.o
+2026-12-17T17:27:37.6023463Z [66/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_graph.dir/fuzz_graph.cpp.o
+2026-12-17T17:27:38.6104752Z [67/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_rows.dir/fuzz_driver.cpp.o
+2026-12-17T17:27:39.6653208Z [68/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_graph.dir/fuzz_driver.cpp.o
+2026-12-17T17:27:40.3823141Z [69/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_features.dir/fuzz_features.cpp.o
+2026-12-17T17:27:44.8695741Z [70/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_features.dir/fuzz_driver.cpp.o
+2026-12-17T17:27:46.0215146Z [71/93] Building CXX object benchmarks/CMakeFiles/opendsp_fft_benchmark.dir/fft_benchmark.cpp.o
+2026-12-17T17:27:48.6515031Z [72/93] Building CXX object benchmarks/CMakeFiles/opendsp_phase2_benchmark.dir/phase2_benchmark.cpp.o
+2026-12-17T17:27:50.4955676Z [73/93] Building CXX object benchmarks/CMakeFiles/opendsp_phase4_benchmark.dir/phase4_benchmark.cpp.o
+2026-12-17T17:27:51.9293346Z [74/93] Building CXX object benchmarks/CMakeFiles/opendsp_phase3_benchmark.dir/phase3_benchmark.cpp.o
+2026-12-17T17:27:55.4615076Z [75/93] Building CXX object benchmarks/CMakeFiles/opendsp_audit_benchmark.dir/audit_benchmark.cpp.o
+2026-12-17T17:27:56.6905301Z [76/93] Linking CXX executable tests/unit/opendsp_unit_tests
+2026-12-17T17:27:57.4496106Z [77/93] Linking CXX executable tests/unit/opendsp_alloc_tests
+2026-12-17T17:27:57.5394840Z [78/93] Linking CXX static library lib/libgmock_main.a
+2026-12-17T17:27:58.3164918Z [79/93] Linking CXX executable tests/fuzz/opendsp_fuzz_fft
+2026-12-17T17:27:58.3165449Z FAILED: [code=1] tests/fuzz/opendsp_fuzz_fft 
+2026-12-17T17:27:58.3175986Z : && /usr/bin/clang++-18 -O2 -g -DNDEBUG -fsanitize=thread -Xlinker --dependency-file=tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/link.d tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_fft.cpp.o tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o -o tests/fuzz/opendsp_fuzz_fft  src/libopendsp.a && :
+2026-12-17T17:27:58.3178246Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator new(unsigned long)':
+2026-12-17T17:27:58.3180183Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:183: multiple definition of `operator new(unsigned long)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._Znwm+0x0): first defined here
+2026-12-17T17:27:58.3182014Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator new[](unsigned long)':
+2026-12-17T17:27:58.3183918Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:184: multiple definition of `operator new[](unsigned long)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._Znam+0x0): first defined here
+2026-12-17T17:27:58.3192926Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator new(unsigned long, std::nothrow_t const&)':
+2026-12-17T17:27:58.3196481Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:185: multiple definition of `operator new(unsigned long, std::nothrow_t const&)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZnwmRKSt9nothrow_t+0x0): first defined here
+2026-12-17T17:27:58.3198510Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator new[](unsigned long, std::nothrow_t const&)':
+2026-12-17T17:27:58.3200406Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:186: multiple definition of `operator new[](unsigned long, std::nothrow_t const&)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZnamRKSt9nothrow_t+0x0): first defined here
+2026-12-17T17:27:58.3202326Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator new(unsigned long, std::align_val_t)':
+2026-12-17T17:27:58.3204233Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:187: multiple definition of `operator new(unsigned long, std::align_val_t)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZnwmSt11align_val_t+0x0): first defined here
+2026-12-17T17:27:58.3206419Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator new[](unsigned long, std::align_val_t)':
+2026-12-17T17:27:58.3208574Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:188: multiple definition of `operator new[](unsigned long, std::align_val_t)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZnamSt11align_val_t+0x0): first defined here
+2026-12-17T17:27:58.3210693Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator new(unsigned long, std::align_val_t, std::nothrow_t const&)':
+2026-12-17T17:27:58.3212909Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:189: multiple definition of `operator new(unsigned long, std::align_val_t, std::nothrow_t const&)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZnwmSt11align_val_tRKSt9nothrow_t+0x0): first defined here
+2026-12-17T17:27:58.3216021Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator new[](unsigned long, std::align_val_t, std::nothrow_t const&)':
+2026-12-17T17:27:58.3218245Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:190: multiple definition of `operator new[](unsigned long, std::align_val_t, std::nothrow_t const&)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZnamSt11align_val_tRKSt9nothrow_t+0x0): first defined here
+2026-12-17T17:27:58.3220293Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator delete(void*)':
+2026-12-17T17:27:58.3222116Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:191: multiple definition of `operator delete(void*)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZdlPv+0x0): first defined here
+2026-12-17T17:27:58.3224007Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator delete[](void*)':
+2026-12-17T17:27:58.3225741Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:192: multiple definition of `operator delete[](void*)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZdaPv+0x0): first defined here
+2026-12-17T17:27:58.3227548Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator delete(void*, unsigned long)':
+2026-12-17T17:27:58.3229456Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:193: multiple definition of `operator delete(void*, unsigned long)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZdlPvm+0x0): first defined here
+2026-12-17T17:27:58.3231422Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator delete[](void*, unsigned long)':
+2026-12-17T17:27:58.3233308Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:194: multiple definition of `operator delete[](void*, unsigned long)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZdaPvm+0x0): first defined here
+2026-12-17T17:27:58.3235534Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator delete(void*, std::nothrow_t const&)':
+2026-12-17T17:27:58.3237595Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:195: multiple definition of `operator delete(void*, std::nothrow_t const&)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZdlPvRKSt9nothrow_t+0x0): first defined here
+2026-12-17T17:27:58.3239652Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator delete[](void*, std::nothrow_t const&)':
+2026-12-17T17:27:58.3241986Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:196: multiple definition of `operator delete[](void*, std::nothrow_t const&)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZdaPvRKSt9nothrow_t+0x0): first defined here
+2026-12-17T17:27:58.3244489Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator delete(void*, std::align_val_t)':
+2026-12-17T17:27:58.3246540Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:197: multiple definition of `operator delete(void*, std::align_val_t)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZdlPvSt11align_val_t+0x0): first defined here
+2026-12-17T17:27:58.3248545Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator delete[](void*, std::align_val_t)':
+2026-12-17T17:27:58.3250488Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:198: multiple definition of `operator delete[](void*, std::align_val_t)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZdaPvSt11align_val_t+0x0): first defined here
+2026-12-17T17:27:58.3252545Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator delete(void*, unsigned long, std::align_val_t)':
+2026-12-17T17:27:58.3255001Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:199: multiple definition of `operator delete(void*, unsigned long, std::align_val_t)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZdlPvmSt11align_val_t+0x0): first defined here
+2026-12-17T17:27:58.3257170Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator delete[](void*, unsigned long, std::align_val_t)':
+2026-12-17T17:27:58.3259255Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:200: multiple definition of `operator delete[](void*, unsigned long, std::align_val_t)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZdaPvmSt11align_val_t+0x0): first defined here
+2026-12-17T17:27:58.3261374Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator delete(void*, std::align_val_t, std::nothrow_t const&)':
+2026-12-17T17:27:58.3290125Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:201: multiple definition of `operator delete(void*, std::align_val_t, std::nothrow_t const&)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZdlPvSt11align_val_tRKSt9nothrow_t+0x0): first defined here
+2026-12-17T17:27:58.3292387Z /usr/bin/ld: tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o: in function `operator delete[](void*, std::align_val_t, std::nothrow_t const&)':
+2026-12-17T17:27:58.3294805Z /home/runner/work/OpenDSP/OpenDSP/tests/fuzz/fuzz_driver.cpp:202: multiple definition of `operator delete[](void*, std::align_val_t, std::nothrow_t const&)'; /usr/lib/llvm-18/lib/clang/18/lib/linux/libclang_rt.tsan_cxx-x86_64.a(tsan_new_delete.cpp.o):(.text._ZdaPvSt11align_val_tRKSt9nothrow_t+0x0): first defined here
+2026-12-17T17:27:58.3296717Z clang++-18: error: linker command failed with exit code 1 (use -v to see invocation)
+2026-12-17T17:27:58.3297671Z [80/93] Building CXX object benchmarks/CMakeFiles/opendsp_phase7_benchmark.dir/phase7_benchmark.cpp.o
+2026-12-17T17:27:58.4989141Z [81/93] Building CXX object benchmarks/CMakeFiles/opendsp_phase5_benchmark.dir/phase5_benchmark.cpp.o
+2026-12-17T17:27:58.4990130Z ninja: build stopped: subcommand failed.
+2026-12-17T17:27:58.5018845Z ##[error]Process completed with exit code 1.
+2026-12-17T17:27:58.5080008Z ##[group]Run bash tools/alloc-elision-probe.sh "$CXX" -O3
+2026-12-17T17:27:58.5080390Z bash tools/alloc-elision-probe.sh "$CXX" -O3
+2026-12-17T17:27:58.5118299Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-17T17:27:58.5118615Z env:
+2026-12-17T17:27:58.5118792Z   CXX: clang++-18
+2026-12-17T17:27:58.5118974Z ##[endgroup]
+2026-12-17T17:27:58.5845577Z compiler: Ubuntu clang version 18.1.3 (1ubuntu1); target: x86_64-pc-linux-gnu; -O3
+2026-12-17T17:27:58.5846439Z   probe                       object   asm   ir
+2026-12-17T17:28:06.0364773Z   probe_scalar_unescaped           0     0    0
+2026-12-17T17:28:06.1725806Z   probe_array_unescaped            0     0    0
+2026-12-17T17:28:06.3114727Z   probe_aligned_unescaped          0     0    0
+2026-12-17T17:28:06.4481831Z   probe_nothrow_unescaped          0     0    0
+2026-12-17T17:28:06.5963298Z   probe_scalar_escaped             1     1    1
+2026-12-17T17:28:06.7357056Z   probe_array_escaped              1     1    1
+2026-12-17T17:28:06.8766130Z   probe_aligned_escaped            1     1    1
+2026-12-17T17:28:07.0188180Z   probe_nothrow_escaped            1     1    1
+2026-12-17T17:28:07.0189389Z allocation references in the escaped scalar probe's assembly:
+2026-12-17T17:28:07.0221406Z     12:	callq	_Znwm@PLT
+2026-12-17T17:28:07.0356524Z Post job cleanup.
+2026-12-17T17:28:07.1255983Z [command]/usr/bin/git version
+2026-12-17T17:28:07.1345143Z git version 2.56.1
+2026-12-17T17:28:07.1394033Z Temporarily overriding HOME='/home/runner/work/_temp/efdc4d7a-18f4-496b-8778-1ad7b93c2ec5' before making global git config changes
+2026-12-17T17:28:07.1395069Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-17T17:28:07.1395880Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+2026-12-17T17:28:07.1481192Z Removing SSH command configuration
+2026-12-17T17:28:07.1482155Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-17T17:28:07.1534638Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-17T17:28:07.1967060Z Removing HTTP extra header
+2026-12-17T17:28:07.1967895Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-17T17:28:07.2025780Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-17T17:28:07.2397518Z Removing includeIf entries pointing to credentials config files
+2026-12-17T17:28:07.2406370Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-17T17:28:07.2575032Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+2026-12-17T17:28:07.2576123Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+2026-12-17T17:28:07.2580946Z includeif.gitdir:/github/workspace/.git.path
+2026-12-17T17:28:07.2603450Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-17T17:28:07.2654759Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+2026-12-17T17:28:07.2671736Z /home/runner/work/_temp/git-credentials-375c8c2c-89c7-447f-897c-e67766f83d0b.config
+2026-12-17T17:28:07.2705701Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-375c8c2c\-89c7\-447f\-897c\-e67766f83d0b\.config
+2026-12-17T17:28:07.2788496Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+2026-12-17T17:28:07.2834216Z /home/runner/work/_temp/git-credentials-375c8c2c-89c7-447f-897c-e67766f83d0b.config
+2026-12-17T17:28:07.2875476Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-375c8c2c\-89c7\-447f\-897c\-e67766f83d0b\.config
+2026-12-17T17:28:07.2935991Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-17T17:28:07.3014133Z /github/runner_temp/git-credentials-375c8c2c-89c7-447f-897c-e67766f83d0b.config
+2026-12-17T17:28:07.3036632Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-375c8c2c\-89c7\-447f\-897c\-e67766f83d0b\.config
+2026-12-17T17:28:07.3093272Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-17T17:28:07.3154898Z /github/runner_temp/git-credentials-375c8c2c-89c7-447f-897c-e67766f83d0b.config
+2026-12-17T17:28:07.3195091Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-375c8c2c\-89c7\-447f\-897c\-e67766f83d0b\.config
+2026-12-17T17:28:07.3265132Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-17T17:28:07.3580730Z Removing credentials config '/home/runner/work/_temp/git-credentials-375c8c2c-89c7-447f-897c-e67766f83d0b.config'
+2026-12-17T17:28:07.3746934Z Cleaning up orphan processes

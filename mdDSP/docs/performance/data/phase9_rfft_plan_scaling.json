@@ -1,0 +1,238 @@
+{
+ "meta": {
+  "python": "3.12.10",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.5.5",
+  "opendsp": "0.9.0",
+  "logical_cpus": 24,
+  "torch_default_threads": 12,
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "started": "2026-12-16 17:28:39"
+ },
+ "results": [
+  {
+   "section": "rfft",
+   "case": "1x48000 1t",
+   "load": 0.15517241379310343,
+   "p50_s": {
+    "phase8": 0.0004517499983194284,
+    "phase9": 0.00023669999791309237,
+    "torch": 0.0007002999991527759
+   },
+   "speedup_vs_phase8": 1.91,
+   "torch_over_phase9": 2.959
+  },
+  {
+   "section": "rfft",
+   "case": "1x48000 mt",
+   "load": 0.5,
+   "p50_s": {
+    "phase8": 0.0005564500024775043,
+    "phase9": 0.00026169999910052866,
+    "torch": 9.31999966269359e-05
+   },
+   "speedup_vs_phase8": 2.13,
+   "torch_over_phase9": 0.356
+  },
+  {
+   "section": "rfft",
+   "case": "32x48000 1t",
+   "load": 0.37904468412942993,
+   "p50_s": {
+    "phase8": 0.008599050001066644,
+    "phase9": 0.008467999992717523,
+    "torch": 0.0026522999978624284
+   },
+   "speedup_vs_phase8": 1.02,
+   "torch_over_phase9": 0.313
+  },
+  {
+   "section": "rfft",
+   "case": "32x48000 mt",
+   "load": 0.5913978494623655,
+   "p50_s": {
+    "phase8": 0.00897955000255024,
+    "phase9": 0.0017219500077771954,
+    "torch": 0.0009337500014225952
+   },
+   "speedup_vs_phase8": 5.21,
+   "torch_over_phase9": 0.542
+  },
+  {
+   "section": "rfft",
+   "case": "256x48000 1t",
+   "load": 0.05541069100391138,
+   "p50_s": {
+    "phase8": 0.06348789999901783,
+    "phase9": 0.06298804999823915,
+    "torch": 0.016317549998348113
+   },
+   "speedup_vs_phase8": 1.01,
+   "torch_over_phase9": 0.259
+  },
+  {
+   "section": "rfft",
+   "case": "256x48000 mt",
+   "load": 0.5657606997813183,
+   "p50_s": {
+    "phase8": 0.07043890000204556,
+    "phase9": 0.011007349996361881,
+    "torch": 0.004067100002430379
+   },
+   "speedup_vs_phase8": 6.4,
+   "torch_over_phase9": 0.369
+  },
+  {
+   "section": "rfft",
+   "case": "256x160000 1t",
+   "load": 0.09427071444875601,
+   "p50_s": {
+    "phase8": 0.2457591999991564,
+    "phase9": 0.24649099999805912,
+    "torch": 0.07415359999868087
+   },
+   "speedup_vs_phase8": 1.0,
+   "torch_over_phase9": 0.301
+  },
+  {
+   "section": "rfft",
+   "case": "256x160000 mt",
+   "load": 0.4463862559241706,
+   "p50_s": {
+    "phase8": 0.2696521999896504,
+    "phase9": 0.029916300001787022,
+    "torch": 0.01703020000422839
+   },
+   "speedup_vs_phase8": 9.01,
+   "torch_over_phase9": 0.569
+  },
+  {
+   "section": "rfft",
+   "case": "32x4096 1t",
+   "load": 0.6486486486486487,
+   "p50_s": {
+    "phase8": 0.00021995000133756548,
+    "phase9": 0.00021164999634493142,
+    "torch": 0.00011890000314451754
+   },
+   "speedup_vs_phase8": 1.04,
+   "torch_over_phase9": 0.562
+  },
+  {
+   "section": "rfft",
+   "case": "32x4096 mt",
+   "load": 0.5,
+   "p50_s": {
+    "phase8": 0.00026980000257026404,
+    "phase9": 9.724999836180359e-05,
+    "torch": 7.309999637072906e-05
+   },
+   "speedup_vs_phase8": 2.77,
+   "torch_over_phase9": 0.752
+  },
+  {
+   "section": "rfft",
+   "case": "8x1024 1t",
+   "load": null,
+   "p50_s": {
+    "phase8": 1.6999998479150236e-05,
+    "phase9": 1.5199999324977398e-05,
+    "torch": 9.549999958835542e-06
+   },
+   "speedup_vs_phase8": 1.12,
+   "torch_over_phase9": 0.628
+  },
+  {
+   "section": "rfft",
+   "case": "8x1024 mt",
+   "load": null,
+   "p50_s": {
+    "phase8": 1.8000006093643606e-05,
+    "phase9": 1.5900004655122757e-05,
+    "torch": 9.349998435936868e-06
+   },
+   "speedup_vs_phase8": 1.13,
+   "torch_over_phase9": 0.588
+  },
+  {
+   "section": "plan",
+   "case": "rfft 4x4096",
+   "load": null,
+   "p50_s": {
+    "first_call": 0.00014570000348612666,
+    "steady": 4.050000279676169e-05
+   },
+   "plan_share_of_first_call": 0.722
+  },
+  {
+   "section": "plan",
+   "case": "rfft 4x48000",
+   "load": 0.5952380952380952,
+   "p50_s": {
+    "first_call": 0.0012379999971017241,
+    "steady": 0.0010172500042244792
+   },
+   "plan_share_of_first_call": 0.178
+  },
+  {
+   "section": "plan",
+   "case": "rfft 4x160000",
+   "load": 0.5161290322580645,
+   "p50_s": {
+    "first_call": 0.004581400004099123,
+    "steady": 0.003979699999035802
+   },
+   "plan_share_of_first_call": 0.131
+  },
+  {
+   "section": "plan",
+   "case": "rfft 4x65537",
+   "load": 0.04718417047184176,
+   "p50_s": {
+    "first_call": 0.022888300009071827,
+    "steady": 0.014630099998612422
+   },
+   "plan_share_of_first_call": 0.361
+  },
+  {
+   "section": "scaling",
+   "case": "rfft fwd+bwd 1x48000 workers=-1",
+   "load": 0.4629629629629629,
+   "p50_s": {
+    "step": 0.000702300007105805
+   },
+   "per_signal_ms": 0.7023,
+   "efficiency_vs_b1": 1.0
+  },
+  {
+   "section": "scaling",
+   "case": "rfft fwd+bwd 8x48000 workers=-1",
+   "load": 0.6944444444444444,
+   "p50_s": {
+    "step": 0.0013934499947936274
+   },
+   "per_signal_ms": 0.1742,
+   "efficiency_vs_b1": 4.03
+  },
+  {
+   "section": "scaling",
+   "case": "rfft fwd+bwd 32x48000 workers=-1",
+   "load": 0.8928571428571429,
+   "p50_s": {
+    "step": 0.0027900500062969513
+   },
+   "per_signal_ms": 0.0872,
+   "efficiency_vs_b1": 8.05
+  },
+  {
+   "section": "scaling",
+   "case": "rfft fwd+bwd 128x48000 workers=-1",
+   "load": 0.8315972222222222,
+   "p50_s": {
+    "step": 0.009131450002314523
+   },
+   "per_signal_ms": 0.0713,
+   "efficiency_vs_b1": 9.84
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+system load samples (%): 9 1 0 1 3
+# python 3.12.10, numpy 2.5.5, scipy 1.18.1, opendsp 0.2.0.dev0, cpus 24
+# ratio < 1: OpenDSP faster
+rfft n=1024 float64 (numpy.fft.rfft)                 opendsp         7.9 us   reference         6.5 us   ratio(min)  1.21   ratio(median)  1.17
+rfft n=1024 float64 (scipy.fft.rfft)                 opendsp         8.0 us   reference         5.6 us   ratio(min)  1.43   ratio(median)  1.35
+rfft n=1024 float64, preplanned (scipy.fft.rfft)     opendsp         5.3 us   reference         5.5 us   ratio(min)  0.96   ratio(median)  0.91
+rfft n=65536 float64 (numpy.fft.rfft)                opendsp       680.1 us   reference       532.7 us   ratio(min)  1.28   ratio(median)  1.26
+rfft n=65536 float64 (scipy.fft.rfft)                opendsp       682.3 us   reference       515.7 us   ratio(min)  1.32   ratio(median)  1.21
+rfft n=65536 float64, preplanned (scipy.fft.rfft)    opendsp       560.5 us   reference       500.0 us   ratio(min)  1.12   ratio(median)  1.07
+rfft n=1048576 float64 (numpy.fft.rfft)              opendsp     18698.9 us   reference     11281.8 us   ratio(min)  1.66   ratio(median)  1.77
+rfft n=1048576 float64 (scipy.fft.rfft)              opendsp     18548.6 us   reference     10407.0 us   ratio(min)  1.78   ratio(median)  1.60
+rfft n=1048576 float64, preplanned (scipy.fft.rfft)  opendsp     15315.1 us   reference     11087.4 us   ratio(min)  1.38   ratio(median)  1.14
+fft batch 256 x 512 complex128 (scipy.fft.fft)       opendsp      1406.1 us   reference       833.2 us   ratio(min)  1.69   ratio(median)  1.72
+convolve 1000 x 32 (scipy.signal.convolve auto)      opendsp        12.5 us   reference        19.0 us   ratio(min)  0.66   ratio(median)  0.80
+convolve 10000 x 1000 (scipy.signal.convolve auto)   opendsp       410.2 us   reference       229.8 us   ratio(min)  1.79   ratio(median)  1.57
+convolve 262144 x 4096 (scipy.signal.convolve auto)  opendsp     26876.7 us   reference      9314.2 us   ratio(min)  2.89   ratio(median)  2.39
+sosfilt elliptic order 8, 1e5 samples                opendsp       447.4 us   reference       470.8 us   ratio(min)  0.95   ratio(median)  0.77
+lfilter butter order 4, 1e5 samples                  opendsp       363.9 us   reference       435.0 us   ratio(min)  0.84   ratio(median)  0.90
+FIR 64 taps, 1e5 samples (scipy.signal.lfilter)      opendsp      2378.1 us   reference       974.2 us   ratio(min)  2.44   ratio(median)  2.40
+FIR 64 taps, 1e5 samples (scipy.signal.oaconvolve)   opendsp      2475.1 us   reference      1136.2 us   ratio(min)  2.18   ratio(median)  2.16
+design ellip order 10 band-pass, sos                 opendsp        18.8 us   reference      1207.9 us   ratio(min)  0.02   ratio(median)  0.02
+welch 2^20 samples, nperseg 1024                     opendsp      9261.9 us   reference     49858.0 us   ratio(min)  0.19   ratio(median)  0.22
+coherence 2^20 samples, nperseg 1024                 opendsp     35632.1 us   reference    191854.6 us   ratio(min)  0.19   ratio(median)  0.25
+stft 2^20 samples, 512/128 (ShortTimeFFT, same frames) opendsp     26599.7 us   reference     96612.5 us   ratio(min)  0.28   ratio(median)  0.26
+system load samples (%): 79 66 44 4 1

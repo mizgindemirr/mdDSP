@@ -1,0 +1,35 @@
+# Phase 8 environment (recorded 2026-12-16 16:31:42)
+
+## Installed for Phase 8 with the project owner's approval (2026-12-16)
+- Python packages, project .venv only (not dependencies of opendsp; optional extra 'torch' only):
+    filelock                      4.2.4
+    fsspec                        2026.9.0
+    jax                           0.12.1
+    jaxlib                        0.12.1
+    ml_dtypes                     0.7.0
+    mpmath                        1.3.0
+    networkx                      3.7
+    opt_einsum                    3.4.0
+    sympy                         1.14.0
+    torch                         2.11.0+cu128
+    torchaudio                    2.11.0+cu128
+    typing_extensions             4.16.0
+  index: https://download.pytorch.org/whl/cu128 (torch, torchaudio); PyPI (jax[cpu])
+  side effect: the torch install downgraded mpmath 1.4.1 -> 1.3.0 (sympy constraint); the test extra needs mpmath>=1.3, still met
+- GCC: WinLibs POSIX UCRT 14.2.0-12.0.0-r2 via winget, user scope (g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r2) 14.2.0)
+  location: %LOCALAPPDATA%\Microsoft\WinGet\Packages\BrechtSanders.WinLibs.POSIX.UCRT_*\mingw64
+
+## Pre-existing
+- Python 3.12.10 | NumPy 2.5.5 | SciPy 1.18.1
+- MSVC 19.44 (VS 2022 BuildTools), CUDA Toolkit 13.5 (installed 2026-12-15 with approval), driver 610.88
+- GPU: NVIDIA GeForce RTX 5070, 12.0
+- PyTorch CUDA runtime 12.8 | arch list ['sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120'] | default intra-op threads 12
+
+Not installed: CUDA Compute Sanitizer (not part of the installed toolkit components); librosa; a Linux GCC.
+Nothing above is in the repository: .venv/ and build/ are git-ignored; GCC lives outside the project.
+
+## Added in Phase 9 (2026-12-16, with the project owner's approval)
+- CUDA Compute Sanitizer 2026.4.0 (cuda_sanitizer_api 13.5.76, NVIDIA redist archive, 11,710,980 bytes,
+  SHA-256 6736a055d22dbfd5df6f922443e8f037fa01fe9929730ecff103ab3b6f6c3f4f, checksum verified),
+  extracted to a user folder outside the project. It cannot check kernels on this machine: Windows/WDDM needs
+  the GPU debugger interface (HKLM registry, administrator), which was not enabled.

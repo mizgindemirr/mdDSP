@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-16 21:24",
+ "python": "3.12.10",
+ "numpy": "2.5.5",
+ "torch": "2.11.0+cu128",
+ "machine": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+ "threads": 1,
+ "unit": "microseconds per call, median",
+ "rows": [
+  {
+   "op": "rfft",
+   "shape": [
+    1,
+    256
+   ],
+   "us": {
+    "ext": 6.006923090003861,
+    "numpy_api_on_tensor": 11.485769228341105,
+    "torch_api": 22.648461536170007,
+    "torch_api_grad": 75.62051282431453,
+    "torch_native": 6.216923065949231
+   }
+  },
+  {
+   "op": "fir_filter_63",
+   "shape": [
+    1,
+    256
+   ],
+   "us": {
+    "ext": 12.262948719301047,
+    "numpy_api_on_tensor": 38.76064102559422,
+    "torch_api": 33.7428205127183,
+    "torch_api_grad": 90.64884615303853,
+    "torch_native": 19.793461550039073
+   }
+  },
+  {
+   "op": "rfft",
+   "shape": [
+    1,
+    4096
+   ],
+   "us": {
+    "ext": 19.06750003399793,
+    "numpy_api_on_tensor": 24.802500047371723,
+    "torch_api": 38.31750000244938,
+    "torch_api_grad": 93.88500002387445,
+    "torch_native": 55.63749982684385
+   }
+  },
+  {
+   "op": "fir_filter_63",
+   "shape": [
+    1,
+    4096
+   ],
+   "us": {
+    "ext": 37.40499996638391,
+    "numpy_api_on_tensor": 64.06749998859596,
+    "torch_api": 58.11749979329761,
+    "torch_api_grad": 120.04749987681862,
+    "torch_native": 120.10499995085411
+   }
+  },
+  {
+   "op": "rfft",
+   "shape": [
+    16,
+    4096
+   ],
+   "us": {
+    "ext": 243.19998919963837,
+    "numpy_api_on_tensor": 237.90000705048442,
+    "torch_api": 251.09999114647508,
+    "torch_api_grad": 328.2999969087541,
+    "torch_native": 196.09999435488135
+   }
+  },
+  {
+   "op": "fir_filter_63",
+   "shape": [
+    16,
+    4096
+   ],
+   "us": {
+    "ext": 486.999997519888,
+    "numpy_api_on_tensor": 520.3999899094924,
+    "torch_api": 522.8000081842765,
+    "torch_api_grad": 641.7999975383282,
+    "torch_native": 3242.500009946525
+   }
+  },
+  {
+   "op": "rfft",
+   "shape": [
+    8,
+    48000
+   ],
+   "us": {
+    "ext": 4385.299995192327,
+    "numpy_api_on_tensor": 4046.100002597086,
+    "torch_api": 3652.7000047499314,
+    "torch_api_grad": 3877.199997077696,
+    "torch_native": 2505.8999890461564
+   }
+  },
+  {
+   "op": "fir_filter_63",
+   "shape": [
+    8,
+    48000
+   ],
+   "us": {
+    "ext": 2865.8999945037067,
+    "numpy_api_on_tensor": 2886.1000027973205,
+    "torch_api": 2489.699996658601,
+    "torch_api_grad": 2592.6000089384615,
+    "torch_native": 21731.70000605751
+   }
+  }
+ ]
+}

@@ -1,0 +1,1311 @@
+﻿2026-12-17T15:19:53.7337619Z Current runner version: '2.338.2'
+2026-12-17T15:19:53.7359430Z ##[group]Runner Image Provisioner
+2026-12-17T15:19:53.7360119Z Hosted Compute Agent
+2026-12-17T15:19:53.7360550Z Version: 20261207.648
+2026-12-17T15:19:53.7361015Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-17T15:19:53.7361582Z Build Date: 2026-12-07T12:11:09Z
+2026-12-17T15:19:53.7362090Z Worker ID: {2fa4a7ff-a5c6-4bd1-af43-b556efc766a3}
+2026-12-17T15:19:53.7362638Z Region: westus3
+2026-12-17T15:19:53.7363049Z Cloud: Azure
+2026-12-17T15:19:53.7363435Z ##[endgroup]
+2026-12-17T15:19:53.7364468Z ##[group]Operating System
+2026-12-17T15:19:53.7364982Z Microsoft Windows Server 2022
+2026-12-17T15:19:53.7365421Z 10.0.20348
+2026-12-17T15:19:53.7365806Z Datacenter
+2026-12-17T15:19:53.7366181Z ##[endgroup]
+2026-12-17T15:19:53.7366568Z ##[group]Runner Image
+2026-12-17T15:19:53.7367004Z Image: windows-2022
+2026-12-17T15:19:53.7367411Z Version: 20261213.394.1
+2026-12-17T15:19:53.7368600Z Included Software: https://github.com/actions/runner-images/blob/win22/20261213.394/images/windows/Windows2022-Readme.md
+2026-12-17T15:19:53.7369850Z Image Release: https://github.com/actions/runner-images/releases/tag/win22%2F20261213.394
+2026-12-17T15:19:53.7370606Z ##[endgroup]
+2026-12-17T15:19:53.7371431Z ##[group]GITHUB_TOKEN Permissions
+2026-12-17T15:19:53.7372881Z Contents: read
+2026-12-17T15:19:53.7373303Z Metadata: read
+2026-12-17T15:19:53.7373720Z ##[endgroup]
+2026-12-17T15:19:53.7375401Z Secret source: Actions
+2026-12-17T15:19:53.7376061Z Cache mode: write
+2026-12-17T15:19:53.7376573Z Prepare workflow directory
+2026-12-17T15:19:53.7647020Z Prepare all required actions
+2026-12-17T15:19:53.7710147Z Getting action download info
+2026-12-17T15:19:54.1993152Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-17T15:19:54.4149640Z Complete job name: C++ windows-2022 msvc Release
+2026-12-17T15:19:54.5841275Z ##[group]Run actions/checkout@v7
+2026-12-17T15:19:54.5841920Z with:
+2026-12-17T15:19:54.5842163Z   repository: mizgin8240/OpenDSP
+2026-12-17T15:19:54.5844258Z   token: ***
+2026-12-17T15:19:54.5844468Z   ssh-strict: true
+2026-12-17T15:19:54.5844686Z   ssh-user: git
+2026-12-17T15:19:54.5844907Z   persist-credentials: true
+2026-12-17T15:19:54.5845155Z   clean: true
+2026-12-17T15:19:54.5845381Z   sparse-checkout-cone-mode: true
+2026-12-17T15:19:54.5845641Z   fetch-depth: 1
+2026-12-17T15:19:54.5845856Z   fetch-tags: false
+2026-12-17T15:19:54.5846077Z   show-progress: true
+2026-12-17T15:19:54.5846296Z   lfs: false
+2026-12-17T15:19:54.5846500Z   submodules: false
+2026-12-17T15:19:54.5846722Z   set-safe-directory: true
+2026-12-17T15:19:54.5846981Z   allow-unsafe-pr-checkout: false
+2026-12-17T15:19:54.5847325Z ##[endgroup]
+2026-12-17T15:19:55.5851223Z Syncing repository: mizgin8240/OpenDSP
+2026-12-17T15:19:55.5852246Z ##[group]Getting Git version info
+2026-12-17T15:19:55.5852628Z Working directory is 'D:\a\OpenDSP\OpenDSP'
+2026-12-17T15:19:55.5853151Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-17T15:19:55.5853534Z git version 2.56.1.windows.2
+2026-12-17T15:19:55.5857020Z ##[endgroup]
+2026-12-17T15:19:55.5860499Z Temporarily overriding HOME='D:\a\_temp\e729c152-caa4-4971-a94e-db6339ab3a96' before making global git config changes
+2026-12-17T15:19:55.5861468Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-17T15:19:55.5862310Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\OpenDSP\OpenDSP
+2026-12-17T15:19:55.5863731Z Deleting the contents of 'D:\a\OpenDSP\OpenDSP'
+2026-12-17T15:19:55.5864441Z ##[group]Determining repository object format
+2026-12-17T15:19:55.5865098Z ##[endgroup]
+2026-12-17T15:19:55.5865657Z ##[group]Initializing the repository
+2026-12-17T15:19:55.5866218Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\OpenDSP\OpenDSP
+2026-12-17T15:19:55.5866898Z Initialized empty Git repository in D:/a/OpenDSP/OpenDSP/.git/
+2026-12-17T15:19:55.5868295Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/mizgin8240/OpenDSP
+2026-12-17T15:19:55.5871122Z ##[endgroup]
+2026-12-17T15:19:55.5871689Z ##[group]Disabling automatic garbage collection
+2026-12-17T15:19:55.5872290Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-12-17T15:19:55.5873582Z ##[endgroup]
+2026-12-17T15:19:55.5874112Z ##[group]Setting up auth
+2026-12-17T15:19:55.5874547Z Removing SSH command configuration
+2026-12-17T15:19:55.5875209Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-17T15:19:55.5877078Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-17T15:19:57.6330552Z Removing HTTP extra header
+2026-12-17T15:19:57.6339828Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-17T15:19:57.6567600Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-17T15:19:57.9967913Z Removing includeIf entries pointing to credentials config files
+2026-12-17T15:19:57.9971530Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-17T15:19:58.0167457Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-17T15:19:58.5950062Z [command]"C:\Program Files\Git\bin\git.exe" config --file D:\a\_temp\git-credentials-49cbc69e-105c-4e4f-a1f9-6b3e3d79a96f.config http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-12-17T15:19:58.6137994Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/OpenDSP/OpenDSP/.git.path D:\a\_temp\git-credentials-49cbc69e-105c-4e4f-a1f9-6b3e3d79a96f.config
+2026-12-17T15:19:58.6324671Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/OpenDSP/OpenDSP/.git/worktrees/*.path D:\a\_temp\git-credentials-49cbc69e-105c-4e4f-a1f9-6b3e3d79a96f.config
+2026-12-17T15:19:58.6592069Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-49cbc69e-105c-4e4f-a1f9-6b3e3d79a96f.config
+2026-12-17T15:19:58.6782040Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-49cbc69e-105c-4e4f-a1f9-6b3e3d79a96f.config
+2026-12-17T15:19:58.6968656Z ##[endgroup]
+2026-12-17T15:19:58.6969066Z ##[group]Fetching the repository
+2026-12-17T15:19:58.6976301Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +abaf193b310b5e5a6d9635309cf10418f8b1e6cb:refs/remotes/pull/1/merge
+2026-12-17T15:20:00.6737076Z From https://github.com/mizgin8240/OpenDSP
+2026-12-17T15:20:00.6737997Z  * [new ref]         abaf193b310b5e5a6d9635309cf10418f8b1e6cb -> pull/1/merge
+2026-12-17T15:20:00.6757474Z ##[endgroup]
+2026-12-17T15:20:00.6757864Z ##[group]Determining the checkout info
+2026-12-17T15:20:00.6758289Z ##[endgroup]
+2026-12-17T15:20:00.6765391Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-12-17T15:20:00.7202474Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-12-17T15:20:00.7387480Z ##[group]Checking out the ref
+2026-12-17T15:20:00.7392603Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force refs/remotes/pull/1/merge
+2026-12-17T15:20:00.9578798Z Note: switching to 'refs/remotes/pull/1/merge'.
+2026-12-17T15:20:00.9579258Z 
+2026-12-17T15:20:00.9579499Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-17T15:20:00.9580411Z changes and commit them, and you can discard any commits you make in this
+2026-12-17T15:20:00.9580824Z state without impacting any branches by switching back to a branch.
+2026-12-17T15:20:00.9581090Z 
+2026-12-17T15:20:00.9581381Z If you want to create a new branch to retain commits you create, you may
+2026-12-17T15:20:00.9582043Z do so (now or later) by using -c with the switch command. Example:
+2026-12-17T15:20:00.9582318Z 
+2026-12-17T15:20:00.9582457Z   git switch -c <new-branch-name>
+2026-12-17T15:20:00.9582750Z 
+2026-12-17T15:20:00.9582864Z Or undo this operation with:
+2026-12-17T15:20:00.9583150Z 
+2026-12-17T15:20:00.9583339Z   git switch -
+2026-12-17T15:20:00.9583430Z 
+2026-12-17T15:20:00.9583547Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-17T15:20:00.9583713Z 
+2026-12-17T15:20:00.9583911Z HEAD is now at abaf193 Merge ebe06f06a8301cbbb56acd11335ba3144d5c58b3 into b1922dd700581f2f8daa2162d8b2b796e3708f48
+2026-12-17T15:20:00.9702033Z ##[endgroup]
+2026-12-17T15:20:01.0065521Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-12-17T15:20:01.0252526Z abaf193b310b5e5a6d9635309cf10418f8b1e6cb
+2026-12-17T15:20:01.0536972Z ##[group]Run ./.github/scripts/msvc-env.ps1
+2026-12-17T15:20:01.0537257Z ./.github/scripts/msvc-env.ps1
+2026-12-17T15:20:01.0625646Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-17T15:20:01.0625854Z ##[endgroup]
+2026-12-17T15:20:09.2403713Z MSVC environment from C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\Build\vcvars64.bat (48 variables exported)
+2026-12-17T15:20:09.2944242Z ##[group]Run echo "runner.os=Windows runner.arch=X64 uname -m=$(uname -m)"
+2026-12-17T15:20:09.2944617Z echo "runner.os=Windows runner.arch=X64 uname -m=$(uname -m)"
+2026-12-17T15:20:09.2944917Z if [ -n "$CXX" ]; then "$CXX" --version | head -1; "$CXX" -dumpmachine; else cl 2>&1 | head -1; fi
+2026-12-17T15:20:09.2945185Z if [ -n "" ] && [ "X64" != "ARM64" ]; then
+2026-12-17T15:20:09.2945386Z   echo "expected an arm64 runner, got X64"; exit 1
+2026-12-17T15:20:09.2945549Z fi
+2026-12-17T15:20:09.2945698Z # Thread limits (CI-015: a test starts 4096 workers).
+2026-12-17T15:20:09.2945883Z case "Windows" in
+2026-12-17T15:20:09.2946126Z   macOS) sysctl hw.ncpu kern.num_taskthreads kern.num_threads kern.maxproc 2>/dev/null || true ;;
+2026-12-17T15:20:09.2946531Z   Linux) echo "nproc=$(nproc) threads-max=$(cat /proc/sys/kernel/threads-max) pid_max=$(cat /proc/sys/kernel/pid_max)" ;;
+2026-12-17T15:20:09.2946903Z   *) echo "NUMBER_OF_PROCESSORS=${NUMBER_OF_PROCESSORS:-?}" ;;
+2026-12-17T15:20:09.2947089Z esac
+2026-12-17T15:20:09.2947237Z echo "ulimit -u: $(ulimit -u 2>/dev/null || echo n/a)"
+2026-12-17T15:20:09.2954557Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-12-17T15:20:09.2954770Z env:
+2026-12-17T15:20:09.2954882Z   CommandPromptType: Native
+2026-12-17T15:20:09.2955089Z   DevEnvDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\
+2026-12-17T15:20:09.2955423Z   ExtensionSdkDir: C:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs
+2026-12-17T15:20:09.2956662Z   EXTERNAL_INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+2026-12-17T15:20:09.2957937Z   Framework40Version: v4.0
+2026-12-17T15:20:09.2958100Z   FrameworkDir: C:\Windows\Microsoft.NET\Framework64\
+2026-12-17T15:20:09.2958295Z   FrameworkDir64: C:\Windows\Microsoft.NET\Framework64\
+2026-12-17T15:20:09.2958465Z   FrameworkVersion: v4.0.30319
+2026-12-17T15:20:09.2958605Z   FrameworkVersion64: v4.0.30319
+2026-12-17T15:20:09.2958894Z   FSHARPINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools
+2026-12-17T15:20:09.2959214Z   HTMLHelpDir: C:\Program Files (x86)\HTML Help Workshop
+2026-12-17T15:20:09.2959482Z   IFCPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ifc\x64
+2026-12-17T15:20:09.2960702Z   INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+2026-12-17T15:20:09.2961823Z   is_x64_arch: true
+2026-12-17T15:20:09.2963539Z   LIB: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\lib\um\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64
+2026-12-17T15:20:09.2964934Z   LIBPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+2026-12-17T15:20:09.2965816Z   NETFXSDKDir: C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\
+2026-12-17T15:20:09.2973771Z   Path: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\;C:\Program Files (x86)\HTML Help Workshop;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\Llvm\x64\bin;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\;C:\Program Files\PowerShell\7;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+2026-12-17T15:20:09.2981453Z   Platform: x64
+2026-12-17T15:20:09.2981564Z   PROMPT: $P$G
+2026-12-17T15:20:09.2981672Z   UCRTVersion: 10.0.26100.0
+2026-12-17T15:20:09.2981836Z   UniversalCRTSdkDir: C:\Program Files (x86)\Windows Kits\10\
+2026-12-17T15:20:09.2982097Z   VCIDEInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\
+2026-12-17T15:20:09.2982385Z   VCINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\
+2026-12-17T15:20:09.2982642Z   VCPKG_ROOT: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+2026-12-17T15:20:09.2982944Z   VCToolsInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\
+2026-12-17T15:20:09.2983297Z   VCToolsRedistDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Redist\MSVC\14.44.35112\
+2026-12-17T15:20:09.2983541Z   VCToolsVersion: 14.44.35207
+2026-12-17T15:20:09.2983671Z   VisualStudioVersion: 17.0
+2026-12-17T15:20:09.2983875Z   VS170COMNTOOLS: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\
+2026-12-17T15:20:09.2984418Z   VSCMD_ARG_app_plat: Desktop
+2026-12-17T15:20:09.2984544Z   VSCMD_ARG_HOST_ARCH: x64
+2026-12-17T15:20:09.2984677Z   VSCMD_ARG_TGT_ARCH: x64
+2026-12-17T15:20:09.2984796Z   VSCMD_VER: 17.14.46
+2026-12-17T15:20:09.2984970Z   VSINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\
+2026-12-17T15:20:09.2985232Z   VSSDK150INSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+2026-12-17T15:20:09.2985501Z   VSSDKINSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+2026-12-17T15:20:09.2985867Z   WindowsLibPath: C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0
+2026-12-17T15:20:09.2986219Z   WindowsSdkBinPath: C:\Program Files (x86)\Windows Kits\10\bin\
+2026-12-17T15:20:09.2986429Z   WindowsSdkDir: C:\Program Files (x86)\Windows Kits\10\
+2026-12-17T15:20:09.2986605Z   WindowsSDKLibVersion: 10.0.26100.0\
+2026-12-17T15:20:09.2986810Z   WindowsSdkVerBinPath: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\
+2026-12-17T15:20:09.2987032Z   WindowsSDKVersion: 10.0.26100.0\
+2026-12-17T15:20:09.2987276Z   WindowsSDK_ExecutablePath_x64: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\
+2026-12-17T15:20:09.2987636Z   WindowsSDK_ExecutablePath_x86: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\
+2026-12-17T15:20:09.2987879Z   __DOTNET_ADD_64BIT: 1
+2026-12-17T15:20:09.2987999Z   __DOTNET_PREFERRED_BITNESS: 64
+2026-12-17T15:20:09.2993330Z   __VSCMD_PREINIT_PATH: C:\Program Files\PowerShell\7;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps
+2026-12-17T15:20:09.2998254Z   CXX: 
+2026-12-17T15:20:09.2998354Z ##[endgroup]
+2026-12-17T15:20:09.5535016Z runner.os=Windows runner.arch=X64 uname -m=x86_64
+2026-12-17T15:20:09.8629428Z Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35230 for x64
+2026-12-17T15:20:09.8852325Z NUMBER_OF_PROCESSORS=2
+2026-12-17T15:20:09.8917697Z ulimit -u: 256
+2026-12-17T15:20:09.9031175Z ##[group]Run python3 -m pip install ninja || python -m pip install ninja
+2026-12-17T15:20:09.9031482Z python3 -m pip install ninja || python -m pip install ninja
+2026-12-17T15:20:09.9053975Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-17T15:20:09.9054157Z env:
+2026-12-17T15:20:09.9054268Z   CommandPromptType: Native
+2026-12-17T15:20:09.9054486Z   DevEnvDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\
+2026-12-17T15:20:09.9054775Z   ExtensionSdkDir: C:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs
+2026-12-17T15:20:09.9056044Z   EXTERNAL_INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+2026-12-17T15:20:09.9057204Z   Framework40Version: v4.0
+2026-12-17T15:20:09.9057359Z   FrameworkDir: C:\Windows\Microsoft.NET\Framework64\
+2026-12-17T15:20:09.9057552Z   FrameworkDir64: C:\Windows\Microsoft.NET\Framework64\
+2026-12-17T15:20:09.9057722Z   FrameworkVersion: v4.0.30319
+2026-12-17T15:20:09.9057854Z   FrameworkVersion64: v4.0.30319
+2026-12-17T15:20:09.9058137Z   FSHARPINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools
+2026-12-17T15:20:09.9058456Z   HTMLHelpDir: C:\Program Files (x86)\HTML Help Workshop
+2026-12-17T15:20:09.9058719Z   IFCPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ifc\x64
+2026-12-17T15:20:09.9059958Z   INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+2026-12-17T15:20:09.9061088Z   is_x64_arch: true
+2026-12-17T15:20:09.9061734Z   LIB: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\lib\um\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64
+2026-12-17T15:20:09.9063110Z   LIBPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+2026-12-17T15:20:09.9064119Z   NETFXSDKDir: C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\
+2026-12-17T15:20:09.9073329Z   Path: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\;C:\Program Files (x86)\HTML Help Workshop;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\Llvm\x64\bin;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\;C:\Program Files\PowerShell\7;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+2026-12-17T15:20:09.9081126Z   Platform: x64
+2026-12-17T15:20:09.9081230Z   PROMPT: $P$G
+2026-12-17T15:20:09.9081337Z   UCRTVersion: 10.0.26100.0
+2026-12-17T15:20:09.9081501Z   UniversalCRTSdkDir: C:\Program Files (x86)\Windows Kits\10\
+2026-12-17T15:20:09.9081785Z   VCIDEInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\
+2026-12-17T15:20:09.9082072Z   VCINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\
+2026-12-17T15:20:09.9082329Z   VCPKG_ROOT: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+2026-12-17T15:20:09.9082632Z   VCToolsInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\
+2026-12-17T15:20:09.9082977Z   VCToolsRedistDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Redist\MSVC\14.44.35112\
+2026-12-17T15:20:09.9083217Z   VCToolsVersion: 14.44.35207
+2026-12-17T15:20:09.9083344Z   VisualStudioVersion: 17.0
+2026-12-17T15:20:09.9083552Z   VS170COMNTOOLS: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\
+2026-12-17T15:20:09.9083771Z   VSCMD_ARG_app_plat: Desktop
+2026-12-17T15:20:09.9083896Z   VSCMD_ARG_HOST_ARCH: x64
+2026-12-17T15:20:09.9084017Z   VSCMD_ARG_TGT_ARCH: x64
+2026-12-17T15:20:09.9084130Z   VSCMD_VER: 17.14.46
+2026-12-17T15:20:09.9084295Z   VSINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\
+2026-12-17T15:20:09.9084549Z   VSSDK150INSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+2026-12-17T15:20:09.9084813Z   VSSDKINSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+2026-12-17T15:20:09.9085179Z   WindowsLibPath: C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0
+2026-12-17T15:20:09.9085527Z   WindowsSdkBinPath: C:\Program Files (x86)\Windows Kits\10\bin\
+2026-12-17T15:20:09.9085734Z   WindowsSdkDir: C:\Program Files (x86)\Windows Kits\10\
+2026-12-17T15:20:09.9085904Z   WindowsSDKLibVersion: 10.0.26100.0\
+2026-12-17T15:20:09.9086106Z   WindowsSdkVerBinPath: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\
+2026-12-17T15:20:09.9086315Z   WindowsSDKVersion: 10.0.26100.0\
+2026-12-17T15:20:09.9086563Z   WindowsSDK_ExecutablePath_x64: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\
+2026-12-17T15:20:09.9086923Z   WindowsSDK_ExecutablePath_x86: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\
+2026-12-17T15:20:09.9087163Z   __DOTNET_ADD_64BIT: 1
+2026-12-17T15:20:09.9087285Z   __DOTNET_PREFERRED_BITNESS: 64
+2026-12-17T15:20:09.9091938Z   __VSCMD_PREINIT_PATH: C:\Program Files\PowerShell\7;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps
+2026-12-17T15:20:09.9098258Z ##[endgroup]
+2026-12-17T15:20:16.6141789Z Collecting ninja
+2026-12-17T15:20:16.6142177Z   Downloading ninja-1.13.2-py3-none-win_amd64.whl.metadata (5.4 kB)
+2026-12-17T15:20:16.6142430Z Downloading ninja-1.13.2-py3-none-win_amd64.whl (311 kB)
+2026-12-17T15:20:16.6492352Z Installing collected packages: ninja
+2026-12-17T15:20:16.6840844Z Successfully installed ninja-1.13.2
+2026-12-17T15:20:16.8250365Z ##[group]Run cmake -S . -B build -G Ninja -DOPENDSP_ENABLE_CUDA=OFF -DCMAKE_BUILD_TYPE=Release -DOPENDSP_WARNINGS_AS_ERRORS=ON -DOPENDSP_BUILD_BENCHMARKS=ON -DOPENDSP_SANITIZE=OFF
+2026-12-17T15:20:16.8251050Z cmake -S . -B build -G Ninja -DOPENDSP_ENABLE_CUDA=OFF -DCMAKE_BUILD_TYPE=Release -DOPENDSP_WARNINGS_AS_ERRORS=ON -DOPENDSP_BUILD_BENCHMARKS=ON -DOPENDSP_SANITIZE=OFF
+2026-12-17T15:20:16.8257527Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-12-17T15:20:16.8257756Z env:
+2026-12-17T15:20:16.8257870Z   CommandPromptType: Native
+2026-12-17T15:20:16.8258073Z   DevEnvDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\
+2026-12-17T15:20:16.8258363Z   ExtensionSdkDir: C:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs
+2026-12-17T15:20:16.8260234Z   EXTERNAL_INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+2026-12-17T15:20:16.8264053Z   Framework40Version: v4.0
+2026-12-17T15:20:16.8264244Z   FrameworkDir: C:\Windows\Microsoft.NET\Framework64\
+2026-12-17T15:20:16.8264435Z   FrameworkDir64: C:\Windows\Microsoft.NET\Framework64\
+2026-12-17T15:20:16.8264603Z   FrameworkVersion: v4.0.30319
+2026-12-17T15:20:16.8264734Z   FrameworkVersion64: v4.0.30319
+2026-12-17T15:20:16.8265020Z   FSHARPINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools
+2026-12-17T15:20:16.8265340Z   HTMLHelpDir: C:\Program Files (x86)\HTML Help Workshop
+2026-12-17T15:20:16.8265604Z   IFCPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ifc\x64
+2026-12-17T15:20:16.8266844Z   INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+2026-12-17T15:20:16.8267972Z   is_x64_arch: true
+2026-12-17T15:20:16.8268620Z   LIB: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\lib\um\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64
+2026-12-17T15:20:16.8270004Z   LIBPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+2026-12-17T15:20:16.8270893Z   NETFXSDKDir: C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\
+2026-12-17T15:20:16.8279860Z   Path: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\;C:\Program Files (x86)\HTML Help Workshop;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\Llvm\x64\bin;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\;C:\Program Files\PowerShell\7;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+2026-12-17T15:20:16.8287687Z   Platform: x64
+2026-12-17T15:20:16.8287797Z   PROMPT: $P$G
+2026-12-17T15:20:16.8287908Z   UCRTVersion: 10.0.26100.0
+2026-12-17T15:20:16.8288070Z   UniversalCRTSdkDir: C:\Program Files (x86)\Windows Kits\10\
+2026-12-17T15:20:16.8288339Z   VCIDEInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\
+2026-12-17T15:20:16.8288628Z   VCINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\
+2026-12-17T15:20:16.8288892Z   VCPKG_ROOT: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+2026-12-17T15:20:16.8289196Z   VCToolsInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\
+2026-12-17T15:20:16.8289539Z   VCToolsRedistDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Redist\MSVC\14.44.35112\
+2026-12-17T15:20:16.8289786Z   VCToolsVersion: 14.44.35207
+2026-12-17T15:20:16.8289913Z   VisualStudioVersion: 17.0
+2026-12-17T15:20:16.8290118Z   VS170COMNTOOLS: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\
+2026-12-17T15:20:16.8290394Z   VSCMD_ARG_app_plat: Desktop
+2026-12-17T15:20:16.8290519Z   VSCMD_ARG_HOST_ARCH: x64
+2026-12-17T15:20:16.8290638Z   VSCMD_ARG_TGT_ARCH: x64
+2026-12-17T15:20:16.8290754Z   VSCMD_VER: 17.14.46
+2026-12-17T15:20:16.8290918Z   VSINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\
+2026-12-17T15:20:16.8291177Z   VSSDK150INSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+2026-12-17T15:20:16.8291442Z   VSSDKINSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+2026-12-17T15:20:16.8291812Z   WindowsLibPath: C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0
+2026-12-17T15:20:16.8292160Z   WindowsSdkBinPath: C:\Program Files (x86)\Windows Kits\10\bin\
+2026-12-17T15:20:16.8292369Z   WindowsSdkDir: C:\Program Files (x86)\Windows Kits\10\
+2026-12-17T15:20:16.8292539Z   WindowsSDKLibVersion: 10.0.26100.0\
+2026-12-17T15:20:16.8292742Z   WindowsSdkVerBinPath: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\
+2026-12-17T15:20:16.8292954Z   WindowsSDKVersion: 10.0.26100.0\
+2026-12-17T15:20:16.8293197Z   WindowsSDK_ExecutablePath_x64: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\
+2026-12-17T15:20:16.8293555Z   WindowsSDK_ExecutablePath_x86: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\
+2026-12-17T15:20:16.8293799Z   __DOTNET_ADD_64BIT: 1
+2026-12-17T15:20:16.8293920Z   __DOTNET_PREFERRED_BITNESS: 64
+2026-12-17T15:20:16.8298600Z   __VSCMD_PREINIT_PATH: C:\Program Files\PowerShell\7;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps
+2026-12-17T15:20:16.8303362Z   CC: 
+2026-12-17T15:20:16.8303454Z   CXX: 
+2026-12-17T15:20:16.8303552Z ##[endgroup]
+2026-12-17T15:20:25.7571923Z -- The CXX compiler identification is MSVC 19.44.35230.0
+2026-12-17T15:20:25.9575739Z -- Detecting CXX compiler ABI info
+2026-12-17T15:20:28.2182320Z -- Detecting CXX compiler ABI info - done
+2026-12-17T15:20:28.2274451Z -- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Enterprise/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+2026-12-17T15:20:28.2287036Z -- Detecting CXX compile features
+2026-12-17T15:20:28.2369899Z -- Detecting CXX compile features - done
+2026-12-17T15:20:31.3350164Z -- The C compiler identification is MSVC 19.44.35230.0
+2026-12-17T15:20:31.3420721Z -- Detecting C compiler ABI info
+2026-12-17T15:20:31.5641557Z -- Detecting C compiler ABI info - done
+2026-12-17T15:20:31.5727949Z -- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/2022/Enterprise/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+2026-12-17T15:20:31.5730884Z -- Detecting C compile features
+2026-12-17T15:20:31.5735092Z -- Detecting C compile features - done
+2026-12-17T15:20:31.6153465Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+2026-12-17T15:20:32.2824637Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+2026-12-17T15:20:32.2825289Z -- Looking for pthread_create in pthreads
+2026-12-17T15:20:32.3897088Z -- Looking for pthread_create in pthreads - not found
+2026-12-17T15:20:32.3897812Z -- Looking for pthread_create in pthread
+2026-12-17T15:20:32.4726728Z -- Looking for pthread_create in pthread - not found
+2026-12-17T15:20:32.4884748Z -- Found Threads: TRUE
+2026-12-17T15:20:32.5475889Z -- Configuring done (14.9s)
+2026-12-17T15:20:32.6014291Z -- Generating done (0.0s)
+2026-12-17T15:20:32.6015288Z -- Build files have been written to: D:/a/OpenDSP/OpenDSP/build
+2026-12-17T15:20:32.6119034Z ##[group]Run cmake --build build
+2026-12-17T15:20:32.6119340Z cmake --build build
+2026-12-17T15:20:32.6142898Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-17T15:20:32.6143103Z env:
+2026-12-17T15:20:32.6143222Z   CommandPromptType: Native
+2026-12-17T15:20:32.6143432Z   DevEnvDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\
+2026-12-17T15:20:32.6143730Z   ExtensionSdkDir: C:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs
+2026-12-17T15:20:32.6145031Z   EXTERNAL_INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+2026-12-17T15:20:32.6146213Z   Framework40Version: v4.0
+2026-12-17T15:20:32.6146374Z   FrameworkDir: C:\Windows\Microsoft.NET\Framework64\
+2026-12-17T15:20:32.6146569Z   FrameworkDir64: C:\Windows\Microsoft.NET\Framework64\
+2026-12-17T15:20:32.6146744Z   FrameworkVersion: v4.0.30319
+2026-12-17T15:20:32.6146883Z   FrameworkVersion64: v4.0.30319
+2026-12-17T15:20:32.6147174Z   FSHARPINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools
+2026-12-17T15:20:32.6147502Z   HTMLHelpDir: C:\Program Files (x86)\HTML Help Workshop
+2026-12-17T15:20:32.6147767Z   IFCPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ifc\x64
+2026-12-17T15:20:32.6149171Z   INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+2026-12-17T15:20:32.6150314Z   is_x64_arch: true
+2026-12-17T15:20:32.6150969Z   LIB: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\lib\um\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64
+2026-12-17T15:20:32.6152374Z   LIBPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+2026-12-17T15:20:32.6153972Z   NETFXSDKDir: C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\
+2026-12-17T15:20:32.6165473Z   Path: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\;C:\Program Files (x86)\HTML Help Workshop;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\Llvm\x64\bin;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\;C:\Program Files\PowerShell\7;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+2026-12-17T15:20:32.6173357Z   Platform: x64
+2026-12-17T15:20:32.6173475Z   PROMPT: $P$G
+2026-12-17T15:20:32.6173594Z   UCRTVersion: 10.0.26100.0
+2026-12-17T15:20:32.6173768Z   UniversalCRTSdkDir: C:\Program Files (x86)\Windows Kits\10\
+2026-12-17T15:20:32.6174044Z   VCIDEInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\
+2026-12-17T15:20:32.6191151Z   VCINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\
+2026-12-17T15:20:32.6192132Z   VCPKG_ROOT: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+2026-12-17T15:20:32.6192635Z   VCToolsInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\
+2026-12-17T15:20:32.6193208Z   VCToolsRedistDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Redist\MSVC\14.44.35112\
+2026-12-17T15:20:32.6193597Z   VCToolsVersion: 14.44.35207
+2026-12-17T15:20:32.6193794Z   VisualStudioVersion: 17.0
+2026-12-17T15:20:32.6194113Z   VS170COMNTOOLS: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\
+2026-12-17T15:20:32.6194472Z   VSCMD_ARG_app_plat: Desktop
+2026-12-17T15:20:32.6194676Z   VSCMD_ARG_HOST_ARCH: x64
+2026-12-17T15:20:32.6194861Z   VSCMD_ARG_TGT_ARCH: x64
+2026-12-17T15:20:32.6195041Z   VSCMD_VER: 17.14.46
+2026-12-17T15:20:32.6195306Z   VSINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\
+2026-12-17T15:20:32.6195631Z   VSSDK150INSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+2026-12-17T15:20:32.6195900Z   VSSDKINSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+2026-12-17T15:20:32.6196274Z   WindowsLibPath: C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0
+2026-12-17T15:20:32.6196758Z   WindowsSdkBinPath: C:\Program Files (x86)\Windows Kits\10\bin\
+2026-12-17T15:20:32.6196977Z   WindowsSdkDir: C:\Program Files (x86)\Windows Kits\10\
+2026-12-17T15:20:32.6197151Z   WindowsSDKLibVersion: 10.0.26100.0\
+2026-12-17T15:20:32.6197359Z   WindowsSdkVerBinPath: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\
+2026-12-17T15:20:32.6197575Z   WindowsSDKVersion: 10.0.26100.0\
+2026-12-17T15:20:32.6197824Z   WindowsSDK_ExecutablePath_x64: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\
+2026-12-17T15:20:32.6198184Z   WindowsSDK_ExecutablePath_x86: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\
+2026-12-17T15:20:32.6198426Z   __DOTNET_ADD_64BIT: 1
+2026-12-17T15:20:32.6198555Z   __DOTNET_PREFERRED_BITNESS: 64
+2026-12-17T15:20:32.6203356Z   __VSCMD_PREINIT_PATH: C:\Program Files\PowerShell\7;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps
+2026-12-17T15:20:32.6208293Z ##[endgroup]
+2026-12-17T15:20:36.9789218Z [1/96] Building CXX object src\CMakeFiles\opendsp.dir\transforms\dft.cpp.obj
+2026-12-17T15:20:37.4041092Z [2/96] Building CXX object src\CMakeFiles\opendsp.dir\transforms\fft.cpp.obj
+2026-12-17T15:20:38.5839837Z [3/96] Building CXX object src\CMakeFiles\opendsp.dir\core\thread_pool.cpp.obj
+2026-12-17T15:20:38.5898007Z [4/96] Building CXX object src\CMakeFiles\opendsp.dir\transforms\kernels_scalar.cpp.obj
+2026-12-17T15:20:44.6981634Z [5/96] Building CXX object src\CMakeFiles\opendsp.dir\transforms\real_fft.cpp.obj
+2026-12-17T15:20:44.9113346Z [6/96] Building CXX object src\CMakeFiles\opendsp.dir\transforms\stft.cpp.obj
+2026-12-17T15:20:45.2266054Z [7/96] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest.dir\src\gtest-all.cc.obj
+2026-12-17T15:20:46.6682491Z [8/96] Building CXX object src\CMakeFiles\opendsp.dir\mathematics\windows.cpp.obj
+2026-12-17T15:20:46.7556253Z [9/96] Building CXX object src\CMakeFiles\opendsp.dir\transforms\dct.cpp.obj
+2026-12-17T15:20:48.1321856Z [10/96] Building CXX object src\CMakeFiles\opendsp.dir\mathematics\convolution.cpp.obj
+2026-12-17T15:20:48.3546289Z [11/96] Building CXX object src\CMakeFiles\opendsp.dir\mathematics\generate.cpp.obj
+2026-12-17T15:20:50.2393659Z [12/96] Building CXX object src\CMakeFiles\opendsp.dir\filters\filter.cpp.obj
+2026-12-17T15:20:51.1558828Z [13/96] Building CXX object src\CMakeFiles\opendsp.dir\filters\design.cpp.obj
+2026-12-17T15:20:51.2692118Z [14/96] Building CXX object src\CMakeFiles\opendsp.dir\filters\analysis.cpp.obj
+2026-12-17T15:20:51.5600368Z [15/96] Building CXX object src\CMakeFiles\opendsp.dir\filters\fir_kernels_avx2.cpp.obj
+2026-12-17T15:20:52.3482794Z [16/96] Building CXX object src\CMakeFiles\opendsp.dir\filters\fft_filter.cpp.obj
+2026-12-17T15:20:53.2412834Z [17/96] Building CXX object src\CMakeFiles\opendsp.dir\spectral\psd.cpp.obj
+2026-12-17T15:20:55.9752696Z [18/96] Building CXX object src\CMakeFiles\opendsp.dir\audio\features.cpp.obj
+2026-12-17T15:20:55.9903649Z [19/96] Building CXX object src\CMakeFiles\opendsp.dir\audio\resample.cpp.obj
+2026-12-17T15:20:56.0021011Z [20/96] Building CXX object src\CMakeFiles\opendsp.dir\adaptive\adaptive.cpp.obj
+2026-12-17T15:20:56.8975723Z [21/96] Building CXX object src\CMakeFiles\opendsp.dir\backends\cuda.cpp.obj
+2026-12-17T15:20:57.8754554Z [22/96] Building CXX object src\CMakeFiles\opendsp.dir\transforms\kernels_avx2.cpp.obj
+2026-12-17T15:21:00.0746428Z [23/96] Building CXX object src\CMakeFiles\opendsp.dir\tuning\fft_cost_model.cpp.obj
+2026-12-17T15:21:00.1166441Z [24/96] Building CXX object src\CMakeFiles\opendsp.dir\transforms\kernels_avx512.cpp.obj
+2026-12-17T15:21:02.5129747Z [25/96] Linking CXX static library lib\gtest.lib
+2026-12-17T15:21:02.5185611Z [26/96] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir\src\gtest_main.cc.obj
+2026-12-17T15:21:02.7936781Z [27/96] Building CXX object src\CMakeFiles\opendsp.dir\graph\graph.cpp.obj
+2026-12-17T15:21:02.8087571Z [28/96] Building CXX object tests\alloc\counter\CMakeFiles\opendsp_alloc_counter.dir\alloc_counter_replace.cpp.obj
+2026-12-17T15:21:04.5132752Z [29/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_aligned_allocator.cpp.obj
+2026-12-17T15:21:04.5359420Z [30/96] Linking CXX static library src\opendsp.lib
+2026-12-17T15:21:11.4381764Z [31/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_unit_root.cpp.obj
+2026-12-17T15:21:11.4382400Z [32/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_dft.cpp.obj
+2026-12-17T15:21:16.1455698Z [33/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_fft.cpp.obj
+2026-12-17T15:21:16.1456262Z [34/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_real_fft.cpp.obj
+2026-12-17T15:21:16.9905859Z [35/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_windows.cpp.obj
+2026-12-17T15:21:18.4747325Z [36/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_convolution.cpp.obj
+2026-12-17T15:21:25.2969065Z [37/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_stft.cpp.obj
+2026-12-17T15:21:25.2970219Z [38/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_spectral.cpp.obj
+2026-12-17T15:21:27.0351172Z [39/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_filters.cpp.obj
+2026-12-17T15:21:29.6760121Z [40/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_fft_any_length.cpp.obj
+2026-12-17T15:21:30.6014457Z [41/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_generate_dct.cpp.obj
+2026-12-17T15:21:33.6685641Z [42/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_streaming.cpp.obj
+2026-12-17T15:21:37.1342507Z [43/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_audio_adaptive.cpp.obj
+2026-12-17T15:21:37.6888440Z [44/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_simd.cpp.obj
+2026-12-17T15:21:38.2076450Z [45/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_threads.cpp.obj
+2026-12-17T15:21:42.9051528Z [46/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_graph.cpp.obj
+2026-12-17T15:21:44.7099081Z [47/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_cuda.cpp.obj
+2026-12-17T15:21:45.0653551Z [48/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_rows.cpp.obj
+2026-12-17T15:21:48.4515684Z [49/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_phase92.cpp.obj
+2026-12-17T15:21:48.5213604Z [50/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_concurrency.cpp.obj
+2026-12-17T15:21:52.5720461Z [51/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_guard_pages.cpp.obj
+2026-12-17T15:21:54.5142721Z [52/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_phase98_concurrency.cpp.obj
+2026-12-17T15:21:55.6978733Z [53/96] Building CXX object tests\unit\CMakeFiles\opendsp_unit_tests.dir\test_phase98.cpp.obj
+2026-12-17T15:21:59.7679173Z [54/96] Building CXX object tests\unit\CMakeFiles\opendsp_alloc_tests.dir\__\alloc\test_allocations.cpp.obj
+2026-12-17T15:22:03.4279449Z [55/96] Building CXX object _deps\googletest-build\googlemock\CMakeFiles\gmock.dir\src\gmock-all.cc.obj
+2026-12-17T15:22:06.8206485Z [56/96] Building CXX object _deps\googletest-build\googlemock\CMakeFiles\gmock.dir\__\googletest\src\gtest-all.cc.obj
+2026-12-17T15:22:15.0646032Z [57/96] Building CXX object _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir\src\gmock-all.cc.obj
+2026-12-17T15:22:15.0646835Z [58/96] Building CXX object _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir\__\googletest\src\gtest-all.cc.obj
+2026-12-17T15:22:15.0647570Z [59/96] Building CXX object _deps\googletest-build\googlemock\CMakeFiles\gmock_main.dir\src\gmock_main.cc.obj
+2026-12-17T15:22:15.0648085Z [60/96] Linking CXX static library lib\gtest_main.lib
+2026-12-17T15:22:15.0648518Z [61/96] Building CXX object tests\fuzz\CMakeFiles\opendsp_fuzz_fft.dir\fuzz_fft.cpp.obj
+2026-12-17T15:22:15.4925859Z [62/96] Building CXX object tests\fuzz\CMakeFiles\opendsp_fuzz_filters.dir\fuzz_filters.cpp.obj
+2026-12-17T15:22:17.3489952Z [63/96] Building CXX object tests\fuzz\CMakeFiles\opendsp_fuzz_fft.dir\fuzz_driver.cpp.obj
+2026-12-17T15:22:18.2368194Z [64/96] Building CXX object tests\fuzz\CMakeFiles\opendsp_fuzz_filters.dir\fuzz_driver.cpp.obj
+2026-12-17T15:22:18.3260421Z [65/96] Building CXX object tests\fuzz\CMakeFiles\opendsp_fuzz_resample.dir\fuzz_resample.cpp.obj
+2026-12-17T15:22:21.1467011Z [66/96] Building CXX object tests\fuzz\CMakeFiles\opendsp_fuzz_rows.dir\fuzz_rows.cpp.obj
+2026-12-17T15:22:22.0094451Z [67/96] Building CXX object tests\fuzz\CMakeFiles\opendsp_fuzz_resample.dir\fuzz_driver.cpp.obj
+2026-12-17T15:22:22.5842508Z [68/96] Building CXX object tests\fuzz\CMakeFiles\opendsp_fuzz_rows.dir\fuzz_driver.cpp.obj
+2026-12-17T15:22:23.7672821Z [69/96] Building CXX object tests\fuzz\CMakeFiles\opendsp_fuzz_graph.dir\fuzz_graph.cpp.obj
+2026-12-17T15:22:29.3479387Z [70/96] Building CXX object tests\fuzz\CMakeFiles\opendsp_fuzz_graph.dir\fuzz_driver.cpp.obj
+2026-12-17T15:22:29.3480027Z [71/96] Building CXX object tests\fuzz\CMakeFiles\opendsp_fuzz_features.dir\fuzz_features.cpp.obj
+2026-12-17T15:22:29.3480996Z [72/96] Building CXX object tests\fuzz\CMakeFiles\opendsp_fuzz_features.dir\fuzz_driver.cpp.obj
+2026-12-17T15:22:30.2747836Z [73/96] Building CXX object benchmarks\CMakeFiles\opendsp_phase2_benchmark.dir\phase2_benchmark.cpp.obj
+2026-12-17T15:22:31.4162315Z [74/96] Building CXX object benchmarks\CMakeFiles\opendsp_fft_benchmark.dir\fft_benchmark.cpp.obj
+2026-12-17T15:22:32.0783065Z [75/96] Building CXX object benchmarks\CMakeFiles\opendsp_phase3_benchmark.dir\phase3_benchmark.cpp.obj
+2026-12-17T15:22:38.0720859Z [76/96] Building CXX object benchmarks\CMakeFiles\opendsp_phase4_benchmark.dir\phase4_benchmark.cpp.obj
+2026-12-17T15:22:39.2090847Z [77/96] Building CXX object benchmarks\CMakeFiles\opendsp_phase5_benchmark.dir\phase5_benchmark.cpp.obj
+2026-12-17T15:22:39.2094886Z [78/96] Building CXX object benchmarks\CMakeFiles\opendsp_audit_benchmark.dir\audit_benchmark.cpp.obj
+2026-12-17T15:22:39.2095660Z [79/96] Building CXX object benchmarks\CMakeFiles\opendsp_phase7_benchmark.dir\phase7_benchmark.cpp.obj
+2026-12-17T15:22:39.2096192Z [80/96] Linking CXX static library lib\gmock.lib
+2026-12-17T15:22:39.2096576Z [81/96] Linking CXX static library lib\gmock_main.lib
+2026-12-17T15:22:39.2097100Z [82/96] Linking CXX executable tests\fuzz\opendsp_fuzz_fft.exe
+2026-12-17T15:22:39.2097545Z [83/96] Linking CXX executable tests\unit\opendsp_alloc_tests.exe
+2026-12-17T15:22:39.2097977Z [84/96] Linking CXX executable tests\fuzz\opendsp_fuzz_filters.exe
+2026-12-17T15:22:39.2098452Z [85/96] Linking CXX executable tests\unit\opendsp_unit_tests.exe
+2026-12-17T15:22:39.2098909Z [86/96] Linking CXX executable tests\fuzz\opendsp_fuzz_resample.exe
+2026-12-17T15:22:39.2099348Z [87/96] Linking CXX executable tests\fuzz\opendsp_fuzz_rows.exe
+2026-12-17T15:22:39.2099791Z [88/96] Linking CXX executable tests\fuzz\opendsp_fuzz_graph.exe
+2026-12-17T15:22:39.2100227Z [89/96] Linking CXX executable tests\fuzz\opendsp_fuzz_features.exe
+2026-12-17T15:22:39.2100677Z [90/96] Linking CXX executable benchmarks\opendsp_fft_benchmark.exe
+2026-12-17T15:22:39.2101147Z [91/96] Linking CXX executable benchmarks\opendsp_phase2_benchmark.exe
+2026-12-17T15:22:39.2101786Z [92/96] Linking CXX executable benchmarks\opendsp_phase3_benchmark.exe
+2026-12-17T15:22:39.2102263Z [93/96] Linking CXX executable benchmarks\opendsp_phase4_benchmark.exe
+2026-12-17T15:22:39.2102719Z [94/96] Linking CXX executable benchmarks\opendsp_phase5_benchmark.exe
+2026-12-17T15:22:39.2103196Z [95/96] Linking CXX executable benchmarks\opendsp_audit_benchmark.exe
+2026-12-17T15:22:39.2103642Z [96/96] Linking CXX executable benchmarks\opendsp_phase7_benchmark.exe
+2026-12-17T15:22:39.2262461Z ##[group]Run ctest --test-dir build --output-on-failure
+2026-12-17T15:22:39.2262783Z ctest --test-dir build --output-on-failure
+2026-12-17T15:22:39.2287546Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-17T15:22:39.2287786Z env:
+2026-12-17T15:22:39.2287957Z   CommandPromptType: Native
+2026-12-17T15:22:39.2288207Z   DevEnvDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\
+2026-12-17T15:22:39.2288549Z   ExtensionSdkDir: C:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs
+2026-12-17T15:22:39.2289916Z   EXTERNAL_INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+2026-12-17T15:22:39.2291127Z   Framework40Version: v4.0
+2026-12-17T15:22:39.2291320Z   FrameworkDir: C:\Windows\Microsoft.NET\Framework64\
+2026-12-17T15:22:39.2291712Z   FrameworkDir64: C:\Windows\Microsoft.NET\Framework64\
+2026-12-17T15:22:39.2291921Z   FrameworkVersion: v4.0.30319
+2026-12-17T15:22:39.2292103Z   FrameworkVersion64: v4.0.30319
+2026-12-17T15:22:39.2292436Z   FSHARPINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools
+2026-12-17T15:22:39.2292810Z   HTMLHelpDir: C:\Program Files (x86)\HTML Help Workshop
+2026-12-17T15:22:39.2293121Z   IFCPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ifc\x64
+2026-12-17T15:22:39.2294466Z   INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+2026-12-17T15:22:39.2295625Z   is_x64_arch: true
+2026-12-17T15:22:39.2296324Z   LIB: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\lib\um\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64
+2026-12-17T15:22:39.2297767Z   LIBPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+2026-12-17T15:22:39.2298686Z   NETFXSDKDir: C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\
+2026-12-17T15:22:39.2307904Z   Path: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\;C:\Program Files (x86)\HTML Help Workshop;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\Llvm\x64\bin;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\;C:\Program Files\PowerShell\7;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+2026-12-17T15:22:39.2315916Z   Platform: x64
+2026-12-17T15:22:39.2316071Z   PROMPT: $P$G
+2026-12-17T15:22:39.2316240Z   UCRTVersion: 10.0.26100.0
+2026-12-17T15:22:39.2316452Z   UniversalCRTSdkDir: C:\Program Files (x86)\Windows Kits\10\
+2026-12-17T15:22:39.2316759Z   VCIDEInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\
+2026-12-17T15:22:39.2317098Z   VCINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\
+2026-12-17T15:22:39.2317405Z   VCPKG_ROOT: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+2026-12-17T15:22:39.2317756Z   VCToolsInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\
+2026-12-17T15:22:39.2318137Z   VCToolsRedistDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Redist\MSVC\14.44.35112\
+2026-12-17T15:22:39.2318433Z   VCToolsVersion: 14.44.35207
+2026-12-17T15:22:39.2318618Z   VisualStudioVersion: 17.0
+2026-12-17T15:22:39.2318875Z   VS170COMNTOOLS: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\
+2026-12-17T15:22:39.2319147Z   VSCMD_ARG_app_plat: Desktop
+2026-12-17T15:22:39.2319323Z   VSCMD_ARG_HOST_ARCH: x64
+2026-12-17T15:22:39.2319544Z   VSCMD_ARG_TGT_ARCH: x64
+2026-12-17T15:22:39.2319708Z   VSCMD_VER: 17.14.46
+2026-12-17T15:22:39.2319912Z   VSINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\
+2026-12-17T15:22:39.2320223Z   VSSDK150INSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+2026-12-17T15:22:39.2320561Z   VSSDKINSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+2026-12-17T15:22:39.2320985Z   WindowsLibPath: C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0
+2026-12-17T15:22:39.2321377Z   WindowsSdkBinPath: C:\Program Files (x86)\Windows Kits\10\bin\
+2026-12-17T15:22:39.2321633Z   WindowsSdkDir: C:\Program Files (x86)\Windows Kits\10\
+2026-12-17T15:22:39.2321853Z   WindowsSDKLibVersion: 10.0.26100.0\
+2026-12-17T15:22:39.2322100Z   WindowsSdkVerBinPath: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\
+2026-12-17T15:22:39.2322409Z   WindowsSDKVersion: 10.0.26100.0\
+2026-12-17T15:22:39.2322699Z   WindowsSDK_ExecutablePath_x64: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\
+2026-12-17T15:22:39.2323106Z   WindowsSDK_ExecutablePath_x86: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\
+2026-12-17T15:22:39.2323369Z   __DOTNET_ADD_64BIT: 1
+2026-12-17T15:22:39.2323493Z   __DOTNET_PREFERRED_BITNESS: 64
+2026-12-17T15:22:39.2328202Z   __VSCMD_PREINIT_PATH: C:\Program Files\PowerShell\7;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps
+2026-12-17T15:22:39.2333011Z ##[endgroup]
+2026-12-17T15:22:40.0632327Z Internal ctest changing into directory: D:/a/OpenDSP/OpenDSP/build
+2026-12-17T15:22:40.2236320Z Test project D:/a/OpenDSP/OpenDSP/build
+2026-12-17T15:22:40.2905435Z         Start   1: AlignedAllocator.DataIsAlignedForEverySize
+2026-12-17T15:22:40.3006025Z   1/309 Test   #1: AlignedAllocator.DataIsAlignedForEverySize ..............................   Passed    0.01 sec
+2026-12-17T15:22:40.3078961Z         Start   2: AlignedAllocator.StaysAlignedAfterGrowth
+2026-12-17T15:22:40.3138261Z   2/309 Test   #2: AlignedAllocator.StaysAlignedAfterGrowth ................................   Passed    0.01 sec
+2026-12-17T15:22:40.3140383Z         Start   3: AlignedAllocator.MoveTransfersOwnershipWithoutCopy
+2026-12-17T15:22:40.3195650Z   3/309 Test   #3: AlignedAllocator.MoveTransfersOwnershipWithoutCopy ......................   Passed    0.01 sec
+2026-12-17T15:22:40.3198004Z         Start   4: AlignedAllocator.RejectsOverflowingRequest
+2026-12-17T15:22:40.3263067Z   4/309 Test   #4: AlignedAllocator.RejectsOverflowingRequest ..............................   Passed    0.01 sec
+2026-12-17T15:22:40.3265949Z         Start   5: UnitRoot.ExactAtQuadrantPoints
+2026-12-17T15:22:40.3319888Z   5/309 Test   #5: UnitRoot.ExactAtQuadrantPoints ..........................................   Passed    0.01 sec
+2026-12-17T15:22:40.3350879Z         Start   6: UnitRoot.ExactSymmetries
+2026-12-17T15:22:40.3438142Z   6/309 Test   #6: UnitRoot.ExactSymmetries ................................................   Passed    0.01 sec
+2026-12-17T15:22:40.3438607Z         Start   7: UnitRoot.ReducesIndexModuloN
+2026-12-17T15:22:40.3499417Z   7/309 Test   #7: UnitRoot.ReducesIndexModuloN ............................................   Passed    0.01 sec
+2026-12-17T15:22:40.3501738Z         Start   8: UnitRoot.AgreesWithDirectEvaluation
+2026-12-17T15:22:40.3581766Z   8/309 Test   #8: UnitRoot.AgreesWithDirectEvaluation .....................................   Passed    0.01 sec
+2026-12-17T15:22:40.3584064Z         Start   9: UnitRoot.GeneratorIsBitIdenticalToDirectEvaluation
+2026-12-17T15:22:40.3646287Z   9/309 Test   #9: UnitRoot.GeneratorIsBitIdenticalToDirectEvaluation ......................   Passed    0.01 sec
+2026-12-17T15:22:40.3648668Z         Start  10: UnitRoot.PiOverFourIsExactlySqrtHalfOnEveryLibm
+2026-12-17T15:22:40.3703729Z  10/309 Test  #10: UnitRoot.PiOverFourIsExactlySqrtHalfOnEveryLibm .........................   Passed    0.01 sec
+2026-12-17T15:22:40.3706301Z         Start  11: Dft.ImpulseGivesFlatSpectrumExactly<float>
+2026-12-17T15:22:40.3760802Z  11/309 Test  #11: Dft.ImpulseGivesFlatSpectrumExactly<float> ..............................   Passed    0.01 sec
+2026-12-17T15:22:40.3763344Z         Start  12: Dft.ComplexExponentialLocalizesToOneBin<float>
+2026-12-17T15:22:40.3821944Z  12/309 Test  #12: Dft.ComplexExponentialLocalizesToOneBin<float> ..........................   Passed    0.01 sec
+2026-12-17T15:22:40.3824374Z         Start  13: Dft.RealInputGivesExactlyHermitianSpectrum<float>
+2026-12-17T15:22:40.3879413Z  13/309 Test  #13: Dft.RealInputGivesExactlyHermitianSpectrum<float> .......................   Passed    0.01 sec
+2026-12-17T15:22:40.3881821Z         Start  14: Dft.RoundTripRecoversInput<float>
+2026-12-17T15:22:40.3945287Z  14/309 Test  #14: Dft.RoundTripRecoversInput<float> .......................................   Passed    0.01 sec
+2026-12-17T15:22:40.3950302Z         Start  15: Dft.NormalizationModesScaleConsistently<float>
+2026-12-17T15:22:40.3999190Z  15/309 Test  #15: Dft.NormalizationModesScaleConsistently<float> ..........................   Passed    0.01 sec
+2026-12-17T15:22:40.4001457Z         Start  16: Dft.RejectsInvalidArguments<float>
+2026-12-17T15:22:40.4060617Z  16/309 Test  #16: Dft.RejectsInvalidArguments<float> ......................................   Passed    0.01 sec
+2026-12-17T15:22:40.4062746Z         Start  17: Dft.ImpulseGivesFlatSpectrumExactly<double>
+2026-12-17T15:22:40.4117943Z  17/309 Test  #17: Dft.ImpulseGivesFlatSpectrumExactly<double> .............................   Passed    0.01 sec
+2026-12-17T15:22:40.4120174Z         Start  18: Dft.ComplexExponentialLocalizesToOneBin<double>
+2026-12-17T15:22:40.4177503Z  18/309 Test  #18: Dft.ComplexExponentialLocalizesToOneBin<double> .........................   Passed    0.01 sec
+2026-12-17T15:22:40.4179666Z         Start  19: Dft.RealInputGivesExactlyHermitianSpectrum<double>
+2026-12-17T15:22:40.4245328Z  19/309 Test  #19: Dft.RealInputGivesExactlyHermitianSpectrum<double> ......................   Passed    0.01 sec
+2026-12-17T15:22:40.4247289Z         Start  20: Dft.RoundTripRecoversInput<double>
+2026-12-17T15:22:40.4307402Z  20/309 Test  #20: Dft.RoundTripRecoversInput<double> ......................................   Passed    0.01 sec
+2026-12-17T15:22:40.4309682Z         Start  21: Dft.NormalizationModesScaleConsistently<double>
+2026-12-17T15:22:40.4363446Z  21/309 Test  #21: Dft.NormalizationModesScaleConsistently<double> .........................   Passed    0.01 sec
+2026-12-17T15:22:40.4365665Z         Start  22: Dft.RejectsInvalidArguments<double>
+2026-12-17T15:22:40.4420768Z  22/309 Test  #22: Dft.RejectsInvalidArguments<double> .....................................   Passed    0.01 sec
+2026-12-17T15:22:40.4422963Z         Start  23: Fft.RejectsInvalidSizes<float>
+2026-12-17T15:22:40.4478455Z  23/309 Test  #23: Fft.RejectsInvalidSizes<float> ..........................................   Passed    0.01 sec
+2026-12-17T15:22:40.4484209Z         Start  24: Fft.SizeOneIsIdentity<float>
+2026-12-17T15:22:40.4556304Z  24/309 Test  #24: Fft.SizeOneIsIdentity<float> ............................................   Passed    0.01 sec
+2026-12-17T15:22:40.4557078Z         Start  25: Fft.ImpulseGivesFlatSpectrumExactly<float>
+2026-12-17T15:22:40.4618797Z  25/309 Test  #25: Fft.ImpulseGivesFlatSpectrumExactly<float> ..............................   Passed    0.01 sec
+2026-12-17T15:22:40.4619934Z         Start  26: Fft.DelayedImpulseGivesLinearPhase<float>
+2026-12-17T15:22:40.4688305Z  26/309 Test  #26: Fft.DelayedImpulseGivesLinearPhase<float> ...............................   Passed    0.01 sec
+2026-12-17T15:22:40.4690444Z         Start  27: Fft.ComplexExponentialLocalizesToOneBin<float>
+2026-12-17T15:22:40.4767924Z  27/309 Test  #27: Fft.ComplexExponentialLocalizesToOneBin<float> ..........................   Passed    0.01 sec
+2026-12-17T15:22:40.4770125Z         Start  28: Fft.AgreesWithDirectDft<float>
+2026-12-17T15:22:40.4835528Z  28/309 Test  #28: Fft.AgreesWithDirectDft<float> ..........................................   Passed    0.01 sec
+2026-12-17T15:22:40.4837081Z         Start  29: Fft.RoundTripRecoversInput<float>
+2026-12-17T15:22:40.5113986Z  29/309 Test  #29: Fft.RoundTripRecoversInput<float> .......................................   Passed    0.03 sec
+2026-12-17T15:22:40.5117010Z         Start  30: Fft.ParsevalIdentityHolds<float>
+2026-12-17T15:22:40.5197824Z  30/309 Test  #30: Fft.ParsevalIdentityHolds<float> ........................................   Passed    0.01 sec
+2026-12-17T15:22:40.5200133Z         Start  31: Fft.TraversalsAreBitIdentical<float>
+2026-12-17T15:22:40.5490504Z  31/309 Test  #31: Fft.TraversalsAreBitIdentical<float> ....................................   Passed    0.03 sec
+2026-12-17T15:22:40.5493258Z         Start  32: Fft.InPlaceMatchesOutOfPlaceBitwise<float>
+2026-12-17T15:22:40.6467090Z  32/309 Test  #32: Fft.InPlaceMatchesOutOfPlaceBitwise<float> ..............................   Passed    0.10 sec
+2026-12-17T15:22:40.6470847Z         Start  33: Fft.NormalizationsDifferOnlyByFinalScale<float>
+2026-12-17T15:22:40.6547922Z  33/309 Test  #33: Fft.NormalizationsDifferOnlyByFinalScale<float> .........................   Passed    0.01 sec
+2026-12-17T15:22:40.6549924Z         Start  34: Fft.RejectsMismatchedOrOverlappingSpans<float>
+2026-12-17T15:22:40.6605569Z  34/309 Test  #34: Fft.RejectsMismatchedOrOverlappingSpans<float> ..........................   Passed    0.01 sec
+2026-12-17T15:22:40.6607827Z         Start  35: Fft.NonFiniteInputReachesEveryBin<float>
+2026-12-17T15:22:40.6673997Z  35/309 Test  #35: Fft.NonFiniteInputReachesEveryBin<float> ................................   Passed    0.01 sec
+2026-12-17T15:22:40.6676064Z         Start  36: Fft.RepeatedAndCopiedPlansAreDeterministic<float>
+2026-12-17T15:22:40.6747416Z  36/309 Test  #36: Fft.RepeatedAndCopiedPlansAreDeterministic<float> .......................   Passed    0.01 sec
+2026-12-17T15:22:40.6749383Z         Start  37: Fft.ConcurrentExecutionIsSafe<float>
+2026-12-17T15:22:40.7158340Z  37/309 Test  #37: Fft.ConcurrentExecutionIsSafe<float> ....................................   Passed    0.04 sec
+2026-12-17T15:22:40.7160677Z         Start  38: Fft.ConvenienceFunctionsMatchPlan<float>
+2026-12-17T15:22:40.7215558Z  38/309 Test  #38: Fft.ConvenienceFunctionsMatchPlan<float> ................................   Passed    0.01 sec
+2026-12-17T15:22:40.7217846Z         Start  39: Fft.RejectsInvalidSizes<double>
+2026-12-17T15:22:40.7274345Z  39/309 Test  #39: Fft.RejectsInvalidSizes<double> .........................................   Passed    0.01 sec
+2026-12-17T15:22:40.7276719Z         Start  40: Fft.SizeOneIsIdentity<double>
+2026-12-17T15:22:40.7331875Z  40/309 Test  #40: Fft.SizeOneIsIdentity<double> ...........................................   Passed    0.01 sec
+2026-12-17T15:22:40.7334419Z         Start  41: Fft.ImpulseGivesFlatSpectrumExactly<double>
+2026-12-17T15:22:40.7399426Z  41/309 Test  #41: Fft.ImpulseGivesFlatSpectrumExactly<double> .............................   Passed    0.01 sec
+2026-12-17T15:22:40.7400270Z         Start  42: Fft.DelayedImpulseGivesLinearPhase<double>
+2026-12-17T15:22:40.7458338Z  42/309 Test  #42: Fft.DelayedImpulseGivesLinearPhase<double> ..............................   Passed    0.01 sec
+2026-12-17T15:22:40.7460740Z         Start  43: Fft.ComplexExponentialLocalizesToOneBin<double>
+2026-12-17T15:22:40.7553765Z  43/309 Test  #43: Fft.ComplexExponentialLocalizesToOneBin<double> .........................   Passed    0.01 sec
+2026-12-17T15:22:40.7556310Z         Start  44: Fft.AgreesWithDirectDft<double>
+2026-12-17T15:22:40.7630656Z  44/309 Test  #44: Fft.AgreesWithDirectDft<double> .........................................   Passed    0.01 sec
+2026-12-17T15:22:40.7633062Z         Start  45: Fft.RoundTripRecoversInput<double>
+2026-12-17T15:22:40.7981595Z  45/309 Test  #45: Fft.RoundTripRecoversInput<double> ......................................   Passed    0.03 sec
+2026-12-17T15:22:40.8032257Z         Start  46: Fft.ParsevalIdentityHolds<double>
+2026-12-17T15:22:40.8170870Z  46/309 Test  #46: Fft.ParsevalIdentityHolds<double> .......................................   Passed    0.01 sec
+2026-12-17T15:22:40.8180960Z         Start  47: Fft.TraversalsAreBitIdentical<double>
+2026-12-17T15:22:40.8615076Z  47/309 Test  #47: Fft.TraversalsAreBitIdentical<double> ...................................   Passed    0.05 sec
+2026-12-17T15:22:40.8617791Z         Start  48: Fft.InPlaceMatchesOutOfPlaceBitwise<double>
+2026-12-17T15:22:40.9913039Z  48/309 Test  #48: Fft.InPlaceMatchesOutOfPlaceBitwise<double> .............................   Passed    0.13 sec
+2026-12-17T15:22:40.9915681Z         Start  49: Fft.NormalizationsDifferOnlyByFinalScale<double>
+2026-12-17T15:22:40.9980268Z  49/309 Test  #49: Fft.NormalizationsDifferOnlyByFinalScale<double> ........................   Passed    0.01 sec
+2026-12-17T15:22:40.9982405Z         Start  50: Fft.RejectsMismatchedOrOverlappingSpans<double>
+2026-12-17T15:22:41.0038258Z  50/309 Test  #50: Fft.RejectsMismatchedOrOverlappingSpans<double> .........................   Passed    0.01 sec
+2026-12-17T15:22:41.0040295Z         Start  51: Fft.NonFiniteInputReachesEveryBin<double>
+2026-12-17T15:22:41.0095897Z  51/309 Test  #51: Fft.NonFiniteInputReachesEveryBin<double> ...............................   Passed    0.01 sec
+2026-12-17T15:22:41.0098030Z         Start  52: Fft.RepeatedAndCopiedPlansAreDeterministic<double>
+2026-12-17T15:22:41.0158311Z  52/309 Test  #52: Fft.RepeatedAndCopiedPlansAreDeterministic<double> ......................   Passed    0.01 sec
+2026-12-17T15:22:41.0160395Z         Start  53: Fft.ConcurrentExecutionIsSafe<double>
+2026-12-17T15:22:41.0533333Z  53/309 Test  #53: Fft.ConcurrentExecutionIsSafe<double> ...................................   Passed    0.04 sec
+2026-12-17T15:22:41.0533955Z         Start  54: Fft.ConvenienceFunctionsMatchPlan<double>
+2026-12-17T15:22:41.0587801Z  54/309 Test  #54: Fft.ConvenienceFunctionsMatchPlan<double> ...............................   Passed    0.01 sec
+2026-12-17T15:22:41.0589970Z         Start  55: FftAccuracy.FloatAgreesWithDoubleWithinErrorBounds
+2026-12-17T15:22:41.0733603Z  55/309 Test  #55: FftAccuracy.FloatAgreesWithDoubleWithinErrorBounds ......................   Passed    0.01 sec
+2026-12-17T15:22:41.0735794Z         Start  56: RealFft.SmallCasesAreExact<float>
+2026-12-17T15:22:41.0793482Z  56/309 Test  #56: RealFft.SmallCasesAreExact<float> .......................................   Passed    0.01 sec
+2026-12-17T15:22:41.0795592Z         Start  57: RealFft.MatchesComplexFftWithinBound<float>
+2026-12-17T15:22:41.0898801Z  57/309 Test  #57: RealFft.MatchesComplexFftWithinBound<float> .............................   Passed    0.01 sec
+2026-12-17T15:22:41.0900918Z         Start  58: RealFft.RoundTripRecoversInput<float>
+2026-12-17T15:22:41.1072120Z  58/309 Test  #58: RealFft.RoundTripRecoversInput<float> ...................................   Passed    0.02 sec
+2026-12-17T15:22:41.1074553Z         Start  59: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<float>
+2026-12-17T15:22:41.1131618Z  59/309 Test  #59: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<float> ......................   Passed    0.01 sec
+2026-12-17T15:22:41.1133871Z         Start  60: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<float>
+2026-12-17T15:22:41.1189942Z  60/309 Test  #60: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<float> ...............   Passed    0.01 sec
+2026-12-17T15:22:41.1192189Z         Start  61: RealFft.RejectsInvalidArguments<float>
+2026-12-17T15:22:41.1248026Z  61/309 Test  #61: RealFft.RejectsInvalidArguments<float> ..................................   Passed    0.01 sec
+2026-12-17T15:22:41.1250236Z         Start  62: RealFft.SmallCasesAreExact<double>
+2026-12-17T15:22:41.1305240Z  62/309 Test  #62: RealFft.SmallCasesAreExact<double> ......................................   Passed    0.01 sec
+2026-12-17T15:22:41.1307531Z         Start  63: RealFft.MatchesComplexFftWithinBound<double>
+2026-12-17T15:22:41.1424297Z  63/309 Test  #63: RealFft.MatchesComplexFftWithinBound<double> ............................   Passed    0.01 sec
+2026-12-17T15:22:41.1426329Z         Start  64: RealFft.RoundTripRecoversInput<double>
+2026-12-17T15:22:41.1644950Z  64/309 Test  #64: RealFft.RoundTripRecoversInput<double> ..................................   Passed    0.02 sec
+2026-12-17T15:22:41.1647250Z         Start  65: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<double>
+2026-12-17T15:22:41.1709959Z  65/309 Test  #65: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<double> .....................   Passed    0.01 sec
+2026-12-17T15:22:41.1712171Z         Start  66: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<double>
+2026-12-17T15:22:41.1766469Z  66/309 Test  #66: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<double> ..............   Passed    0.01 sec
+2026-12-17T15:22:41.1768756Z         Start  67: RealFft.RejectsInvalidArguments<double>
+2026-12-17T15:22:41.1824298Z  67/309 Test  #67: RealFft.RejectsInvalidArguments<double> .................................   Passed    0.01 sec
+2026-12-17T15:22:41.1826549Z         Start  68: Windows.SymmetricWindowsAreExactlySymmetric<float>
+2026-12-17T15:22:41.1888712Z  68/309 Test  #68: Windows.SymmetricWindowsAreExactlySymmetric<float> ......................   Passed    0.01 sec
+2026-12-17T15:22:41.1890907Z         Start  69: Windows.PeriodicIsTruncatedSymmetric<float>
+2026-12-17T15:22:41.1946438Z  69/309 Test  #69: Windows.PeriodicIsTruncatedSymmetric<float> .............................   Passed    0.01 sec
+2026-12-17T15:22:42.1058097Z         Start  70: Windows.HannHasExactZerosAndPeak<float>
+2026-12-17T15:22:43.1165540Z  70/309 Test  #70: Windows.HannHasExactZerosAndPeak<float> .................................   Passed    0.01 sec
+2026-12-17T15:22:43.1166087Z         Start  71: Windows.EquivalentNoiseBandwidthMatchesTheory<float>
+2026-12-17T15:22:43.1171741Z  71/309 Test  #71: Windows.EquivalentNoiseBandwidthMatchesTheory<float> ....................   Passed    0.01 sec
+2026-12-17T15:22:43.1172568Z         Start  72: Windows.KaiserLimitsAndValidation<float>
+2026-12-17T15:22:43.1173077Z  72/309 Test  #72: Windows.KaiserLimitsAndValidation<float> ................................   Passed    0.01 sec
+2026-12-17T15:22:43.1173754Z         Start  73: Windows.SymmetricWindowsAreExactlySymmetric<double>
+2026-12-17T15:22:43.1174294Z  73/309 Test  #73: Windows.SymmetricWindowsAreExactlySymmetric<double> .....................   Passed    0.01 sec
+2026-12-17T15:22:43.1174847Z         Start  74: Windows.PeriodicIsTruncatedSymmetric<double>
+2026-12-17T15:22:43.1175358Z  74/309 Test  #74: Windows.PeriodicIsTruncatedSymmetric<double> ............................   Passed    0.01 sec
+2026-12-17T15:22:43.1175871Z         Start  75: Windows.HannHasExactZerosAndPeak<double>
+2026-12-17T15:22:43.1176352Z  75/309 Test  #75: Windows.HannHasExactZerosAndPeak<double> ................................   Passed    0.01 sec
+2026-12-17T15:22:43.1176930Z         Start  76: Windows.EquivalentNoiseBandwidthMatchesTheory<double>
+2026-12-17T15:22:43.1177534Z  76/309 Test  #76: Windows.EquivalentNoiseBandwidthMatchesTheory<double> ...................   Passed    0.01 sec
+2026-12-17T15:22:43.1178089Z         Start  77: Windows.KaiserLimitsAndValidation<double>
+2026-12-17T15:22:43.1178630Z  77/309 Test  #77: Windows.KaiserLimitsAndValidation<double> ...............................   Passed    0.01 sec
+2026-12-17T15:22:43.1179178Z         Start  78: BesselI0.MatchesHighPrecisionValues
+2026-12-17T15:22:43.1179701Z  78/309 Test  #78: BesselI0.MatchesHighPrecisionValues .....................................   Passed    0.01 sec
+2026-12-17T15:22:43.1180271Z         Start  79: Convolution.DirectIsExactForSmallIntegers<float>
+2026-12-17T15:22:43.1180950Z  79/309 Test  #79: Convolution.DirectIsExactForSmallIntegers<float> ........................   Passed    0.01 sec
+2026-12-17T15:22:43.1181522Z         Start  80: Convolution.FftMethodWithinErrorBound<float>
+2026-12-17T15:22:43.1182273Z  80/309 Test  #80: Convolution.FftMethodWithinErrorBound<float> ............................   Passed    0.02 sec
+2026-12-17T15:22:43.1182835Z         Start  81: Convolution.DirectWithinInnerProductBound<float>
+2026-12-17T15:22:43.1183411Z  81/309 Test  #81: Convolution.DirectWithinInnerProductBound<float> ........................   Passed    0.01 sec
+2026-12-17T15:22:43.1184016Z         Start  82: Convolution.CircularConvolutionShiftsByImpulse<float>
+2026-12-17T15:22:43.1184600Z  82/309 Test  #82: Convolution.CircularConvolutionShiftsByImpulse<float> ...................   Passed    0.01 sec
+2026-12-17T15:22:43.1185355Z         Start  83: Convolution.CorrelationMatchesDefinition<float>
+2026-12-17T15:22:43.1185933Z  83/309 Test  #83: Convolution.CorrelationMatchesDefinition<float> .........................   Passed    0.01 sec
+2026-12-17T15:22:43.1186524Z         Start  84: Convolution.AutomaticChoiceIsOneOfTheMethods<float>
+2026-12-17T15:22:43.1187149Z  84/309 Test  #84: Convolution.AutomaticChoiceIsOneOfTheMethods<float> .....................   Passed    0.01 sec
+2026-12-17T15:22:43.1187726Z         Start  85: Convolution.RejectsInvalidArguments<float>
+2026-12-17T15:22:43.1188273Z  85/309 Test  #85: Convolution.RejectsInvalidArguments<float> ..............................   Passed    0.01 sec
+2026-12-17T15:22:43.1188816Z         Start  86: Convolution.DirectIsExactForSmallIntegers<double>
+2026-12-17T15:22:43.1189399Z  86/309 Test  #86: Convolution.DirectIsExactForSmallIntegers<double> .......................   Passed    0.01 sec
+2026-12-17T15:22:43.1190134Z         Start  87: Convolution.FftMethodWithinErrorBound<double>
+2026-12-17T15:22:43.1190687Z  87/309 Test  #87: Convolution.FftMethodWithinErrorBound<double> ...........................   Passed    0.02 sec
+2026-12-17T15:22:43.1191261Z         Start  88: Convolution.DirectWithinInnerProductBound<double>
+2026-12-17T15:22:43.1191844Z  88/309 Test  #88: Convolution.DirectWithinInnerProductBound<double> .......................   Passed    0.01 sec
+2026-12-17T15:22:43.1192447Z         Start  89: Convolution.CircularConvolutionShiftsByImpulse<double>
+2026-12-17T15:22:43.1193060Z  89/309 Test  #89: Convolution.CircularConvolutionShiftsByImpulse<double> ..................   Passed    0.01 sec
+2026-12-17T15:22:43.1193646Z         Start  90: Convolution.CorrelationMatchesDefinition<double>
+2026-12-17T15:22:43.1194237Z  90/309 Test  #90: Convolution.CorrelationMatchesDefinition<double> ........................   Passed    0.01 sec
+2026-12-17T15:22:43.1194827Z         Start  91: Convolution.AutomaticChoiceIsOneOfTheMethods<double>
+2026-12-17T15:22:43.1195423Z  91/309 Test  #91: Convolution.AutomaticChoiceIsOneOfTheMethods<double> ....................   Passed    0.01 sec
+2026-12-17T15:22:43.1196000Z         Start  92: Convolution.RejectsInvalidArguments<double>
+2026-12-17T15:22:43.1196545Z  92/309 Test  #92: Convolution.RejectsInvalidArguments<double> .............................   Passed    0.01 sec
+2026-12-17T15:22:43.1197065Z         Start  93: StftTest.FrameArithmetic<float>
+2026-12-17T15:22:43.1197560Z  93/309 Test  #93: StftTest.FrameArithmetic<float> .........................................   Passed    0.01 sec
+2026-12-17T15:22:43.1198104Z         Start  94: StftTest.RowsAreRealFftsOfWindowedFrames<float>
+2026-12-17T15:22:43.1198695Z  94/309 Test  #94: StftTest.RowsAreRealFftsOfWindowedFrames<float> .........................   Passed    0.01 sec
+2026-12-17T15:22:43.1199246Z         Start  95: StftTest.SynthesisInvertsAnalysis<float>
+2026-12-17T15:22:43.1199773Z  95/309 Test  #95: StftTest.SynthesisInvertsAnalysis<float> ................................   Passed    0.01 sec
+2026-12-17T15:22:43.1200317Z         Start  96: StftTest.UnrecoverableSamplesAreZero<float>
+2026-12-17T15:22:43.1200866Z  96/309 Test  #96: StftTest.UnrecoverableSamplesAreZero<float> .............................   Passed    0.01 sec
+2026-12-17T15:22:43.1201404Z         Start  97: StftTest.ColaAndNolaConditions<float>
+2026-12-17T15:22:43.1202637Z  97/309 Test  #97: StftTest.ColaAndNolaConditions<float> ...................................   Passed    0.01 sec
+2026-12-17T15:22:43.1203187Z         Start  98: StftTest.RejectsInvalidArguments<float>
+2026-12-17T15:22:43.1203711Z  98/309 Test  #98: StftTest.RejectsInvalidArguments<float> .................................   Passed    0.01 sec
+2026-12-17T15:22:43.1204220Z         Start  99: StftTest.FrameArithmetic<double>
+2026-12-17T15:22:43.1204701Z  99/309 Test  #99: StftTest.FrameArithmetic<double> ........................................   Passed    0.01 sec
+2026-12-17T15:22:43.1205238Z         Start 100: StftTest.RowsAreRealFftsOfWindowedFrames<double>
+2026-12-17T15:22:43.1205821Z 100/309 Test #100: StftTest.RowsAreRealFftsOfWindowedFrames<double> ........................   Passed    0.01 sec
+2026-12-17T15:22:43.1206382Z         Start 101: StftTest.SynthesisInvertsAnalysis<double>
+2026-12-17T15:22:43.1206920Z 101/309 Test #101: StftTest.SynthesisInvertsAnalysis<double> ...............................   Passed    0.01 sec
+2026-12-17T15:22:43.1207506Z         Start 102: StftTest.UnrecoverableSamplesAreZero<double>
+2026-12-17T15:22:43.1208068Z 102/309 Test #102: StftTest.UnrecoverableSamplesAreZero<double> ............................   Passed    0.01 sec
+2026-12-17T15:22:43.1208597Z         Start 103: StftTest.ColaAndNolaConditions<double>
+2026-12-17T15:22:43.1209090Z 103/309 Test #103: StftTest.ColaAndNolaConditions<double> ..................................   Passed    0.01 sec
+2026-12-17T15:22:43.1209655Z         Start 104: StftTest.RejectsInvalidArguments<double>
+2026-12-17T15:22:43.1210152Z 104/309 Test #104: StftTest.RejectsInvalidArguments<double> ................................   Passed    0.01 sec
+2026-12-17T15:22:43.1210665Z         Start 105: Filters.FirImpulseResponseIsTheTaps<float>
+2026-12-17T15:22:43.1211212Z 105/309 Test #105: Filters.FirImpulseResponseIsTheTaps<float> ..............................   Passed    0.01 sec
+2026-12-17T15:22:43.1211777Z         Start 106: Filters.SosMatchesThePlainRecursionBitForBit<float>
+2026-12-17T15:22:43.1212371Z 106/309 Test #106: Filters.SosMatchesThePlainRecursionBitForBit<float> .....................   Passed    0.01 sec
+2026-12-17T15:22:43.1212929Z         Start 107: Filters.BlockProcessingIsBitIdentical<float>
+2026-12-17T15:22:43.1213457Z 107/309 Test #107: Filters.BlockProcessingIsBitIdentical<float> ............................   Passed    0.01 sec
+2026-12-17T15:22:43.1213973Z         Start 108: Filters.FirstOrderRecursionIsExact<float>
+2026-12-17T15:22:43.1214487Z 108/309 Test #108: Filters.FirstOrderRecursionIsExact<float> ...............................   Passed    0.01 sec
+2026-12-17T15:22:43.1215010Z         Start 109: Filters.RejectsInvalidCoefficients<float>
+2026-12-17T15:22:43.1215535Z 109/309 Test #109: Filters.RejectsInvalidCoefficients<float> ...............................   Passed    0.01 sec
+2026-12-17T15:22:43.1216069Z         Start 110: Filters.FirImpulseResponseIsTheTaps<double>
+2026-12-17T15:22:43.1216608Z 110/309 Test #110: Filters.FirImpulseResponseIsTheTaps<double> .............................   Passed    0.01 sec
+2026-12-17T15:22:43.1217180Z         Start 111: Filters.SosMatchesThePlainRecursionBitForBit<double>
+2026-12-17T15:22:43.1217964Z 111/309 Test #111: Filters.SosMatchesThePlainRecursionBitForBit<double> ....................   Passed    0.01 sec
+2026-12-17T15:22:43.1218524Z         Start 112: Filters.BlockProcessingIsBitIdentical<double>
+2026-12-17T15:22:43.1219043Z 112/309 Test #112: Filters.BlockProcessingIsBitIdentical<double> ...........................   Passed    0.01 sec
+2026-12-17T15:22:43.1219718Z         Start 113: Filters.FirstOrderRecursionIsExact<double>
+2026-12-17T15:22:43.1220227Z 113/309 Test #113: Filters.FirstOrderRecursionIsExact<double> ..............................   Passed    0.01 sec
+2026-12-17T15:22:43.1220738Z         Start 114: Filters.RejectsInvalidCoefficients<double>
+2026-12-17T15:22:43.1221295Z 114/309 Test #114: Filters.RejectsInvalidCoefficients<double> ..............................   Passed    0.01 sec
+2026-12-17T15:22:43.1222054Z         Start 115: FilterDesignAudit.ZpkToSosKeepsZerosAtInfinityAndMatchesPairsOneToOne
+2026-12-17T15:22:43.1222733Z 115/309 Test #115: FilterDesignAudit.ZpkToSosKeepsZerosAtInfinityAndMatchesPairsOneToOne ...   Passed    0.01 sec
+2026-12-17T15:22:43.1223365Z         Start 116: FilterDesign.ButterworthIsThreeDecibelsDownAtTheEdges
+2026-12-17T15:22:43.1269221Z 116/309 Test #116: FilterDesign.ButterworthIsThreeDecibelsDownAtTheEdges ...................   Passed    0.01 sec
+2026-12-17T15:22:43.1273485Z         Start 117: FilterDesign.RippleLevelsMatchSpecification
+2026-12-17T15:22:43.1482028Z 117/309 Test #117: FilterDesign.RippleLevelsMatchSpecification .............................   Passed    0.01 sec
+2026-12-17T15:22:43.1489919Z         Start 118: FilterDesign.EllipticStopbandIsEquiripple
+2026-12-17T15:22:43.1530627Z 118/309 Test #118: FilterDesign.EllipticStopbandIsEquiripple ...............................   Passed    0.02 sec
+2026-12-17T15:22:43.1533438Z         Start 119: FilterDesign.SharpEllipticMeetsSpecification
+2026-12-17T15:22:43.1632643Z 119/309 Test #119: FilterDesign.SharpEllipticMeetsSpecification ............................   Passed    0.01 sec
+2026-12-17T15:22:43.1634740Z         Start 120: FilterDesign.SosResponseEqualsZpkResponse
+2026-12-17T15:22:43.1704398Z 120/309 Test #120: FilterDesign.SosResponseEqualsZpkResponse ...............................   Passed    0.01 sec
+2026-12-17T15:22:43.1706671Z         Start 121: FilterDesign.FirWindowMethod
+2026-12-17T15:22:43.1764760Z 121/309 Test #121: FilterDesign.FirWindowMethod ............................................   Passed    0.01 sec
+2026-12-17T15:22:43.1767028Z         Start 122: FilterDesign.RejectsInvalidSpecifications
+2026-12-17T15:22:43.1826436Z 122/309 Test #122: FilterDesign.RejectsInvalidSpecifications ...............................   Passed    0.01 sec
+2026-12-17T15:22:43.1828648Z         Start 123: FilterAnalysis.PolynomialRoots
+2026-12-17T15:22:43.1886657Z 123/309 Test #123: FilterAnalysis.PolynomialRoots ..........................................   Passed    0.01 sec
+2026-12-17T15:22:43.1888868Z         Start 124: FilterAnalysis.StabilityTests
+2026-12-17T15:22:43.1946479Z 124/309 Test #124: FilterAnalysis.StabilityTests ...........................................   Passed    0.01 sec
+2026-12-17T15:22:43.1948641Z         Start 125: SosFilterFloat.RunsInDoubleArithmetic
+2026-12-17T15:22:43.2014222Z 125/309 Test #125: SosFilterFloat.RunsInDoubleArithmetic ...................................   Passed    0.01 sec
+2026-12-17T15:22:43.2016578Z         Start 126: SosFilterFloat.NarrowBandLowpassKeepsItsDcGain
+2026-12-17T15:22:43.2086208Z 126/309 Test #126: SosFilterFloat.NarrowBandLowpassKeepsItsDcGain ..........................   Passed    0.01 sec
+2026-12-17T15:22:43.2088472Z         Start 127: Spectral.PeriodogramSatisfiesParseval<float>
+2026-12-17T15:22:43.2148249Z 127/309 Test #127: Spectral.PeriodogramSatisfiesParseval<float> ............................   Passed    0.01 sec
+2026-12-17T15:22:43.2150491Z         Start 128: Spectral.CentredSinusoidReadsItsPower<float>
+2026-12-17T15:22:43.2208057Z 128/309 Test #128: Spectral.CentredSinusoidReadsItsPower<float> ............................   Passed    0.01 sec
+2026-12-17T15:22:43.2210440Z         Start 129: Spectral.WelchIsCrossSpectrumOfSignalWithItself<float>
+2026-12-17T15:22:43.2270826Z 129/309 Test #129: Spectral.WelchIsCrossSpectrumOfSignalWithItself<float> ..................   Passed    0.01 sec
+2026-12-17T15:22:43.2273188Z         Start 130: Spectral.WelchAveragesSegmentPeriodograms<float>
+2026-12-17T15:22:43.2331853Z 130/309 Test #130: Spectral.WelchAveragesSegmentPeriodograms<float> ........................   Passed    0.01 sec
+2026-12-17T15:22:43.2334162Z         Start 131: Spectral.CoherenceOfScaledCopyIsOne<float>
+2026-12-17T15:22:43.2394081Z 131/309 Test #131: Spectral.CoherenceOfScaledCopyIsOne<float> ..............................   Passed    0.01 sec
+2026-12-17T15:22:43.2396513Z         Start 132: Spectral.RejectsInvalidArguments<float>
+2026-12-17T15:22:43.2455810Z 132/309 Test #132: Spectral.RejectsInvalidArguments<float> .................................   Passed    0.01 sec
+2026-12-17T15:22:43.2458089Z         Start 133: Spectral.PeriodogramSatisfiesParseval<double>
+2026-12-17T15:22:43.2518173Z 133/309 Test #133: Spectral.PeriodogramSatisfiesParseval<double> ...........................   Passed    0.01 sec
+2026-12-17T15:22:43.2520354Z         Start 134: Spectral.CentredSinusoidReadsItsPower<double>
+2026-12-17T15:22:43.2579375Z 134/309 Test #134: Spectral.CentredSinusoidReadsItsPower<double> ...........................   Passed    0.01 sec
+2026-12-17T15:22:43.2581803Z         Start 135: Spectral.WelchIsCrossSpectrumOfSignalWithItself<double>
+2026-12-17T15:22:43.2641709Z 135/309 Test #135: Spectral.WelchIsCrossSpectrumOfSignalWithItself<double> .................   Passed    0.01 sec
+2026-12-17T15:22:43.2643958Z         Start 136: Spectral.WelchAveragesSegmentPeriodograms<double>
+2026-12-17T15:22:43.2701949Z 136/309 Test #136: Spectral.WelchAveragesSegmentPeriodograms<double> .......................   Passed    0.01 sec
+2026-12-17T15:22:43.2704031Z         Start 137: Spectral.CoherenceOfScaledCopyIsOne<double>
+2026-12-17T15:22:43.2763928Z 137/309 Test #137: Spectral.CoherenceOfScaledCopyIsOne<double> .............................   Passed    0.01 sec
+2026-12-17T15:22:43.2766154Z         Start 138: Spectral.RejectsInvalidArguments<double>
+2026-12-17T15:22:43.2824143Z 138/309 Test #138: Spectral.RejectsInvalidArguments<double> ................................   Passed    0.01 sec
+2026-12-17T15:22:43.2826369Z         Start 139: FftAnyLength.ChoosesAlgorithmBySize
+2026-12-17T15:22:43.2885976Z 139/309 Test #139: FftAnyLength.ChoosesAlgorithmBySize .....................................   Passed    0.01 sec
+2026-12-17T15:22:43.2888248Z         Start 140: FftAnyLength.MatchesDirectDftForEveryLength<float>
+2026-12-17T15:22:43.3091217Z 140/309 Test #140: FftAnyLength.MatchesDirectDftForEveryLength<float> ......................   Passed    0.02 sec
+2026-12-17T15:22:43.3093247Z         Start 141: FftAnyLength.LargeSizesFloatAgreesWithDouble<float>
+2026-12-17T15:22:43.3733969Z 141/309 Test #141: FftAnyLength.LargeSizesFloatAgreesWithDouble<float> .....................   Passed    0.06 sec
+2026-12-17T15:22:43.3737164Z         Start 142: FftAnyLength.RoundTripAndNormalizations<float>
+2026-12-17T15:22:43.3807210Z 142/309 Test #142: FftAnyLength.RoundTripAndNormalizations<float> ..........................   Passed    0.01 sec
+2026-12-17T15:22:43.3809743Z         Start 143: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<float>
+2026-12-17T15:22:43.3873116Z 143/309 Test #143: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<float> ..........   Passed    0.01 sec
+2026-12-17T15:22:43.3875332Z         Start 144: FftAnyLength.MixedRadixImpulseIsExact<float>
+2026-12-17T15:22:43.3944517Z 144/309 Test #144: FftAnyLength.MixedRadixImpulseIsExact<float> ............................   Passed    0.01 sec
+2026-12-17T15:22:43.3946794Z         Start 145: FftAnyLength.RealFftForAnyLength<float>
+2026-12-17T15:22:43.4019161Z 145/309 Test #145: FftAnyLength.RealFftForAnyLength<float> .................................   Passed    0.01 sec
+2026-12-17T15:22:43.4021307Z         Start 146: FftAnyLength.MatchesDirectDftForEveryLength<double>
+2026-12-17T15:22:43.4217302Z 146/309 Test #146: FftAnyLength.MatchesDirectDftForEveryLength<double> .....................   Passed    0.02 sec
+2026-12-17T15:22:43.4219648Z         Start 147: FftAnyLength.LargeSizesFloatAgreesWithDouble<double>
+2026-12-17T15:22:43.4857843Z 147/309 Test #147: FftAnyLength.LargeSizesFloatAgreesWithDouble<double> ....................   Passed    0.06 sec
+2026-12-17T15:22:43.4860426Z         Start 148: FftAnyLength.RoundTripAndNormalizations<double>
+2026-12-17T15:22:43.4930481Z 148/309 Test #148: FftAnyLength.RoundTripAndNormalizations<double> .........................   Passed    0.01 sec
+2026-12-17T15:22:43.4932873Z         Start 149: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<double>
+2026-12-17T15:22:43.4991915Z 149/309 Test #149: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<double> .........   Passed    0.01 sec
+2026-12-17T15:22:43.4994149Z         Start 150: FftAnyLength.MixedRadixImpulseIsExact<double>
+2026-12-17T15:22:43.5050913Z 150/309 Test #150: FftAnyLength.MixedRadixImpulseIsExact<double> ...........................   Passed    0.01 sec
+2026-12-17T15:22:43.5053115Z         Start 151: FftAnyLength.RealFftForAnyLength<double>
+2026-12-17T15:22:43.5122330Z 151/309 Test #151: FftAnyLength.RealFftForAnyLength<double> ................................   Passed    0.01 sec
+2026-12-17T15:22:43.5124523Z         Start 152: Generate.SinePhaseDoesNotDrift
+2026-12-17T15:22:43.6232132Z 152/309 Test #152: Generate.SinePhaseDoesNotDrift ..........................................   Passed    0.11 sec
+2026-12-17T15:22:43.6235898Z         Start 153: Generate.PeriodicWaveformsMatchTheirDefinitions
+2026-12-17T15:22:43.6303717Z 153/309 Test #153: Generate.PeriodicWaveformsMatchTheirDefinitions .........................   Passed    0.01 sec
+2026-12-17T15:22:43.6305538Z         Start 154: Generate.DegenerateChirpIsACosine
+2026-12-17T15:22:43.6360713Z 154/309 Test #154: Generate.DegenerateChirpIsACosine .......................................   Passed    0.01 sec
+2026-12-17T15:22:43.6362837Z         Start 155: Generate.WhiteNoiseIsDeterministicWithCorrectMoments
+2026-12-17T15:22:43.6817793Z 155/309 Test #155: Generate.WhiteNoiseIsDeterministicWithCorrectMoments ....................   Passed    0.05 sec
+2026-12-17T15:22:43.6819774Z         Start 156: Generate.PinkNoiseHasOneOverFSpectrum
+2026-12-17T15:22:43.7240880Z 156/309 Test #156: Generate.PinkNoiseHasOneOverFSpectrum ...................................   Passed    0.04 sec
+2026-12-17T15:22:43.7243269Z         Start 157: Phase3.DctMatchesDefinitionAndInverts<float>
+2026-12-17T15:22:43.7377902Z 157/309 Test #157: Phase3.DctMatchesDefinitionAndInverts<float> ............................   Passed    0.01 sec
+2026-12-17T15:22:43.7379842Z         Start 158: Phase3.AnalyticSignalOfCosineIsComplexExponential<float>
+2026-12-17T15:22:43.7435427Z 158/309 Test #158: Phase3.AnalyticSignalOfCosineIsComplexExponential<float> ................   Passed    0.01 sec
+2026-12-17T15:22:43.7437498Z         Start 159: Phase3.GoertzelMatchesDftBin<float>
+2026-12-17T15:22:43.7504013Z 159/309 Test #159: Phase3.GoertzelMatchesDftBin<float> .....................................   Passed    0.01 sec
+2026-12-17T15:22:43.7505991Z         Start 160: Phase3.DctMatchesDefinitionAndInverts<double>
+2026-12-17T15:22:43.7632251Z 160/309 Test #160: Phase3.DctMatchesDefinitionAndInverts<double> ...........................   Passed    0.01 sec
+2026-12-17T15:22:43.7634552Z         Start 161: Phase3.AnalyticSignalOfCosineIsComplexExponential<double>
+2026-12-17T15:22:43.7689967Z 161/309 Test #161: Phase3.AnalyticSignalOfCosineIsComplexExponential<double> ...............   Passed    0.01 sec
+2026-12-17T15:22:43.7692222Z         Start 162: Phase3.GoertzelMatchesDftBin<double>
+2026-12-17T15:22:43.7747148Z 162/309 Test #162: Phase3.GoertzelMatchesDftBin<double> ....................................   Passed    0.01 sec
+2026-12-17T15:22:43.7749316Z         Start 163: SpscRingBuffer.PartialWritesAndReadsSignalBackpressure
+2026-12-17T15:22:43.7804149Z 163/309 Test #163: SpscRingBuffer.PartialWritesAndReadsSignalBackpressure ..................   Passed    0.01 sec
+2026-12-17T15:22:43.7806064Z         Start 164: SpscRingBuffer.TwoThreadsTransferEveryItemInOrder
+2026-12-17T15:22:43.7908826Z 164/309 Test #164: SpscRingBuffer.TwoThreadsTransferEveryItemInOrder .......................   Passed    0.01 sec
+2026-12-17T15:22:43.7910928Z         Start 165: FftFirFilter.ChoosesThePowerOfTwoAboveBlockPlusTaps
+2026-12-17T15:22:43.7965404Z 165/309 Test #165: FftFirFilter.ChoosesThePowerOfTwoAboveBlockPlusTaps .....................   Passed    0.01 sec
+2026-12-17T15:22:43.7968659Z         Start 166: FftFir.MatchesDirectFirWithinBound<float>
+2026-12-17T15:22:43.8084705Z 166/309 Test #166: FftFir.MatchesDirectFirWithinBound<float> ...............................   Passed    0.01 sec
+2026-12-17T15:22:43.8086883Z         Start 167: FftFir.BlockInvariantInPlaceAndValidated<float>
+2026-12-17T15:22:43.8157502Z 167/309 Test #167: FftFir.BlockInvariantInPlaceAndValidated<float> .........................   Passed    0.01 sec
+2026-12-17T15:22:43.8159561Z         Start 168: FftFir.MatchesDirectFirWithinBound<double>
+2026-12-17T15:22:43.8264281Z 168/309 Test #168: FftFir.MatchesDirectFirWithinBound<double> ..............................   Passed    0.01 sec
+2026-12-17T15:22:43.8266191Z         Start 169: FftFir.BlockInvariantInPlaceAndValidated<double>
+2026-12-17T15:22:43.8325456Z 169/309 Test #169: FftFir.BlockInvariantInPlaceAndValidated<double> ........................   Passed    0.01 sec
+2026-12-17T15:22:43.8327544Z         Start 170: Audio.MelScalesMatchDefinitions
+2026-12-17T15:22:43.8382276Z 170/309 Test #170: Audio.MelScalesMatchDefinitions .........................................   Passed    0.01 sec
+2026-12-17T15:22:43.8384167Z         Start 171: Audio.LinearFilterbankIsPartitionOfUnity
+2026-12-17T15:22:43.8439507Z 171/309 Test #171: Audio.LinearFilterbankIsPartitionOfUnity ................................   Passed    0.01 sec
+2026-12-17T15:22:43.8441422Z         Start 172: Audio.FilterBankProductEqualsTheFullSumExactly
+2026-12-17T15:22:43.8503665Z 172/309 Test #172: Audio.FilterBankProductEqualsTheFullSumExactly ..........................   Passed    0.01 sec
+2026-12-17T15:22:43.8505532Z         Start 173: Audio.PlansMatchAllocatingFunctionsExactly
+2026-12-17T15:22:43.8575346Z 173/309 Test #173: Audio.PlansMatchAllocatingFunctionsExactly ..............................   Passed    0.01 sec
+2026-12-17T15:22:43.8577554Z         Start 174: Audio.FrameCountRejectsZeroHopAndZeroLength
+2026-12-17T15:22:43.8632742Z 174/309 Test #174: Audio.FrameCountRejectsZeroHopAndZeroLength .............................   Passed    0.01 sec
+2026-12-17T15:22:43.8634761Z         Start 175: Audio.YinFindsFundamentalOfHarmonicSignal
+2026-12-17T15:22:43.8784977Z 175/309 Test #175: Audio.YinFindsFundamentalOfHarmonicSignal ...............................   Passed    0.01 sec
+2026-12-17T15:22:43.8786818Z         Start 176: Audio.YinMarksNoiseUnvoiced
+2026-12-17T15:22:43.8855993Z 176/309 Test #176: Audio.YinMarksNoiseUnvoiced .............................................   Passed    0.01 sec
+2026-12-17T15:22:43.8857890Z         Start 177: Audio.VoiceActivityFindsBursts
+2026-12-17T15:22:43.8922854Z 177/309 Test #177: Audio.VoiceActivityFindsBursts ..........................................   Passed    0.01 sec
+2026-12-17T15:22:43.8924650Z         Start 178: Resample.StreamingMatchesUpfirdnAndIsBlockInvariant
+2026-12-17T15:22:43.9006988Z 178/309 Test #178: Resample.StreamingMatchesUpfirdnAndIsBlockInvariant .....................   Passed    0.01 sec
+2026-12-17T15:22:43.9008802Z         Start 179: Resample.PolyMatchesNaiveScipyDefinitionOverTheWholeOutput
+2026-12-17T15:22:43.9107103Z 179/309 Test #179: Resample.PolyMatchesNaiveScipyDefinitionOverTheWholeOutput ..............   Passed    0.01 sec
+2026-12-17T15:22:43.9109001Z         Start 180: Adaptive.FiltersIdentifyAnUnknownSystem
+2026-12-17T15:22:43.9178522Z 180/309 Test #180: Adaptive.FiltersIdentifyAnUnknownSystem .................................   Passed    0.01 sec
+2026-12-17T15:22:43.9180593Z         Start 181: Adaptive.RlsConvergesForQuietInputs
+2026-12-17T15:22:43.9324949Z 181/309 Test #181: Adaptive.RlsConvergesForQuietInputs .....................................   Passed    0.01 sec
+2026-12-17T15:22:43.9326906Z         Start 182: Adaptive.EchoCancellerReachesThirtyDbErle
+2026-12-17T15:22:43.9438546Z 182/309 Test #182: Adaptive.EchoCancellerReachesThirtyDbErle ...............................   Passed    0.01 sec
+2026-12-17T15:22:43.9440516Z         Start 183: Adaptive.KalmanRejectsWronglySizedMatrices
+2026-12-17T15:22:43.9498646Z 183/309 Test #183: Adaptive.KalmanRejectsWronglySizedMatrices ..............................   Passed    0.01 sec
+2026-12-17T15:22:43.9500477Z         Start 184: Adaptive.KalmanTracksConstantVelocity
+2026-12-17T15:22:43.9604962Z 184/309 Test #184: Adaptive.KalmanTracksConstantVelocity ...................................   Passed    0.01 sec
+2026-12-17T15:22:43.9606896Z         Start 185: Adaptive.LevinsonAndWienerSolveTheNormalEquations
+2026-12-17T15:22:43.9712608Z 185/309 Test #185: Adaptive.LevinsonAndWienerSolveTheNormalEquations .......................   Passed    0.01 sec
+2026-12-17T15:22:43.9714643Z         Start 186: Adaptive.KalmanUpdateMatchesClosedForm
+2026-12-17T15:22:43.9769200Z 186/309 Test #186: Adaptive.KalmanUpdateMatchesClosedForm ..................................   Passed    0.01 sec
+2026-12-17T15:22:43.9771111Z         Start 187: Simd.AutomaticPicksASupportedLevel
+2026-12-17T15:22:43.9826798Z 187/309 Test #187: Simd.AutomaticPicksASupportedLevel ......................................   Passed    0.01 sec
+2026-12-17T15:22:43.9829021Z         Start 188: Simd.AArch64SelectsNeon
+2026-12-17T15:22:43.9885606Z 188/309 Test #188: Simd.AArch64SelectsNeon .................................................***Skipped   0.01 sec
+2026-12-17T15:22:43.9887670Z         Start 189: Simd.AllLevelsAreBitIdenticalToScalar<float>
+2026-12-17T15:22:44.1210250Z 189/309 Test #189: Simd.AllLevelsAreBitIdenticalToScalar<float> ............................   Passed    0.13 sec
+2026-12-17T15:22:44.1212398Z         Start 190: Simd.BluesteinIsBitIdenticalAcrossLevels<float>
+2026-12-17T15:22:44.1328898Z 190/309 Test #190: Simd.BluesteinIsBitIdenticalAcrossLevels<float> .........................   Passed    0.01 sec
+2026-12-17T15:22:44.1329762Z         Start 191: Simd.FirKernelsAreBitIdentical<float>
+2026-12-17T15:22:44.1491087Z 191/309 Test #191: Simd.FirKernelsAreBitIdentical<float> ...................................   Passed    0.02 sec
+2026-12-17T15:22:44.1491641Z         Start 192: Simd.AllLevelsAreBitIdenticalToScalar<double>
+2026-12-17T15:22:44.3378841Z 192/309 Test #192: Simd.AllLevelsAreBitIdenticalToScalar<double> ...........................   Passed    0.19 sec
+2026-12-17T15:22:44.3381120Z         Start 193: Simd.BluesteinIsBitIdenticalAcrossLevels<double>
+2026-12-17T15:22:44.3492598Z 193/309 Test #193: Simd.BluesteinIsBitIdenticalAcrossLevels<double> ........................   Passed    0.01 sec
+2026-12-17T15:22:44.3494596Z         Start 194: Simd.FirKernelsAreBitIdentical<double>
+2026-12-17T15:22:44.3614919Z 194/309 Test #194: Simd.FirKernelsAreBitIdentical<double> ..................................   Passed    0.01 sec
+2026-12-17T15:22:44.3616758Z         Start 195: SimdSubnormal.KernelsAgreeOnSubnormalData<float>
+2026-12-17T15:22:44.3676878Z 195/309 Test #195: SimdSubnormal.KernelsAgreeOnSubnormalData<float> ........................   Passed    0.01 sec
+2026-12-17T15:22:44.3679198Z         Start 196: SimdSubnormal.KernelsAgreeOnSubnormalData<double>
+2026-12-17T15:22:44.3739123Z 196/309 Test #196: SimdSubnormal.KernelsAgreeOnSubnormalData<double> .......................   Passed    0.01 sec
+2026-12-17T15:22:44.3741292Z         Start 197: ThreadPool.VisitsEveryIndexExactlyOnce
+2026-12-17T15:22:44.3803068Z 197/309 Test #197: ThreadPool.VisitsEveryIndexExactlyOnce ..................................   Passed    0.01 sec
+2026-12-17T15:22:44.3805169Z         Start 198: ThreadPool.PropagatesExceptionsAndRunsNestedCallsSerially
+2026-12-17T15:22:44.3863136Z 198/309 Test #198: ThreadPool.PropagatesExceptionsAndRunsNestedCallsSerially ...............   Passed    0.01 sec
+2026-12-17T15:22:44.3865454Z         Start 199: ThreadPool.ParallelFftSplitCoversEveryStageForAnyPoolSize
+2026-12-17T15:22:44.3931441Z 199/309 Test #199: ThreadPool.ParallelFftSplitCoversEveryStageForAnyPoolSize ...............   Passed    0.01 sec
+2026-12-17T15:22:44.3933705Z         Start 200: ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial
+2026-12-17T15:22:44.7181611Z 200/309 Test #200: ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial .............   Passed    0.32 sec
+2026-12-17T15:22:44.7186023Z         Start 201: Threads.ParallelTransformIsBitIdenticalToSerial<float>
+2026-12-17T15:22:44.9499919Z 201/309 Test #201: Threads.ParallelTransformIsBitIdenticalToSerial<float> ..................   Passed    0.23 sec
+2026-12-17T15:22:44.9502280Z         Start 202: Threads.BatchIsBitIdenticalToRowByRow<float>
+2026-12-17T15:22:44.9745735Z 202/309 Test #202: Threads.BatchIsBitIdenticalToRowByRow<float> ............................   Passed    0.02 sec
+2026-12-17T15:22:44.9747868Z         Start 203: Threads.ParallelTransformIsBitIdenticalToSerial<double>
+2026-12-17T15:22:45.3042628Z 203/309 Test #203: Threads.ParallelTransformIsBitIdenticalToSerial<double> .................   Passed    0.33 sec
+2026-12-17T15:22:45.3045359Z         Start 204: Threads.BatchIsBitIdenticalToRowByRow<double>
+2026-12-17T15:22:45.3356054Z 204/309 Test #204: Threads.BatchIsBitIdenticalToRowByRow<double> ...........................   Passed    0.03 sec
+2026-12-17T15:22:45.3358921Z         Start 205: Cuda.ReportsDevice
+2026-12-17T15:22:45.3425229Z 205/309 Test #205: Cuda.ReportsDevice ......................................................***Skipped   0.01 sec
+2026-12-17T15:22:45.3427086Z         Start 206: Cuda.RejectsInvalidArguments
+2026-12-17T15:22:45.3494057Z 206/309 Test #206: Cuda.RejectsInvalidArguments ............................................***Skipped   0.01 sec
+2026-12-17T15:22:45.3495790Z         Start 207: Cuda.ReportsMissingBackendCleanly
+2026-12-17T15:22:45.3550140Z 207/309 Test #207: Cuda.ReportsMissingBackendCleanly .......................................   Passed    0.01 sec
+2026-12-17T15:22:45.3551884Z         Start 208: Cuda.DeviceGuardRestoresThePreviousDevice
+2026-12-17T15:22:45.3618842Z 208/309 Test #208: Cuda.DeviceGuardRestoresThePreviousDevice ...............................***Skipped   0.01 sec
+2026-12-17T15:22:45.3620538Z         Start 209: Cuda.ExecuteRejectsBatchesWhoseSizeWraps
+2026-12-17T15:22:45.3676011Z 209/309 Test #209: Cuda.ExecuteRejectsBatchesWhoseSizeWraps ................................***Skipped   0.01 sec
+2026-12-17T15:22:45.3678053Z         Start 210: Cuda.BufferByteCountsThatWrapAreRejected
+2026-12-17T15:22:45.3733853Z 210/309 Test #210: Cuda.BufferByteCountsThatWrapAreRejected ................................***Skipped   0.01 sec
+2026-12-17T15:22:45.3736070Z         Start 211: Cuda.MovedFromPlanThrowsInsteadOfDereferencingNull
+2026-12-17T15:22:45.3791841Z 211/309 Test #211: Cuda.MovedFromPlanThrowsInsteadOfDereferencingNull ......................***Skipped   0.01 sec
+2026-12-17T15:22:45.3794036Z         Start 212: Cuda.FreshPlansAreReadyForNonBlockingStreams
+2026-12-17T15:22:45.3850217Z 212/309 Test #212: Cuda.FreshPlansAreReadyForNonBlockingStreams ............................***Skipped   0.01 sec
+2026-12-17T15:22:45.3852477Z         Start 213: Cuda.CpuOnlyBuildThrowsFromEveryEntryPoint
+2026-12-17T15:22:45.3907130Z 213/309 Test #213: Cuda.CpuOnlyBuildThrowsFromEveryEntryPoint ..............................   Passed    0.01 sec
+2026-12-17T15:22:45.3909445Z         Start 214: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>
+2026-12-17T15:22:45.3976797Z 214/309 Test #214: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float> ......................***Skipped   0.01 sec
+2026-12-17T15:22:45.3979063Z         Start 215: CudaFft.DeviceBuffersStreamsAndLargeBatches<float>
+2026-12-17T15:22:45.4042217Z 215/309 Test #215: CudaFft.DeviceBuffersStreamsAndLargeBatches<float> ......................***Skipped   0.01 sec
+2026-12-17T15:22:45.4044063Z         Start 216: CudaFft.BitIdenticalOnSubnormalData<float>
+2026-12-17T15:22:45.4099904Z 216/309 Test #216: CudaFft.BitIdenticalOnSubnormalData<float> ..............................***Skipped   0.01 sec
+2026-12-17T15:22:45.4101629Z         Start 217: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>
+2026-12-17T15:22:45.4157535Z 217/309 Test #217: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double> .....................***Skipped   0.01 sec
+2026-12-17T15:22:45.4159478Z         Start 218: CudaFft.DeviceBuffersStreamsAndLargeBatches<double>
+2026-12-17T15:22:45.4227023Z 218/309 Test #218: CudaFft.DeviceBuffersStreamsAndLargeBatches<double> .....................***Skipped   0.01 sec
+2026-12-17T15:22:45.4228500Z         Start 219: CudaFft.BitIdenticalOnSubnormalData<double>
+2026-12-17T15:22:45.4284345Z 219/309 Test #219: CudaFft.BitIdenticalOnSubnormalData<double> .............................***Skipped   0.01 sec
+2026-12-17T15:22:45.4286318Z         Start 220: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<float>
+2026-12-17T15:22:45.4344611Z 220/309 Test #220: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<float> .............   Passed    0.01 sec
+2026-12-17T15:22:45.4346859Z         Start 221: GraphTest.FusionDoesNotChangeTheOutput<float>
+2026-12-17T15:22:45.4402971Z 221/309 Test #221: GraphTest.FusionDoesNotChangeTheOutput<float> ...........................   Passed    0.01 sec
+2026-12-17T15:22:45.4405141Z         Start 222: GraphTest.DiamondWithTwoInputsAndOutputs<float>
+2026-12-17T15:22:45.4461362Z 222/309 Test #222: GraphTest.DiamondWithTwoInputsAndOutputs<float> .........................   Passed    0.01 sec
+2026-12-17T15:22:45.4463441Z         Start 223: GraphTest.ResetRestoresTheInitialState<float>
+2026-12-17T15:22:45.4519332Z 223/309 Test #223: GraphTest.ResetRestoresTheInitialState<float> ...........................   Passed    0.01 sec
+2026-12-17T15:22:45.4521278Z         Start 224: GraphTest.ProfilesEveryStep<float>
+2026-12-17T15:22:45.4587824Z 224/309 Test #224: GraphTest.ProfilesEveryStep<float> ......................................   Passed    0.01 sec
+2026-12-17T15:22:45.4589682Z         Start 225: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<double>
+2026-12-17T15:22:45.4647987Z 225/309 Test #225: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<double> ............   Passed    0.01 sec
+2026-12-17T15:22:45.4649949Z         Start 226: GraphTest.FusionDoesNotChangeTheOutput<double>
+2026-12-17T15:22:45.4705374Z 226/309 Test #226: GraphTest.FusionDoesNotChangeTheOutput<double> ..........................   Passed    0.01 sec
+2026-12-17T15:22:45.4707588Z         Start 227: GraphTest.DiamondWithTwoInputsAndOutputs<double>
+2026-12-17T15:22:45.4762656Z 227/309 Test #227: GraphTest.DiamondWithTwoInputsAndOutputs<double> ........................   Passed    0.01 sec
+2026-12-17T15:22:45.4764544Z         Start 228: GraphTest.ResetRestoresTheInitialState<double>
+2026-12-17T15:22:45.4820988Z 228/309 Test #228: GraphTest.ResetRestoresTheInitialState<double> ..........................   Passed    0.01 sec
+2026-12-17T15:22:45.4822863Z         Start 229: GraphTest.ProfilesEveryStep<double>
+2026-12-17T15:22:45.4877606Z 229/309 Test #229: GraphTest.ProfilesEveryStep<double> .....................................   Passed    0.01 sec
+2026-12-17T15:22:45.4879652Z         Start 230: Graph.RejectsInvalidUse
+2026-12-17T15:22:45.4949398Z 230/309 Test #230: Graph.RejectsInvalidUse .................................................   Passed    0.01 sec
+2026-12-17T15:22:45.4951071Z         Start 231: Graph.FirMethodChoiceFollowsTheBuiltinCostModel
+2026-12-17T15:22:45.5005622Z 231/309 Test #231: Graph.FirMethodChoiceFollowsTheBuiltinCostModel .........................   Passed    0.01 sec
+2026-12-17T15:22:45.5007551Z         Start 232: RowView.RejectsOverlappingRowsAndNullData
+2026-12-17T15:22:45.5062464Z 232/309 Test #232: RowView.RejectsOverlappingRowsAndNullData ...............................   Passed    0.01 sec
+2026-12-17T15:22:45.5064625Z         Start 233: RowView.OverlapRulesAllowOnlyExactInPlaceOrDisjoint
+2026-12-17T15:22:45.5119816Z 233/309 Test #233: RowView.OverlapRulesAllowOnlyExactInPlaceOrDisjoint .....................   Passed    0.01 sec
+2026-12-17T15:22:45.5121829Z         Start 234: RowView.ReadOnlyRowsMayOverlapWritableRowsMayNot
+2026-12-17T15:22:45.5176304Z 234/309 Test #234: RowView.ReadOnlyRowsMayOverlapWritableRowsMayNot ........................   Passed    0.01 sec
+2026-12-17T15:22:45.5178249Z         Start 235: RowView.RejectsExtentsThatOverflowTheAddressSpace
+2026-12-17T15:22:45.5246182Z 235/309 Test #235: RowView.RejectsExtentsThatOverflowTheAddressSpace .......................   Passed    0.01 sec
+2026-12-17T15:22:45.5247050Z         Start 236: RowView.EmptyRowsNeverOffsetANullPointer
+2026-12-17T15:22:45.5306814Z 236/309 Test #236: RowView.EmptyRowsNeverOffsetANullPointer ................................   Passed    0.01 sec
+2026-12-17T15:22:45.5308800Z         Start 237: RowView.InPlaceMustMatchTypeLengthAndStride
+2026-12-17T15:22:45.5363921Z 237/309 Test #237: RowView.InPlaceMustMatchTypeLengthAndStride .............................   Passed    0.01 sec
+2026-12-17T15:22:45.5366079Z         Start 238: ForEachRow.VisitsEveryRowOnceSeriallyAndOnAPool
+2026-12-17T15:22:45.5425180Z 238/309 Test #238: ForEachRow.VisitsEveryRowOnceSeriallyAndOnAPool .........................   Passed    0.01 sec
+2026-12-17T15:22:45.5427176Z         Start 239: FilterBank.StridedBlocksEqualPerChannelFiltersExactly
+2026-12-17T15:22:45.5486168Z 239/309 Test #239: FilterBank.StridedBlocksEqualPerChannelFiltersExactly ...................   Passed    0.01 sec
+2026-12-17T15:22:45.5488124Z         Start 240: FilterBank.InPlaceEqualsOutOfPlaceAndChannelsAreIndependent
+2026-12-17T15:22:45.5543987Z 240/309 Test #240: FilterBank.InPlaceEqualsOutOfPlaceAndChannelsAreIndependent .............   Passed    0.01 sec
+2026-12-17T15:22:45.5545840Z         Start 241: FilterBank.ValidatesShapesAndOverlap
+2026-12-17T15:22:45.5605930Z 241/309 Test #241: FilterBank.ValidatesShapesAndOverlap ....................................   Passed    0.01 sec
+2026-12-17T15:22:45.5607667Z         Start 242: FilterBank.ConcurrentBanksOnDistinctThreads
+2026-12-17T15:22:45.5675216Z 242/309 Test #242: FilterBank.ConcurrentBanksOnDistinctThreads .............................   Passed    0.01 sec
+2026-12-17T15:22:45.5677052Z         Start 243: Phase92.ThreadPoolRunsEveryItemOnEveryPath
+2026-12-17T15:22:45.5735289Z 243/309 Test #243: Phase92.ThreadPoolRunsEveryItemOnEveryPath ..............................   Passed    0.01 sec
+2026-12-17T15:22:45.5737380Z         Start 244: Phase92.MovedFromGraphIsEmptyAndThrows
+2026-12-17T15:22:45.5792498Z 244/309 Test #244: Phase92.MovedFromGraphIsEmptyAndThrows ..................................   Passed    0.01 sec
+2026-12-17T15:22:45.5794685Z         Start 245: Phase92.OverlappingWorkspacesAndOutputsAreRejected
+2026-12-17T15:22:45.5851169Z 245/309 Test #245: Phase92.OverlappingWorkspacesAndOutputsAreRejected ......................   Passed    0.01 sec
+2026-12-17T15:22:45.5853139Z         Start 246: Phase92.PlanSizesAreValidatedBeforeInnerPlans
+2026-12-17T15:22:45.5907809Z 246/309 Test #246: Phase92.PlanSizesAreValidatedBeforeInnerPlans ...........................   Passed    0.01 sec
+2026-12-17T15:22:45.5909430Z         Start 247: Phase92.FftPlanReportsWhatItRuns
+2026-12-17T15:22:45.5963799Z 247/309 Test #247: Phase92.FftPlanReportsWhatItRuns ........................................   Passed    0.01 sec
+2026-12-17T15:22:45.5965587Z         Start 248: Phase92.CudaWorkspaceSizeDoesNotWrap
+2026-12-17T15:22:45.6021432Z 248/309 Test #248: Phase92.CudaWorkspaceSizeDoesNotWrap ....................................***Skipped   0.01 sec
+2026-12-17T15:22:45.6023302Z         Start 249: Phase92.SpectrogramBankNeedsFilters
+2026-12-17T15:22:45.6079744Z 249/309 Test #249: Phase92.SpectrogramBankNeedsFilters .....................................   Passed    0.01 sec
+2026-12-17T15:22:45.6081474Z         Start 250: Phase92.ResampleRejectsAbsurdRatiosAndPadsInClosedForm
+2026-12-17T15:22:45.6563460Z 250/309 Test #250: Phase92.ResampleRejectsAbsurdRatiosAndPadsInClosedForm ..................   Passed    0.05 sec
+2026-12-17T15:22:45.6565987Z         Start 251: Phase92.NextSmoothSizeTerminates
+2026-12-17T15:22:45.6642460Z 251/309 Test #251: Phase92.NextSmoothSizeTerminates ........................................   Passed    0.01 sec
+2026-12-17T15:22:45.6645494Z         Start 252: Concurrency.SharedFftPlanWithPrivateWorkspaces
+2026-12-17T15:22:45.6858988Z 252/309 Test #252: Concurrency.SharedFftPlanWithPrivateWorkspaces ..........................   Passed    0.02 sec
+2026-12-17T15:22:45.6861019Z         Start 253: Concurrency.SharedRealFftAndStftPlans
+2026-12-17T15:22:45.7161118Z 253/309 Test #253: Concurrency.SharedRealFftAndStftPlans ...................................   Passed    0.03 sec
+2026-12-17T15:22:45.7163217Z         Start 254: Concurrency.OnePoolUsedFromSeveralThreadsAndNested
+2026-12-17T15:22:45.7330520Z 254/309 Test #254: Concurrency.OnePoolUsedFromSeveralThreadsAndNested ......................   Passed    0.02 sec
+2026-12-17T15:22:45.7332511Z         Start 255: GuardPages.FirKernelsStayInsideTheirBuffers<float>
+2026-12-17T15:22:45.7634504Z 255/309 Test #255: GuardPages.FirKernelsStayInsideTheirBuffers<float> ......................   Passed    0.03 sec
+2026-12-17T15:22:45.7636476Z         Start 256: GuardPages.FirFilterProcess<float>
+2026-12-17T15:22:45.7717320Z 256/309 Test #256: GuardPages.FirFilterProcess<float> ......................................   Passed    0.01 sec
+2026-12-17T15:22:45.7719344Z         Start 257: GuardPages.FftExecute<float>
+2026-12-17T15:22:45.7853165Z 257/309 Test #257: GuardPages.FftExecute<float> ............................................   Passed    0.01 sec
+2026-12-17T15:22:45.7854947Z         Start 258: GuardPages.RealFft<float>
+2026-12-17T15:22:45.7934174Z 258/309 Test #258: GuardPages.RealFft<float> ...............................................   Passed    0.01 sec
+2026-12-17T15:22:45.7936080Z         Start 259: GuardPages.ConvolutionDctSosResampler<float>
+2026-12-17T15:22:45.8008773Z 259/309 Test #259: GuardPages.ConvolutionDctSosResampler<float> ............................   Passed    0.01 sec
+2026-12-17T15:22:45.8010705Z         Start 260: GuardPages.FirKernelsStayInsideTheirBuffers<double>
+2026-12-17T15:22:45.8326074Z 260/309 Test #260: GuardPages.FirKernelsStayInsideTheirBuffers<double> .....................   Passed    0.03 sec
+2026-12-17T15:22:45.8327921Z         Start 261: GuardPages.FirFilterProcess<double>
+2026-12-17T15:22:45.8414818Z 261/309 Test #261: GuardPages.FirFilterProcess<double> .....................................   Passed    0.01 sec
+2026-12-17T15:22:45.8416768Z         Start 262: GuardPages.FftExecute<double>
+2026-12-17T15:22:45.8565171Z 262/309 Test #262: GuardPages.FftExecute<double> ...........................................   Passed    0.01 sec
+2026-12-17T15:22:45.8566912Z         Start 263: GuardPages.RealFft<double>
+2026-12-17T15:22:45.8649745Z 263/309 Test #263: GuardPages.RealFft<double> ..............................................   Passed    0.01 sec
+2026-12-17T15:22:45.8651550Z         Start 264: GuardPages.ConvolutionDctSosResampler<double>
+2026-12-17T15:22:45.8739673Z 264/309 Test #264: GuardPages.ConvolutionDctSosResampler<double> ...........................   Passed    0.01 sec
+2026-12-17T15:22:45.8741556Z         Start 265: Phase98.YinRejectsALagRangeLargerThanTheFrame
+2026-12-17T15:22:45.8834212Z 265/309 Test #265: Phase98.YinRejectsALagRangeLargerThanTheFrame ...........................   Passed    0.01 sec
+2026-12-17T15:22:45.8835882Z         Start 266: Phase98.LevinsonRejectsAnOrderWhoseSuccessorWraps
+2026-12-17T15:22:45.8894088Z 266/309 Test #266: Phase98.LevinsonRejectsAnOrderWhoseSuccessorWraps .......................   Passed    0.01 sec
+2026-12-17T15:22:45.8895830Z         Start 267: Phase98.MovedFromGraphProcessThrows
+2026-12-17T15:22:45.8953412Z 267/309 Test #267: Phase98.MovedFromGraphProcessThrows .....................................   Passed    0.01 sec
+2026-12-17T15:22:45.8955306Z         Start 268: Phase98.AdaptiveFloatParametersAreValidatedAfterNarrowing
+2026-12-17T15:22:45.9012686Z 268/309 Test #268: Phase98.AdaptiveFloatParametersAreValidatedAfterNarrowing ...............   Passed    0.01 sec
+2026-12-17T15:22:45.9014872Z         Start 269: Phase98.ResamplerRejectsRatiosItCannotRepresent
+2026-12-17T15:22:45.9083834Z 269/309 Test #269: Phase98.ResamplerRejectsRatiosItCannotRepresent .........................   Passed    0.01 sec
+2026-12-17T15:22:45.9085513Z         Start 270: Phase98.StreamingProcessorsRejectPartialOverlap
+2026-12-17T15:22:45.9142897Z 270/309 Test #270: Phase98.StreamingProcessorsRejectPartialOverlap .........................   Passed    0.01 sec
+2026-12-17T15:22:45.9144794Z         Start 271: Phase98.FeaturePlansRejectAWorkspaceOverlappingTheirData
+2026-12-17T15:22:45.9203931Z 271/309 Test #271: Phase98.FeaturePlansRejectAWorkspaceOverlappingTheirData ................   Passed    0.01 sec
+2026-12-17T15:22:45.9205842Z         Start 272: Phase98.GeneratorPhaseStaysBelowOne
+2026-12-17T15:22:45.9262209Z 272/309 Test #272: Phase98.GeneratorPhaseStaysBelowOne .....................................   Passed    0.01 sec
+2026-12-17T15:22:45.9264020Z         Start 273: Phase98.StabilityOfNonFiniteDenominatorsIsFalse
+2026-12-17T15:22:45.9320618Z 273/309 Test #273: Phase98.StabilityOfNonFiniteDenominatorsIsFalse .........................   Passed    0.01 sec
+2026-12-17T15:22:45.9322518Z         Start 274: Phase98.CostModelWithOneBatchColumnStaysInBounds
+2026-12-17T15:22:45.9379770Z 274/309 Test #274: Phase98.CostModelWithOneBatchColumnStaysInBounds ........................   Passed    0.01 sec
+2026-12-17T15:22:45.9381729Z         Start 275: Phase98.FftFirFilterRejectsBlockSizesItCannotPlan
+2026-12-17T15:22:45.9438841Z 275/309 Test #275: Phase98.FftFirFilterRejectsBlockSizesItCannotPlan .......................   Passed    0.01 sec
+2026-12-17T15:22:45.9440666Z         Start 276: Phase98.HighOrderIirDesignsAreFiniteAndStable
+2026-12-17T15:22:45.9557331Z 276/309 Test #276: Phase98.HighOrderIirDesignsAreFiniteAndStable ...........................   Passed    0.01 sec
+2026-12-17T15:22:45.9559297Z         Start 277: Phase98.ResampleRatiosThatNeedHugeFiltersAreRejected
+2026-12-17T15:22:45.9618825Z 277/309 Test #277: Phase98.ResampleRatiosThatNeedHugeFiltersAreRejected ....................   Passed    0.01 sec
+2026-12-17T15:22:45.9620867Z         Start 278: Phase98.SpectrogramRejectsOversizedFramesBeforeAllocating
+2026-12-17T15:22:45.9679511Z 278/309 Test #278: Phase98.SpectrogramRejectsOversizedFramesBeforeAllocating ...............   Passed    0.01 sec
+2026-12-17T15:22:45.9681246Z         Start 279: Phase98.MatrixSizesThatWrapAreRejected
+2026-12-17T15:22:45.9973527Z 279/309 Test #279: Phase98.MatrixSizesThatWrapAreRejected ..................................***Failed    0.03 sec
+2026-12-17T15:22:45.9975547Z Running main() from D:\a\OpenDSP\OpenDSP\build\_deps\googletest-src\googletest\src\gtest_main.cc
+2026-12-17T15:22:45.9981789Z Note: Google Test filter = Phase98.MatrixSizesThatWrapAreRejected
+2026-12-17T15:22:45.9991045Z [==========] Running 1 test from 1 test suite.
+2026-12-17T15:22:46.0012106Z [----------] Global test environment set-up.
+2026-12-17T15:22:46.0013062Z [----------] 1 test from Phase98
+2026-12-17T15:22:46.0013598Z [ RUN      ] Phase98.MatrixSizesThatWrapAreRejected
+2026-12-17T15:22:46.0019542Z D:\a\OpenDSP\OpenDSP\tests\unit\test_phase98.cpp(249): error: Expected: adaptive::RlsFilter<double>(std::size_t{1} << 32, 0.99, 1.0) throws an exception of type std::length_error.
+2026-12-17T15:22:46.0020410Z   Actual: it throws std::bad_alloc with description "bad allocation".
+2026-12-17T15:22:46.0020736Z 
+2026-12-17T15:22:46.0021227Z D:\a\OpenDSP\OpenDSP\tests\unit\test_phase98.cpp(251): error: Expected: adaptive::KalmanFilter(1, std::size_t{1} << 32) throws an exception of type std::length_error.
+2026-12-17T15:22:46.0021953Z   Actual: it throws std::bad_alloc with description "bad allocation".
+2026-12-17T15:22:46.0022263Z 
+2026-12-17T15:22:46.0022482Z [  FAILED  ] Phase98.MatrixSizesThatWrapAreRejected (21 ms)
+2026-12-17T15:22:46.0022870Z [----------] 1 test from Phase98 (21 ms total)
+2026-12-17T15:22:46.0023113Z 
+2026-12-17T15:22:46.0023276Z [----------] Global test environment tear-down
+2026-12-17T15:22:46.0023606Z [==========] 1 test from 1 test suite ran. (21 ms total)
+2026-12-17T15:22:46.0023972Z [  PASSED  ] 0 tests.
+2026-12-17T15:22:46.0024235Z [  FAILED  ] 1 test, listed below:
+2026-12-17T15:22:46.0024749Z [  FAILED  ] Phase98.MatrixSizesThatWrapAreRejected
+2026-12-17T15:22:46.0025595Z 
+2026-12-17T15:22:46.0025813Z  1 FAILED TEST
+2026-12-17T15:22:46.0025978Z 
+2026-12-17T15:22:46.0026174Z         Start 280: Phase98.ZeroWindowsAreRejected
+2026-12-17T15:22:46.0036736Z 280/309 Test #280: Phase98.ZeroWindowsAreRejected ..........................................   Passed    0.01 sec
+2026-12-17T15:22:46.0039124Z         Start 281: ConcurrencyStress.MixedTransformsOnSharedPlans
+2026-12-17T15:22:46.0245085Z 281/309 Test #281: ConcurrencyStress.MixedTransformsOnSharedPlans ..........................   Passed    0.02 sec
+2026-12-17T15:22:46.0247727Z         Start 282: ConcurrencyStress.ThreadPoolUnderContentionWithExceptions
+2026-12-17T15:22:46.0383177Z 282/309 Test #282: ConcurrencyStress.ThreadPoolUnderContentionWithExceptions ...............   Passed    0.01 sec
+2026-12-17T15:22:46.0385662Z         Start 283: ConcurrencyStress.PoolLifecyclesInParallel
+2026-12-17T15:22:46.0569567Z 283/309 Test #283: ConcurrencyStress.PoolLifecyclesInParallel ..............................   Passed    0.02 sec
+2026-12-17T15:22:46.0571469Z         Start 284: ConcurrencyStress.IndependentStatefulProcessorsPerThread
+2026-12-17T15:22:46.0712131Z 284/309 Test #284: ConcurrencyStress.IndependentStatefulProcessorsPerThread ................   Passed    0.01 sec
+2026-12-17T15:22:46.0714227Z         Start 285: Allocations.FftPlanExecute
+2026-12-17T15:22:46.0764832Z 285/309 Test #285: Allocations.FftPlanExecute ..............................................   Passed    0.00 sec
+2026-12-17T15:22:46.0767094Z         Start 286: Allocations.FftPlanWithThreadPool
+2026-12-17T15:22:46.0829357Z 286/309 Test #286: Allocations.FftPlanWithThreadPool .......................................   Passed    0.01 sec
+2026-12-17T15:22:46.0831585Z         Start 287: Allocations.RealFftAndDctWithWorkspace
+2026-12-17T15:22:46.0889181Z 287/309 Test #287: Allocations.RealFftAndDctWithWorkspace ..................................   Passed    0.01 sec
+2026-12-17T15:22:46.0891048Z         Start 288: Allocations.StreamingFilters
+2026-12-17T15:22:46.0941972Z 288/309 Test #288: Allocations.StreamingFilters ............................................   Passed    0.00 sec
+2026-12-17T15:22:46.0943866Z         Start 289: Allocations.AdaptiveAndResampler
+2026-12-17T15:22:46.1011565Z 289/309 Test #289: Allocations.AdaptiveAndResampler ........................................   Passed    0.01 sec
+2026-12-17T15:22:46.1013796Z         Start 290: Allocations.FeaturePlansWithWorkspace
+2026-12-17T15:22:46.1063572Z 290/309 Test #290: Allocations.FeaturePlansWithWorkspace ...................................   Passed    0.00 sec
+2026-12-17T15:22:46.1065590Z         Start 291: Allocations.GraphProcess
+2026-12-17T15:22:46.1109024Z 291/309 Test #291: Allocations.GraphProcess ................................................   Passed    0.00 sec
+2026-12-17T15:22:46.1110888Z         Start 292: AllocationInstrumentation.ReportsItsBackend
+2026-12-17T15:22:46.1153535Z 292/309 Test #292: AllocationInstrumentation.ReportsItsBackend .............................   Passed    0.00 sec
+2026-12-17T15:22:46.1155703Z         Start 293: AllocationInstrumentation.EveryAllocationFormIsCountedOnce
+2026-12-17T15:22:46.1203655Z 293/309 Test #293: AllocationInstrumentation.EveryAllocationFormIsCountedOnce ..............   Passed    0.00 sec
+2026-12-17T15:22:46.1204363Z         Start 294: AllocationInstrumentation.NewExpressionsAreCountedOnce
+2026-12-17T15:22:46.1244705Z 294/309 Test #294: AllocationInstrumentation.NewExpressionsAreCountedOnce ..................   Passed    0.00 sec
+2026-12-17T15:22:46.1246878Z         Start 295: AllocationInstrumentation.UnescapedNewExpressionsMayBeOmitted
+2026-12-17T15:22:46.1290310Z 295/309 Test #295: AllocationInstrumentation.UnescapedNewExpressionsMayBeOmitted ...........   Passed    0.00 sec
+2026-12-17T15:22:46.1292239Z         Start 296: AllocationInstrumentation.PositiveControlsAreCounted
+2026-12-17T15:22:46.1338460Z 296/309 Test #296: AllocationInstrumentation.PositiveControlsAreCounted ....................   Passed    0.00 sec
+2026-12-17T15:22:46.1340680Z         Start 297: AllocationInstrumentation.NegativeControlsCountZero
+2026-12-17T15:22:46.1389098Z 297/309 Test #297: AllocationInstrumentation.NegativeControlsCountZero .....................   Passed    0.00 sec
+2026-12-17T15:22:46.1391390Z         Start 298: AllocationInstrumentation.StandardLibraryNothrowAllocationsAreCounted
+2026-12-17T15:22:46.1494773Z 298/309 Test #298: AllocationInstrumentation.StandardLibraryNothrowAllocationsAreCounted ...   Passed    0.01 sec
+2026-12-17T15:22:46.1496875Z         Start 299: AllocationInstrumentation.ZeroSizeAllocationsAreDistinctAndNonNull
+2026-12-17T15:22:46.1551634Z 299/309 Test #299: AllocationInstrumentation.ZeroSizeAllocationsAreDistinctAndNonNull ......   Passed    0.01 sec
+2026-12-17T15:22:46.1553778Z         Start 300: AllocationInstrumentation.ExtendedAlignmentIsHonoured
+2026-12-17T15:22:46.1599154Z 300/309 Test #300: AllocationInstrumentation.ExtendedAlignmentIsHonoured ...................   Passed    0.00 sec
+2026-12-17T15:22:46.1600886Z         Start 301: AllocationInstrumentation.FailureThrowsOrReturnsNull
+2026-12-17T15:22:46.1646569Z 301/309 Test #301: AllocationInstrumentation.FailureThrowsOrReturnsNull ....................   Passed    0.00 sec
+2026-12-17T15:22:46.1648354Z         Start 302: ThreadPoolResources.ConstructorFailureAtEveryAllocationIsClean
+2026-12-17T15:22:46.1825267Z 302/309 Test #302: ThreadPoolResources.ConstructorFailureAtEveryAllocationIsClean ..........   Passed    0.02 sec
+2026-12-17T15:22:46.1827369Z         Start 303: ThreadPoolResources.ImpossibleSizeFailsBeforeStartingThreads
+2026-12-17T15:22:46.1874100Z 303/309 Test #303: ThreadPoolResources.ImpossibleSizeFailsBeforeStartingThreads ............   Passed    0.00 sec
+2026-12-17T15:22:46.1876354Z         Start 304: fuzz.fft
+2026-12-17T15:22:46.3112384Z 304/309 Test #304: fuzz.fft ................................................................   Passed    0.12 sec
+2026-12-17T15:22:46.3114569Z         Start 305: fuzz.filters
+2026-12-17T15:22:46.3281395Z 305/309 Test #305: fuzz.filters ............................................................   Passed    0.02 sec
+2026-12-17T15:22:46.3283080Z         Start 306: fuzz.resample
+2026-12-17T15:22:46.4461424Z 306/309 Test #306: fuzz.resample ...........................................................   Passed    0.12 sec
+2026-12-17T15:22:46.4463251Z         Start 307: fuzz.rows
+2026-12-17T15:22:46.8559195Z 307/309 Test #307: fuzz.rows ...............................................................Exit code 0xc0000409
+2026-12-17T15:22:46.8559741Z ***Exception:   0.41 sec
+2026-12-17T15:22:46.8559997Z 
+2026-12-17T15:22:46.8561452Z         Start 308: fuzz.graph
+2026-12-17T15:22:47.0335471Z 308/309 Test #308: fuzz.graph ..............................................................   Passed    0.18 sec
+2026-12-17T15:22:47.0337830Z         Start 309: fuzz.features
+2026-12-17T15:22:47.2546164Z 309/309 Test #309: fuzz.features ...........................................................   Passed    0.22 sec
+2026-12-17T15:22:47.2559787Z 
+2026-12-17T15:22:47.2560063Z 99% tests passed, 2 tests failed out of 309
+2026-12-17T15:22:47.2560373Z 
+2026-12-17T15:22:47.2560540Z Total Test time (real) =   7.03 sec
+2026-12-17T15:22:47.2560765Z 
+2026-12-17T15:22:47.2560919Z The following tests did not run:
+2026-12-17T15:22:47.2561575Z 	188 - Simd.AArch64SelectsNeon (Skipped)
+2026-12-17T15:22:47.2561896Z 	205 - Cuda.ReportsDevice (Skipped)
+2026-12-17T15:22:47.2562248Z 	206 - Cuda.RejectsInvalidArguments (Skipped)
+2026-12-17T15:22:47.2562674Z 	208 - Cuda.DeviceGuardRestoresThePreviousDevice (Skipped)
+2026-12-17T15:22:47.2563085Z 	209 - Cuda.ExecuteRejectsBatchesWhoseSizeWraps (Skipped)
+2026-12-17T15:22:47.2563455Z 	210 - Cuda.BufferByteCountsThatWrapAreRejected (Skipped)
+2026-12-17T15:22:47.2564529Z 	211 - Cuda.MovedFromPlanThrowsInsteadOfDereferencingNull (Skipped)
+2026-12-17T15:22:47.2564916Z 	212 - Cuda.FreshPlansAreReadyForNonBlockingStreams (Skipped)
+2026-12-17T15:22:47.2565466Z 	214 - CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float> (Skipped)
+2026-12-17T15:22:47.2565863Z 	215 - CudaFft.DeviceBuffersStreamsAndLargeBatches<float> (Skipped)
+2026-12-17T15:22:47.2566355Z 	216 - CudaFft.BitIdenticalOnSubnormalData<float> (Skipped)
+2026-12-17T15:22:47.2566729Z 	217 - CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double> (Skipped)
+2026-12-17T15:22:47.2567134Z 	218 - CudaFft.DeviceBuffersStreamsAndLargeBatches<double> (Skipped)
+2026-12-17T15:22:47.2567505Z 	219 - CudaFft.BitIdenticalOnSubnormalData<double> (Skipped)
+2026-12-17T15:22:47.2567831Z 	248 - Phase92.CudaWorkspaceSizeDoesNotWrap (Skipped)
+2026-12-17T15:22:47.2568053Z 
+2026-12-17T15:22:47.2568214Z The following tests FAILED:
+2026-12-17T15:22:47.2568559Z 	279 - Phase98.MatrixSizesThatWrapAreRejected (Failed)
+2026-12-17T15:22:47.2568915Z 	307 - fuzz.rows (Exit code 0xc0000409
+2026-12-17T15:22:47.2569218Z )
+2026-12-17T15:22:47.2571792Z Errors while running CTest
+2026-12-17T15:22:47.3632247Z ##[error]Process completed with exit code 1.
+2026-12-17T15:22:47.3764988Z ##[group]Run exe=build/tests/unit/opendsp_unit_tests
+2026-12-17T15:22:47.3765345Z exe=build/tests/unit/opendsp_unit_tests
+2026-12-17T15:22:47.3765611Z if [ -f "$exe.exe" ]; then exe="$exe.exe"; fi
+2026-12-17T15:22:47.3766108Z "$exe" --gtest_filter='Simd.AutomaticPicksASupportedLevel:Simd.AArch64SelectsNeon:Simd.FirKernelsAreBitIdentical*'
+2026-12-17T15:22:47.3775972Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-12-17T15:22:47.3776545Z env:
+2026-12-17T15:22:47.3776702Z   CommandPromptType: Native
+2026-12-17T15:22:47.3777175Z   DevEnvDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\
+2026-12-17T15:22:47.3777616Z   ExtensionSdkDir: C:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs
+2026-12-17T15:22:47.3779639Z   EXTERNAL_INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+2026-12-17T15:22:47.3781836Z   Framework40Version: v4.0
+2026-12-17T15:22:47.3782060Z   FrameworkDir: C:\Windows\Microsoft.NET\Framework64\
+2026-12-17T15:22:47.3782340Z   FrameworkDir64: C:\Windows\Microsoft.NET\Framework64\
+2026-12-17T15:22:47.3782591Z   FrameworkVersion: v4.0.30319
+2026-12-17T15:22:47.3782794Z   FrameworkVersion64: v4.0.30319
+2026-12-17T15:22:47.3783240Z   FSHARPINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools
+2026-12-17T15:22:47.3783731Z   HTMLHelpDir: C:\Program Files (x86)\HTML Help Workshop
+2026-12-17T15:22:47.3784155Z   IFCPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ifc\x64
+2026-12-17T15:22:47.3786534Z   INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+2026-12-17T15:22:47.3788722Z   is_x64_arch: true
+2026-12-17T15:22:47.3789824Z   LIB: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\lib\um\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64
+2026-12-17T15:22:47.3792115Z   LIBPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+2026-12-17T15:22:47.3793479Z   NETFXSDKDir: C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\
+2026-12-17T15:22:47.3809167Z   Path: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\;C:\Program Files (x86)\HTML Help Workshop;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\Llvm\x64\bin;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\;C:\Program Files\PowerShell\7;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+2026-12-17T15:22:47.3823316Z   Platform: x64
+2026-12-17T15:22:47.3823483Z   PROMPT: $P$G
+2026-12-17T15:22:47.3823641Z   UCRTVersion: 10.0.26100.0
+2026-12-17T15:22:47.3823890Z   UniversalCRTSdkDir: C:\Program Files (x86)\Windows Kits\10\
+2026-12-17T15:22:47.3824298Z   VCIDEInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\
+2026-12-17T15:22:47.3824758Z   VCINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\
+2026-12-17T15:22:47.3825181Z   VCPKG_ROOT: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+2026-12-17T15:22:47.3825681Z   VCToolsInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\
+2026-12-17T15:22:47.3826237Z   VCToolsRedistDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Redist\MSVC\14.44.35112\
+2026-12-17T15:22:47.3826792Z   VCToolsVersion: 14.44.35207
+2026-12-17T15:22:47.3826999Z   VisualStudioVersion: 17.0
+2026-12-17T15:22:47.3827312Z   VS170COMNTOOLS: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\
+2026-12-17T15:22:47.3827701Z   VSCMD_ARG_app_plat: Desktop
+2026-12-17T15:22:47.3827895Z   VSCMD_ARG_HOST_ARCH: x64
+2026-12-17T15:22:47.3828075Z   VSCMD_ARG_TGT_ARCH: x64
+2026-12-17T15:22:47.3828247Z   VSCMD_VER: 17.14.46
+2026-12-17T15:22:47.3828510Z   VSINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\
+2026-12-17T15:22:47.3828939Z   VSSDK150INSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+2026-12-17T15:22:47.3829385Z   VSSDKINSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+2026-12-17T15:22:47.3829979Z   WindowsLibPath: C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0
+2026-12-17T15:22:47.3830542Z   WindowsSdkBinPath: C:\Program Files (x86)\Windows Kits\10\bin\
+2026-12-17T15:22:47.3830881Z   WindowsSdkDir: C:\Program Files (x86)\Windows Kits\10\
+2026-12-17T15:22:47.3831155Z   WindowsSDKLibVersion: 10.0.26100.0\
+2026-12-17T15:22:47.3831478Z   WindowsSdkVerBinPath: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\
+2026-12-17T15:22:47.3831814Z   WindowsSDKVersion: 10.0.26100.0\
+2026-12-17T15:22:47.3832200Z   WindowsSDK_ExecutablePath_x64: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\
+2026-12-17T15:22:47.3832818Z   WindowsSDK_ExecutablePath_x86: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\
+2026-12-17T15:22:47.3833253Z   __DOTNET_ADD_64BIT: 1
+2026-12-17T15:22:47.3833440Z   __DOTNET_PREFERRED_BITNESS: 64
+2026-12-17T15:22:47.3841285Z   __VSCMD_PREINIT_PATH: C:\Program Files\PowerShell\7;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.12\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps
+2026-12-17T15:22:47.3850221Z ##[endgroup]
+2026-12-17T15:22:47.4158888Z Running main() from D:\a\OpenDSP\OpenDSP\build\_deps\googletest-src\googletest\src\gtest_main.cc
+2026-12-17T15:22:47.4159802Z Note: Google Test filter = Simd.AutomaticPicksASupportedLevel:Simd.AArch64SelectsNeon:Simd.FirKernelsAreBitIdentical*
+2026-12-17T15:22:47.4160281Z [==========] Running 2 tests from 1 test suite.
+2026-12-17T15:22:47.4160689Z [----------] Global test environment set-up.
+2026-12-17T15:22:47.4161006Z [----------] 2 tests from Simd
+2026-12-17T15:22:47.4161309Z [ RUN      ] Simd.AutomaticPicksASupportedLevel
+2026-12-17T15:22:47.4161729Z [ info ] SIMD levels available: scalar, avx2, avx512; automatic chooses 2
+2026-12-17T15:22:47.4162166Z [       OK ] Simd.AutomaticPicksASupportedLevel (0 ms)
+2026-12-17T15:22:47.4162501Z [ RUN      ] Simd.AArch64SelectsNeon
+2026-12-17T15:22:47.4162834Z D:\a\OpenDSP\OpenDSP\tests\unit\test_simd.cpp(51): Skipped
+2026-12-17T15:22:47.4163182Z not an AArch64 processor
+2026-12-17T15:22:47.4163378Z 
+2026-12-17T15:22:47.4163567Z [  SKIPPED ] Simd.AArch64SelectsNeon (0 ms)
+2026-12-17T15:22:47.4163887Z [----------] 2 tests from Simd (0 ms total)
+2026-12-17T15:22:47.4164117Z 
+2026-12-17T15:22:47.4164288Z [----------] Global test environment tear-down
+2026-12-17T15:22:47.4165068Z [==========] 2 tests from 1 test suite ran. (0 ms total)
+2026-12-17T15:22:47.4181037Z [  PASSED  ] 1 test.
+2026-12-17T15:22:47.4181517Z [  SKIPPED ] 1 test, listed below:
+2026-12-17T15:22:47.4181734Z [  SKIPPED ] Simd.AArch64SelectsNeon
+2026-12-17T15:22:47.4479580Z Post job cleanup.
+2026-12-17T15:22:47.5831966Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-17T15:22:47.6090471Z git version 2.56.1.windows.2
+2026-12-17T15:22:47.6182286Z Temporarily overriding HOME='D:\a\_temp\76549b53-56e2-4711-8bb5-80d5ae4fa6c4' before making global git config changes
+2026-12-17T15:22:47.6184435Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-17T15:22:47.6199613Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\OpenDSP\OpenDSP
+2026-12-17T15:22:47.6480921Z Removing SSH command configuration
+2026-12-17T15:22:47.6486076Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-17T15:22:47.6688377Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-17T15:22:48.0193038Z Removing HTTP extra header
+2026-12-17T15:22:48.0193776Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-17T15:22:48.0401853Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-17T15:22:48.5530629Z Removing includeIf entries pointing to credentials config files
+2026-12-17T15:22:48.5532341Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-17T15:22:48.5704973Z includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git.path
+2026-12-17T15:22:48.5705383Z includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git/worktrees/*.path
+2026-12-17T15:22:48.5706093Z includeif.gitdir:/github/workspace/.git.path
+2026-12-17T15:22:48.5706694Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-17T15:22:48.5746518Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git.path
+2026-12-17T15:22:48.5921988Z D:\a\_temp\git-credentials-49cbc69e-105c-4e4f-a1f9-6b3e3d79a96f.config
+2026-12-17T15:22:48.5947034Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git.path D\:\\a\\_temp\\git\-credentials\-49cbc69e\-105c\-4e4f\-a1f9\-6b3e3d79a96f\.config
+2026-12-17T15:22:48.6164146Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git/worktrees/*.path
+2026-12-17T15:22:48.6342675Z D:\a\_temp\git-credentials-49cbc69e-105c-4e4f-a1f9-6b3e3d79a96f.config
+2026-12-17T15:22:48.6366416Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git/worktrees/*.path D\:\\a\\_temp\\git\-credentials\-49cbc69e\-105c\-4e4f\-a1f9\-6b3e3d79a96f\.config
+2026-12-17T15:22:48.6568608Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-17T15:22:48.6744327Z /github/runner_temp/git-credentials-49cbc69e-105c-4e4f-a1f9-6b3e3d79a96f.config
+2026-12-17T15:22:48.6817635Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-49cbc69e\-105c\-4e4f\-a1f9\-6b3e3d79a96f\.config
+2026-12-17T15:22:48.7039959Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-17T15:22:48.7217127Z /github/runner_temp/git-credentials-49cbc69e-105c-4e4f-a1f9-6b3e3d79a96f.config
+2026-12-17T15:22:48.7240467Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-49cbc69e\-105c\-4e4f\-a1f9\-6b3e3d79a96f\.config
+2026-12-17T15:22:48.7440796Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-17T15:22:49.3033281Z Removing credentials config 'D:\a\_temp\git-credentials-49cbc69e-105c-4e4f-a1f9-6b3e3d79a96f.config'
+2026-12-17T15:22:49.3193547Z Cleaning up orphan processes
+2026-12-17T15:22:49.3304472Z Terminate orphan process: pid (7652) (vctip)
+2026-12-17T15:22:49.3426699Z Terminate orphan process: pid (4660) (mspdbsrv)

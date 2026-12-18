@@ -1,0 +1,23 @@
+# build: Release, flags: /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG
+
+## Per-block processing time (us), 20000 blocks, float32; period = block length at 48 kHz
+processor                           block       p50       p95       p99     p99.9       max    period  p99/per
+SOS elliptic order 8                   64      0.30      0.40      0.40      0.40      6.80    1333.3   0.030%
+FIR direct 128 taps                    64      0.50      0.50      0.50      0.50     14.30    1333.3   0.038%
+FIR overlap-save 128 taps              64      1.90      2.00      2.00      3.50     12.20    1333.3   0.150%
+FIR direct 1024 taps                   64      4.10      4.20      6.20      6.80     32.70    1333.3   0.465%
+FIR overlap-save 1024 taps             64     13.20     13.40     13.50     18.20     38.70    1333.3   1.012%
+STFT frame (analysis)                  64      0.10      0.20      0.20      0.20      2.40    1333.3   0.015%
+SOS elliptic order 8                  256      1.20      1.20      1.20      1.20     23.00    5333.3   0.023%
+FIR direct 128 taps                   256      1.90      1.90      1.90      3.70     10.90    5333.3   0.036%
+FIR overlap-save 128 taps             256      3.40      3.80      3.90      6.40     15.60    5333.3   0.073%
+FIR direct 1024 taps                  256     14.70     14.80     17.10     23.30     39.20    5333.3   0.321%
+FIR overlap-save 1024 taps            256     13.80     13.90     16.30     21.20     36.90    5333.3   0.306%
+STFT frame (analysis)                 256      0.40      0.40      0.40      0.40      3.10    5333.3   0.008%
+SOS elliptic order 8                 1024      4.20      4.20      4.20      6.40     28.30   21333.3   0.020%
+FIR direct 128 taps                  1024      6.60      6.70      6.70     11.00     27.20   21333.3   0.031%
+FIR overlap-save 128 taps            1024     12.00     12.10     12.20     17.60     27.70   21333.3   0.057%
+FIR direct 1024 taps                 1024     58.90     62.50     66.20     89.10    120.50   21333.3   0.310%
+FIR overlap-save 1024 taps           1024      5.90      6.00      6.00      9.40     28.30   21333.3   0.028%
+STFT frame (analysis)                1024      1.30      1.30      1.30      2.30     12.10   21333.3   0.006%
+# sink (ignore): 0

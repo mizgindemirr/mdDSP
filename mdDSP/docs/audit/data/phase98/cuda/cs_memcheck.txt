@@ -1,0 +1,18 @@
+========= COMPUTE-SANITIZER
+Running main() from <repo>\build\msvc-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = CudaFft/0.BitIdenticalToCpuForEveryPowerOfTwo
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CudaFft/0, where TypeParam = float
+[ RUN      ] CudaFft/0.BitIdenticalToCpuForEveryPowerOfTwo
+========= Error: Failed to initialize WDDM debugger interface. Please run EnableDebuggerInterface.bat as an administrator
+========= 
+========= Error: Device not supported. Please refer to the "Supported Devices" section of the sanitizer documentation
+========= 
+[       OK ] CudaFft/0.BitIdenticalToCpuForEveryPowerOfTwo (2915 ms)
+[----------] 1 test from CudaFft/0 (2915 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2915 ms total)
+[  PASSED  ] 1 test.
+========= ERROR SUMMARY: 2 errors

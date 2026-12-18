@@ -1,0 +1,35 @@
+system load samples (%): 6 3 8 3 1
+# python 3.12.10, numpy 2.5.5, scipy 1.18.1, opendsp 0.3.0.dev0, cpus 24
+fft n=1000 (mixed_radix), plan reused          opendsp       12.3 us   reference        6.5 us   ratio(min)  1.87   ratio(median)  1.87
+fft n=1009 (bluestein), plan reused            opendsp       14.0 us   reference       26.1 us   ratio(min)  0.54   ratio(median)  0.54
+fft n=4097 (bluestein), plan reused            opendsp      152.4 us   reference      101.5 us   ratio(min)  1.50   ratio(median)  1.50
+fft n=44100 (mixed_radix), plan reused         opendsp     1227.4 us   reference      302.5 us   ratio(min)  4.06   ratio(median)  4.06
+dct type 2 n=48000                             opendsp     1333.8 us   reference      198.0 us   ratio(min)  6.74   ratio(median)  6.75
+hilbert n=48000                                opendsp     3123.3 us   reference      810.1 us   ratio(min)  3.86   ratio(median)  3.84
+resample_poly 48000 -> 44100 (147/160)         opendsp     1769.8 us   reference      554.1 us   ratio(min)  3.19   ratio(median)  3.19
+resample_poly x2 up                            opendsp     3849.9 us   reference      666.3 us   ratio(min)  5.78   ratio(median)  5.77
+autocorrelation n=48000                        opendsp     5068.8 us   reference     2110.8 us   ratio(min)  2.40   ratio(median)  2.38
+# python 3.12.10, numpy 2.5.5, scipy 1.18.1, opendsp 0.3.0.dev0, cpus 24
+# ratio < 1: OpenDSP faster
+rfft n=1024 float64 (numpy.fft.rfft)                 opendsp         3.5 us   reference         6.0 us   ratio(min)  0.58   ratio(median)  0.58
+rfft n=1024 float64 (scipy.fft.rfft)                 opendsp         3.4 us   reference         5.2 us   ratio(min)  0.65   ratio(median)  0.65
+rfft n=1024 float64, preplanned (scipy.fft.rfft)     opendsp         3.5 us   reference         5.2 us   ratio(min)  0.68   ratio(median)  0.68
+rfft n=65536 float64 (numpy.fft.rfft)                opendsp       265.6 us   reference       427.8 us   ratio(min)  0.62   ratio(median)  0.61
+rfft n=65536 float64 (scipy.fft.rfft)                opendsp       269.1 us   reference       453.3 us   ratio(min)  0.59   ratio(median)  0.58
+rfft n=65536 float64, preplanned (scipy.fft.rfft)    opendsp       257.3 us   reference       453.6 us   ratio(min)  0.57   ratio(median)  0.56
+rfft n=1048576 float64 (numpy.fft.rfft)              opendsp      6308.1 us   reference      8417.0 us   ratio(min)  0.75   ratio(median)  0.74
+rfft n=1048576 float64 (scipy.fft.rfft)              opendsp      6297.1 us   reference      9435.5 us   ratio(min)  0.67   ratio(median)  0.66
+rfft n=1048576 float64, preplanned (scipy.fft.rfft)  opendsp      5379.5 us   reference      9376.5 us   ratio(min)  0.57   ratio(median)  0.58
+fft batch 256 x 512 complex128 (scipy.fft.fft)       opendsp       805.5 us   reference       778.2 us   ratio(min)  1.04   ratio(median)  1.02
+convolve 1000 x 32 (scipy.signal.convolve auto)      opendsp        11.3 us   reference        14.0 us   ratio(min)  0.81   ratio(median)  0.81
+convolve 10000 x 1000 (scipy.signal.convolve auto)   opendsp       155.1 us   reference       177.1 us   ratio(min)  0.88   ratio(median)  0.87
+convolve 262144 x 4096 (scipy.signal.convolve auto)  opendsp     12043.4 us   reference      8081.1 us   ratio(min)  1.49   ratio(median)  1.49
+sosfilt elliptic order 8, 1e5 samples                opendsp       412.3 us   reference       433.9 us   ratio(min)  0.95   ratio(median)  0.95
+lfilter butter order 4, 1e5 samples                  opendsp       339.8 us   reference       393.7 us   ratio(min)  0.86   ratio(median)  0.86
+FIR 64 taps, 1e5 samples (scipy.signal.lfilter)      opendsp       447.0 us   reference       876.2 us   ratio(min)  0.51   ratio(median)  0.51
+FIR 64 taps, 1e5 samples (scipy.signal.oaconvolve)   opendsp       447.3 us   reference       970.9 us   ratio(min)  0.46   ratio(median)  0.45
+design ellip order 10 band-pass, sos                 opendsp        11.9 us   reference       728.4 us   ratio(min)  0.02   ratio(median)  0.02
+welch 2^20 samples, nperseg 1024                     opendsp      4793.2 us   reference     42987.2 us   ratio(min)  0.11   ratio(median)  0.11
+coherence 2^20 samples, nperseg 1024                 opendsp     18582.1 us   reference    168384.3 us   ratio(min)  0.11   ratio(median)  0.11
+stft 2^20 samples, 512/128 (ShortTimeFFT, same frames) opendsp      9676.7 us   reference     68493.9 us   ratio(min)  0.14   ratio(median)  0.14
+system load samples (%):  3 0 0 6

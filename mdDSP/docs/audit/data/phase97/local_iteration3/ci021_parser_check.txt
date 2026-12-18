@@ -1,0 +1,7 @@
+Old (iteration 2) assembly pattern vs new pattern, on instruction lines in the forms each compiler emits:
+   call _Znwm            old: match  new: match
+   callq _Znwm@PLT       old: no     new: match
+   jmp _ZdlPv@PLT        old: no     new: no
+   bl __Znwm             old: match  new: match
+   call _Znwy            old: match  new: match
+GCC prints 'call'; LLVM's x86-64 AT&T printer prints 'callq' (Linux Clang 18 in run 50056367561); Apple Clang on arm64 prints 'bl'.

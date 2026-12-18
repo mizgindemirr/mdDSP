@@ -1,0 +1,23 @@
+load: 0 3 1
+# build: Release, flags: /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG
+
+## mixed-radix FFT, complex double, out of place (ns per point; plan construction in us)
+       N factors                 total   gather   stages  gather%   ns/NlogN    plan (us)
+    1000 4 2 5 5 5                7.89     1.07     6.83    13.5%      0.792         10.4
+    1024 radix-2                  2.13     0.00     2.13     0.0%      0.213          2.6
+    4096 radix-2                  2.62     0.00     2.62     0.0%      0.218         10.5
+    6000 4 4 3 5 5 5              6.81     1.11     5.71    16.2%      0.543         45.6
+   44100 4 3 3 5 5 7 7           18.57     1.70    16.88     9.1%      1.204        730.6
+   48000 4 4 4 2 3 5 5 5         11.07     1.92     9.14    17.4%      0.712        418.3
+   65536 radix-2                  3.57     0.00     3.57     0.0%      0.223        312.2
+ 1000000 4 4 4 5 5 5 5 5 5       16.07     4.74    11.33    29.5%      0.806      24112.6
+ 1048576 radix-2                  6.28     0.00     6.28     0.0%      0.314       7071.8
+
+## pipelines, float64, N = 48000 (us per call)
+DCT-II: plan+execute     709.8   execute     306.1   inner real FFT     260.9
+analytic signal: total    1720.1   two complex FFTs (plan reused)    1328.5   plan construction     654.0
+resample_poly 147/160:     346.0 us, 44100 outputs, filter 3201 taps (22 per phase), 7.85 ns/output
+resample_poly 160/147:     385.9 us, 52245 outputs, filter 3201 taps (21 per phase), 7.39 ns/output
+resample_poly 2/1:     492.0 us, 96000 outputs, filter 41 taps (21 per phase), 5.12 ns/output
+resample_poly 1/2:     160.5 us, 24000 outputs, filter 41 taps (41 per phase), 6.69 ns/output
+load: 4 5 1

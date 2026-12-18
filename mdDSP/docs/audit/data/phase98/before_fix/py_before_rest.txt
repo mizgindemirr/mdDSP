@@ -1,0 +1,302 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- <repo>\.venv\Scripts\python.exe
+rootdir: <repo>
+configfile: pyproject.toml
+collecting ... collected 16 items / 1 deselected / 15 selected
+
+tests/python/test_phase98_safety.py::test_pitch_yin_rejects_a_lag_range_beyond_the_frame PASSED [  6%]
+tests/python/test_phase98_safety.py::test_multichannel_streaming_filter_rejects_complex_input FAILED [ 13%]
+tests/python/test_phase98_safety.py::test_torch_fir_filter_rejects_complex_signals_for_every_tap_shape FAILED [ 20%]
+tests/python/test_phase98_safety.py::test_misaligned_arrays_are_copied_or_refused FAILED [ 26%]
+tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>0] FAILED [ 33%]
+tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>1] FAILED [ 40%]
+tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>2] FAILED [ 46%]
+tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>3] FAILED [ 53%]
+tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>4] FAILED [ 60%]
+tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>5] FAILED [ 66%]
+tests/python/test_phase98_safety.py::test_torch_complex_coefficients_and_windows_raise FAILED [ 73%]
+tests/python/test_phase98_safety.py::test_graph_reset_is_guarded_against_concurrent_processing FAILED [ 80%]
+tests/python/test_phase98_safety.py::test_irfft_validates_n_as_an_integer PASSED [ 86%]
+tests/python/test_phase98_safety.py::test_axis_out_of_range_raises_value_error FAILED [ 93%]
+tests/python/test_phase98_safety.py::test_workers_rejects_bool FAILED    [100%]
+
+================================== FAILURES ===================================
+__________ test_multichannel_streaming_filter_rejects_complex_input ___________
+
+    def test_multichannel_streaming_filter_rejects_complex_input():
+        f = dsp.filter.SosFilter(dsp.filter.butter(2, 0.2), channels=2)
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+tests\python\test_phase98_safety.py:37: Failed
+______ test_torch_fir_filter_rejects_complex_signals_for_every_tap_shape ______
+
+    @needs_torch
+    def test_torch_fir_filter_rejects_complex_signals_for_every_tap_shape():
+        x = torch.randn(2, 3, 64, dtype=torch.complex64)
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+tests\python\test_phase98_safety.py:47: Failed
+________________ test_misaligned_arrays_are_copied_or_refused _________________
+
+    def test_misaligned_arrays_are_copied_or_refused():
+        raw = np.zeros(8 * 1001, dtype=np.uint8)
+        x = np.frombuffer(raw, dtype=np.float64, count=1000, offset=1)
+        assert not x.flags.aligned and x.flags.c_contiguous
+        xs = np.sin(0.01 * np.arange(1000))
+        raw[1:8001] = xs.view(np.uint8)
+        expect = dsp.filter.fir_filter([0.5, 0.5], xs)
+        assert np.array_equal(dsp.filter.fir_filter([0.5, 0.5], x), expect)
+        assert np.array_equal(dsp.fft(x), dsp.fft(xs))
+        out = np.frombuffer(bytearray(8 * 1001), dtype=np.float64, count=1000, offset=1)
+        assert out.flags.writeable and not out.flags.aligned
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\python\test_phase98_safety.py:65: Failed
+____ test_complex_coefficients_raise_instead_of_being_truncated[<lambda>0] ____
+
+call = <function <lambda> at 0x000001CC2B0A3CE0>
+
+    @pytest.mark.parametrize("call", [
+        lambda: dsp.filter.freqz(np.array([1, 1j])),
+        lambda: dsp.filter.freqz([1.0], np.array([1, 0.5j])),
+        lambda: dsp.filter.roots(np.array([1, 1j, 2])),
+        lambda: dsp.filter.is_stable(a=np.array([1, 0.5j])),
+        lambda: dsp.windows.general_cosine(8, np.array([0.5, 0.5j])),
+        lambda: dsp.filter.firwin(11, 0.3, window=np.ones(11) * (1 + 1j)),
+    ])
+    def test_complex_coefficients_raise_instead_of_being_truncated(call):
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+tests\python\test_phase98_safety.py:79: Failed
+____ test_complex_coefficients_raise_instead_of_being_truncated[<lambda>1] ____
+
+call = <function <lambda> at 0x000001CC2B0B80E0>
+
+    @pytest.mark.parametrize("call", [
+        lambda: dsp.filter.freqz(np.array([1, 1j])),
+        lambda: dsp.filter.freqz([1.0], np.array([1, 0.5j])),
+        lambda: dsp.filter.roots(np.array([1, 1j, 2])),
+        lambda: dsp.filter.is_stable(a=np.array([1, 0.5j])),
+        lambda: dsp.windows.general_cosine(8, np.array([0.5, 0.5j])),
+        lambda: dsp.filter.firwin(11, 0.3, window=np.ones(11) * (1 + 1j)),
+    ])
+    def test_complex_coefficients_raise_instead_of_being_truncated(call):
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+tests\python\test_phase98_safety.py:79: Failed
+____ test_complex_coefficients_raise_instead_of_being_truncated[<lambda>2] ____
+
+call = <function <lambda> at 0x000001CC2B0B8180>
+
+    @pytest.mark.parametrize("call", [
+        lambda: dsp.filter.freqz(np.array([1, 1j])),
+        lambda: dsp.filter.freqz([1.0], np.array([1, 0.5j])),
+        lambda: dsp.filter.roots(np.array([1, 1j, 2])),
+        lambda: dsp.filter.is_stable(a=np.array([1, 0.5j])),
+        lambda: dsp.windows.general_cosine(8, np.array([0.5, 0.5j])),
+        lambda: dsp.filter.firwin(11, 0.3, window=np.ones(11) * (1 + 1j)),
+    ])
+    def test_complex_coefficients_raise_instead_of_being_truncated(call):
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+tests\python\test_phase98_safety.py:79: Failed
+____ test_complex_coefficients_raise_instead_of_being_truncated[<lambda>3] ____
+
+call = <function <lambda> at 0x000001CC2B0B8220>
+
+    @pytest.mark.parametrize("call", [
+        lambda: dsp.filter.freqz(np.array([1, 1j])),
+        lambda: dsp.filter.freqz([1.0], np.array([1, 0.5j])),
+        lambda: dsp.filter.roots(np.array([1, 1j, 2])),
+        lambda: dsp.filter.is_stable(a=np.array([1, 0.5j])),
+        lambda: dsp.windows.general_cosine(8, np.array([0.5, 0.5j])),
+        lambda: dsp.filter.firwin(11, 0.3, window=np.ones(11) * (1 + 1j)),
+    ])
+    def test_complex_coefficients_raise_instead_of_being_truncated(call):
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+tests\python\test_phase98_safety.py:79: Failed
+____ test_complex_coefficients_raise_instead_of_being_truncated[<lambda>4] ____
+
+call = <function <lambda> at 0x000001CC2B0B82C0>
+
+    @pytest.mark.parametrize("call", [
+        lambda: dsp.filter.freqz(np.array([1, 1j])),
+        lambda: dsp.filter.freqz([1.0], np.array([1, 0.5j])),
+        lambda: dsp.filter.roots(np.array([1, 1j, 2])),
+        lambda: dsp.filter.is_stable(a=np.array([1, 0.5j])),
+        lambda: dsp.windows.general_cosine(8, np.array([0.5, 0.5j])),
+        lambda: dsp.filter.firwin(11, 0.3, window=np.ones(11) * (1 + 1j)),
+    ])
+    def test_complex_coefficients_raise_instead_of_being_truncated(call):
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+tests\python\test_phase98_safety.py:79: Failed
+____ test_complex_coefficients_raise_instead_of_being_truncated[<lambda>5] ____
+
+call = <function <lambda> at 0x000001CC2B0B8360>
+
+    @pytest.mark.parametrize("call", [
+        lambda: dsp.filter.freqz(np.array([1, 1j])),
+        lambda: dsp.filter.freqz([1.0], np.array([1, 0.5j])),
+        lambda: dsp.filter.roots(np.array([1, 1j, 2])),
+        lambda: dsp.filter.is_stable(a=np.array([1, 0.5j])),
+        lambda: dsp.windows.general_cosine(8, np.array([0.5, 0.5j])),
+        lambda: dsp.filter.firwin(11, 0.3, window=np.ones(11) * (1 + 1j)),
+    ])
+    def test_complex_coefficients_raise_instead_of_being_truncated(call):
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+tests\python\test_phase98_safety.py:79: Failed
+______________ test_torch_complex_coefficients_and_windows_raise ______________
+
+    @needs_torch
+    def test_torch_complex_coefficients_and_windows_raise():
+        x = torch.randn(64)
+        with pytest.raises(TypeError):
+            dt.sosfilt(torch.tensor([[1, 0, 0, 1, 0.5j, 0]], dtype=torch.complex128), x)
+        with pytest.raises(TypeError):
+            dt.fir_filter(torch.tensor([1, 1j]), x)
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+tests\python\test_phase98_safety.py:90: Failed
+__________ test_graph_reset_is_guarded_against_concurrent_processing __________
+
+    def test_graph_reset_is_guarded_against_concurrent_processing():
+        g = dsp.graph.Graph(1 << 16, dtype=np.float64)
+        n = g.input()
+        g.output(g.fir(n, np.ones(255) / 255))
+        g.compile()
+        block = np.random.default_rng(0).standard_normal(1 << 16)
+        errors, stop = [], threading.Event()
+    
+        def worker():
+            while not stop.is_set():
+                try:
+                    g.process(block)
+                except RuntimeError as e:
+                    errors.append(e)
+    
+        import time
+        t = threading.Thread(target=worker)
+        t.start()
+        raised = 0
+        try:
+            deadline = time.monotonic() + 5.0
+            while raised == 0 and time.monotonic() < deadline:
+                try:
+                    g.reset()
+                except RuntimeError:
+                    raised += 1
+        finally:
+            stop.set()
+            t.join()
+>       assert raised > 0  # some resets met a running process() and were refused
+        ^^^^^^^^^^^^^^^^^
+E       assert 0 > 0
+
+tests\python\test_phase98_safety.py:126: AssertionError
+__________________ test_axis_out_of_range_raises_value_error __________________
+
+    def test_axis_out_of_range_raises_value_error():
+        with pytest.raises(ValueError):
+>           dsp.filter.fir_filter([1.0, 2.0], np.ones(8), axis=3)
+
+tests\python\test_phase98_safety.py:141: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+taps = [1.0, 2.0], x = array([1., 1., 1., 1., 1., 1., 1., 1.]), axis = 3
+out = None, workers = None, method = 'auto'
+
+    def fir_filter(taps, x, axis: int = -1, out: np.ndarray | None = None, workers: int | None = None,
+                   method: str = "auto") -> np.ndarray:
+        """FIR-filter every signal along ``axis`` from zero initial state; the
+        output has the length of the input (see :func:`sosfilt` for ``out`` and
+        ``workers``).
+    
+        ``method``: "direct" (direct form, SIMD kernels; componentwise error
+        bound), "fft" (FFT convolution, cropped; normwise error bound, see
+        docs/mathematics/convolution.md) or "auto": the FFT from
+        ``_FIR_FFT_MIN_TAPS`` = 640 taps on, a fixed threshold, so the choice
+        does not depend on the machine. The threshold is the measured crossover
+        on the reference machine, 550-1250 taps over 1-64 signals of 4800-48000
+        samples with 1 or 24 threads (docs/performance/data/phase94_fir_crossover.json).
+        Phase 9.2 had used the convolution cost model here, which prices the
+        generic direct method, not the SIMD FIR kernel: it chose the FFT from 127
+        taps, up to 4.3x slower (Phase 9.4)."""
+        if method not in ("auto", "direct", "fft"):
+            raise ValueError(f"method must be 'auto', 'direct' or 'fft', got {method!r}")
+        if method != "direct":
+            a = L.as_array(x)
+            t = L.real_vector(taps, np.float64, "taps")
+>           n = a.shape[axis] if a.ndim else 0
+                ^^^^^^^^^^^^^
+E           IndexError: tuple index out of range
+
+<scratch>\p98\base_build\python\opendsp\filter.py:316: IndexError
+__________________________ test_workers_rejects_bool __________________________
+
+    def test_workers_rejects_bool():
+>       with pytest.raises(TypeError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE TypeError
+
+tests\python\test_phase98_safety.py:147: Failed
+============================== warnings summary ===============================
+tests/python/test_phase98_safety.py::test_multichannel_streaming_filter_rejects_complex_input
+tests/python/test_phase98_safety.py::test_torch_fir_filter_rejects_complex_signals_for_every_tap_shape
+  <scratch>\p98\base_build\python\opendsp\_layout.py:213: ComplexWarning: Casting complex values to real discards the imaginary part
+    a = a.astype(dtype)                       # explicit conversion copy
+
+tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>0]
+tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>1]
+tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>2]
+tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>3]
+tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>5]
+  <scratch>\p98\base_build\python\opendsp\_layout.py:77: ComplexWarning: Casting complex values to real discards the imaginary part
+    return np.asarray(as_array(x), dtype=dtype)
+
+tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>4]
+  <scratch>\p98\base_build\python\opendsp\_layout.py:82: ComplexWarning: Casting complex values to real discards the imaginary part
+    return np.ascontiguousarray(as_array(x), dtype=dtype)
+
+tests/python/test_phase98_safety.py::test_torch_complex_coefficients_and_windows_raise
+  <scratch>\p98\base_build\python\opendsp\torch\filters.py:420: ComplexWarning: Casting complex values to real discards the imaginary part
+    b = torch.from_numpy(np.ascontiguousarray(np.asarray(b, dtype=np.float64)))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/python/test_phase98_safety.py::test_multichannel_streaming_filter_rejects_complex_input
+FAILED tests/python/test_phase98_safety.py::test_torch_fir_filter_rejects_complex_signals_for_every_tap_shape
+FAILED tests/python/test_phase98_safety.py::test_misaligned_arrays_are_copied_or_refused
+FAILED tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>0]
+FAILED tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>1]
+FAILED tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>2]
+FAILED tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>3]
+FAILED tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>4]
+FAILED tests/python/test_phase98_safety.py::test_complex_coefficients_raise_instead_of_being_truncated[<lambda>5]
+FAILED tests/python/test_phase98_safety.py::test_torch_complex_coefficients_and_windows_raise
+FAILED tests/python/test_phase98_safety.py::test_graph_reset_is_guarded_against_concurrent_processing
+FAILED tests/python/test_phase98_safety.py::test_axis_out_of_range_raises_value_error
+FAILED tests/python/test_phase98_safety.py::test_workers_rejects_bool - Faile...
+=========== 13 failed, 2 passed, 1 deselected, 9 warnings in 6.46s ============

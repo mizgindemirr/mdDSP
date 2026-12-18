@@ -1,0 +1,42 @@
+# Clean virtual environment (no PyTorch, no JAX): pip install <wheel>[test] (final source tree)
+colorama  0.4.6
+iniconfig 2.3.1
+mpmath    1.4.1
+numpy     2.5.5
+opendsp   0.9.0
+packaging 26.4
+pip       25.0.1
+pluggy    1.7.0
+Pygments  2.21.0
+pytest    9.2.0
+scipy     1.18.1
+
+## import check
+opendsp 0.9.0 | torch imported: False | jax imported: False | backends: ['cpu']
+import opendsp.torch -> ImportError: opendsp.torch needs PyTorch: pip install "opendsp[torch]" (or install torch separately)
+
+## pytest tests/python tests/numerical (copy of the tests, run outside the repository)
+      5 SKIPPED [1] tests_copy\python\test_phase96_api.py: could not import 'torch'
+      2 SKIPPED [1] tests_copy\python\test_phase93_memory.py: could not import 'torch': No module named 'torch'
+      1 SKIPPED [9] tests_copy\python\test_audit_phase9_fixes.py: could not import 'torch': No module named 'torch'
+      1 SKIPPED [5] tests_copy\python\test_phase96_api.py: could not import 'torch'
+      1 SKIPPED [4] tests_copy\python\test_phase96_api.py: no CUDA
+      1 SKIPPED [4] tests_copy\python\test_audit_phase9_fixes.py: could not import 'torch': No module named 'torch'
+      1 SKIPPED [3] tests_copy\python\test_phase95_coverage.py: could not import 'torch'
+      1 SKIPPED [3] tests_copy\python\test_phase93_memory.py: could not import 'torch': No module named 'torch'
+      1 SKIPPED [2] tests_copy\python\test_phase96_api.py: could not import 'torch'
+      1 SKIPPED [2] tests_copy\python\test_phase95_coverage.py: could not import 'torch'
+      1 SKIPPED [1] tests_copy\python\test_torch_numerics.py: could not import 'torch': No module named 'torch'
+      1 SKIPPED [1] tests_copy\python\test_torch_integration.py: could not import 'torch': No module named 'torch'
+      1 SKIPPED [1] tests_copy\python\test_torch_examples.py: could not import 'torch': No module named 'torch'
+      1 SKIPPED [1] tests_copy\python\test_torch_autograd.py: could not import 'torch': No module named 'torch'
+      1 SKIPPED [1] tests_copy\python\test_phase95_coverage.py: no CUDA
+      1 SKIPPED [1] tests_copy\python\test_phase95_coverage.py: could not import 'torch'
+      1 SKIPPED [1] tests_copy\python\test_phase7_batch.py: no CUDA device
+      1 SKIPPED [1] tests_copy\python\test_phase3_api.py: no CUDA backend or device
+      1 SKIPPED [1] tests_copy\python\test_docs_examples.py: no CUDA backend or device
+      1 SKIPPED [1] tests_copy\python\test_audit_phase9_fixes.py: no CUDA backend
+      1 SKIPPED [14] tests_copy\python\test_phase96_api.py: could not import 'torch'
+      1 SKIPPED [13] tests_copy\python\test_phase92_regressions.py: could not import 'torch': No module named 'torch'
+      1 SKIPPED [11] tests_copy\python\test_audit_phase9_fixes.py: could not import 'torch': No module named 'torch'
+      1 841 passed, 87 skipped in 17.00s

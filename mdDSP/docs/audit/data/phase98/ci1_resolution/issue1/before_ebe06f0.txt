@@ -1,0 +1,59 @@
+Running main() from <repo>\build\msvc-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SizeChecks*
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from SizeChecksBeforeAllocation
+[ RUN      ] SizeChecksBeforeAllocation.AdaptiveFilterDimensions
+<repo>\tests\alloc\test_allocations.cpp(458): error: Expected: adaptive::RlsFilter<double>(std::size_t{1} << 32, 0.99, 1.0) throws an exception of type std::length_error.
+  Actual: it throws std::bad_alloc with description "bad allocation".
+
+<repo>\tests\alloc\test_allocations.cpp(458): error: Expected: (alloc_counter::largest_request()) <= (kRefuseAbove), actual: 34359738407 vs 67108864
+requested before rejecting: adaptive::RlsFilter<double>(std::size_t{1} << 32, 0.99, 1.0)
+
+<repo>\tests\alloc\test_allocations.cpp(459): error: Expected: adaptive::RlsFilter<double>(std::size_t{1} << 31, 0.99, 1.0) throws an exception of type std::length_error.
+  Actual: it throws std::bad_alloc with description "bad allocation".
+
+<repo>\tests\alloc\test_allocations.cpp(459): error: Expected: (alloc_counter::largest_request()) <= (kRefuseAbove), actual: 17179869223 vs 67108864
+requested before rejecting: adaptive::RlsFilter<double>(std::size_t{1} << 31, 0.99, 1.0)
+
+<repo>\tests\alloc\test_allocations.cpp(460): error: Expected: adaptive::RlsFilter<float>(std::size_t{1} << 32, 0.99, 1.0) throws an exception of type std::length_error.
+  Actual: it throws std::bad_alloc with description "bad allocation".
+
+<repo>\tests\alloc\test_allocations.cpp(460): error: Expected: (alloc_counter::largest_request()) <= (kRefuseAbove), actual: 17179869223 vs 67108864
+requested before rejecting: adaptive::RlsFilter<float>(std::size_t{1} << 32, 0.99, 1.0)
+
+<repo>\tests\alloc\test_allocations.cpp(463): error: Expected: adaptive::KalmanFilter(1, std::size_t{1} << 32) throws an exception of type std::length_error.
+  Actual: it throws std::bad_alloc with description "bad allocation".
+
+<repo>\tests\alloc\test_allocations.cpp(463): error: Expected: (alloc_counter::largest_request()) <= (kRefuseAbove), actual: 34359738407 vs 67108864
+requested before rejecting: adaptive::KalmanFilter(1, std::size_t{1} << 32)
+
+<repo>\tests\alloc\test_allocations.cpp(465): error: Expected: adaptive::KalmanFilter(1, std::size_t{1} << 31) throws an exception of type std::length_error.
+  Actual: it throws std::bad_alloc with description "bad allocation".
+
+<repo>\tests\alloc\test_allocations.cpp(465): error: Expected: (alloc_counter::largest_request()) <= (kRefuseAbove), actual: 17179869223 vs 67108864
+requested before rejecting: adaptive::KalmanFilter(1, std::size_t{1} << 31)
+
+[  FAILED  ] SizeChecksBeforeAllocation.AdaptiveFilterDimensions (1 ms)
+[ RUN      ] SizeChecksBeforeAllocation.FilterBankDimensions
+<repo>\tests\alloc\test_allocations.cpp(479): error: Expected: static_cast<void>(audio::mel_filterbank(16000.0, std::size_t{1} << 33, std::size_t{1} << 31, 0.0, 8000.0, audio::MelScale::htk, false)) throws an exception of type std::length_error.
+  Actual: it throws std::bad_alloc with description "bad allocation".
+
+<repo>\tests\alloc\test_allocations.cpp(479): error: Expected: (alloc_counter::largest_request()) <= (kRefuseAbove), actual: 17179869239 vs 67108864
+requested before rejecting: static_cast<void>(audio::mel_filterbank(16000.0, std::size_t{1} << 33, std::size_t{1} << 31, 0.0, 8000.0, audio::MelScale::htk, false))
+
+[  FAILED  ] SizeChecksBeforeAllocation.FilterBankDimensions (0 ms)
+[ RUN      ] SizeChecksBeforeAllocation.StreamingAndFeaturePlans
+[       OK ] SizeChecksBeforeAllocation.StreamingAndFeaturePlans (0 ms)
+[ RUN      ] SizeChecksBeforeAllocation.RefusalItselfIsObserved
+[       OK ] SizeChecksBeforeAllocation.RefusalItselfIsObserved (0 ms)
+[----------] 4 tests from SizeChecksBeforeAllocation (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 2 tests.
+[  FAILED  ] 2 tests, listed below:
+[  FAILED  ] SizeChecksBeforeAllocation.AdaptiveFilterDimensions
+[  FAILED  ] SizeChecksBeforeAllocation.FilterBankDimensions
+
+ 2 FAILED TESTS

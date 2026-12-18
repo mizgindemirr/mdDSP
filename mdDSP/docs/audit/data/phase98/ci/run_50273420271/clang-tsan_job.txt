@@ -1,0 +1,1057 @@
+﻿2026-12-18T10:11:51.5516658Z Current runner version: '2.338.2'
+2026-12-18T10:11:51.5540075Z ##[group]Runner Image Provisioner
+2026-12-18T10:11:51.5540894Z Hosted Compute Agent
+2026-12-18T10:11:51.5541448Z Version: 20261111.635
+2026-12-18T10:11:51.5541988Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-18T10:11:51.5542687Z Build Date: 2026-11-11T01:49:01Z
+2026-12-18T10:11:51.5543272Z Worker ID: {cb352145-e488-44d9-81f1-047e338b6721}
+2026-12-18T10:11:51.5543907Z Region: southcentralus
+2026-12-18T10:11:51.5544440Z Cloud: Azure
+2026-12-18T10:11:51.5545243Z ##[endgroup]
+2026-12-18T10:11:51.5546767Z ##[group]Operating System
+2026-12-18T10:11:51.5547326Z Ubuntu
+2026-12-18T10:11:51.5547836Z 24.04.5
+2026-12-18T10:11:51.5548348Z LTS
+2026-12-18T10:11:51.5548811Z ##[endgroup]
+2026-12-18T10:11:51.5549367Z ##[group]Runner Image
+2026-12-18T10:11:51.5549893Z Image: ubuntu-24.04
+2026-12-18T10:11:51.5550382Z Version: 20261129.29.1
+2026-12-18T10:11:51.5551565Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-18T10:11:51.5552902Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-18T10:11:51.5553709Z ##[endgroup]
+2026-12-18T10:11:51.5554738Z ##[group]GITHUB_TOKEN Permissions
+2026-12-18T10:11:51.5556794Z Contents: read
+2026-12-18T10:11:51.5557419Z Metadata: read
+2026-12-18T10:11:51.5557937Z ##[endgroup]
+2026-12-18T10:11:51.5559868Z Secret source: Actions
+2026-12-18T10:11:51.5560779Z Cache mode: write
+2026-12-18T10:11:51.5561403Z Prepare workflow directory
+2026-12-18T10:11:51.5875666Z Prepare all required actions
+2026-12-18T10:11:51.5931514Z Getting action download info
+2026-12-18T10:11:51.8634698Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-18T10:11:52.1008517Z Complete job name: C++ ubuntu-24.04 clang-tsan RelWithDebInfo
+2026-12-18T10:11:52.1943608Z ##[group]Run actions/checkout@v7
+2026-12-18T10:11:52.1944361Z with:
+2026-12-18T10:11:52.1944746Z   repository: mizgin8240/OpenDSP
+2026-12-18T10:11:52.1948134Z   token: ***
+2026-12-18T10:11:52.1948497Z   ssh-strict: true
+2026-12-18T10:11:52.1948855Z   ssh-user: git
+2026-12-18T10:11:52.1949215Z   persist-credentials: true
+2026-12-18T10:11:52.1949707Z   clean: true
+2026-12-18T10:11:52.1950067Z   sparse-checkout-cone-mode: true
+2026-12-18T10:11:52.1950489Z   fetch-depth: 1
+2026-12-18T10:11:52.1950865Z   fetch-tags: false
+2026-12-18T10:11:52.1951244Z   show-progress: true
+2026-12-18T10:11:52.1951615Z   lfs: false
+2026-12-18T10:11:52.1951953Z   submodules: false
+2026-12-18T10:11:52.1952323Z   set-safe-directory: true
+2026-12-18T10:11:52.1952735Z   allow-unsafe-pr-checkout: false
+2026-12-18T10:11:52.1953404Z ##[endgroup]
+2026-12-18T10:11:52.4996641Z Syncing repository: mizgin8240/OpenDSP
+2026-12-18T10:11:52.5003039Z ##[group]Getting Git version info
+2026-12-18T10:11:52.5006355Z Working directory is '/home/runner/work/OpenDSP/OpenDSP'
+2026-12-18T10:11:52.5037543Z [command]/usr/bin/git version
+2026-12-18T10:11:52.5118468Z git version 2.56.1
+2026-12-18T10:11:52.5134313Z ##[endgroup]
+2026-12-18T10:11:52.5149536Z Temporarily overriding HOME='/home/runner/work/_temp/c5ddd08b-d762-4334-9687-cb68b4ed9eb7' before making global git config changes
+2026-12-18T10:11:52.5151925Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-18T10:11:52.5178827Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+2026-12-18T10:11:52.5282516Z Deleting the contents of '/home/runner/work/OpenDSP/OpenDSP'
+2026-12-18T10:11:52.5284034Z ##[group]Determining repository object format
+2026-12-18T10:11:52.5285309Z ##[endgroup]
+2026-12-18T10:11:52.5286252Z ##[group]Initializing the repository
+2026-12-18T10:11:52.5396823Z [command]/usr/bin/git init /home/runner/work/OpenDSP/OpenDSP
+2026-12-18T10:11:52.5521230Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-18T10:11:52.5523108Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-18T10:11:52.5525703Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-18T10:11:52.5526949Z hint: call:
+2026-12-18T10:11:52.5527946Z hint:
+2026-12-18T10:11:52.5528833Z hint: 	git config --global init.defaultBranch <name>
+2026-12-18T10:11:52.5530091Z hint:
+2026-12-18T10:11:52.5531085Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-18T10:11:52.5532733Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-18T10:11:52.5533945Z hint:
+2026-12-18T10:11:52.5535056Z hint: 	git branch -m <name>
+2026-12-18T10:11:52.5535964Z hint:
+2026-12-18T10:11:52.5537272Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-18T10:11:52.5538780Z Initialized empty Git repository in /home/runner/work/OpenDSP/OpenDSP/.git/
+2026-12-18T10:11:52.5558604Z [command]/usr/bin/git remote add origin https://github.com/mizgin8240/OpenDSP
+2026-12-18T10:11:52.5641712Z ##[endgroup]
+2026-12-18T10:11:52.5645117Z ##[group]Disabling automatic garbage collection
+2026-12-18T10:11:52.5646087Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-18T10:11:52.5720204Z ##[endgroup]
+2026-12-18T10:11:52.5721811Z ##[group]Setting up auth
+2026-12-18T10:11:52.5722962Z Removing SSH command configuration
+2026-12-18T10:11:52.5724163Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-18T10:11:52.5784035Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-18T10:11:52.6933291Z Removing HTTP extra header
+2026-12-18T10:11:52.6946252Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-18T10:11:52.6953694Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-18T10:11:52.6959250Z Removing includeIf entries pointing to credentials config files
+2026-12-18T10:11:52.6960843Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-18T10:11:52.6964526Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-18T10:11:52.6986652Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-98e00d5b-5eb9-4632-908b-089eff8cc307.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-18T10:11:52.7050619Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path /home/runner/work/_temp/git-credentials-98e00d5b-5eb9-4632-908b-089eff8cc307.config
+2026-12-18T10:11:52.7130121Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-98e00d5b-5eb9-4632-908b-089eff8cc307.config
+2026-12-18T10:11:52.7165726Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-98e00d5b-5eb9-4632-908b-089eff8cc307.config
+2026-12-18T10:11:52.7207428Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-98e00d5b-5eb9-4632-908b-089eff8cc307.config
+2026-12-18T10:11:52.7252883Z ##[endgroup]
+2026-12-18T10:11:52.7254370Z ##[group]Fetching the repository
+2026-12-18T10:11:52.7259382Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b4fc0aed84cc0dd77e8cb6fbaa4c0b6e7c2fd771:refs/remotes/pull/1/merge
+2026-12-18T10:11:53.7006953Z From https://github.com/mizgin8240/OpenDSP
+2026-12-18T10:11:53.7032484Z  * [new ref]         b4fc0aed84cc0dd77e8cb6fbaa4c0b6e7c2fd771 -> pull/1/merge
+2026-12-18T10:11:53.7037200Z ##[endgroup]
+2026-12-18T10:11:53.7038956Z ##[group]Determining the checkout info
+2026-12-18T10:11:53.7040934Z ##[endgroup]
+2026-12-18T10:11:53.7041960Z [command]/usr/bin/git sparse-checkout disable
+2026-12-18T10:11:53.7106460Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-18T10:11:53.7165439Z ##[group]Checking out the ref
+2026-12-18T10:11:53.7169770Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/1/merge
+2026-12-18T10:11:53.8842807Z Note: switching to 'refs/remotes/pull/1/merge'.
+2026-12-18T10:11:53.8844236Z 
+2026-12-18T10:11:53.8845695Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-18T10:11:53.8847554Z changes and commit them, and you can discard any commits you make in this
+2026-12-18T10:11:53.8849610Z state without impacting any branches by switching back to a branch.
+2026-12-18T10:11:53.8850867Z 
+2026-12-18T10:11:53.8852179Z If you want to create a new branch to retain commits you create, you may
+2026-12-18T10:11:53.8854387Z do so (now or later) by using -c with the switch command. Example:
+2026-12-18T10:11:53.8856129Z 
+2026-12-18T10:11:53.8857105Z   git switch -c <new-branch-name>
+2026-12-18T10:11:53.8858465Z 
+2026-12-18T10:11:53.8859281Z Or undo this operation with:
+2026-12-18T10:11:53.8860536Z 
+2026-12-18T10:11:53.8861359Z   git switch -
+2026-12-18T10:11:53.8862722Z 
+2026-12-18T10:11:53.8865736Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-18T10:11:53.8866822Z 
+2026-12-18T10:11:53.8868018Z HEAD is now at b4fc0ae Merge ed602351a8989b004578f99e4612bcebd52eb2ae into b1922dd700581f2f8daa2162d8b2b796e3708f48
+2026-12-18T10:11:53.8871885Z ##[endgroup]
+2026-12-18T10:11:53.8873753Z [command]/usr/bin/git log -1 --format=%H
+2026-12-18T10:11:53.8874707Z b4fc0aed84cc0dd77e8cb6fbaa4c0b6e7c2fd771
+2026-12-18T10:11:53.9113228Z ##[group]Run echo "runner.os=Linux runner.arch=X64 uname -m=$(uname -m)"
+2026-12-18T10:11:53.9114407Z echo "runner.os=Linux runner.arch=X64 uname -m=$(uname -m)"
+2026-12-18T10:11:53.9115888Z if [ -n "$CXX" ]; then "$CXX" --version | head -1; "$CXX" -dumpmachine; else cl 2>&1 | head -1; fi
+2026-12-18T10:11:53.9116961Z if [ -n "" ] && [ "X64" != "ARM64" ]; then
+2026-12-18T10:11:53.9117811Z   echo "expected an arm64 runner, got X64"; exit 1
+2026-12-18T10:11:53.9118599Z fi
+2026-12-18T10:11:53.9119304Z # Thread limits (CI-015: a test starts 4096 workers).
+2026-12-18T10:11:53.9120127Z case "Linux" in
+2026-12-18T10:11:53.9121132Z   macOS) sysctl hw.ncpu kern.num_taskthreads kern.num_threads kern.maxproc 2>/dev/null || true ;;
+2026-12-18T10:11:53.9122542Z   Linux) echo "nproc=$(nproc) threads-max=$(cat /proc/sys/kernel/threads-max) pid_max=$(cat /proc/sys/kernel/pid_max)" ;;
+2026-12-18T10:11:53.9123803Z   *) echo "NUMBER_OF_PROCESSORS=${NUMBER_OF_PROCESSORS:-?}" ;;
+2026-12-18T10:11:53.9124635Z esac
+2026-12-18T10:11:53.9125540Z echo "ulimit -u: $(ulimit -u 2>/dev/null || echo n/a)"
+2026-12-18T10:11:53.9170588Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-18T10:11:53.9171429Z env:
+2026-12-18T10:11:53.9172016Z   CXX: clang++-18
+2026-12-18T10:11:53.9172612Z ##[endgroup]
+2026-12-18T10:11:53.9267863Z runner.os=Linux runner.arch=X64 uname -m=x86_64
+2026-12-18T10:11:55.3641515Z Ubuntu clang version 18.1.3 (1ubuntu1)
+2026-12-18T10:11:55.4329160Z x86_64-pc-linux-gnu
+2026-12-18T10:11:55.4462956Z nproc=2 threads-max=56152 pid_max=4194304
+2026-12-18T10:11:55.4476126Z ulimit -u: 28076
+2026-12-18T10:11:55.4536242Z ##[group]Run printf '%s\n' '#include <thread>' '#include <atomic>' 'int main(){std::atomic<int> n{0};' \
+2026-12-18T10:11:55.4536887Z printf '%s\n' '#include <thread>' '#include <atomic>' 'int main(){std::atomic<int> n{0};' \
+2026-12-18T10:11:55.4537414Z   'std::thread t([&]{n++;}); n++; t.join(); return n.load()==2 ? 0 : 1;}' > "$RUNNER_TEMP/tsan_smoke.cpp"
+2026-12-18T10:11:55.4537969Z "$CXX" -std=c++20 -fsanitize=thread -g -O1 "$RUNNER_TEMP/tsan_smoke.cpp" -o "$RUNNER_TEMP/tsan_smoke"
+2026-12-18T10:11:55.4538734Z echo "vm.mmap_rnd_bits=$(sysctl -n vm.mmap_rnd_bits 2>/dev/null || sudo sysctl -n vm.mmap_rnd_bits)"
+2026-12-18T10:11:55.4539234Z if ! "$RUNNER_TEMP/tsan_smoke" 2> "$RUNNER_TEMP/tsan_smoke.err"; then
+2026-12-18T10:11:55.4539588Z   cat "$RUNNER_TEMP/tsan_smoke.err"
+2026-12-18T10:11:55.4540015Z   if grep -q "unexpected memory mapping" "$RUNNER_TEMP/tsan_smoke.err"; then
+2026-12-18T10:11:55.4540466Z     sudo sysctl -w vm.mmap_rnd_bits=28
+2026-12-18T10:11:55.4540770Z     "$RUNNER_TEMP/tsan_smoke"
+2026-12-18T10:11:55.4541019Z   else
+2026-12-18T10:11:55.4541204Z     exit 1
+2026-12-18T10:11:55.4541394Z   fi
+2026-12-18T10:11:55.4541571Z fi
+2026-12-18T10:11:55.4541773Z echo "TSan runtime OK"
+2026-12-18T10:11:55.4585199Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-18T10:11:55.4585655Z env:
+2026-12-18T10:11:55.4585879Z   CXX: clang++-18
+2026-12-18T10:11:55.4586147Z ##[endgroup]
+2026-12-18T10:12:01.7356145Z vm.mmap_rnd_bits=28
+2026-12-18T10:12:01.7515493Z TSan runtime OK
+2026-12-18T10:12:01.7576433Z ##[group]Run python3 -m pip install ninja || python -m pip install ninja
+2026-12-18T10:12:01.7577156Z python3 -m pip install ninja || python -m pip install ninja
+2026-12-18T10:12:01.7624695Z shell: /usr/bin/bash -e {0}
+2026-12-18T10:12:01.7625258Z ##[endgroup]
+2026-12-18T10:12:02.1727119Z Defaulting to user installation because normal site-packages is not writeable
+2026-12-18T10:12:02.6370596Z Collecting ninja
+2026-12-18T10:12:02.6906562Z   Downloading ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.4 kB)
+2026-12-18T10:12:02.7063635Z Downloading ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (183 kB)
+2026-12-18T10:12:02.7335083Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 183.4/183.4 kB 7.6 MB/s eta 0:00:00
+2026-12-18T10:12:02.9020706Z Installing collected packages: ninja
+2026-12-18T10:12:02.9125045Z Successfully installed ninja-1.13.2
+2026-12-18T10:12:02.9808431Z ##[group]Run cmake -S . -B build -G Ninja -DOPENDSP_ENABLE_CUDA=OFF -DCMAKE_BUILD_TYPE=RelWithDebInfo -DOPENDSP_WARNINGS_AS_ERRORS=ON -DOPENDSP_BUILD_BENCHMARKS=ON -DOPENDSP_SANITIZE=thread
+2026-12-18T10:12:02.9809481Z cmake -S . -B build -G Ninja -DOPENDSP_ENABLE_CUDA=OFF -DCMAKE_BUILD_TYPE=RelWithDebInfo -DOPENDSP_WARNINGS_AS_ERRORS=ON -DOPENDSP_BUILD_BENCHMARKS=ON -DOPENDSP_SANITIZE=thread
+2026-12-18T10:12:02.9847438Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-18T10:12:02.9847729Z env:
+2026-12-18T10:12:02.9847892Z   CC: clang-18
+2026-12-18T10:12:02.9848069Z   CXX: clang++-18
+2026-12-18T10:12:02.9848246Z ##[endgroup]
+2026-12-18T10:12:04.7763958Z -- The CXX compiler identification is Clang 18.1.3
+2026-12-18T10:12:04.9926526Z -- Detecting CXX compiler ABI info
+2026-12-18T10:12:05.6056267Z -- Detecting CXX compiler ABI info - done
+2026-12-18T10:12:05.6183640Z -- Check for working CXX compiler: /usr/bin/clang++-18 - skipped
+2026-12-18T10:12:05.6233473Z -- Detecting CXX compile features
+2026-12-18T10:12:05.6301904Z -- Detecting CXX compile features - done
+2026-12-18T10:12:05.7353763Z -- Performing Test OPENDSP_SIZED_DEALLOCATION_BY_DEFAULT
+2026-12-18T10:12:05.8287400Z -- Performing Test OPENDSP_SIZED_DEALLOCATION_BY_DEFAULT - Failed
+2026-12-18T10:12:05.8306227Z -- Performing Test OPENDSP_SIZED_DEALLOCATION_WITH_FLAG
+2026-12-18T10:12:05.9691604Z -- Performing Test OPENDSP_SIZED_DEALLOCATION_WITH_FLAG - Success
+2026-12-18T10:12:05.9705692Z -- OpenDSP allocation tests: sized deallocation enabled with -fsized-deallocation
+2026-12-18T10:12:06.7609650Z -- The C compiler identification is Clang 18.1.3
+2026-12-18T10:12:06.7943351Z -- Detecting C compiler ABI info
+2026-12-18T10:12:06.8951051Z -- Detecting C compiler ABI info - done
+2026-12-18T10:12:06.9057141Z -- Check for working C compiler: /usr/bin/clang-18 - skipped
+2026-12-18T10:12:06.9060265Z -- Detecting C compile features
+2026-12-18T10:12:06.9065739Z -- Detecting C compile features - done
+2026-12-18T10:12:06.9388340Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+2026-12-18T10:12:07.1036552Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+2026-12-18T10:12:07.1135657Z -- Found Threads: TRUE
+2026-12-18T10:12:07.1912775Z -- Configuring done (3.3s)
+2026-12-18T10:12:07.2250117Z -- Generating done (0.0s)
+2026-12-18T10:12:07.2253786Z -- Build files have been written to: /home/runner/work/OpenDSP/OpenDSP/build
+2026-12-18T10:12:07.2359873Z ##[group]Run cmake --build build
+2026-12-18T10:12:07.2360323Z cmake --build build
+2026-12-18T10:12:07.2400412Z shell: /usr/bin/bash -e {0}
+2026-12-18T10:12:07.2400649Z ##[endgroup]
+2026-12-18T10:12:09.6736057Z [1/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dft.cpp.o
+2026-12-18T10:12:12.0086012Z [2/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_scalar.cpp.o
+2026-12-18T10:12:13.5036627Z [3/93] Building CXX object src/CMakeFiles/opendsp.dir/core/thread_pool.cpp.o
+2026-12-18T10:12:14.2740954Z [4/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/fft.cpp.o
+2026-12-18T10:12:16.6956071Z [5/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/real_fft.cpp.o
+2026-12-18T10:12:18.4276174Z [6/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/stft.cpp.o
+2026-12-18T10:12:19.8616463Z [7/93] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/windows.cpp.o
+2026-12-18T10:12:20.3456042Z [8/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dct.cpp.o
+2026-12-18T10:12:23.2883381Z [9/93] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/generate.cpp.o
+2026-12-18T10:12:23.3106125Z [10/93] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/convolution.cpp.o
+2026-12-18T10:12:27.0267381Z [11/93] Building CXX object src/CMakeFiles/opendsp.dir/filters/filter.cpp.o
+2026-12-18T10:12:27.3166194Z [12/93] Building CXX object src/CMakeFiles/opendsp.dir/filters/design.cpp.o
+2026-12-18T10:12:29.5012501Z [13/93] Building CXX object src/CMakeFiles/opendsp.dir/filters/analysis.cpp.o
+2026-12-18T10:12:30.2466691Z [14/93] Building CXX object src/CMakeFiles/opendsp.dir/filters/fft_filter.cpp.o
+2026-12-18T10:12:31.0524973Z [15/93] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+2026-12-18T10:12:31.0735945Z [16/93] Building CXX object src/CMakeFiles/opendsp.dir/filters/fir_kernels_avx2.cpp.o
+2026-12-18T10:12:33.4917708Z [17/93] Building CXX object src/CMakeFiles/opendsp.dir/spectral/psd.cpp.o
+2026-12-18T10:12:34.2356658Z [18/93] Building CXX object src/CMakeFiles/opendsp.dir/audio/resample.cpp.o
+2026-12-18T10:12:36.3393915Z [19/93] Building CXX object src/CMakeFiles/opendsp.dir/backends/cuda.cpp.o
+2026-12-18T10:12:36.6946614Z [20/93] Building CXX object src/CMakeFiles/opendsp.dir/audio/features.cpp.o
+2026-12-18T10:12:37.9576141Z [21/93] Building CXX object src/CMakeFiles/opendsp.dir/adaptive/adaptive.cpp.o
+2026-12-18T10:12:40.9476006Z [22/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_avx2.cpp.o
+2026-12-18T10:12:43.4765929Z [23/93] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_avx512.cpp.o
+2026-12-18T10:12:43.9666506Z [24/93] Building CXX object src/CMakeFiles/opendsp.dir/tuning/fft_cost_model.cpp.o
+2026-12-18T10:12:44.1716896Z [25/93] Linking CXX static library lib/libgtest.a
+2026-12-18T10:12:45.9056429Z [26/93] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+2026-12-18T10:12:46.3006856Z [27/93] Building CXX object tests/alloc/counter/CMakeFiles/opendsp_alloc_counter.dir/alloc_counter_sanitizer.cpp.o
+2026-12-18T10:12:48.8267452Z [28/93] Building CXX object src/CMakeFiles/opendsp.dir/graph/graph.cpp.o
+2026-12-18T10:12:48.9121144Z [29/93] Linking CXX static library src/libopendsp.a
+2026-12-18T10:12:49.2818721Z [30/93] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
+2026-12-18T10:12:50.1563497Z [31/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_aligned_allocator.cpp.o
+2026-12-18T10:12:52.9664654Z [32/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_unit_root.cpp.o
+2026-12-18T10:12:57.9267001Z [33/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_dft.cpp.o
+2026-12-18T10:13:01.6796856Z [34/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_real_fft.cpp.o
+2026-12-18T10:13:05.3116583Z [35/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_windows.cpp.o
+2026-12-18T10:13:06.4285937Z [36/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_fft.cpp.o
+2026-12-18T10:13:10.2946082Z [37/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_convolution.cpp.o
+2026-12-18T10:13:12.9297280Z [38/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_stft.cpp.o
+2026-12-18T10:13:17.4444702Z [39/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_filters.cpp.o
+2026-12-18T10:13:18.3605262Z [40/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_spectral.cpp.o
+2026-12-18T10:13:20.6802079Z [41/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_fft_any_length.cpp.o
+2026-12-18T10:13:24.1002922Z [42/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_generate_dct.cpp.o
+2026-12-18T10:13:25.6346169Z [43/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_streaming.cpp.o
+2026-12-18T10:13:28.8662015Z [44/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_audio_adaptive.cpp.o
+2026-12-18T10:13:30.1246750Z [45/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_simd.cpp.o
+2026-12-18T10:13:31.9426279Z [46/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_threads.cpp.o
+2026-12-18T10:13:36.3310071Z [47/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_cuda.cpp.o
+2026-12-18T10:13:37.9556175Z [48/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_graph.cpp.o
+2026-12-18T10:13:38.7976746Z [49/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_rows.cpp.o
+2026-12-18T10:13:40.8743781Z [50/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_phase92.cpp.o
+2026-12-18T10:13:42.7356525Z [51/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_concurrency.cpp.o
+2026-12-18T10:13:47.8426609Z [52/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_guard_pages.cpp.o
+2026-12-18T10:13:48.3239700Z [53/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_phase98_concurrency.cpp.o
+2026-12-18T10:13:48.3969760Z [54/93] Linking CXX static library lib/libgmock.a
+2026-12-18T10:13:48.9644524Z [55/93] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_phase98.cpp.o
+2026-12-18T10:13:48.9986267Z [56/93] Linking CXX static library lib/libgtest_main.a
+2026-12-18T10:13:51.0134689Z [57/93] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o
+2026-12-18T10:13:52.2592866Z [58/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_fft.cpp.o
+2026-12-18T10:13:55.7546135Z [59/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_fft.dir/fuzz_driver.cpp.o
+2026-12-18T10:13:56.6701412Z [60/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_filters.dir/fuzz_filters.cpp.o
+2026-12-18T10:13:58.4486932Z [61/93] Building CXX object tests/unit/CMakeFiles/opendsp_alloc_tests.dir/__/alloc/test_allocations.cpp.o
+2026-12-18T10:13:59.5883932Z [62/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_resample.dir/fuzz_resample.cpp.o
+2026-12-18T10:14:00.4759052Z [63/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_filters.dir/fuzz_driver.cpp.o
+2026-12-18T10:14:02.7829300Z [64/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_resample.dir/fuzz_driver.cpp.o
+2026-12-18T10:14:02.8735942Z [65/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_rows.dir/fuzz_rows.cpp.o
+2026-12-18T10:14:04.9763189Z [66/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_rows.dir/fuzz_driver.cpp.o
+2026-12-18T10:14:05.3086527Z [67/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_graph.dir/fuzz_graph.cpp.o
+2026-12-18T10:14:07.6498705Z [68/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_features.dir/fuzz_features.cpp.o
+2026-12-18T10:14:07.8182115Z [69/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_graph.dir/fuzz_driver.cpp.o
+2026-12-18T10:14:10.2183304Z [70/93] Building CXX object tests/fuzz/CMakeFiles/opendsp_fuzz_features.dir/fuzz_driver.cpp.o
+2026-12-18T10:14:12.6102416Z [71/93] Building CXX object benchmarks/CMakeFiles/opendsp_fft_benchmark.dir/fft_benchmark.cpp.o
+2026-12-18T10:14:15.5393673Z [72/93] Building CXX object benchmarks/CMakeFiles/opendsp_phase2_benchmark.dir/phase2_benchmark.cpp.o
+2026-12-18T10:14:16.1876802Z [73/93] Building CXX object benchmarks/CMakeFiles/opendsp_phase3_benchmark.dir/phase3_benchmark.cpp.o
+2026-12-18T10:14:16.5826400Z [74/93] Building CXX object benchmarks/CMakeFiles/opendsp_phase4_benchmark.dir/phase4_benchmark.cpp.o
+2026-12-18T10:14:21.0123919Z [75/93] Building CXX object benchmarks/CMakeFiles/opendsp_audit_benchmark.dir/audit_benchmark.cpp.o
+2026-12-18T10:14:22.2532184Z [76/93] Linking CXX executable tests/unit/opendsp_unit_tests
+2026-12-18T10:14:22.3416164Z [77/93] Building CXX object benchmarks/CMakeFiles/opendsp_phase7_benchmark.dir/phase7_benchmark.cpp.o
+2026-12-18T10:14:22.4079438Z [78/93] Linking CXX static library lib/libgmock_main.a
+2026-12-18T10:14:22.8285921Z [79/93] Linking CXX executable tests/unit/opendsp_alloc_tests
+2026-12-18T10:14:23.0736959Z [80/93] Linking CXX executable tests/fuzz/opendsp_fuzz_fft
+2026-12-18T10:14:23.2947773Z [81/93] Linking CXX executable tests/fuzz/opendsp_fuzz_filters
+2026-12-18T10:14:23.6600001Z [82/93] Linking CXX executable tests/fuzz/opendsp_fuzz_resample
+2026-12-18T10:14:23.7116013Z [83/93] Linking CXX executable tests/fuzz/opendsp_fuzz_rows
+2026-12-18T10:14:23.9243320Z [84/93] Building CXX object benchmarks/CMakeFiles/opendsp_phase5_benchmark.dir/phase5_benchmark.cpp.o
+2026-12-18T10:14:24.1620265Z [85/93] Linking CXX executable tests/fuzz/opendsp_fuzz_features
+2026-12-18T10:14:24.2296102Z [86/93] Linking CXX executable tests/fuzz/opendsp_fuzz_graph
+2026-12-18T10:14:24.3026153Z [87/93] Linking CXX executable benchmarks/opendsp_fft_benchmark
+2026-12-18T10:14:24.5371555Z [88/93] Linking CXX executable benchmarks/opendsp_phase2_benchmark
+2026-12-18T10:14:24.7386193Z [89/93] Linking CXX executable benchmarks/opendsp_phase3_benchmark
+2026-12-18T10:14:24.8025934Z [90/93] Linking CXX executable benchmarks/opendsp_phase4_benchmark
+2026-12-18T10:14:25.0955902Z [91/93] Linking CXX executable benchmarks/opendsp_audit_benchmark
+2026-12-18T10:14:25.1531015Z [92/93] Linking CXX executable benchmarks/opendsp_phase5_benchmark
+2026-12-18T10:14:25.2372185Z [93/93] Linking CXX executable benchmarks/opendsp_phase7_benchmark
+2026-12-18T10:14:25.2438914Z ##[group]Run ctest --test-dir build --output-on-failure --timeout 300
+2026-12-18T10:14:25.2439359Z ctest --test-dir build --output-on-failure --timeout 300
+2026-12-18T10:14:25.2476681Z shell: /usr/bin/bash -e {0}
+2026-12-18T10:14:25.2476900Z ##[endgroup]
+2026-12-18T10:14:25.9619613Z Internal ctest changing into directory: /home/runner/work/OpenDSP/OpenDSP/build
+2026-12-18T10:14:26.0939224Z Test project /home/runner/work/OpenDSP/OpenDSP/build
+2026-12-18T10:14:26.1715889Z         Start   1: AlignedAllocator.DataIsAlignedForEverySize
+2026-12-18T10:14:26.2252080Z   1/318 Test   #1: AlignedAllocator.DataIsAlignedForEverySize ..............................   Passed    0.03 sec
+2026-12-18T10:14:26.2390283Z         Start   2: AlignedAllocator.StaysAlignedAfterGrowth
+2026-12-18T10:14:26.2679133Z   2/318 Test   #2: AlignedAllocator.StaysAlignedAfterGrowth ................................   Passed    0.03 sec
+2026-12-18T10:14:26.2698382Z         Start   3: AlignedAllocator.MoveTransfersOwnershipWithoutCopy
+2026-12-18T10:14:26.3006115Z   3/318 Test   #3: AlignedAllocator.MoveTransfersOwnershipWithoutCopy ......................   Passed    0.03 sec
+2026-12-18T10:14:26.3017976Z         Start   4: AlignedAllocator.RejectsOverflowingRequest
+2026-12-18T10:14:26.3236146Z   4/318 Test   #4: AlignedAllocator.RejectsOverflowingRequest ..............................   Passed    0.02 sec
+2026-12-18T10:14:26.3239669Z         Start   5: UnitRoot.ExactAtQuadrantPoints
+2026-12-18T10:14:26.3576072Z   5/318 Test   #5: UnitRoot.ExactAtQuadrantPoints ..........................................   Passed    0.03 sec
+2026-12-18T10:14:26.3585648Z         Start   6: UnitRoot.ExactSymmetries
+2026-12-18T10:14:26.3855012Z   6/318 Test   #6: UnitRoot.ExactSymmetries ................................................   Passed    0.03 sec
+2026-12-18T10:14:26.3877942Z         Start   7: UnitRoot.ReducesIndexModuloN
+2026-12-18T10:14:26.4177791Z   7/318 Test   #7: UnitRoot.ReducesIndexModuloN ............................................   Passed    0.03 sec
+2026-12-18T10:14:26.4191800Z         Start   8: UnitRoot.AgreesWithDirectEvaluation
+2026-12-18T10:14:26.4469689Z   8/318 Test   #8: UnitRoot.AgreesWithDirectEvaluation .....................................   Passed    0.03 sec
+2026-12-18T10:14:26.4478516Z         Start   9: UnitRoot.GeneratorIsBitIdenticalToDirectEvaluation
+2026-12-18T10:14:26.4788279Z   9/318 Test   #9: UnitRoot.GeneratorIsBitIdenticalToDirectEvaluation ......................   Passed    0.03 sec
+2026-12-18T10:14:26.4789541Z         Start  10: UnitRoot.PiOverFourIsExactlySqrtHalfOnEveryLibm
+2026-12-18T10:14:26.5066852Z  10/318 Test  #10: UnitRoot.PiOverFourIsExactlySqrtHalfOnEveryLibm .........................   Passed    0.03 sec
+2026-12-18T10:14:26.5070512Z         Start  11: Dft.ImpulseGivesFlatSpectrumExactly<float>
+2026-12-18T10:14:26.5388486Z  11/318 Test  #11: Dft.ImpulseGivesFlatSpectrumExactly<float> ..............................   Passed    0.03 sec
+2026-12-18T10:14:26.5405603Z         Start  12: Dft.ComplexExponentialLocalizesToOneBin<float>
+2026-12-18T10:14:26.5717218Z  12/318 Test  #12: Dft.ComplexExponentialLocalizesToOneBin<float> ..........................   Passed    0.03 sec
+2026-12-18T10:14:26.5718633Z         Start  13: Dft.RealInputGivesExactlyHermitianSpectrum<float>
+2026-12-18T10:14:26.6006609Z  13/318 Test  #13: Dft.RealInputGivesExactlyHermitianSpectrum<float> .......................   Passed    0.03 sec
+2026-12-18T10:14:26.6007982Z         Start  14: Dft.RoundTripRecoversInput<float>
+2026-12-18T10:14:26.6340094Z  14/318 Test  #14: Dft.RoundTripRecoversInput<float> .......................................   Passed    0.04 sec
+2026-12-18T10:14:26.6341414Z         Start  15: Dft.NormalizationModesScaleConsistently<float>
+2026-12-18T10:14:26.6628926Z  15/318 Test  #15: Dft.NormalizationModesScaleConsistently<float> ..........................   Passed    0.03 sec
+2026-12-18T10:14:26.6629899Z         Start  16: Dft.RejectsInvalidArguments<float>
+2026-12-18T10:14:26.6964689Z  16/318 Test  #16: Dft.RejectsInvalidArguments<float> ......................................   Passed    0.03 sec
+2026-12-18T10:14:26.6966155Z         Start  17: Dft.ImpulseGivesFlatSpectrumExactly<double>
+2026-12-18T10:14:26.7242683Z  17/318 Test  #17: Dft.ImpulseGivesFlatSpectrumExactly<double> .............................   Passed    0.03 sec
+2026-12-18T10:14:26.7246994Z         Start  18: Dft.ComplexExponentialLocalizesToOneBin<double>
+2026-12-18T10:14:26.7616994Z  18/318 Test  #18: Dft.ComplexExponentialLocalizesToOneBin<double> .........................   Passed    0.04 sec
+2026-12-18T10:14:26.7618116Z         Start  19: Dft.RealInputGivesExactlyHermitianSpectrum<double>
+2026-12-18T10:14:26.7907898Z  19/318 Test  #19: Dft.RealInputGivesExactlyHermitianSpectrum<double> ......................   Passed    0.03 sec
+2026-12-18T10:14:26.7915846Z         Start  20: Dft.RoundTripRecoversInput<double>
+2026-12-18T10:14:26.8236889Z  20/318 Test  #20: Dft.RoundTripRecoversInput<double> ......................................   Passed    0.03 sec
+2026-12-18T10:14:26.8238074Z         Start  21: Dft.NormalizationModesScaleConsistently<double>
+2026-12-18T10:14:26.8517143Z  21/318 Test  #21: Dft.NormalizationModesScaleConsistently<double> .........................   Passed    0.03 sec
+2026-12-18T10:14:26.8535923Z         Start  22: Dft.RejectsInvalidArguments<double>
+2026-12-18T10:14:26.8822589Z  22/318 Test  #22: Dft.RejectsInvalidArguments<double> .....................................   Passed    0.03 sec
+2026-12-18T10:14:26.8823304Z         Start  23: Fft.RejectsInvalidSizes<float>
+2026-12-18T10:14:26.9086529Z  23/318 Test  #23: Fft.RejectsInvalidSizes<float> ..........................................   Passed    0.03 sec
+2026-12-18T10:14:26.9103500Z         Start  24: Fft.SizeOneIsIdentity<float>
+2026-12-18T10:14:26.9343203Z  24/318 Test  #24: Fft.SizeOneIsIdentity<float> ............................................   Passed    0.02 sec
+2026-12-18T10:14:26.9365425Z         Start  25: Fft.ImpulseGivesFlatSpectrumExactly<float>
+2026-12-18T10:14:26.9671812Z  25/318 Test  #25: Fft.ImpulseGivesFlatSpectrumExactly<float> ..............................   Passed    0.03 sec
+2026-12-18T10:14:26.9702794Z         Start  26: Fft.DelayedImpulseGivesLinearPhase<float>
+2026-12-18T10:14:26.9944195Z  26/318 Test  #26: Fft.DelayedImpulseGivesLinearPhase<float> ...............................   Passed    0.03 sec
+2026-12-18T10:14:26.9951784Z         Start  27: Fft.ComplexExponentialLocalizesToOneBin<float>
+2026-12-18T10:14:27.0499088Z  27/318 Test  #27: Fft.ComplexExponentialLocalizesToOneBin<float> ..........................   Passed    0.05 sec
+2026-12-18T10:14:27.0500206Z         Start  28: Fft.AgreesWithDirectDft<float>
+2026-12-18T10:14:27.0963518Z  28/318 Test  #28: Fft.AgreesWithDirectDft<float> ..........................................   Passed    0.05 sec
+2026-12-18T10:14:27.0989205Z         Start  29: Fft.RoundTripRecoversInput<float>
+2026-12-18T10:14:27.3234357Z  29/318 Test  #29: Fft.RoundTripRecoversInput<float> .......................................   Passed    0.23 sec
+2026-12-18T10:14:27.3235675Z         Start  30: Fft.ParsevalIdentityHolds<float>
+2026-12-18T10:14:27.3786289Z  30/318 Test  #30: Fft.ParsevalIdentityHolds<float> ........................................   Passed    0.05 sec
+2026-12-18T10:14:27.3794305Z         Start  31: Fft.TraversalsAreBitIdentical<float>
+2026-12-18T10:14:27.7905167Z  31/318 Test  #31: Fft.TraversalsAreBitIdentical<float> ....................................   Passed    0.41 sec
+2026-12-18T10:14:27.7906460Z         Start  32: Fft.InPlaceMatchesOutOfPlaceBitwise<float>
+2026-12-18T10:14:28.8845220Z  32/318 Test  #32: Fft.InPlaceMatchesOutOfPlaceBitwise<float> ..............................   Passed    1.09 sec
+2026-12-18T10:14:28.8846268Z         Start  33: Fft.NormalizationsDifferOnlyByFinalScale<float>
+2026-12-18T10:14:28.9136210Z  33/318 Test  #33: Fft.NormalizationsDifferOnlyByFinalScale<float> .........................   Passed    0.03 sec
+2026-12-18T10:14:28.9167332Z         Start  34: Fft.RejectsMismatchedOrOverlappingSpans<float>
+2026-12-18T10:14:28.9479401Z  34/318 Test  #34: Fft.RejectsMismatchedOrOverlappingSpans<float> ..........................   Passed    0.03 sec
+2026-12-18T10:14:28.9496157Z         Start  35: Fft.NonFiniteInputReachesEveryBin<float>
+2026-12-18T10:14:28.9797522Z  35/318 Test  #35: Fft.NonFiniteInputReachesEveryBin<float> ................................   Passed    0.03 sec
+2026-12-18T10:14:28.9798933Z         Start  36: Fft.RepeatedAndCopiedPlansAreDeterministic<float>
+2026-12-18T10:14:29.0145356Z  36/318 Test  #36: Fft.RepeatedAndCopiedPlansAreDeterministic<float> .......................   Passed    0.03 sec
+2026-12-18T10:14:29.0146416Z         Start  37: Fft.ConcurrentExecutionIsSafe<float>
+2026-12-18T10:14:29.2716173Z  37/318 Test  #37: Fft.ConcurrentExecutionIsSafe<float> ....................................   Passed    0.26 sec
+2026-12-18T10:14:29.2725623Z         Start  38: Fft.ConvenienceFunctionsMatchPlan<float>
+2026-12-18T10:14:29.3031273Z  38/318 Test  #38: Fft.ConvenienceFunctionsMatchPlan<float> ................................   Passed    0.03 sec
+2026-12-18T10:14:29.3045798Z         Start  39: Fft.RejectsInvalidSizes<double>
+2026-12-18T10:14:29.3329677Z  39/318 Test  #39: Fft.RejectsInvalidSizes<double> .........................................   Passed    0.03 sec
+2026-12-18T10:14:29.3335844Z         Start  40: Fft.SizeOneIsIdentity<double>
+2026-12-18T10:14:29.3606060Z  40/318 Test  #40: Fft.SizeOneIsIdentity<double> ...........................................   Passed    0.03 sec
+2026-12-18T10:14:29.3625422Z         Start  41: Fft.ImpulseGivesFlatSpectrumExactly<double>
+2026-12-18T10:14:29.3922855Z  41/318 Test  #41: Fft.ImpulseGivesFlatSpectrumExactly<double> .............................   Passed    0.03 sec
+2026-12-18T10:14:29.3925385Z         Start  42: Fft.DelayedImpulseGivesLinearPhase<double>
+2026-12-18T10:14:29.4207235Z  42/318 Test  #42: Fft.DelayedImpulseGivesLinearPhase<double> ..............................   Passed    0.03 sec
+2026-12-18T10:14:29.4211111Z         Start  43: Fft.ComplexExponentialLocalizesToOneBin<double>
+2026-12-18T10:14:29.4803683Z  43/318 Test  #43: Fft.ComplexExponentialLocalizesToOneBin<double> .........................   Passed    0.06 sec
+2026-12-18T10:14:29.4804971Z         Start  44: Fft.AgreesWithDirectDft<double>
+2026-12-18T10:14:29.5275140Z  44/318 Test  #44: Fft.AgreesWithDirectDft<double> .........................................   Passed    0.05 sec
+2026-12-18T10:14:29.5276779Z         Start  45: Fft.RoundTripRecoversInput<double>
+2026-12-18T10:14:29.7573917Z  45/318 Test  #45: Fft.RoundTripRecoversInput<double> ......................................   Passed    0.23 sec
+2026-12-18T10:14:29.7575314Z         Start  46: Fft.ParsevalIdentityHolds<double>
+2026-12-18T10:14:29.8127799Z  46/318 Test  #46: Fft.ParsevalIdentityHolds<double> .......................................   Passed    0.05 sec
+2026-12-18T10:14:29.8129008Z         Start  47: Fft.TraversalsAreBitIdentical<double>
+2026-12-18T10:14:30.2624561Z  47/318 Test  #47: Fft.TraversalsAreBitIdentical<double> ...................................   Passed    0.45 sec
+2026-12-18T10:14:30.2626046Z         Start  48: Fft.InPlaceMatchesOutOfPlaceBitwise<double>
+2026-12-18T10:14:31.4444357Z  48/318 Test  #48: Fft.InPlaceMatchesOutOfPlaceBitwise<double> .............................   Passed    1.18 sec
+2026-12-18T10:14:31.4445792Z         Start  49: Fft.NormalizationsDifferOnlyByFinalScale<double>
+2026-12-18T10:14:31.4728981Z  49/318 Test  #49: Fft.NormalizationsDifferOnlyByFinalScale<double> ........................   Passed    0.03 sec
+2026-12-18T10:14:31.4748427Z         Start  50: Fft.RejectsMismatchedOrOverlappingSpans<double>
+2026-12-18T10:14:31.5049425Z  50/318 Test  #50: Fft.RejectsMismatchedOrOverlappingSpans<double> .........................   Passed    0.03 sec
+2026-12-18T10:14:31.5054174Z         Start  51: Fft.NonFiniteInputReachesEveryBin<double>
+2026-12-18T10:14:31.5315423Z  51/318 Test  #51: Fft.NonFiniteInputReachesEveryBin<double> ...............................   Passed    0.03 sec
+2026-12-18T10:14:31.5316389Z         Start  52: Fft.RepeatedAndCopiedPlansAreDeterministic<double>
+2026-12-18T10:14:31.5711137Z  52/318 Test  #52: Fft.RepeatedAndCopiedPlansAreDeterministic<double> ......................   Passed    0.04 sec
+2026-12-18T10:14:31.5712292Z         Start  53: Fft.ConcurrentExecutionIsSafe<double>
+2026-12-18T10:14:31.8371446Z  53/318 Test  #53: Fft.ConcurrentExecutionIsSafe<double> ...................................   Passed    0.27 sec
+2026-12-18T10:14:31.8372774Z         Start  54: Fft.ConvenienceFunctionsMatchPlan<double>
+2026-12-18T10:14:31.8700574Z  54/318 Test  #54: Fft.ConvenienceFunctionsMatchPlan<double> ...............................   Passed    0.03 sec
+2026-12-18T10:14:31.8701867Z         Start  55: FftAccuracy.FloatAgreesWithDoubleWithinErrorBounds
+2026-12-18T10:14:32.0240818Z  55/318 Test  #55: FftAccuracy.FloatAgreesWithDoubleWithinErrorBounds ......................   Passed    0.16 sec
+2026-12-18T10:14:32.0243757Z         Start  56: RealFft.SmallCasesAreExact<float>
+2026-12-18T10:14:32.0523220Z  56/318 Test  #56: RealFft.SmallCasesAreExact<float> .......................................   Passed    0.03 sec
+2026-12-18T10:14:32.0524545Z         Start  57: RealFft.MatchesComplexFftWithinBound<float>
+2026-12-18T10:14:32.1701741Z  57/318 Test  #57: RealFft.MatchesComplexFftWithinBound<float> .............................   Passed    0.12 sec
+2026-12-18T10:14:32.1702884Z         Start  58: RealFft.RoundTripRecoversInput<float>
+2026-12-18T10:14:32.3263538Z  58/318 Test  #58: RealFft.RoundTripRecoversInput<float> ...................................   Passed    0.16 sec
+2026-12-18T10:14:32.3264699Z         Start  59: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<float>
+2026-12-18T10:14:32.3582788Z  59/318 Test  #59: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<float> ......................   Passed    0.03 sec
+2026-12-18T10:14:32.3606954Z         Start  60: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<float>
+2026-12-18T10:14:32.3915117Z  60/318 Test  #60: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<float> ...............   Passed    0.03 sec
+2026-12-18T10:14:32.3919247Z         Start  61: RealFft.RejectsInvalidArguments<float>
+2026-12-18T10:14:32.4299963Z  61/318 Test  #61: RealFft.RejectsInvalidArguments<float> ..................................   Passed    0.02 sec
+2026-12-18T10:14:32.4300738Z         Start  62: RealFft.SmallCasesAreExact<double>
+2026-12-18T10:14:32.4396304Z  62/318 Test  #62: RealFft.SmallCasesAreExact<double> ......................................   Passed    0.03 sec
+2026-12-18T10:14:32.4415648Z         Start  63: RealFft.MatchesComplexFftWithinBound<double>
+2026-12-18T10:14:32.5932883Z  63/318 Test  #63: RealFft.MatchesComplexFftWithinBound<double> ............................   Passed    0.16 sec
+2026-12-18T10:14:32.5935966Z         Start  64: RealFft.RoundTripRecoversInput<double>
+2026-12-18T10:14:32.7514752Z  64/318 Test  #64: RealFft.RoundTripRecoversInput<double> ..................................   Passed    0.16 sec
+2026-12-18T10:14:32.7532500Z         Start  65: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<double>
+2026-12-18T10:14:32.7873075Z  65/318 Test  #65: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<double> .....................   Passed    0.03 sec
+2026-12-18T10:14:32.7874435Z         Start  66: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<double>
+2026-12-18T10:14:32.8217179Z  66/318 Test  #66: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<double> ..............   Passed    0.03 sec
+2026-12-18T10:14:32.8218336Z         Start  67: RealFft.RejectsInvalidArguments<double>
+2026-12-18T10:14:32.8513118Z  67/318 Test  #67: RealFft.RejectsInvalidArguments<double> .................................   Passed    0.03 sec
+2026-12-18T10:14:32.8517051Z         Start  68: Windows.SymmetricWindowsAreExactlySymmetric<float>
+2026-12-18T10:14:32.8872732Z  68/318 Test  #68: Windows.SymmetricWindowsAreExactlySymmetric<float> ......................   Passed    0.04 sec
+2026-12-18T10:14:32.8874536Z         Start  69: Windows.PeriodicIsTruncatedSymmetric<float>
+2026-12-18T10:14:32.9201754Z  69/318 Test  #69: Windows.PeriodicIsTruncatedSymmetric<float> .............................   Passed    0.03 sec
+2026-12-18T10:14:32.9202894Z         Start  70: Windows.HannHasExactZerosAndPeak<float>
+2026-12-18T10:14:32.9462097Z  70/318 Test  #70: Windows.HannHasExactZerosAndPeak<float> .................................   Passed    0.03 sec
+2026-12-18T10:14:32.9463187Z         Start  71: Windows.EquivalentNoiseBandwidthMatchesTheory<float>
+2026-12-18T10:14:32.9767186Z  71/318 Test  #71: Windows.EquivalentNoiseBandwidthMatchesTheory<float> ....................   Passed    0.03 sec
+2026-12-18T10:14:32.9768414Z         Start  72: Windows.KaiserLimitsAndValidation<float>
+2026-12-18T10:14:33.0106919Z  72/318 Test  #72: Windows.KaiserLimitsAndValidation<float> ................................   Passed    0.03 sec
+2026-12-18T10:14:33.0115998Z         Start  73: Windows.SymmetricWindowsAreExactlySymmetric<double>
+2026-12-18T10:14:33.0414499Z  73/318 Test  #73: Windows.SymmetricWindowsAreExactlySymmetric<double> .....................   Passed    0.03 sec
+2026-12-18T10:14:33.0416400Z         Start  74: Windows.PeriodicIsTruncatedSymmetric<double>
+2026-12-18T10:14:33.0646755Z  74/318 Test  #74: Windows.PeriodicIsTruncatedSymmetric<double> ............................   Passed    0.02 sec
+2026-12-18T10:14:33.0665539Z         Start  75: Windows.HannHasExactZerosAndPeak<double>
+2026-12-18T10:14:33.0946953Z  75/318 Test  #75: Windows.HannHasExactZerosAndPeak<double> ................................   Passed    0.03 sec
+2026-12-18T10:14:33.0958704Z         Start  76: Windows.EquivalentNoiseBandwidthMatchesTheory<double>
+2026-12-18T10:14:33.1218464Z  76/318 Test  #76: Windows.EquivalentNoiseBandwidthMatchesTheory<double> ...................   Passed    0.03 sec
+2026-12-18T10:14:33.1219628Z         Start  77: Windows.KaiserLimitsAndValidation<double>
+2026-12-18T10:14:33.1497892Z  77/318 Test  #77: Windows.KaiserLimitsAndValidation<double> ...............................   Passed    0.03 sec
+2026-12-18T10:14:33.1513046Z         Start  78: BesselI0.MatchesHighPrecisionValues
+2026-12-18T10:14:33.1796382Z  78/318 Test  #78: BesselI0.MatchesHighPrecisionValues .....................................   Passed    0.03 sec
+2026-12-18T10:14:33.1805508Z         Start  79: Convolution.DirectIsExactForSmallIntegers<float>
+2026-12-18T10:14:33.2101295Z  79/318 Test  #79: Convolution.DirectIsExactForSmallIntegers<float> ........................   Passed    0.03 sec
+2026-12-18T10:14:33.2102392Z         Start  80: Convolution.FftMethodWithinErrorBound<float>
+2026-12-18T10:14:33.3306471Z  80/318 Test  #80: Convolution.FftMethodWithinErrorBound<float> ............................   Passed    0.12 sec
+2026-12-18T10:14:33.3307519Z         Start  81: Convolution.DirectWithinInnerProductBound<float>
+2026-12-18T10:14:33.3662967Z  81/318 Test  #81: Convolution.DirectWithinInnerProductBound<float> ........................   Passed    0.04 sec
+2026-12-18T10:14:33.3670266Z         Start  82: Convolution.CircularConvolutionShiftsByImpulse<float>
+2026-12-18T10:14:33.3968393Z  82/318 Test  #82: Convolution.CircularConvolutionShiftsByImpulse<float> ...................   Passed    0.03 sec
+2026-12-18T10:14:33.3986095Z         Start  83: Convolution.CorrelationMatchesDefinition<float>
+2026-12-18T10:14:33.4267228Z  83/318 Test  #83: Convolution.CorrelationMatchesDefinition<float> .........................   Passed    0.03 sec
+2026-12-18T10:14:33.4285625Z         Start  84: Convolution.AutomaticChoiceIsOneOfTheMethods<float>
+2026-12-18T10:14:33.4487968Z  84/318 Test  #84: Convolution.AutomaticChoiceIsOneOfTheMethods<float> .....................   Passed    0.02 sec
+2026-12-18T10:14:33.4505416Z         Start  85: Convolution.RejectsInvalidArguments<float>
+2026-12-18T10:14:33.4728325Z  85/318 Test  #85: Convolution.RejectsInvalidArguments<float> ..............................   Passed    0.02 sec
+2026-12-18T10:14:33.4729260Z         Start  86: Convolution.DirectIsExactForSmallIntegers<double>
+2026-12-18T10:14:33.4998542Z  86/318 Test  #86: Convolution.DirectIsExactForSmallIntegers<double> .......................   Passed    0.03 sec
+2026-12-18T10:14:33.5015628Z         Start  87: Convolution.FftMethodWithinErrorBound<double>
+2026-12-18T10:14:33.6532891Z  87/318 Test  #87: Convolution.FftMethodWithinErrorBound<double> ...........................   Passed    0.16 sec
+2026-12-18T10:14:33.6534046Z         Start  88: Convolution.DirectWithinInnerProductBound<double>
+2026-12-18T10:14:33.6796197Z  88/318 Test  #88: Convolution.DirectWithinInnerProductBound<double> .......................   Passed    0.02 sec
+2026-12-18T10:14:33.6800273Z         Start  89: Convolution.CircularConvolutionShiftsByImpulse<double>
+2026-12-18T10:14:33.7095452Z  89/318 Test  #89: Convolution.CircularConvolutionShiftsByImpulse<double> ..................   Passed    0.03 sec
+2026-12-18T10:14:33.7110717Z         Start  90: Convolution.CorrelationMatchesDefinition<double>
+2026-12-18T10:14:33.7358256Z  90/318 Test  #90: Convolution.CorrelationMatchesDefinition<double> ........................   Passed    0.03 sec
+2026-12-18T10:14:33.7375584Z         Start  91: Convolution.AutomaticChoiceIsOneOfTheMethods<double>
+2026-12-18T10:14:33.7636149Z  91/318 Test  #91: Convolution.AutomaticChoiceIsOneOfTheMethods<double> ....................   Passed    0.03 sec
+2026-12-18T10:14:33.7640043Z         Start  92: Convolution.RejectsInvalidArguments<double>
+2026-12-18T10:14:33.7921022Z  92/318 Test  #92: Convolution.RejectsInvalidArguments<double> .............................   Passed    0.03 sec
+2026-12-18T10:14:33.7922278Z         Start  93: StftTest.FrameArithmetic<float>
+2026-12-18T10:14:33.8189143Z  93/318 Test  #93: StftTest.FrameArithmetic<float> .........................................   Passed    0.03 sec
+2026-12-18T10:14:33.8195133Z         Start  94: StftTest.RowsAreRealFftsOfWindowedFrames<float>
+2026-12-18T10:14:33.8423259Z  94/318 Test  #94: StftTest.RowsAreRealFftsOfWindowedFrames<float> .........................   Passed    0.03 sec
+2026-12-18T10:14:33.8424671Z         Start  95: StftTest.SynthesisInvertsAnalysis<float>
+2026-12-18T10:14:33.8837560Z  95/318 Test  #95: StftTest.SynthesisInvertsAnalysis<float> ................................   Passed    0.04 sec
+2026-12-18T10:14:33.8838649Z         Start  96: StftTest.UnrecoverableSamplesAreZero<float>
+2026-12-18T10:14:33.9110825Z  96/318 Test  #96: StftTest.UnrecoverableSamplesAreZero<float> .............................   Passed    0.03 sec
+2026-12-18T10:14:33.9111907Z         Start  97: StftTest.ColaAndNolaConditions<float>
+2026-12-18T10:14:33.9402003Z  97/318 Test  #97: StftTest.ColaAndNolaConditions<float> ...................................   Passed    0.03 sec
+2026-12-18T10:14:33.9428208Z         Start  98: StftTest.RejectsInvalidArguments<float>
+2026-12-18T10:14:33.9726403Z  98/318 Test  #98: StftTest.RejectsInvalidArguments<float> .................................   Passed    0.03 sec
+2026-12-18T10:14:33.9727377Z         Start  99: StftTest.FrameArithmetic<double>
+2026-12-18T10:14:34.0010216Z  99/318 Test  #99: StftTest.FrameArithmetic<double> ........................................   Passed    0.03 sec
+2026-12-18T10:14:34.0045468Z         Start 100: StftTest.RowsAreRealFftsOfWindowedFrames<double>
+2026-12-18T10:14:34.0332487Z 100/318 Test #100: StftTest.RowsAreRealFftsOfWindowedFrames<double> ........................   Passed    0.03 sec
+2026-12-18T10:14:34.0333472Z         Start 101: StftTest.SynthesisInvertsAnalysis<double>
+2026-12-18T10:14:34.0761585Z 101/318 Test #101: StftTest.SynthesisInvertsAnalysis<double> ...............................   Passed    0.04 sec
+2026-12-18T10:14:34.0762907Z         Start 102: StftTest.UnrecoverableSamplesAreZero<double>
+2026-12-18T10:14:34.1041809Z 102/318 Test #102: StftTest.UnrecoverableSamplesAreZero<double> ............................   Passed    0.03 sec
+2026-12-18T10:14:34.1085613Z         Start 103: StftTest.ColaAndNolaConditions<double>
+2026-12-18T10:14:34.1356499Z 103/318 Test #103: StftTest.ColaAndNolaConditions<double> ..................................   Passed    0.03 sec
+2026-12-18T10:14:34.1376378Z         Start 104: StftTest.RejectsInvalidArguments<double>
+2026-12-18T10:14:34.1640207Z 104/318 Test #104: StftTest.RejectsInvalidArguments<double> ................................   Passed    0.03 sec
+2026-12-18T10:14:34.1658413Z         Start 105: Filters.FirImpulseResponseIsTheTaps<float>
+2026-12-18T10:14:34.1985861Z 105/318 Test #105: Filters.FirImpulseResponseIsTheTaps<float> ..............................   Passed    0.03 sec
+2026-12-18T10:14:34.1986965Z         Start 106: Filters.SosMatchesThePlainRecursionBitForBit<float>
+2026-12-18T10:14:34.2338671Z 106/318 Test #106: Filters.SosMatchesThePlainRecursionBitForBit<float> .....................   Passed    0.03 sec
+2026-12-18T10:14:34.2339675Z         Start 107: Filters.BlockProcessingIsBitIdentical<float>
+2026-12-18T10:14:34.2696249Z 107/318 Test #107: Filters.BlockProcessingIsBitIdentical<float> ............................   Passed    0.03 sec
+2026-12-18T10:14:34.2715617Z         Start 108: Filters.FirstOrderRecursionIsExact<float>
+2026-12-18T10:14:34.2939307Z 108/318 Test #108: Filters.FirstOrderRecursionIsExact<float> ...............................   Passed    0.02 sec
+2026-12-18T10:14:34.2955733Z         Start 109: Filters.RejectsInvalidCoefficients<float>
+2026-12-18T10:14:34.3199192Z 109/318 Test #109: Filters.RejectsInvalidCoefficients<float> ...............................   Passed    0.03 sec
+2026-12-18T10:14:34.3205896Z         Start 110: Filters.FirImpulseResponseIsTheTaps<double>
+2026-12-18T10:14:34.3477783Z 110/318 Test #110: Filters.FirImpulseResponseIsTheTaps<double> .............................   Passed    0.03 sec
+2026-12-18T10:14:34.3505727Z         Start 111: Filters.SosMatchesThePlainRecursionBitForBit<double>
+2026-12-18T10:14:34.3830169Z 111/318 Test #111: Filters.SosMatchesThePlainRecursionBitForBit<double> ....................   Passed    0.04 sec
+2026-12-18T10:14:34.3831318Z         Start 112: Filters.BlockProcessingIsBitIdentical<double>
+2026-12-18T10:14:34.4219633Z 112/318 Test #112: Filters.BlockProcessingIsBitIdentical<double> ...........................   Passed    0.04 sec
+2026-12-18T10:14:34.4237472Z         Start 113: Filters.FirstOrderRecursionIsExact<double>
+2026-12-18T10:14:34.4497551Z 113/318 Test #113: Filters.FirstOrderRecursionIsExact<double> ..............................   Passed    0.03 sec
+2026-12-18T10:14:34.4511812Z         Start 114: Filters.RejectsInvalidCoefficients<double>
+2026-12-18T10:14:34.4793564Z 114/318 Test #114: Filters.RejectsInvalidCoefficients<double> ..............................   Passed    0.03 sec
+2026-12-18T10:14:34.4815916Z         Start 115: FilterDesignAudit.ZpkToSosKeepsZerosAtInfinityAndMatchesPairsOneToOne
+2026-12-18T10:14:34.5110087Z 115/318 Test #115: FilterDesignAudit.ZpkToSosKeepsZerosAtInfinityAndMatchesPairsOneToOne ...   Passed    0.03 sec
+2026-12-18T10:14:34.5130003Z         Start 116: FilterDesign.ButterworthIsThreeDecibelsDownAtTheEdges
+2026-12-18T10:14:34.5423956Z 116/318 Test #116: FilterDesign.ButterworthIsThreeDecibelsDownAtTheEdges ...................   Passed    0.03 sec
+2026-12-18T10:14:34.5431362Z         Start 117: FilterDesign.RippleLevelsMatchSpecification
+2026-12-18T10:14:34.5828703Z 117/318 Test #117: FilterDesign.RippleLevelsMatchSpecification .............................   Passed    0.04 sec
+2026-12-18T10:14:34.5829846Z         Start 118: FilterDesign.EllipticStopbandIsEquiripple
+2026-12-18T10:14:34.6232545Z 118/318 Test #118: FilterDesign.EllipticStopbandIsEquiripple ...............................   Passed    0.04 sec
+2026-12-18T10:14:34.6233627Z         Start 119: FilterDesign.SharpEllipticMeetsSpecification
+2026-12-18T10:14:34.6696339Z 119/318 Test #119: FilterDesign.SharpEllipticMeetsSpecification ............................   Passed    0.04 sec
+2026-12-18T10:14:34.6700339Z         Start 120: FilterDesign.SosResponseEqualsZpkResponse
+2026-12-18T10:14:34.7003343Z 120/318 Test #120: FilterDesign.SosResponseEqualsZpkResponse ...............................   Passed    0.03 sec
+2026-12-18T10:14:34.7004664Z         Start 121: FilterDesign.FirWindowMethod
+2026-12-18T10:14:34.7306193Z 121/318 Test #121: FilterDesign.FirWindowMethod ............................................   Passed    0.03 sec
+2026-12-18T10:14:34.7335349Z         Start 122: FilterDesign.RejectsInvalidSpecifications
+2026-12-18T10:14:34.7556232Z 122/318 Test #122: FilterDesign.RejectsInvalidSpecifications ...............................   Passed    0.03 sec
+2026-12-18T10:14:34.7585905Z         Start 123: FilterAnalysis.PolynomialRoots
+2026-12-18T10:14:34.7875324Z 123/318 Test #123: FilterAnalysis.PolynomialRoots ..........................................   Passed    0.03 sec
+2026-12-18T10:14:34.7896439Z         Start 124: FilterAnalysis.StabilityTests
+2026-12-18T10:14:34.8196152Z 124/318 Test #124: FilterAnalysis.StabilityTests ...........................................   Passed    0.03 sec
+2026-12-18T10:14:34.8205270Z         Start 125: SosFilterFloat.RunsInDoubleArithmetic
+2026-12-18T10:14:34.8602346Z 125/318 Test #125: SosFilterFloat.RunsInDoubleArithmetic ...................................   Passed    0.04 sec
+2026-12-18T10:14:34.8603428Z         Start 126: SosFilterFloat.NarrowBandLowpassKeepsItsDcGain
+2026-12-18T10:14:34.8951366Z 126/318 Test #126: SosFilterFloat.NarrowBandLowpassKeepsItsDcGain ..........................   Passed    0.03 sec
+2026-12-18T10:14:34.8975525Z         Start 127: Spectral.PeriodogramSatisfiesParseval<float>
+2026-12-18T10:14:34.9224367Z 127/318 Test #127: Spectral.PeriodogramSatisfiesParseval<float> ............................   Passed    0.03 sec
+2026-12-18T10:14:34.9241563Z         Start 128: Spectral.CentredSinusoidReadsItsPower<float>
+2026-12-18T10:14:34.9506204Z 128/318 Test #128: Spectral.CentredSinusoidReadsItsPower<float> ............................   Passed    0.03 sec
+2026-12-18T10:14:34.9513917Z         Start 129: Spectral.WelchIsCrossSpectrumOfSignalWithItself<float>
+2026-12-18T10:14:34.9836201Z 129/318 Test #129: Spectral.WelchIsCrossSpectrumOfSignalWithItself<float> ..................   Passed    0.03 sec
+2026-12-18T10:14:34.9837303Z         Start 130: Spectral.WelchAveragesSegmentPeriodograms<float>
+2026-12-18T10:14:35.0076236Z 130/318 Test #130: Spectral.WelchAveragesSegmentPeriodograms<float> ........................   Passed    0.02 sec
+2026-12-18T10:14:35.0085350Z         Start 131: Spectral.CoherenceOfScaledCopyIsOne<float>
+2026-12-18T10:14:35.0437069Z 131/318 Test #131: Spectral.CoherenceOfScaledCopyIsOne<float> ..............................   Passed    0.04 sec
+2026-12-18T10:14:35.0556165Z         Start 132: Spectral.RejectsInvalidArguments<float>
+2026-12-18T10:14:35.0783421Z 132/318 Test #132: Spectral.RejectsInvalidArguments<float> .................................   Passed    0.03 sec
+2026-12-18T10:14:35.0785480Z         Start 133: Spectral.PeriodogramSatisfiesParseval<double>
+2026-12-18T10:14:35.1036199Z 133/318 Test #133: Spectral.PeriodogramSatisfiesParseval<double> ...........................   Passed    0.03 sec
+2026-12-18T10:14:35.1055448Z         Start 134: Spectral.CentredSinusoidReadsItsPower<double>
+2026-12-18T10:14:35.1420059Z 134/318 Test #134: Spectral.CentredSinusoidReadsItsPower<double> ...........................   Passed    0.03 sec
+2026-12-18T10:14:35.1532487Z         Start 135: Spectral.WelchIsCrossSpectrumOfSignalWithItself<double>
+2026-12-18T10:14:35.1665964Z 135/318 Test #135: Spectral.WelchIsCrossSpectrumOfSignalWithItself<double> .................   Passed    0.04 sec
+2026-12-18T10:14:35.1670275Z         Start 136: Spectral.WelchAveragesSegmentPeriodograms<double>
+2026-12-18T10:14:35.1946639Z 136/318 Test #136: Spectral.WelchAveragesSegmentPeriodograms<double> .......................   Passed    0.03 sec
+2026-12-18T10:14:35.1947760Z         Start 137: Spectral.CoherenceOfScaledCopyIsOne<double>
+2026-12-18T10:14:35.2276638Z 137/318 Test #137: Spectral.CoherenceOfScaledCopyIsOne<double> .............................   Passed    0.03 sec
+2026-12-18T10:14:35.2315473Z         Start 138: Spectral.RejectsInvalidArguments<double>
+2026-12-18T10:14:35.2575041Z 138/318 Test #138: Spectral.RejectsInvalidArguments<double> ................................   Passed    0.03 sec
+2026-12-18T10:14:35.2576241Z         Start 139: FftAnyLength.ChoosesAlgorithmBySize
+2026-12-18T10:14:35.2886409Z 139/318 Test #139: FftAnyLength.ChoosesAlgorithmBySize .....................................   Passed    0.03 sec
+2026-12-18T10:14:35.2887444Z         Start 140: FftAnyLength.MatchesDirectDftForEveryLength<float>
+2026-12-18T10:14:35.4220060Z 140/318 Test #140: FftAnyLength.MatchesDirectDftForEveryLength<float> ......................   Passed    0.13 sec
+2026-12-18T10:14:35.4221217Z         Start 141: FftAnyLength.LargeSizesFloatAgreesWithDouble<float>
+2026-12-18T10:14:36.1017502Z 141/318 Test #141: FftAnyLength.LargeSizesFloatAgreesWithDouble<float> .....................   Passed    0.68 sec
+2026-12-18T10:14:36.1026168Z         Start 142: FftAnyLength.RoundTripAndNormalizations<float>
+2026-12-18T10:14:36.1343246Z 142/318 Test #142: FftAnyLength.RoundTripAndNormalizations<float> ..........................   Passed    0.03 sec
+2026-12-18T10:14:36.1348465Z         Start 143: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<float>
+2026-12-18T10:14:36.1661547Z 143/318 Test #143: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<float> ..........   Passed    0.03 sec
+2026-12-18T10:14:36.1676056Z         Start 144: FftAnyLength.MixedRadixImpulseIsExact<float>
+2026-12-18T10:14:36.2007360Z 144/318 Test #144: FftAnyLength.MixedRadixImpulseIsExact<float> ............................   Passed    0.03 sec
+2026-12-18T10:14:36.2008154Z         Start 145: FftAnyLength.RealFftForAnyLength<float>
+2026-12-18T10:14:36.2446954Z 145/318 Test #145: FftAnyLength.RealFftForAnyLength<float> .................................   Passed    0.04 sec
+2026-12-18T10:14:36.2448140Z         Start 146: FftAnyLength.MatchesDirectDftForEveryLength<double>
+2026-12-18T10:14:36.3647382Z 146/318 Test #146: FftAnyLength.MatchesDirectDftForEveryLength<double> .....................   Passed    0.13 sec
+2026-12-18T10:14:36.3649794Z         Start 147: FftAnyLength.LargeSizesFloatAgreesWithDouble<double>
+2026-12-18T10:14:37.0515140Z 147/318 Test #147: FftAnyLength.LargeSizesFloatAgreesWithDouble<double> ....................   Passed    0.69 sec
+2026-12-18T10:14:37.0522178Z         Start 148: FftAnyLength.RoundTripAndNormalizations<double>
+2026-12-18T10:14:37.0832874Z 148/318 Test #148: FftAnyLength.RoundTripAndNormalizations<double> .........................   Passed    0.03 sec
+2026-12-18T10:14:37.0834160Z         Start 149: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<double>
+2026-12-18T10:14:37.1177374Z 149/318 Test #149: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<double> .........   Passed    0.03 sec
+2026-12-18T10:14:37.1178847Z         Start 150: FftAnyLength.MixedRadixImpulseIsExact<double>
+2026-12-18T10:14:37.1445328Z 150/318 Test #150: FftAnyLength.MixedRadixImpulseIsExact<double> ...........................   Passed    0.03 sec
+2026-12-18T10:14:37.1468391Z         Start 151: FftAnyLength.RealFftForAnyLength<double>
+2026-12-18T10:14:37.1855873Z 151/318 Test #151: FftAnyLength.RealFftForAnyLength<double> ................................   Passed    0.04 sec
+2026-12-18T10:14:37.1856860Z         Start 152: Generate.SinePhaseDoesNotDrift
+2026-12-18T10:14:37.6038282Z 152/318 Test #152: Generate.SinePhaseDoesNotDrift ..........................................   Passed    0.42 sec
+2026-12-18T10:14:37.6039344Z         Start 153: Generate.PeriodicWaveformsMatchTheirDefinitions
+2026-12-18T10:14:37.6297858Z 153/318 Test #153: Generate.PeriodicWaveformsMatchTheirDefinitions .........................   Passed    0.03 sec
+2026-12-18T10:14:37.6312129Z         Start 154: Generate.DegenerateChirpIsACosine
+2026-12-18T10:14:37.6569587Z 154/318 Test #154: Generate.DegenerateChirpIsACosine .......................................   Passed    0.03 sec
+2026-12-18T10:14:37.6589246Z         Start 155: Generate.WhiteNoiseIsDeterministicWithCorrectMoments
+2026-12-18T10:14:37.8108207Z 155/318 Test #155: Generate.WhiteNoiseIsDeterministicWithCorrectMoments ....................   Passed    0.15 sec
+2026-12-18T10:14:37.8109298Z         Start 156: Generate.PinkNoiseHasOneOverFSpectrum
+2026-12-18T10:14:38.1049011Z 156/318 Test #156: Generate.PinkNoiseHasOneOverFSpectrum ...................................   Passed    0.29 sec
+2026-12-18T10:14:38.1055738Z         Start 157: Phase3.DctMatchesDefinitionAndInverts<float>
+2026-12-18T10:14:38.1603939Z 157/318 Test #157: Phase3.DctMatchesDefinitionAndInverts<float> ............................   Passed    0.06 sec
+2026-12-18T10:14:38.1615839Z         Start 158: Phase3.AnalyticSignalOfCosineIsComplexExponential<float>
+2026-12-18T10:14:38.1908259Z 158/318 Test #158: Phase3.AnalyticSignalOfCosineIsComplexExponential<float> ................   Passed    0.03 sec
+2026-12-18T10:14:38.1909480Z         Start 159: Phase3.GoertzelMatchesDftBin<float>
+2026-12-18T10:14:38.2141172Z 159/318 Test #159: Phase3.GoertzelMatchesDftBin<float> .....................................   Passed    0.03 sec
+2026-12-18T10:14:38.2155452Z         Start 160: Phase3.DctMatchesDefinitionAndInverts<double>
+2026-12-18T10:14:38.2692382Z 160/318 Test #160: Phase3.DctMatchesDefinitionAndInverts<double> ...........................   Passed    0.05 sec
+2026-12-18T10:14:38.2693725Z         Start 161: Phase3.AnalyticSignalOfCosineIsComplexExponential<double>
+2026-12-18T10:14:38.3002412Z 161/318 Test #161: Phase3.AnalyticSignalOfCosineIsComplexExponential<double> ...............   Passed    0.03 sec
+2026-12-18T10:14:38.3003434Z         Start 162: Phase3.GoertzelMatchesDftBin<double>
+2026-12-18T10:14:38.3285439Z 162/318 Test #162: Phase3.GoertzelMatchesDftBin<double> ....................................   Passed    0.03 sec
+2026-12-18T10:14:38.3303590Z         Start 163: SpscRingBuffer.PartialWritesAndReadsSignalBackpressure
+2026-12-18T10:14:38.3566029Z 163/318 Test #163: SpscRingBuffer.PartialWritesAndReadsSignalBackpressure ..................   Passed    0.03 sec
+2026-12-18T10:14:38.3573365Z         Start 164: SpscRingBuffer.TwoThreadsTransferEveryItemInOrder
+2026-12-18T10:14:38.5079580Z 164/318 Test #164: SpscRingBuffer.TwoThreadsTransferEveryItemInOrder .......................   Passed    0.15 sec
+2026-12-18T10:14:38.5085069Z         Start 165: FftFirFilter.ChoosesThePowerOfTwoAboveBlockPlusTaps
+2026-12-18T10:14:38.5335704Z 165/318 Test #165: FftFirFilter.ChoosesThePowerOfTwoAboveBlockPlusTaps .....................   Passed    0.02 sec
+2026-12-18T10:14:38.5345591Z         Start 166: FftFir.MatchesDirectFirWithinBound<float>
+2026-12-18T10:14:38.6084407Z 166/318 Test #166: FftFir.MatchesDirectFirWithinBound<float> ...............................   Passed    0.08 sec
+2026-12-18T10:14:38.6085751Z         Start 167: FftFir.BlockInvariantInPlaceAndValidated<float>
+2026-12-18T10:14:38.6458193Z 167/318 Test #167: FftFir.BlockInvariantInPlaceAndValidated<float> .........................   Passed    0.04 sec
+2026-12-18T10:14:38.6459317Z         Start 168: FftFir.MatchesDirectFirWithinBound<double>
+2026-12-18T10:14:38.7255066Z 168/318 Test #168: FftFir.MatchesDirectFirWithinBound<double> ..............................   Passed    0.08 sec
+2026-12-18T10:14:38.7256151Z         Start 169: FftFir.BlockInvariantInPlaceAndValidated<double>
+2026-12-18T10:14:38.7595813Z 169/318 Test #169: FftFir.BlockInvariantInPlaceAndValidated<double> ........................   Passed    0.03 sec
+2026-12-18T10:14:38.7596877Z         Start 170: Audio.MelScalesMatchDefinitions
+2026-12-18T10:14:38.7833794Z 170/318 Test #170: Audio.MelScalesMatchDefinitions .........................................   Passed    0.02 sec
+2026-12-18T10:14:38.7855395Z         Start 171: Audio.LinearFilterbankIsPartitionOfUnity
+2026-12-18T10:14:38.8145044Z 171/318 Test #171: Audio.LinearFilterbankIsPartitionOfUnity ................................   Passed    0.03 sec
+2026-12-18T10:14:38.8151434Z         Start 172: Audio.FilterBankProductEqualsTheFullSumExactly
+2026-12-18T10:14:38.8499189Z 172/318 Test #172: Audio.FilterBankProductEqualsTheFullSumExactly ..........................   Passed    0.03 sec
+2026-12-18T10:14:38.8518809Z         Start 173: Audio.PlansMatchAllocatingFunctionsExactly
+2026-12-18T10:14:38.8909061Z 173/318 Test #173: Audio.PlansMatchAllocatingFunctionsExactly ..............................   Passed    0.04 sec
+2026-12-18T10:14:38.8928263Z         Start 174: Audio.FrameCountRejectsZeroHopAndZeroLength
+2026-12-18T10:14:38.9193959Z 174/318 Test #174: Audio.FrameCountRejectsZeroHopAndZeroLength .............................   Passed    0.03 sec
+2026-12-18T10:14:38.9215648Z         Start 175: Audio.YinFindsFundamentalOfHarmonicSignal
+2026-12-18T10:14:39.0156614Z 175/318 Test #175: Audio.YinFindsFundamentalOfHarmonicSignal ...............................   Passed    0.10 sec
+2026-12-18T10:14:39.0157667Z         Start 176: Audio.YinMarksNoiseUnvoiced
+2026-12-18T10:14:39.0629036Z 176/318 Test #176: Audio.YinMarksNoiseUnvoiced .............................................   Passed    0.05 sec
+2026-12-18T10:14:39.0630851Z         Start 177: Audio.VoiceActivityFindsBursts
+2026-12-18T10:14:39.0906282Z 177/318 Test #177: Audio.VoiceActivityFindsBursts ..........................................   Passed    0.03 sec
+2026-12-18T10:14:39.0910245Z         Start 178: Resample.StreamingMatchesUpfirdnAndIsBlockInvariant
+2026-12-18T10:14:39.1289773Z 178/318 Test #178: Resample.StreamingMatchesUpfirdnAndIsBlockInvariant .....................   Passed    0.04 sec
+2026-12-18T10:14:39.1290847Z         Start 179: Resample.PolyMatchesNaiveScipyDefinitionOverTheWholeOutput
+2026-12-18T10:14:39.1619090Z 179/318 Test #179: Resample.PolyMatchesNaiveScipyDefinitionOverTheWholeOutput ..............   Passed    0.03 sec
+2026-12-18T10:14:39.1620153Z         Start 180: Adaptive.FiltersIdentifyAnUnknownSystem
+2026-12-18T10:14:39.2040946Z 180/318 Test #180: Adaptive.FiltersIdentifyAnUnknownSystem .................................   Passed    0.04 sec
+2026-12-18T10:14:39.2041922Z         Start 181: Adaptive.RlsConvergesForQuietInputs
+2026-12-18T10:14:39.3274178Z 181/318 Test #181: Adaptive.RlsConvergesForQuietInputs .....................................   Passed    0.12 sec
+2026-12-18T10:14:39.3275521Z         Start 182: Adaptive.EchoCancellerReachesThirtyDbErle
+2026-12-18T10:14:39.4175179Z 182/318 Test #182: Adaptive.EchoCancellerReachesThirtyDbErle ...............................   Passed    0.09 sec
+2026-12-18T10:14:39.4176313Z         Start 183: Adaptive.KalmanRejectsWronglySizedMatrices
+2026-12-18T10:14:39.4445931Z 183/318 Test #183: Adaptive.KalmanRejectsWronglySizedMatrices ..............................   Passed    0.03 sec
+2026-12-18T10:14:39.4457272Z         Start 184: Adaptive.KalmanTracksConstantVelocity
+2026-12-18T10:14:39.4990903Z 184/318 Test #184: Adaptive.KalmanTracksConstantVelocity ...................................   Passed    0.05 sec
+2026-12-18T10:14:39.4991939Z         Start 185: Adaptive.LevinsonAndWienerSolveTheNormalEquations
+2026-12-18T10:14:39.5608888Z 185/318 Test #185: Adaptive.LevinsonAndWienerSolveTheNormalEquations .......................   Passed    0.06 sec
+2026-12-18T10:14:39.5610287Z         Start 186: Adaptive.KalmanUpdateMatchesClosedForm
+2026-12-18T10:14:39.5918858Z 186/318 Test #186: Adaptive.KalmanUpdateMatchesClosedForm ..................................   Passed    0.03 sec
+2026-12-18T10:14:39.5919870Z         Start 187: Simd.AutomaticPicksASupportedLevel
+2026-12-18T10:14:39.6185887Z 187/318 Test #187: Simd.AutomaticPicksASupportedLevel ......................................   Passed    0.03 sec
+2026-12-18T10:14:39.6205232Z         Start 188: Simd.AArch64SelectsNeon
+2026-12-18T10:14:39.6473625Z 188/318 Test #188: Simd.AArch64SelectsNeon .................................................***Skipped   0.03 sec
+2026-12-18T10:14:39.6485868Z         Start 189: Simd.AllLevelsAreBitIdenticalToScalar<float>
+2026-12-18T10:14:40.9046282Z 189/318 Test #189: Simd.AllLevelsAreBitIdenticalToScalar<float> ............................   Passed    1.26 sec
+2026-12-18T10:14:40.9047312Z         Start 190: Simd.BluesteinIsBitIdenticalAcrossLevels<float>
+2026-12-18T10:14:40.9625590Z 190/318 Test #190: Simd.BluesteinIsBitIdenticalAcrossLevels<float> .........................   Passed    0.06 sec
+2026-12-18T10:14:40.9626699Z         Start 191: Simd.FirKernelsAreBitIdentical<float>
+2026-12-18T10:14:41.0188892Z 191/318 Test #191: Simd.FirKernelsAreBitIdentical<float> ...................................   Passed    0.06 sec
+2026-12-18T10:14:41.0190120Z         Start 192: Simd.AllLevelsAreBitIdenticalToScalar<double>
+2026-12-18T10:14:42.5085035Z 192/318 Test #192: Simd.AllLevelsAreBitIdenticalToScalar<double> ...........................   Passed    1.49 sec
+2026-12-18T10:14:42.5086078Z         Start 193: Simd.BluesteinIsBitIdenticalAcrossLevels<double>
+2026-12-18T10:14:42.5790290Z 193/318 Test #193: Simd.BluesteinIsBitIdenticalAcrossLevels<double> ........................   Passed    0.07 sec
+2026-12-18T10:14:42.5797259Z         Start 194: Simd.FirKernelsAreBitIdentical<double>
+2026-12-18T10:14:42.6451057Z 194/318 Test #194: Simd.FirKernelsAreBitIdentical<double> ..................................   Passed    0.07 sec
+2026-12-18T10:14:42.6453061Z         Start 195: SimdSubnormal.KernelsAgreeOnSubnormalData<float>
+2026-12-18T10:14:42.6786339Z 195/318 Test #195: SimdSubnormal.KernelsAgreeOnSubnormalData<float> ........................   Passed    0.03 sec
+2026-12-18T10:14:42.6805342Z         Start 196: SimdSubnormal.KernelsAgreeOnSubnormalData<double>
+2026-12-18T10:14:42.7117197Z 196/318 Test #196: SimdSubnormal.KernelsAgreeOnSubnormalData<double> .......................   Passed    0.03 sec
+2026-12-18T10:14:42.7118169Z         Start 197: ThreadPool.VisitsEveryIndexExactlyOnce
+2026-12-18T10:14:42.7546739Z 197/318 Test #197: ThreadPool.VisitsEveryIndexExactlyOnce ..................................   Passed    0.04 sec
+2026-12-18T10:14:42.7565773Z         Start 198: ThreadPool.PropagatesExceptionsAndRunsNestedCallsSerially
+2026-12-18T10:14:42.7902347Z 198/318 Test #198: ThreadPool.PropagatesExceptionsAndRunsNestedCallsSerially ...............   Passed    0.04 sec
+2026-12-18T10:14:42.7903484Z         Start 199: ThreadPool.ParallelFftSplitCoversEveryStageForAnyPoolSize
+2026-12-18T10:14:42.8222207Z 199/318 Test #199: ThreadPool.ParallelFftSplitCoversEveryStageForAnyPoolSize ...............   Passed    0.03 sec
+2026-12-18T10:14:42.8223562Z         Start 200: ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial
+2026-12-18T10:14:44.1339596Z 200/318 Test #200: ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial .............   Passed    1.31 sec
+2026-12-18T10:14:44.1340650Z         Start 201: Threads.ParallelTransformIsBitIdenticalToSerial<float>
+2026-12-18T10:14:47.0916448Z 201/318 Test #201: Threads.ParallelTransformIsBitIdenticalToSerial<float> ..................   Passed    2.96 sec
+2026-12-18T10:14:47.0926319Z         Start 202: Threads.BatchIsBitIdenticalToRowByRow<float>
+2026-12-18T10:14:47.5627747Z 202/318 Test #202: Threads.BatchIsBitIdenticalToRowByRow<float> ............................   Passed    0.47 sec
+2026-12-18T10:14:47.5628893Z         Start 203: Threads.ParallelTransformIsBitIdenticalToSerial<double>
+2026-12-18T10:14:51.2099712Z 203/318 Test #203: Threads.ParallelTransformIsBitIdenticalToSerial<double> .................   Passed    3.65 sec
+2026-12-18T10:14:51.2100851Z         Start 204: Threads.BatchIsBitIdenticalToRowByRow<double>
+2026-12-18T10:14:51.6357875Z 204/318 Test #204: Threads.BatchIsBitIdenticalToRowByRow<double> ...........................   Passed    0.43 sec
+2026-12-18T10:14:51.6358914Z         Start 205: Cuda.ReportsDevice
+2026-12-18T10:14:51.6638046Z 205/318 Test #205: Cuda.ReportsDevice ......................................................***Skipped   0.03 sec
+2026-12-18T10:14:51.6658734Z         Start 206: Cuda.RejectsInvalidArguments
+2026-12-18T10:14:51.6966184Z 206/318 Test #206: Cuda.RejectsInvalidArguments ............................................***Skipped   0.03 sec
+2026-12-18T10:14:51.6970627Z         Start 207: Cuda.ReportsMissingBackendCleanly
+2026-12-18T10:14:51.7260168Z 207/318 Test #207: Cuda.ReportsMissingBackendCleanly .......................................   Passed    0.03 sec
+2026-12-18T10:14:51.7278990Z         Start 208: Cuda.DeviceGuardRestoresThePreviousDevice
+2026-12-18T10:14:51.7582374Z 208/318 Test #208: Cuda.DeviceGuardRestoresThePreviousDevice ...............................***Skipped   0.03 sec
+2026-12-18T10:14:51.7583518Z         Start 209: Cuda.ExecuteRejectsBatchesWhoseSizeWraps
+2026-12-18T10:14:51.7859635Z 209/318 Test #209: Cuda.ExecuteRejectsBatchesWhoseSizeWraps ................................***Skipped   0.03 sec
+2026-12-18T10:14:51.7860792Z         Start 210: Cuda.BufferByteCountsThatWrapAreRejected
+2026-12-18T10:14:51.8146272Z 210/318 Test #210: Cuda.BufferByteCountsThatWrapAreRejected ................................***Skipped   0.03 sec
+2026-12-18T10:14:51.8166839Z         Start 211: Cuda.MovedFromPlanThrowsInsteadOfDereferencingNull
+2026-12-18T10:14:51.8472374Z 211/318 Test #211: Cuda.MovedFromPlanThrowsInsteadOfDereferencingNull ......................***Skipped   0.03 sec
+2026-12-18T10:14:51.8473516Z         Start 212: Cuda.FreshPlansAreReadyForNonBlockingStreams
+2026-12-18T10:14:51.8756046Z 212/318 Test #212: Cuda.FreshPlansAreReadyForNonBlockingStreams ............................***Skipped   0.03 sec
+2026-12-18T10:14:51.8785041Z         Start 213: Cuda.CpuOnlyBuildThrowsFromEveryEntryPoint
+2026-12-18T10:14:51.9096713Z 213/318 Test #213: Cuda.CpuOnlyBuildThrowsFromEveryEntryPoint ..............................   Passed    0.03 sec
+2026-12-18T10:14:51.9101745Z         Start 214: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>
+2026-12-18T10:14:51.9386434Z 214/318 Test #214: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float> ......................***Skipped   0.03 sec
+2026-12-18T10:14:51.9397169Z         Start 215: CudaFft.DeviceBuffersStreamsAndLargeBatches<float>
+2026-12-18T10:14:51.9666058Z 215/318 Test #215: CudaFft.DeviceBuffersStreamsAndLargeBatches<float> ......................***Skipped   0.03 sec
+2026-12-18T10:14:51.9675537Z         Start 216: CudaFft.BitIdenticalOnSubnormalData<float>
+2026-12-18T10:14:51.9977774Z 216/318 Test #216: CudaFft.BitIdenticalOnSubnormalData<float> ..............................***Skipped   0.03 sec
+2026-12-18T10:14:51.9996224Z         Start 217: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>
+2026-12-18T10:14:52.0295775Z 217/318 Test #217: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double> .....................***Skipped   0.03 sec
+2026-12-18T10:14:52.0301426Z         Start 218: CudaFft.DeviceBuffersStreamsAndLargeBatches<double>
+2026-12-18T10:14:52.0512147Z 218/318 Test #218: CudaFft.DeviceBuffersStreamsAndLargeBatches<double> .....................***Skipped   0.02 sec
+2026-12-18T10:14:52.0538322Z         Start 219: CudaFft.BitIdenticalOnSubnormalData<double>
+2026-12-18T10:14:52.0811879Z 219/318 Test #219: CudaFft.BitIdenticalOnSubnormalData<double> .............................***Skipped   0.03 sec
+2026-12-18T10:14:52.0825648Z         Start 220: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<float>
+2026-12-18T10:14:52.1076171Z 220/318 Test #220: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<float> .............   Passed    0.02 sec
+2026-12-18T10:14:52.1080109Z         Start 221: GraphTest.FusionDoesNotChangeTheOutput<float>
+2026-12-18T10:14:52.1357096Z 221/318 Test #221: GraphTest.FusionDoesNotChangeTheOutput<float> ...........................   Passed    0.03 sec
+2026-12-18T10:14:52.1375662Z         Start 222: GraphTest.DiamondWithTwoInputsAndOutputs<float>
+2026-12-18T10:14:52.1625960Z 222/318 Test #222: GraphTest.DiamondWithTwoInputsAndOutputs<float> .........................   Passed    0.03 sec
+2026-12-18T10:14:52.1643908Z         Start 223: GraphTest.ResetRestoresTheInitialState<float>
+2026-12-18T10:14:52.1830942Z 223/318 Test #223: GraphTest.ResetRestoresTheInitialState<float> ...........................   Passed    0.02 sec
+2026-12-18T10:14:52.1848272Z         Start 224: GraphTest.ProfilesEveryStep<float>
+2026-12-18T10:14:52.2171686Z 224/318 Test #224: GraphTest.ProfilesEveryStep<float> ......................................   Passed    0.03 sec
+2026-12-18T10:14:52.2196110Z         Start 225: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<double>
+2026-12-18T10:14:52.2499314Z 225/318 Test #225: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<double> ............   Passed    0.03 sec
+2026-12-18T10:14:52.2519943Z         Start 226: GraphTest.FusionDoesNotChangeTheOutput<double>
+2026-12-18T10:14:52.2800176Z 226/318 Test #226: GraphTest.FusionDoesNotChangeTheOutput<double> ..........................   Passed    0.03 sec
+2026-12-18T10:14:52.2825414Z         Start 227: GraphTest.DiamondWithTwoInputsAndOutputs<double>
+2026-12-18T10:14:52.3058479Z 227/318 Test #227: GraphTest.DiamondWithTwoInputsAndOutputs<double> ........................   Passed    0.03 sec
+2026-12-18T10:14:52.3076060Z         Start 228: GraphTest.ResetRestoresTheInitialState<double>
+2026-12-18T10:14:52.3351665Z 228/318 Test #228: GraphTest.ResetRestoresTheInitialState<double> ..........................   Passed    0.03 sec
+2026-12-18T10:14:52.3358295Z         Start 229: GraphTest.ProfilesEveryStep<double>
+2026-12-18T10:14:52.3676019Z 229/318 Test #229: GraphTest.ProfilesEveryStep<double> .....................................   Passed    0.03 sec
+2026-12-18T10:14:52.3695333Z         Start 230: Graph.RejectsInvalidUse
+2026-12-18T10:14:52.3935916Z 230/318 Test #230: Graph.RejectsInvalidUse .................................................   Passed    0.03 sec
+2026-12-18T10:14:52.3963489Z         Start 231: Graph.FirMethodChoiceFollowsTheBuiltinCostModel
+2026-12-18T10:14:52.4186147Z 231/318 Test #231: Graph.FirMethodChoiceFollowsTheBuiltinCostModel .........................   Passed    0.03 sec
+2026-12-18T10:14:52.4200321Z         Start 232: RowView.RejectsOverlappingRowsAndNullData
+2026-12-18T10:14:52.4446367Z 232/318 Test #232: RowView.RejectsOverlappingRowsAndNullData ...............................   Passed    0.03 sec
+2026-12-18T10:14:52.4464667Z         Start 233: RowView.OverlapRulesAllowOnlyExactInPlaceOrDisjoint
+2026-12-18T10:14:52.4679106Z 233/318 Test #233: RowView.OverlapRulesAllowOnlyExactInPlaceOrDisjoint .....................   Passed    0.02 sec
+2026-12-18T10:14:52.4680166Z         Start 234: RowView.ReadOnlyRowsMayOverlapWritableRowsMayNot
+2026-12-18T10:14:52.4973691Z 234/318 Test #234: RowView.ReadOnlyRowsMayOverlapWritableRowsMayNot ........................   Passed    0.03 sec
+2026-12-18T10:14:52.4990806Z         Start 235: RowView.RejectsExtentsThatOverflowTheAddressSpace
+2026-12-18T10:14:52.5293898Z 235/318 Test #235: RowView.RejectsExtentsThatOverflowTheAddressSpace .......................   Passed    0.03 sec
+2026-12-18T10:14:52.5295102Z         Start 236: RowView.EmptyRowsNeverOffsetANullPointer
+2026-12-18T10:14:52.5589017Z 236/318 Test #236: RowView.EmptyRowsNeverOffsetANullPointer ................................   Passed    0.03 sec
+2026-12-18T10:14:52.5605638Z         Start 237: RowView.InPlaceMustMatchTypeLengthAndStride
+2026-12-18T10:14:52.5856451Z 237/318 Test #237: RowView.InPlaceMustMatchTypeLengthAndStride .............................   Passed    0.03 sec
+2026-12-18T10:14:52.5878273Z         Start 238: ForEachRow.VisitsEveryRowOnceSeriallyAndOnAPool
+2026-12-18T10:14:52.6206196Z 238/318 Test #238: ForEachRow.VisitsEveryRowOnceSeriallyAndOnAPool .........................   Passed    0.03 sec
+2026-12-18T10:14:52.6207305Z         Start 239: FilterBank.StridedBlocksEqualPerChannelFiltersExactly
+2026-12-18T10:14:52.6555542Z 239/318 Test #239: FilterBank.StridedBlocksEqualPerChannelFiltersExactly ...................   Passed    0.03 sec
+2026-12-18T10:14:52.6556775Z         Start 240: FilterBank.InPlaceEqualsOutOfPlaceAndChannelsAreIndependent
+2026-12-18T10:14:52.6862977Z 240/318 Test #240: FilterBank.InPlaceEqualsOutOfPlaceAndChannelsAreIndependent .............   Passed    0.03 sec
+2026-12-18T10:14:52.6864099Z         Start 241: FilterBank.ValidatesShapesAndOverlap
+2026-12-18T10:14:52.7181553Z 241/318 Test #241: FilterBank.ValidatesShapesAndOverlap ....................................   Passed    0.03 sec
+2026-12-18T10:14:52.7184252Z         Start 242: FilterBank.ConcurrentBanksOnDistinctThreads
+2026-12-18T10:14:52.7654072Z 242/318 Test #242: FilterBank.ConcurrentBanksOnDistinctThreads .............................   Passed    0.05 sec
+2026-12-18T10:14:52.7655424Z         Start 243: Phase92.ThreadPoolRunsEveryItemOnEveryPath
+2026-12-18T10:14:52.7961739Z 243/318 Test #243: Phase92.ThreadPoolRunsEveryItemOnEveryPath ..............................   Passed    0.03 sec
+2026-12-18T10:14:52.7962706Z         Start 244: Phase92.MovedFromGraphIsEmptyAndThrows
+2026-12-18T10:14:52.8275283Z 244/318 Test #244: Phase92.MovedFromGraphIsEmptyAndThrows ..................................   Passed    0.03 sec
+2026-12-18T10:14:52.8276340Z         Start 245: Phase92.OverlappingWorkspacesAndOutputsAreRejected
+2026-12-18T10:14:52.8590616Z 245/318 Test #245: Phase92.OverlappingWorkspacesAndOutputsAreRejected ......................   Passed    0.03 sec
+2026-12-18T10:14:52.8605908Z         Start 246: Phase92.PlanSizesAreValidatedBeforeInnerPlans
+2026-12-18T10:14:52.8907504Z 246/318 Test #246: Phase92.PlanSizesAreValidatedBeforeInnerPlans ...........................   Passed    0.03 sec
+2026-12-18T10:14:52.8908560Z         Start 247: Phase92.FftPlanReportsWhatItRuns
+2026-12-18T10:14:52.9198389Z 247/318 Test #247: Phase92.FftPlanReportsWhatItRuns ........................................   Passed    0.03 sec
+2026-12-18T10:14:52.9212925Z         Start 248: Phase92.CudaWorkspaceSizeDoesNotWrap
+2026-12-18T10:14:52.9504336Z 248/318 Test #248: Phase92.CudaWorkspaceSizeDoesNotWrap ....................................***Skipped   0.03 sec
+2026-12-18T10:14:52.9505474Z         Start 249: Phase92.SpectrogramBankNeedsFilters
+2026-12-18T10:14:52.9774006Z 249/318 Test #249: Phase92.SpectrogramBankNeedsFilters .....................................   Passed    0.03 sec
+2026-12-18T10:14:52.9775348Z         Start 250: Phase92.ResampleRejectsAbsurdRatiosAndPadsInClosedForm
+2026-12-18T10:14:53.1956936Z 250/318 Test #250: Phase92.ResampleRejectsAbsurdRatiosAndPadsInClosedForm ..................   Passed    0.22 sec
+2026-12-18T10:14:53.1957963Z         Start 251: Phase92.NextSmoothSizeTerminates
+2026-12-18T10:14:53.2255515Z 251/318 Test #251: Phase92.NextSmoothSizeTerminates ........................................   Passed    0.03 sec
+2026-12-18T10:14:53.2265585Z         Start 252: Concurrency.SharedFftPlanWithPrivateWorkspaces
+2026-12-18T10:14:53.3683624Z 252/318 Test #252: Concurrency.SharedFftPlanWithPrivateWorkspaces ..........................   Passed    0.14 sec
+2026-12-18T10:14:53.3684984Z         Start 253: Concurrency.SharedRealFftAndStftPlans
+2026-12-18T10:14:53.6970464Z 253/318 Test #253: Concurrency.SharedRealFftAndStftPlans ...................................   Passed    0.33 sec
+2026-12-18T10:14:53.6971479Z         Start 254: Concurrency.OnePoolUsedFromSeveralThreadsAndNested
+2026-12-18T10:14:53.8533669Z 254/318 Test #254: Concurrency.OnePoolUsedFromSeveralThreadsAndNested ......................   Passed    0.16 sec
+2026-12-18T10:14:53.8535819Z         Start 255: GuardPages.FirKernelsStayInsideTheirBuffers<float>
+2026-12-18T10:14:54.0954080Z 255/318 Test #255: GuardPages.FirKernelsStayInsideTheirBuffers<float> ......................   Passed    0.24 sec
+2026-12-18T10:14:54.0956318Z         Start 256: GuardPages.FirFilterProcess<float>
+2026-12-18T10:14:54.1526455Z 256/318 Test #256: GuardPages.FirFilterProcess<float> ......................................   Passed    0.06 sec
+2026-12-18T10:14:54.1527480Z         Start 257: GuardPages.FftExecute<float>
+2026-12-18T10:14:54.2330619Z 257/318 Test #257: GuardPages.FftExecute<float> ............................................   Passed    0.08 sec
+2026-12-18T10:14:54.2332413Z         Start 258: GuardPages.RealFft<float>
+2026-12-18T10:14:54.2898896Z 258/318 Test #258: GuardPages.RealFft<float> ...............................................   Passed    0.06 sec
+2026-12-18T10:14:54.2899812Z         Start 259: GuardPages.ConvolutionDctSosResampler<float>
+2026-12-18T10:14:54.3364678Z 259/318 Test #259: GuardPages.ConvolutionDctSosResampler<float> ............................   Passed    0.05 sec
+2026-12-18T10:14:54.3366128Z         Start 260: GuardPages.FirKernelsStayInsideTheirBuffers<double>
+2026-12-18T10:14:54.5616490Z 260/318 Test #260: GuardPages.FirKernelsStayInsideTheirBuffers<double> .....................   Passed    0.22 sec
+2026-12-18T10:14:54.5618584Z         Start 261: GuardPages.FirFilterProcess<double>
+2026-12-18T10:14:54.6196185Z 261/318 Test #261: GuardPages.FirFilterProcess<double> .....................................   Passed    0.06 sec
+2026-12-18T10:14:54.6197967Z         Start 262: GuardPages.FftExecute<double>
+2026-12-18T10:14:54.7075417Z 262/318 Test #262: GuardPages.FftExecute<double> ...........................................   Passed    0.09 sec
+2026-12-18T10:14:54.7083234Z         Start 263: GuardPages.RealFft<double>
+2026-12-18T10:14:54.7622560Z 263/318 Test #263: GuardPages.RealFft<double> ..............................................   Passed    0.05 sec
+2026-12-18T10:14:54.7623507Z         Start 264: GuardPages.ConvolutionDctSosResampler<double>
+2026-12-18T10:14:54.8074164Z 264/318 Test #264: GuardPages.ConvolutionDctSosResampler<double> ...........................   Passed    0.04 sec
+2026-12-18T10:14:54.8075340Z         Start 265: Phase98.YinRejectsALagRangeLargerThanTheFrame
+2026-12-18T10:14:54.8634360Z 265/318 Test #265: Phase98.YinRejectsALagRangeLargerThanTheFrame ...........................   Passed    0.06 sec
+2026-12-18T10:14:54.8636502Z         Start 266: Phase98.LevinsonRejectsAnOrderWhoseSuccessorWraps
+2026-12-18T10:14:54.8927939Z 266/318 Test #266: Phase98.LevinsonRejectsAnOrderWhoseSuccessorWraps .......................   Passed    0.03 sec
+2026-12-18T10:14:54.8945270Z         Start 267: Phase98.MovedFromGraphProcessThrows
+2026-12-18T10:14:54.9226154Z 267/318 Test #267: Phase98.MovedFromGraphProcessThrows .....................................   Passed    0.03 sec
+2026-12-18T10:14:54.9243675Z         Start 268: Phase98.AdaptiveFloatParametersAreValidatedAfterNarrowing
+2026-12-18T10:14:54.9522988Z 268/318 Test #268: Phase98.AdaptiveFloatParametersAreValidatedAfterNarrowing ...............   Passed    0.03 sec
+2026-12-18T10:14:54.9538050Z         Start 269: Phase98.ResamplerRejectsRatiosItCannotRepresent
+2026-12-18T10:14:54.9836406Z 269/318 Test #269: Phase98.ResamplerRejectsRatiosItCannotRepresent .........................   Passed    0.03 sec
+2026-12-18T10:14:54.9840871Z         Start 270: Phase98.StreamingProcessorsRejectPartialOverlap
+2026-12-18T10:14:55.0116417Z 270/318 Test #270: Phase98.StreamingProcessorsRejectPartialOverlap .........................   Passed    0.03 sec
+2026-12-18T10:14:55.0140613Z         Start 271: Phase98.FeaturePlansRejectAWorkspaceOverlappingTheirData
+2026-12-18T10:14:55.0386279Z 271/318 Test #271: Phase98.FeaturePlansRejectAWorkspaceOverlappingTheirData ................   Passed    0.02 sec
+2026-12-18T10:14:55.0405412Z         Start 272: Phase98.GeneratorPhaseStaysBelowOne
+2026-12-18T10:14:55.0625895Z 272/318 Test #272: Phase98.GeneratorPhaseStaysBelowOne .....................................   Passed    0.02 sec
+2026-12-18T10:14:55.0655694Z         Start 273: Phase98.StabilityOfNonFiniteDenominatorsIsFalse
+2026-12-18T10:14:55.0900461Z 273/318 Test #273: Phase98.StabilityOfNonFiniteDenominatorsIsFalse .........................   Passed    0.03 sec
+2026-12-18T10:14:55.0902075Z         Start 274: Phase98.CostModelWithOneBatchColumnStaysInBounds
+2026-12-18T10:14:55.1164132Z 274/318 Test #274: Phase98.CostModelWithOneBatchColumnStaysInBounds ........................   Passed    0.03 sec
+2026-12-18T10:14:55.1190469Z         Start 275: Phase98.FftFirFilterRejectsBlockSizesItCannotPlan
+2026-12-18T10:14:55.1491561Z 275/318 Test #275: Phase98.FftFirFilterRejectsBlockSizesItCannotPlan .......................   Passed    0.03 sec
+2026-12-18T10:14:55.1496102Z         Start 276: Phase98.HighOrderIirDesignsAreFiniteAndStable
+2026-12-18T10:14:55.1937415Z 276/318 Test #276: Phase98.HighOrderIirDesignsAreFiniteAndStable ...........................   Passed    0.04 sec
+2026-12-18T10:14:55.1955411Z         Start 277: Phase98.ResampleRatiosThatNeedHugeFiltersAreRejected
+2026-12-18T10:14:55.2216855Z 277/318 Test #277: Phase98.ResampleRatiosThatNeedHugeFiltersAreRejected ....................   Passed    0.03 sec
+2026-12-18T10:14:55.2235556Z         Start 278: Phase98.SpectrogramRejectsOversizedFramesBeforeAllocating
+2026-12-18T10:14:55.2502453Z 278/318 Test #278: Phase98.SpectrogramRejectsOversizedFramesBeforeAllocating ...............   Passed    0.03 sec
+2026-12-18T10:14:55.2509113Z         Start 279: Phase98.MatrixSizesThatWrapAreRejected
+2026-12-18T10:14:55.2789665Z 279/318 Test #279: Phase98.MatrixSizesThatWrapAreRejected ..................................   Passed    0.03 sec
+2026-12-18T10:14:55.2808471Z         Start 280: Phase98.IirSosIsStableAsReturnedOrRejected
+2026-12-18T10:14:55.3351336Z 280/318 Test #280: Phase98.IirSosIsStableAsReturnedOrRejected ..............................   Passed    0.06 sec
+2026-12-18T10:14:55.3352589Z         Start 281: Phase98.IirSosRejectsTheLibFuzzerDesignOfCiRun1
+2026-12-18T10:14:55.3668367Z 281/318 Test #281: Phase98.IirSosRejectsTheLibFuzzerDesignOfCiRun1 .........................   Passed    0.03 sec
+2026-12-18T10:14:55.3673176Z         Start 282: Phase98.ZeroWindowsAreRejected
+2026-12-18T10:14:55.3983780Z 282/318 Test #282: Phase98.ZeroWindowsAreRejected ..........................................   Passed    0.03 sec
+2026-12-18T10:14:55.3985020Z         Start 283: ConcurrencyStress.MixedTransformsOnSharedPlans
+2026-12-18T10:14:55.5993700Z 283/318 Test #283: ConcurrencyStress.MixedTransformsOnSharedPlans ..........................   Passed    0.20 sec
+2026-12-18T10:14:55.5994993Z         Start 284: ConcurrencyStress.ThreadPoolUnderContentionWithExceptions
+2026-12-18T10:14:55.6560348Z 284/318 Test #284: ConcurrencyStress.ThreadPoolUnderContentionWithExceptions ...............   Passed    0.06 sec
+2026-12-18T10:14:55.6562350Z         Start 285: ConcurrencyStress.PoolLifecyclesInParallel
+2026-12-18T10:14:55.7206643Z 285/318 Test #285: ConcurrencyStress.PoolLifecyclesInParallel ..............................   Passed    0.06 sec
+2026-12-18T10:14:55.7207818Z         Start 286: ConcurrencyStress.IndependentStatefulProcessorsPerThread
+2026-12-18T10:14:55.8158460Z 286/318 Test #286: ConcurrencyStress.IndependentStatefulProcessorsPerThread ................   Passed    0.10 sec
+2026-12-18T10:14:55.8159449Z         Start 287: Allocations.FftPlanExecute
+2026-12-18T10:14:55.8386100Z 287/318 Test #287: Allocations.FftPlanExecute ..............................................   Passed    0.02 sec
+2026-12-18T10:14:55.8389940Z         Start 288: Allocations.FftPlanWithThreadPool
+2026-12-18T10:14:55.8876081Z 288/318 Test #288: Allocations.FftPlanWithThreadPool .......................................   Passed    0.05 sec
+2026-12-18T10:14:55.8895448Z         Start 289: Allocations.RealFftAndDctWithWorkspace
+2026-12-18T10:14:55.9114995Z 289/318 Test #289: Allocations.RealFftAndDctWithWorkspace ..................................   Passed    0.02 sec
+2026-12-18T10:14:55.9136731Z         Start 290: Allocations.StreamingFilters
+2026-12-18T10:14:55.9406683Z 290/318 Test #290: Allocations.StreamingFilters ............................................   Passed    0.03 sec
+2026-12-18T10:14:55.9415298Z         Start 291: Allocations.AdaptiveAndResampler
+2026-12-18T10:14:55.9876013Z 291/318 Test #291: Allocations.AdaptiveAndResampler ........................................   Passed    0.05 sec
+2026-12-18T10:14:55.9876946Z         Start 292: Allocations.FeaturePlansWithWorkspace
+2026-12-18T10:14:56.0173559Z 292/318 Test #292: Allocations.FeaturePlansWithWorkspace ...................................   Passed    0.03 sec
+2026-12-18T10:14:56.0175240Z         Start 293: Allocations.GraphProcess
+2026-12-18T10:14:56.0504419Z 293/318 Test #293: Allocations.GraphProcess ................................................   Passed    0.02 sec
+2026-12-18T10:14:56.0509358Z         Start 294: AllocationInstrumentation.ReportsItsBackend
+2026-12-18T10:14:56.0633460Z 294/318 Test #294: AllocationInstrumentation.ReportsItsBackend .............................   Passed    0.02 sec
+2026-12-18T10:14:56.0635436Z         Start 295: AllocationInstrumentation.EveryAllocationFormIsCountedOnce
+2026-12-18T10:14:56.0955362Z 295/318 Test #295: AllocationInstrumentation.EveryAllocationFormIsCountedOnce ..............   Passed    0.02 sec
+2026-12-18T10:14:56.0986010Z         Start 296: AllocationInstrumentation.NewExpressionsAreCountedOnce
+2026-12-18T10:14:56.1156523Z 296/318 Test #296: AllocationInstrumentation.NewExpressionsAreCountedOnce ..................   Passed    0.02 sec
+2026-12-18T10:14:56.1174020Z         Start 297: AllocationInstrumentation.UnescapedNewExpressionsMayBeOmitted
+2026-12-18T10:14:56.1191991Z 297/318 Test #297: AllocationInstrumentation.UnescapedNewExpressionsMayBeOmitted ...........   Passed    0.02 sec
+2026-12-18T10:14:56.1225420Z         Start 298: AllocationInstrumentation.PositiveControlsAreCounted
+2026-12-18T10:14:56.1474691Z 298/318 Test #298: AllocationInstrumentation.PositiveControlsAreCounted ....................   Passed    0.02 sec
+2026-12-18T10:14:56.1475877Z         Start 299: AllocationInstrumentation.NegativeControlsCountZero
+2026-12-18T10:14:56.1586109Z 299/318 Test #299: AllocationInstrumentation.NegativeControlsCountZero .....................   Passed    0.02 sec
+2026-12-18T10:14:56.1587517Z         Start 300: AllocationInstrumentation.StandardLibraryNothrowAllocationsAreCounted
+2026-12-18T10:14:56.2975751Z 300/318 Test #300: AllocationInstrumentation.StandardLibraryNothrowAllocationsAreCounted ...   Passed    0.14 sec
+2026-12-18T10:14:56.2986409Z         Start 301: AllocationInstrumentation.ZeroSizeAllocationsAreDistinctAndNonNull
+2026-12-18T10:14:56.3154170Z 301/318 Test #301: AllocationInstrumentation.ZeroSizeAllocationsAreDistinctAndNonNull ......   Passed    0.02 sec
+2026-12-18T10:14:56.3157572Z         Start 302: AllocationInstrumentation.ExtendedAlignmentIsHonoured
+2026-12-18T10:14:56.3345198Z 302/318 Test #302: AllocationInstrumentation.ExtendedAlignmentIsHonoured ...................   Passed    0.02 sec
+2026-12-18T10:14:56.3346314Z         Start 303: AllocationInstrumentation.FailureThrowsOrReturnsNull
+2026-12-18T10:14:56.3528726Z 303/318 Test #303: AllocationInstrumentation.FailureThrowsOrReturnsNull ....................***Skipped   0.02 sec
+2026-12-18T10:14:56.3529815Z         Start 304: ThreadPoolResources.ConstructorFailureAtEveryAllocationIsClean
+2026-12-18T10:14:56.4000605Z 304/318 Test #304: ThreadPoolResources.ConstructorFailureAtEveryAllocationIsClean ..........***Skipped   0.03 sec
+2026-12-18T10:14:56.4001652Z         Start 305: ThreadPoolResources.ImpossibleSizeFailsBeforeStartingThreads
+2026-12-18T10:14:56.4087168Z 305/318 Test #305: ThreadPoolResources.ImpossibleSizeFailsBeforeStartingThreads ............   Passed    0.02 sec
+2026-12-18T10:14:56.4088443Z         Start 306: SizeChecksBeforeAllocation.AdaptiveFilterDimensions
+2026-12-18T10:14:56.4362360Z 306/318 Test #306: SizeChecksBeforeAllocation.AdaptiveFilterDimensions .....................***Skipped   0.02 sec
+2026-12-18T10:14:56.4409438Z         Start 307: SizeChecksBeforeAllocation.FilterBankDimensions
+2026-12-18T10:14:56.4410324Z 307/318 Test #307: SizeChecksBeforeAllocation.FilterBankDimensions .........................***Skipped   0.02 sec
+2026-12-18T10:14:56.4656198Z         Start 308: SizeChecksBeforeAllocation.StreamingAndFeaturePlans
+2026-12-18T10:14:56.4657160Z 308/318 Test #308: SizeChecksBeforeAllocation.StreamingAndFeaturePlans .....................***Skipped   0.02 sec
+2026-12-18T10:14:56.4806437Z         Start 309: SizeChecksBeforeAllocation.RefusalItselfIsObserved
+2026-12-18T10:14:56.4807572Z 309/318 Test #309: SizeChecksBeforeAllocation.RefusalItselfIsObserved ......................***Skipped   0.02 sec
+2026-12-18T10:14:56.4809030Z         Start 310: fuzz.fft
+2026-12-18T10:14:57.9957852Z 310/318 Test #310: fuzz.fft ................................................................   Passed    1.52 sec
+2026-12-18T10:14:57.9958702Z         Start 311: fuzz.filters
+2026-12-18T10:14:59.0948864Z 311/318 Test #311: fuzz.filters ............................................................   Passed    1.10 sec
+2026-12-18T10:14:59.0949960Z         Start 312: fuzz.resample
+2026-12-18T10:15:00.6484529Z 312/318 Test #312: fuzz.resample ...........................................................   Passed    1.55 sec
+2026-12-18T10:15:00.6485629Z         Start 313: fuzz.rows
+2026-12-18T10:15:01.7671815Z 313/318 Test #313: fuzz.rows ...............................................................   Passed    1.12 sec
+2026-12-18T10:15:01.7672654Z         Start 314: fuzz.graph
+2026-12-18T10:15:04.2710552Z 314/318 Test #314: fuzz.graph ..............................................................   Passed    2.50 sec
+2026-12-18T10:15:04.2711515Z         Start 315: fuzz.features
+2026-12-18T10:15:06.2494558Z 315/318 Test #315: fuzz.features ...........................................................   Passed    1.98 sec
+2026-12-18T10:15:06.2495640Z         Start 316: fuzz.driver_reports_hang
+2026-12-18T10:15:08.2661034Z 316/318 Test #316: fuzz.driver_reports_hang ................................................   Passed    2.02 sec
+2026-12-18T10:15:08.2662154Z         Start 317: fuzz.driver_reports_uncaught_exception
+2026-12-18T10:15:08.2865535Z 317/318 Test #317: fuzz.driver_reports_uncaught_exception ..................................   Passed    0.02 sec
+2026-12-18T10:15:08.2875065Z         Start 318: fuzz.driver_reports_oversized_allocation
+2026-12-18T10:15:08.4546475Z 318/318 Test #318: fuzz.driver_reports_oversized_allocation ................................   Passed    0.17 sec
+2026-12-18T10:15:08.4555539Z 
+2026-12-18T10:15:08.4561325Z 100% tests passed, 0 tests failed out of 318
+2026-12-18T10:15:08.4561638Z 
+2026-12-18T10:15:08.4562103Z Total Test time (real) =  42.36 sec
+2026-12-18T10:15:08.4564754Z 
+2026-12-18T10:15:08.4565191Z The following tests did not run:
+2026-12-18T10:15:08.4565574Z 	188 - Simd.AArch64SelectsNeon (Skipped)
+2026-12-18T10:15:08.4566181Z 	205 - Cuda.ReportsDevice (Skipped)
+2026-12-18T10:15:08.4566561Z 	206 - Cuda.RejectsInvalidArguments (Skipped)
+2026-12-18T10:15:08.4567051Z 	208 - Cuda.DeviceGuardRestoresThePreviousDevice (Skipped)
+2026-12-18T10:15:08.4567613Z 	209 - Cuda.ExecuteRejectsBatchesWhoseSizeWraps (Skipped)
+2026-12-18T10:15:08.4568122Z 	210 - Cuda.BufferByteCountsThatWrapAreRejected (Skipped)
+2026-12-18T10:15:08.4568704Z 	211 - Cuda.MovedFromPlanThrowsInsteadOfDereferencingNull (Skipped)
+2026-12-18T10:15:08.4569301Z 	212 - Cuda.FreshPlansAreReadyForNonBlockingStreams (Skipped)
+2026-12-18T10:15:08.4569889Z 	214 - CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float> (Skipped)
+2026-12-18T10:15:08.4570403Z 	215 - CudaFft.DeviceBuffersStreamsAndLargeBatches<float> (Skipped)
+2026-12-18T10:15:08.4570750Z 	216 - CudaFft.BitIdenticalOnSubnormalData<float> (Skipped)
+2026-12-18T10:15:08.4571100Z 	217 - CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double> (Skipped)
+2026-12-18T10:15:08.4571469Z 	218 - CudaFft.DeviceBuffersStreamsAndLargeBatches<double> (Skipped)
+2026-12-18T10:15:08.4571805Z 	219 - CudaFft.BitIdenticalOnSubnormalData<double> (Skipped)
+2026-12-18T10:15:08.4572130Z 	248 - Phase92.CudaWorkspaceSizeDoesNotWrap (Skipped)
+2026-12-18T10:15:08.4572479Z 	303 - AllocationInstrumentation.FailureThrowsOrReturnsNull (Skipped)
+2026-12-18T10:15:08.4572916Z 	304 - ThreadPoolResources.ConstructorFailureAtEveryAllocationIsClean (Skipped)
+2026-12-18T10:15:08.4573363Z 	306 - SizeChecksBeforeAllocation.AdaptiveFilterDimensions (Skipped)
+2026-12-18T10:15:08.4573740Z 	307 - SizeChecksBeforeAllocation.FilterBankDimensions (Skipped)
+2026-12-18T10:15:08.4574118Z 	308 - SizeChecksBeforeAllocation.StreamingAndFeaturePlans (Skipped)
+2026-12-18T10:15:08.4574499Z 	309 - SizeChecksBeforeAllocation.RefusalItselfIsObserved (Skipped)
+2026-12-18T10:15:08.5503577Z ##[group]Run bash tools/alloc-elision-probe.sh "$CXX" -O3
+2026-12-18T10:15:08.5503956Z bash tools/alloc-elision-probe.sh "$CXX" -O3
+2026-12-18T10:15:08.5540955Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-18T10:15:08.5541234Z env:
+2026-12-18T10:15:08.5541400Z   CXX: clang++-18
+2026-12-18T10:15:08.5541577Z ##[endgroup]
+2026-12-18T10:15:08.6155048Z compiler: Ubuntu clang version 18.1.3 (1ubuntu1); target: x86_64-pc-linux-gnu; -O3
+2026-12-18T10:15:08.6156449Z   probe                       object   asm   ir
+2026-12-18T10:15:09.2957035Z   probe_scalar_unescaped           0     0    0
+2026-12-18T10:15:09.4301866Z   probe_array_unescaped            0     0    0
+2026-12-18T10:15:09.5687777Z   probe_aligned_unescaped          0     0    0
+2026-12-18T10:15:09.7011617Z   probe_nothrow_unescaped          0     0    0
+2026-12-18T10:15:09.8466305Z   probe_scalar_escaped             1     1    1
+2026-12-18T10:15:09.9742733Z   probe_array_escaped              1     1    1
+2026-12-18T10:15:10.1068487Z   probe_aligned_escaped            1     1    1
+2026-12-18T10:15:10.2419233Z   probe_nothrow_escaped            1     1    1
+2026-12-18T10:15:10.2420261Z allocation references in the escaped scalar probe's assembly:
+2026-12-18T10:15:10.2448814Z     12:	callq	_Znwm@PLT
+2026-12-18T10:15:10.2518470Z ##[group]Run exe=build/tests/unit/opendsp_unit_tests
+2026-12-18T10:15:10.2519018Z exe=build/tests/unit/opendsp_unit_tests
+2026-12-18T10:15:10.2519467Z if [ -f "$exe.exe" ]; then exe="$exe.exe"; fi
+2026-12-18T10:15:10.2520559Z "$exe" --gtest_filter='Simd.AutomaticPicksASupportedLevel:Simd.AArch64SelectsNeon:Simd.FirKernelsAreBitIdentical*'
+2026-12-18T10:15:10.2574341Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-18T10:15:10.2575017Z ##[endgroup]
+2026-12-18T10:15:10.2972896Z Running main() from /home/runner/work/OpenDSP/OpenDSP/build/_deps/googletest-src/googletest/src/gtest_main.cc
+2026-12-18T10:15:10.2974370Z Note: Google Test filter = Simd.AutomaticPicksASupportedLevel:Simd.AArch64SelectsNeon:Simd.FirKernelsAreBitIdentical*
+2026-12-18T10:15:10.2975770Z [==========] Running 2 tests from 1 test suite.
+2026-12-18T10:15:10.2976402Z [----------] Global test environment set-up.
+2026-12-18T10:15:10.2977272Z [----------] 2 tests from Simd
+2026-12-18T10:15:10.2977871Z [ RUN      ] Simd.AutomaticPicksASupportedLevel
+2026-12-18T10:15:10.2978876Z [ info ] SIMD levels available: scalar, avx2, avx512; automatic chooses 2
+2026-12-18T10:15:10.2981315Z [       OK ] Simd.AutomaticPicksASupportedLevel (0 ms)
+2026-12-18T10:15:10.2981756Z [ RUN      ] Simd.AArch64SelectsNeon
+2026-12-18T10:15:10.2982219Z /home/runner/work/OpenDSP/OpenDSP/tests/unit/test_simd.cpp:51: Skipped
+2026-12-18T10:15:10.2982715Z not an AArch64 processor
+2026-12-18T10:15:10.2982893Z 
+2026-12-18T10:15:10.2983104Z [  SKIPPED ] Simd.AArch64SelectsNeon (0 ms)
+2026-12-18T10:15:10.2983480Z [----------] 2 tests from Simd (0 ms total)
+2026-12-18T10:15:10.2983700Z 
+2026-12-18T10:15:10.2983845Z [----------] Global test environment tear-down
+2026-12-18T10:15:10.2984254Z [==========] 2 tests from 1 test suite ran. (0 ms total)
+2026-12-18T10:15:10.2984639Z [  PASSED  ] 1 test.
+2026-12-18T10:15:10.2985782Z [  SKIPPED ] 1 test, listed below:
+2026-12-18T10:15:10.2986130Z [  SKIPPED ] Simd.AArch64SelectsNeon
+2026-12-18T10:15:10.3094725Z Post job cleanup.
+2026-12-18T10:15:10.3922357Z [command]/usr/bin/git version
+2026-12-18T10:15:10.3995490Z git version 2.56.1
+2026-12-18T10:15:10.4026786Z Temporarily overriding HOME='/home/runner/work/_temp/31191f59-d134-4e56-9681-9c5049968105' before making global git config changes
+2026-12-18T10:15:10.4043686Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-18T10:15:10.4044744Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+2026-12-18T10:15:10.4098961Z Removing SSH command configuration
+2026-12-18T10:15:10.4099722Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-18T10:15:10.4139095Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-18T10:15:10.4466034Z Removing HTTP extra header
+2026-12-18T10:15:10.4467081Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-18T10:15:10.4519210Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-18T10:15:10.4893558Z Removing includeIf entries pointing to credentials config files
+2026-12-18T10:15:10.4897936Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-18T10:15:10.4947123Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+2026-12-18T10:15:10.4957266Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+2026-12-18T10:15:10.4958187Z includeif.gitdir:/github/workspace/.git.path
+2026-12-18T10:15:10.4958902Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-18T10:15:10.4966956Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+2026-12-18T10:15:10.5015984Z /home/runner/work/_temp/git-credentials-98e00d5b-5eb9-4632-908b-089eff8cc307.config
+2026-12-18T10:15:10.5025755Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-98e00d5b\-5eb9\-4632\-908b\-089eff8cc307\.config
+2026-12-18T10:15:10.5105789Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+2026-12-18T10:15:10.5186698Z /home/runner/work/_temp/git-credentials-98e00d5b-5eb9-4632-908b-089eff8cc307.config
+2026-12-18T10:15:10.5216190Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-98e00d5b\-5eb9\-4632\-908b\-089eff8cc307\.config
+2026-12-18T10:15:10.5256674Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-18T10:15:10.5306053Z /github/runner_temp/git-credentials-98e00d5b-5eb9-4632-908b-089eff8cc307.config
+2026-12-18T10:15:10.5361381Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-98e00d5b\-5eb9\-4632\-908b\-089eff8cc307\.config
+2026-12-18T10:15:10.5376664Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-18T10:15:10.5428412Z /github/runner_temp/git-credentials-98e00d5b-5eb9-4632-908b-089eff8cc307.config
+2026-12-18T10:15:10.5478228Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-98e00d5b\-5eb9\-4632\-908b\-089eff8cc307\.config
+2026-12-18T10:15:10.5497761Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-18T10:15:10.5815283Z Removing credentials config '/home/runner/work/_temp/git-credentials-98e00d5b-5eb9-4632-908b-089eff8cc307.config'
+2026-12-18T10:15:10.5958521Z Cleaning up orphan processes

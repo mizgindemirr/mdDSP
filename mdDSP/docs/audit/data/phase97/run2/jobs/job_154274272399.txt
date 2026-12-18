@@ -1,0 +1,941 @@
+C++ macos-26 apple-clang Release	Set up job	﻿2026-12-17T11:46:42.2241730Z Current runner version: '2.338.2'
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2259330Z ##[group]Runner Image Provisioner
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2259860Z Hosted Compute Agent
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2260320Z Version: 20261111.635
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2260820Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2261390Z Build Date: 2026-11-11T01:49:01Z
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2261930Z Worker ID: {a7d73105-39f5-4b48-8910-18ec78113226}
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2262480Z Region: westus
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2262910Z Cloud: MacCloud
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2263330Z ##[endgroup]
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2264330Z ##[group]Operating System
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2264840Z macOS
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2265710Z 26.7.3
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2266180Z 25G342
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2266600Z ##[endgroup]
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2267050Z ##[group]Runner Image
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2267470Z Image: macos-26-arm64
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2267910Z Version: 20261207.0551.1
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2268640Z Included Software: https://github.com/actions/runner-images/blob/macos-26-arm64/20261207.0551/images/macos/macos-26-arm64-Readme.md
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2269830Z Image Release: https://github.com/actions/runner-images/releases/tag/macos-26-arm64%2F20261207.0551
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2270680Z ##[endgroup]
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2271480Z ##[group]GITHUB_TOKEN Permissions
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2273510Z Contents: read
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2273930Z Metadata: read
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2274280Z ##[endgroup]
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2275690Z Secret source: Actions
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2276280Z Cache mode: write
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2276720Z Prepare workflow directory
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2500050Z Prepare all required actions
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.2549660Z Getting action download info
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.5220660Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+C++ macos-26 apple-clang Release	Set up job	2026-12-17T11:46:42.8368960Z Complete job name: C++ macos-26 apple-clang Release
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	﻿2026-12-17T11:46:42.9008910Z ##[group]Run actions/checkout@v7
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9009540Z with:
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9009910Z   repository: mizgin8240/OpenDSP
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9012770Z   token: ***
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9013070Z   ssh-strict: true
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9013390Z   ssh-user: git
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9013710Z   persist-credentials: true
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9014070Z   clean: true
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9014400Z   sparse-checkout-cone-mode: true
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9014770Z   fetch-depth: 1
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9015100Z   fetch-tags: false
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9015440Z   show-progress: true
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9015770Z   lfs: false
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9016080Z   submodules: false
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9016390Z   set-safe-directory: true
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9016750Z   allow-unsafe-pr-checkout: false
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:42.9017260Z ##[endgroup]
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.0599510Z Syncing repository: mizgin8240/OpenDSP
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.0601000Z ##[group]Getting Git version info
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.0601790Z Working directory is '/Users/runner/work/OpenDSP/OpenDSP'
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.0603250Z [command]/opt/homebrew/bin/git version
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1067150Z git version 2.56.1
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1078170Z ##[endgroup]
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1083590Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/ed96a1dd-f941-4f48-8a05-fff0df8c60f6/.gitconfig'
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1092030Z Temporarily overriding HOME='/Users/runner/work/_temp/ed96a1dd-f941-4f48-8a05-fff0df8c60f6' before making global git config changes
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1093390Z Adding repository directory to the temporary git global config as a safe directory
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1096050Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/OpenDSP/OpenDSP
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1186280Z Deleting the contents of '/Users/runner/work/OpenDSP/OpenDSP'
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1189610Z ##[group]Determining repository object format
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1190450Z ##[endgroup]
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1191000Z ##[group]Initializing the repository
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1194310Z [command]/opt/homebrew/bin/git init /Users/runner/work/OpenDSP/OpenDSP
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1344770Z hint: Using 'master' as the name for the initial branch. This default branch name
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1346210Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1347050Z hint: to use in all of your new repositories, which will suppress this warning,
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1347650Z hint: call:
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1365560Z hint:
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1365950Z hint: 	git config --global init.defaultBranch <name>
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1366350Z hint:
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1366740Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1367350Z hint: 'development'. The just-created branch can be renamed via this command:
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1367870Z hint:
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1368230Z hint: 	git branch -m <name>
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1368580Z hint:
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1369020Z hint: Disable this message with "git config set advice.defaultBranchName false"
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1369710Z Initialized empty Git repository in /Users/runner/work/OpenDSP/OpenDSP/.git/
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1370950Z [command]/opt/homebrew/bin/git remote add origin https://github.com/mizgin8240/OpenDSP
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1429590Z ##[endgroup]
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1430250Z ##[group]Disabling automatic garbage collection
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1433440Z [command]/opt/homebrew/bin/git config --local gc.auto 0
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1497800Z ##[endgroup]
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1498560Z ##[group]Setting up auth
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1499090Z Removing SSH command configuration
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1502670Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.1563490Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.2289730Z Removing HTTP extra header
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.2294070Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.2344500Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.2994070Z Removing includeIf entries pointing to credentials config files
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.2999740Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.3082320Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.4004260Z [command]/opt/homebrew/bin/git config --file /Users/runner/work/_temp/git-credentials-72f00a73-e32f-44ab-b33d-da4ce1de7812.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.4064920Z [command]/opt/homebrew/bin/git config --local includeIf.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git.path /Users/runner/work/_temp/git-credentials-72f00a73-e32f-44ab-b33d-da4ce1de7812.config
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.4121200Z [command]/opt/homebrew/bin/git config --local includeIf.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path /Users/runner/work/_temp/git-credentials-72f00a73-e32f-44ab-b33d-da4ce1de7812.config
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.4181060Z [command]/opt/homebrew/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-72f00a73-e32f-44ab-b33d-da4ce1de7812.config
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.4232660Z [command]/opt/homebrew/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-72f00a73-e32f-44ab-b33d-da4ce1de7812.config
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.4283920Z ##[endgroup]
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.4284680Z ##[group]Fetching the repository
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:43.4288520Z [command]/opt/homebrew/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +c97e8619345cf92dffb267a1cb3bdc841f1e5314:refs/remotes/origin/main
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5198410Z From https://github.com/mizgin8240/OpenDSP
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5201400Z  * [new ref]         c97e8619345cf92dffb267a1cb3bdc841f1e5314 -> origin/main
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5204740Z [command]/opt/homebrew/bin/git branch --list --remote origin/main
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5288470Z   origin/main
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5299370Z [command]/opt/homebrew/bin/git rev-parse refs/remotes/origin/main
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5364660Z c97e8619345cf92dffb267a1cb3bdc841f1e5314
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5366560Z ##[endgroup]
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5367760Z ##[group]Determining the checkout info
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5368680Z ##[endgroup]
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5375300Z [command]/opt/homebrew/bin/git sparse-checkout disable
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5457750Z [command]/opt/homebrew/bin/git config --local --unset-all extensions.worktreeConfig
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5535180Z ##[group]Checking out the ref
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.5537250Z [command]/opt/homebrew/bin/git checkout --progress --force -B main refs/remotes/origin/main
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.6570780Z Switched to a new branch 'main'
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.6604660Z branch 'main' set up to track 'origin/main'.
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.6674660Z ##[endgroup]
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.6755360Z [command]/opt/homebrew/bin/git log -1 --format=%H
+C++ macos-26 apple-clang Release	Run actions/checkout@v7	2026-12-17T11:46:44.6764770Z c97e8619345cf92dffb267a1cb3bdc841f1e5314
+C++ macos-26 apple-clang Release	Runner and compiler architecture	﻿2026-12-17T11:46:44.7002320Z ##[group]Run echo "runner.os=macOS runner.arch=ARM64 uname -m=$(uname -m)"
+C++ macos-26 apple-clang Release	Runner and compiler architecture	2026-12-17T11:46:44.7003640Z ^[[36;1mecho "runner.os=macOS runner.arch=ARM64 uname -m=$(uname -m)"^[[0m
+C++ macos-26 apple-clang Release	Runner and compiler architecture	2026-12-17T11:46:44.7005000Z ^[[36;1mif [ -n "$CXX" ]; then "$CXX" --version | head -1; "$CXX" -dumpmachine; else cl 2>&1 | head -1; fi^[[0m
+C++ macos-26 apple-clang Release	Runner and compiler architecture	2026-12-17T11:46:44.7006340Z ^[[36;1mif [ -n "arm64" ] && [ "ARM64" != "ARM64" ]; then^[[0m
+C++ macos-26 apple-clang Release	Runner and compiler architecture	2026-12-17T11:46:44.7007250Z ^[[36;1m  echo "expected an arm64 runner, got ARM64"; exit 1^[[0m
+C++ macos-26 apple-clang Release	Runner and compiler architecture	2026-12-17T11:46:44.7008110Z ^[[36;1mfi^[[0m
+C++ macos-26 apple-clang Release	Runner and compiler architecture	2026-12-17T11:46:44.7048430Z shell: /bin/bash --noprofile --norc -e -o pipefail {0}
+C++ macos-26 apple-clang Release	Runner and compiler architecture	2026-12-17T11:46:44.7049340Z env:
+C++ macos-26 apple-clang Release	Runner and compiler architecture	2026-12-17T11:46:44.7049890Z   CXX: clang++
+C++ macos-26 apple-clang Release	Runner and compiler architecture	2026-12-17T11:46:44.7050560Z ##[endgroup]
+C++ macos-26 apple-clang Release	Runner and compiler architecture	2026-12-17T11:46:44.7464430Z runner.os=macOS runner.arch=ARM64 uname -m=arm64
+C++ macos-26 apple-clang Release	Runner and compiler architecture	2026-12-17T11:46:45.8819420Z Apple clang version 21.0.0 (clang-2100.1.1.101)
+C++ macos-26 apple-clang Release	Runner and compiler architecture	2026-12-17T11:46:45.9244790Z arm64-apple-darwin25.6.0
+C++ macos-26 apple-clang Release	Install Ninja	﻿2026-12-17T11:46:45.9299830Z ##[group]Run python3 -m pip install ninja || python -m pip install ninja
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:45.9300300Z ^[[36;1mpython3 -m pip install ninja || python -m pip install ninja^[[0m
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:45.9331260Z shell: /bin/bash -e {0}
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:45.9331480Z ##[endgroup]
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9970070Z error: externally-managed-environment
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9971070Z 
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9971910Z × This environment is externally managed
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9972450Z ╰─> To install Python packages system-wide, try brew install
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9973440Z     xyz, where xyz is the package you are trying to
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9973780Z     install.
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9973990Z     
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9974310Z     If you wish to install a Python library that isn't in Homebrew,
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9974710Z     use a virtual environment:
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9982930Z     
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9983150Z     python3 -m venv path/to/venv
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9983450Z     source path/to/venv/bin/activate
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9983810Z     python3 -m pip install xyz
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9984100Z     
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9984340Z     If you wish to install a Python application that isn't in Homebrew,
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9984690Z     it may be easiest to use 'pipx install xyz', which will manage a
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9985070Z     virtual environment for you. You can install pipx with
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9985370Z     
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9985530Z     brew install pipx
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9985730Z     
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9985970Z     You may restore the old behavior of pip by passing
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9986340Z     the '--break-system-packages' flag to pip, or by adding
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9986690Z     'break-system-packages = true' to your pip.conf file. The latter
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9987980Z     will permanently disable this error.
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9988230Z     
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9988540Z     If you disable this error, we STRONGLY recommend that you additionally
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9989010Z     pass the '--user' flag to pip, or set 'user = true' in your pip.conf
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9989390Z     file. Failure to do this can result in a broken Homebrew installation.
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9989660Z     
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9990020Z     Read more about this behavior here: <https://peps.python.org/pep-0668/>
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9990280Z 
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9990840Z note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:46.9991650Z hint: See PEP 668 for the detailed specification.
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:47.8670810Z Collecting ninja
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:47.9092030Z   Downloading ninja-1.13.2-py3-none-macosx_10_9_universal2.whl.metadata (5.4 kB)
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:47.9233830Z Downloading ninja-1.13.2-py3-none-macosx_10_9_universal2.whl (306 kB)
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:48.0310300Z Installing collected packages: ninja
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:48.0395360Z Successfully installed ninja-1.13.2
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:48.0401110Z 
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:48.0401490Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+C++ macos-26 apple-clang Release	Install Ninja	2026-12-17T11:46:48.0401880Z [notice] To update, run: python -m pip install --upgrade pip
+C++ macos-26 apple-clang Release	Configure	﻿2026-12-17T11:46:48.1155570Z ##[group]Run cmake -S . -B build -G Ninja -DOPENDSP_ENABLE_CUDA=OFF -DCMAKE_BUILD_TYPE=Release -DOPENDSP_WARNINGS_AS_ERRORS=ON -DOPENDSP_BUILD_BENCHMARKS=ON -DOPENDSP_SANITIZE=OFF
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:48.1156750Z ^[[36;1mcmake -S . -B build -G Ninja -DOPENDSP_ENABLE_CUDA=OFF -DCMAKE_BUILD_TYPE=Release -DOPENDSP_WARNINGS_AS_ERRORS=ON -DOPENDSP_BUILD_BENCHMARKS=ON -DOPENDSP_SANITIZE=OFF^[[0m
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:48.1197050Z shell: /bin/bash --noprofile --norc -e -o pipefail {0}
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:48.1197300Z env:
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:48.1197420Z   CC: clang
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:48.1197530Z   CXX: clang++
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:48.1197640Z ##[endgroup]
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:48.6505060Z -- The CXX compiler identification is AppleClang 21.0.0.21000101
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:49.2980830Z -- Detecting CXX compiler ABI info
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:49.4472930Z -- Detecting CXX compiler ABI info - done
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:49.4816420Z -- Check for working CXX compiler: /usr/bin/clang++ - skipped
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:49.4822870Z -- Detecting CXX compile features
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:49.4831020Z -- Detecting CXX compile features - done
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:50.8533260Z -- The C compiler identification is AppleClang 21.0.0.21000101
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:50.8600780Z -- Detecting C compiler ABI info
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:50.9809120Z -- Detecting C compiler ABI info - done
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:51.0133240Z -- Check for working C compiler: /usr/bin/clang - skipped
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:51.0135310Z -- Detecting C compile features
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:51.0139520Z -- Detecting C compile features - done
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:51.0229570Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:51.2015620Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:51.2170700Z -- Found Threads: TRUE
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:51.2336370Z -- Configuring done (3.1s)
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:51.2540200Z -- Generating done (0.0s)
+C++ macos-26 apple-clang Release	Configure	2026-12-17T11:46:51.2544620Z -- Build files have been written to: /Users/runner/work/OpenDSP/OpenDSP/build
+C++ macos-26 apple-clang Release	Build	﻿2026-12-17T11:46:51.2606630Z ##[group]Run cmake --build build
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:51.2606910Z ^[[36;1mcmake --build build^[[0m
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:51.2639380Z shell: /bin/bash -e {0}
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:51.2639570Z ##[endgroup]
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:52.4078600Z [1/71] Building CXX object src/CMakeFiles/opendsp.dir/core/thread_pool.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:52.4178860Z [2/71] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_scalar.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:52.4245320Z [3/71] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dft.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:52.7928230Z [4/71] Building CXX object src/CMakeFiles/opendsp.dir/transforms/real_fft.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:52.9138930Z [5/71] Building CXX object src/CMakeFiles/opendsp.dir/transforms/stft.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:53.1983270Z [6/71] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/windows.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:53.5870450Z [7/71] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/convolution.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:53.6372660Z [8/71] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dct.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:53.8274910Z [9/71] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/generate.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:53.8776860Z [10/71] Building CXX object src/CMakeFiles/opendsp.dir/filters/fir_kernels_avx2.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:54.2501430Z [11/71] Building CXX object src/CMakeFiles/opendsp.dir/filters/filter.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:54.6160070Z [12/71] Building CXX object src/CMakeFiles/opendsp.dir/filters/design.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:54.6260570Z [13/71] Building CXX object src/CMakeFiles/opendsp.dir/transforms/fft.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:54.6648030Z [14/71] Building CXX object src/CMakeFiles/opendsp.dir/filters/analysis.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:54.9549860Z [15/71] Building CXX object src/CMakeFiles/opendsp.dir/filters/fft_filter.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:55.0682330Z [16/71] Building CXX object src/CMakeFiles/opendsp.dir/spectral/psd.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:55.4050900Z [17/71] Building CXX object src/CMakeFiles/opendsp.dir/backends/cuda.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:55.7172310Z [18/71] Building CXX object src/CMakeFiles/opendsp.dir/audio/resample.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:55.8599670Z [19/71] Building CXX object src/CMakeFiles/opendsp.dir/filters/fir_kernels_neon.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:55.9403660Z [20/71] Building CXX object src/CMakeFiles/opendsp.dir/audio/features.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:56.0321880Z [21/71] Building CXX object src/CMakeFiles/opendsp.dir/adaptive/adaptive.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:56.2513600Z [22/71] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_neon.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:56.5784390Z [23/71] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:56.8790250Z [24/71] Building CXX object src/CMakeFiles/opendsp.dir/tuning/fft_cost_model.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:57.2959010Z [25/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_aligned_allocator.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:57.8167260Z [26/71] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:57.8669950Z [27/71] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:58.0202510Z [28/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_unit_root.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:58.5244400Z [29/71] Building CXX object src/CMakeFiles/opendsp.dir/graph/graph.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:59.6050150Z [30/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_dft.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:46:59.9686610Z [31/71] Linking CXX static library lib/libgtest.a
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:00.6139900Z [32/71] Linking CXX static library src/libopendsp.a
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:00.9253130Z [33/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_real_fft.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:01.6553470Z [34/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_windows.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:02.1029620Z [35/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_convolution.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:02.7608470Z [36/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_fft.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:03.4954960Z [37/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_stft.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:04.0048490Z [38/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_spectral.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:04.5511150Z [39/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_generate_dct.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:04.7135590Z [40/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_fft_any_length.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:04.9317590Z [41/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_filters.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:05.1946410Z [42/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_streaming.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:06.1522350Z [43/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_audio_adaptive.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:06.3444180Z [44/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_simd.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:06.4449410Z [45/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_threads.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:06.5260780Z [46/71] Linking CXX static library lib/libgmock.a
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:07.1057950Z [47/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_cuda.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:07.1703080Z [48/71] Linking CXX static library lib/libgtest_main.a
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:07.2947650Z [49/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_phase92.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:07.6873410Z [50/71] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:07.8902790Z [51/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_rows.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:08.0308390Z [52/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_graph.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:08.3221350Z [53/71] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_concurrency.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:08.8531840Z [54/71] Building CXX object benchmarks/CMakeFiles/opendsp_fft_benchmark.dir/fft_benchmark.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.2917070Z [55/71] Building CXX object benchmarks/CMakeFiles/opendsp_phase3_benchmark.dir/phase3_benchmark.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.3017310Z [56/71] Building CXX object benchmarks/CMakeFiles/opendsp_phase4_benchmark.dir/phase4_benchmark.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.3744880Z [57/71] Linking CXX static library lib/libgmock_main.a
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.4184470Z [58/71] Linking CXX executable benchmarks/opendsp_fft_benchmark
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.4693630Z [59/71] Linking CXX executable benchmarks/opendsp_phase3_benchmark
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.4994830Z [60/71] Linking CXX executable tests/unit/opendsp_unit_tests
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.5213500Z [61/71] Linking CXX executable benchmarks/opendsp_phase4_benchmark
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.6574330Z [62/71] Building CXX object benchmarks/CMakeFiles/opendsp_audit_benchmark.dir/audit_benchmark.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.6918120Z [63/71] Building CXX object tests/unit/CMakeFiles/opendsp_alloc_tests.dir/__/alloc/test_allocations.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.7113160Z [64/71] Building CXX object benchmarks/CMakeFiles/opendsp_phase2_benchmark.dir/phase2_benchmark.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.7214610Z [65/71] Linking CXX executable benchmarks/opendsp_audit_benchmark
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.7773330Z [66/71] Linking CXX executable benchmarks/opendsp_phase2_benchmark
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:09.9288050Z [67/71] Linking CXX executable tests/unit/opendsp_alloc_tests
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:10.2437880Z [68/71] Building CXX object benchmarks/CMakeFiles/opendsp_phase7_benchmark.dir/phase7_benchmark.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:10.2861200Z [69/71] Linking CXX executable benchmarks/opendsp_phase7_benchmark
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:10.4530340Z [70/71] Building CXX object benchmarks/CMakeFiles/opendsp_phase5_benchmark.dir/phase5_benchmark.cpp.o
+C++ macos-26 apple-clang Release	Build	2026-12-17T11:47:10.5031910Z [71/71] Linking CXX executable benchmarks/opendsp_phase5_benchmark
+C++ macos-26 apple-clang Release	Test	﻿2026-12-17T11:47:10.5328560Z ##[group]Run ctest --test-dir build --output-on-failure
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.5328870Z ^[[36;1mctest --test-dir build --output-on-failure^[[0m
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.5363520Z shell: /bin/bash -e {0}
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.5363720Z ##[endgroup]
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6051250Z Test project /Users/runner/work/OpenDSP/OpenDSP/build
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6118070Z         Start   1: AlignedAllocator.DataIsAlignedForEverySize
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6163590Z   1/262 Test   #1: AlignedAllocator.DataIsAlignedForEverySize ..............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6165930Z         Start   2: AlignedAllocator.StaysAlignedAfterGrowth
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6208550Z   2/262 Test   #2: AlignedAllocator.StaysAlignedAfterGrowth ................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6210500Z         Start   3: AlignedAllocator.MoveTransfersOwnershipWithoutCopy
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6250480Z   3/262 Test   #3: AlignedAllocator.MoveTransfersOwnershipWithoutCopy ......................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6251990Z         Start   4: AlignedAllocator.RejectsOverflowingRequest
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6296370Z   4/262 Test   #4: AlignedAllocator.RejectsOverflowingRequest ..............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6298500Z         Start   5: UnitRoot.ExactAtQuadrantPoints
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6342770Z   5/262 Test   #5: UnitRoot.ExactAtQuadrantPoints ..........................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6344130Z         Start   6: UnitRoot.ExactSymmetries
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6395010Z   6/262 Test   #6: UnitRoot.ExactSymmetries ................................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6396370Z         Start   7: UnitRoot.ReducesIndexModuloN
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6443090Z   7/262 Test   #7: UnitRoot.ReducesIndexModuloN ............................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6445190Z         Start   8: UnitRoot.AgreesWithDirectEvaluation
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6498680Z   8/262 Test   #8: UnitRoot.AgreesWithDirectEvaluation .....................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6500130Z         Start   9: UnitRoot.GeneratorIsBitIdenticalToDirectEvaluation
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6552810Z   9/262 Test   #9: UnitRoot.GeneratorIsBitIdenticalToDirectEvaluation ......................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6555150Z         Start  10: UnitRoot.PiOverFourIsExactlySqrtHalfOnEveryLibm
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6601650Z  10/262 Test  #10: UnitRoot.PiOverFourIsExactlySqrtHalfOnEveryLibm .........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6602900Z         Start  11: Dft.ImpulseGivesFlatSpectrumExactly<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6645800Z  11/262 Test  #11: Dft.ImpulseGivesFlatSpectrumExactly<float> ..............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6647280Z         Start  12: Dft.ComplexExponentialLocalizesToOneBin<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6702040Z  12/262 Test  #12: Dft.ComplexExponentialLocalizesToOneBin<float> ..........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6703770Z         Start  13: Dft.RealInputGivesExactlyHermitianSpectrum<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6745660Z  13/262 Test  #13: Dft.RealInputGivesExactlyHermitianSpectrum<float> .......................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6747030Z         Start  14: Dft.RoundTripRecoversInput<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6788590Z  14/262 Test  #14: Dft.RoundTripRecoversInput<float> .......................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6789610Z         Start  15: Dft.NormalizationModesScaleConsistently<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6829180Z  15/262 Test  #15: Dft.NormalizationModesScaleConsistently<float> ..........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6830450Z         Start  16: Dft.RejectsInvalidArguments<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6882800Z  16/262 Test  #16: Dft.RejectsInvalidArguments<float> ......................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6885380Z         Start  17: Dft.ImpulseGivesFlatSpectrumExactly<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6931460Z  17/262 Test  #17: Dft.ImpulseGivesFlatSpectrumExactly<double> .............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6933290Z         Start  18: Dft.ComplexExponentialLocalizesToOneBin<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6989240Z  18/262 Test  #18: Dft.ComplexExponentialLocalizesToOneBin<double> .........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.6990550Z         Start  19: Dft.RealInputGivesExactlyHermitianSpectrum<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7041450Z  19/262 Test  #19: Dft.RealInputGivesExactlyHermitianSpectrum<double> ......................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7043110Z         Start  20: Dft.RoundTripRecoversInput<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7087250Z  20/262 Test  #20: Dft.RoundTripRecoversInput<double> ......................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7089430Z         Start  21: Dft.NormalizationModesScaleConsistently<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7140440Z  21/262 Test  #21: Dft.NormalizationModesScaleConsistently<double> .........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7141810Z         Start  22: Dft.RejectsInvalidArguments<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7185960Z  22/262 Test  #22: Dft.RejectsInvalidArguments<double> .....................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7187800Z         Start  23: Fft.RejectsInvalidSizes<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7236650Z  23/262 Test  #23: Fft.RejectsInvalidSizes<float> ..........................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7238350Z         Start  24: Fft.SizeOneIsIdentity<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7282540Z  24/262 Test  #24: Fft.SizeOneIsIdentity<float> ............................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7283920Z         Start  25: Fft.ImpulseGivesFlatSpectrumExactly<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7328680Z  25/262 Test  #25: Fft.ImpulseGivesFlatSpectrumExactly<float> ..............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7330400Z         Start  26: Fft.DelayedImpulseGivesLinearPhase<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7374740Z  26/262 Test  #26: Fft.DelayedImpulseGivesLinearPhase<float> ...............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7376050Z         Start  27: Fft.ComplexExponentialLocalizesToOneBin<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7430840Z  27/262 Test  #27: Fft.ComplexExponentialLocalizesToOneBin<float> ..........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7432540Z         Start  28: Fft.AgreesWithDirectDft<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7494680Z  28/262 Test  #28: Fft.AgreesWithDirectDft<float> ..........................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7496220Z         Start  29: Fft.RoundTripRecoversInput<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7700780Z  29/262 Test  #29: Fft.RoundTripRecoversInput<float> .......................................   Passed    0.02 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7702860Z         Start  30: Fft.ParsevalIdentityHolds<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7754180Z  30/262 Test  #30: Fft.ParsevalIdentityHolds<float> ........................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.7755390Z         Start  31: Fft.TraversalsAreBitIdentical<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.8022870Z  31/262 Test  #31: Fft.TraversalsAreBitIdentical<float> ....................................   Passed    0.03 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.8024520Z         Start  32: Fft.InPlaceMatchesOutOfPlaceBitwise<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.8919370Z  32/262 Test  #32: Fft.InPlaceMatchesOutOfPlaceBitwise<float> ..............................   Passed    0.09 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.8921590Z         Start  33: Fft.NormalizationsDifferOnlyByFinalScale<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.8961430Z  33/262 Test  #33: Fft.NormalizationsDifferOnlyByFinalScale<float> .........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.8962880Z         Start  34: Fft.RejectsMismatchedOrOverlappingSpans<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.8997950Z  34/262 Test  #34: Fft.RejectsMismatchedOrOverlappingSpans<float> ..........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.8998970Z         Start  35: Fft.NonFiniteInputReachesEveryBin<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9035240Z  35/262 Test  #35: Fft.NonFiniteInputReachesEveryBin<float> ................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9036290Z         Start  36: Fft.RepeatedAndCopiedPlansAreDeterministic<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9074520Z  36/262 Test  #36: Fft.RepeatedAndCopiedPlansAreDeterministic<float> .......................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9075920Z         Start  37: Fft.ConcurrentExecutionIsSafe<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9237430Z  37/262 Test  #37: Fft.ConcurrentExecutionIsSafe<float> ....................................   Passed    0.02 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9239300Z         Start  38: Fft.ConvenienceFunctionsMatchPlan<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9285420Z  38/262 Test  #38: Fft.ConvenienceFunctionsMatchPlan<float> ................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9286900Z         Start  39: Fft.RejectsInvalidSizes<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9324480Z  39/262 Test  #39: Fft.RejectsInvalidSizes<double> .........................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9325430Z         Start  40: Fft.SizeOneIsIdentity<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9364260Z  40/262 Test  #40: Fft.SizeOneIsIdentity<double> ...........................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9365550Z         Start  41: Fft.ImpulseGivesFlatSpectrumExactly<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9409970Z  41/262 Test  #41: Fft.ImpulseGivesFlatSpectrumExactly<double> .............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9410980Z         Start  42: Fft.DelayedImpulseGivesLinearPhase<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9453440Z  42/262 Test  #42: Fft.DelayedImpulseGivesLinearPhase<double> ..............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9454540Z         Start  43: Fft.ComplexExponentialLocalizesToOneBin<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9507480Z  43/262 Test  #43: Fft.ComplexExponentialLocalizesToOneBin<double> .........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9508580Z         Start  44: Fft.AgreesWithDirectDft<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9567010Z  44/262 Test  #44: Fft.AgreesWithDirectDft<double> .........................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9568090Z         Start  45: Fft.RoundTripRecoversInput<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9802540Z  45/262 Test  #45: Fft.RoundTripRecoversInput<double> ......................................   Passed    0.02 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9803710Z         Start  46: Fft.ParsevalIdentityHolds<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9856710Z  46/262 Test  #46: Fft.ParsevalIdentityHolds<double> .......................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:10.9863640Z         Start  47: Fft.TraversalsAreBitIdentical<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.0181190Z  47/262 Test  #47: Fft.TraversalsAreBitIdentical<double> ...................................   Passed    0.03 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.0182840Z         Start  48: Fft.InPlaceMatchesOutOfPlaceBitwise<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1346260Z  48/262 Test  #48: Fft.InPlaceMatchesOutOfPlaceBitwise<double> .............................   Passed    0.12 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1348660Z         Start  49: Fft.NormalizationsDifferOnlyByFinalScale<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1394790Z  49/262 Test  #49: Fft.NormalizationsDifferOnlyByFinalScale<double> ........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1396460Z         Start  50: Fft.RejectsMismatchedOrOverlappingSpans<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1445780Z  50/262 Test  #50: Fft.RejectsMismatchedOrOverlappingSpans<double> .........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1447790Z         Start  51: Fft.NonFiniteInputReachesEveryBin<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1491020Z  51/262 Test  #51: Fft.NonFiniteInputReachesEveryBin<double> ...............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1492600Z         Start  52: Fft.RepeatedAndCopiedPlansAreDeterministic<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1540520Z  52/262 Test  #52: Fft.RepeatedAndCopiedPlansAreDeterministic<double> ......................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1541570Z         Start  53: Fft.ConcurrentExecutionIsSafe<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1715750Z  53/262 Test  #53: Fft.ConcurrentExecutionIsSafe<double> ...................................   Passed    0.02 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1718000Z         Start  54: Fft.ConvenienceFunctionsMatchPlan<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1754470Z  54/262 Test  #54: Fft.ConvenienceFunctionsMatchPlan<double> ...............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1755770Z         Start  55: FftAccuracy.FloatAgreesWithDoubleWithinErrorBounds
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1847430Z  55/262 Test  #55: FftAccuracy.FloatAgreesWithDoubleWithinErrorBounds ......................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1849120Z         Start  56: RealFft.SmallCasesAreExact<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1883880Z  56/262 Test  #56: RealFft.SmallCasesAreExact<float> .......................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1885050Z         Start  57: RealFft.MatchesComplexFftWithinBound<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1951850Z  57/262 Test  #57: RealFft.MatchesComplexFftWithinBound<float> .............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.1952830Z         Start  58: RealFft.RoundTripRecoversInput<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2043570Z  58/262 Test  #58: RealFft.RoundTripRecoversInput<float> ...................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2044670Z         Start  59: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2086930Z  59/262 Test  #59: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<float> ......................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2088500Z         Start  60: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2126490Z  60/262 Test  #60: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<float> ...............   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2127550Z         Start  61: RealFft.RejectsInvalidArguments<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2163840Z  61/262 Test  #61: RealFft.RejectsInvalidArguments<float> ..................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2165210Z         Start  62: RealFft.SmallCasesAreExact<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2199360Z  62/262 Test  #62: RealFft.SmallCasesAreExact<double> ......................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2200520Z         Start  63: RealFft.MatchesComplexFftWithinBound<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2268710Z  63/262 Test  #63: RealFft.MatchesComplexFftWithinBound<double> ............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2269860Z         Start  64: RealFft.RoundTripRecoversInput<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2374030Z  64/262 Test  #64: RealFft.RoundTripRecoversInput<double> ..................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2375220Z         Start  65: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2415230Z  65/262 Test  #65: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<double> .....................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2416250Z         Start  66: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2451730Z  66/262 Test  #66: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<double> ..............   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2452720Z         Start  67: RealFft.RejectsInvalidArguments<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2492480Z  67/262 Test  #67: RealFft.RejectsInvalidArguments<double> .................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2493500Z         Start  68: Windows.SymmetricWindowsAreExactlySymmetric<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2536860Z  68/262 Test  #68: Windows.SymmetricWindowsAreExactlySymmetric<float> ......................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2538540Z         Start  69: Windows.PeriodicIsTruncatedSymmetric<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2580470Z  69/262 Test  #69: Windows.PeriodicIsTruncatedSymmetric<float> .............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2581690Z         Start  70: Windows.HannHasExactZerosAndPeak<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2621450Z  70/262 Test  #70: Windows.HannHasExactZerosAndPeak<float> .................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2622630Z         Start  71: Windows.EquivalentNoiseBandwidthMatchesTheory<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2661480Z  71/262 Test  #71: Windows.EquivalentNoiseBandwidthMatchesTheory<float> ....................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2662910Z         Start  72: Windows.KaiserLimitsAndValidation<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2700540Z  72/262 Test  #72: Windows.KaiserLimitsAndValidation<float> ................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2701470Z         Start  73: Windows.SymmetricWindowsAreExactlySymmetric<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2742050Z  73/262 Test  #73: Windows.SymmetricWindowsAreExactlySymmetric<double> .....................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2743400Z         Start  74: Windows.PeriodicIsTruncatedSymmetric<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2781270Z  74/262 Test  #74: Windows.PeriodicIsTruncatedSymmetric<double> ............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2782330Z         Start  75: Windows.HannHasExactZerosAndPeak<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2818460Z  75/262 Test  #75: Windows.HannHasExactZerosAndPeak<double> ................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2819550Z         Start  76: Windows.EquivalentNoiseBandwidthMatchesTheory<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2861790Z  76/262 Test  #76: Windows.EquivalentNoiseBandwidthMatchesTheory<double> ...................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2863410Z         Start  77: Windows.KaiserLimitsAndValidation<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2899010Z  77/262 Test  #77: Windows.KaiserLimitsAndValidation<double> ...............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2900030Z         Start  78: BesselI0.MatchesHighPrecisionValues
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2935420Z  78/262 Test  #78: BesselI0.MatchesHighPrecisionValues .....................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2936530Z         Start  79: Convolution.DirectIsExactForSmallIntegers<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2972840Z  79/262 Test  #79: Convolution.DirectIsExactForSmallIntegers<float> ........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.2974490Z         Start  80: Convolution.FftMethodWithinErrorBound<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3067500Z  80/262 Test  #80: Convolution.FftMethodWithinErrorBound<float> ............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3069120Z         Start  81: Convolution.DirectWithinInnerProductBound<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3108610Z  81/262 Test  #81: Convolution.DirectWithinInnerProductBound<float> ........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3110000Z         Start  82: Convolution.CircularConvolutionShiftsByImpulse<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3147410Z  82/262 Test  #82: Convolution.CircularConvolutionShiftsByImpulse<float> ...................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3148570Z         Start  83: Convolution.CorrelationMatchesDefinition<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3186640Z  83/262 Test  #83: Convolution.CorrelationMatchesDefinition<float> .........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3188290Z         Start  84: Convolution.AutomaticChoiceIsOneOfTheMethods<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3224120Z  84/262 Test  #84: Convolution.AutomaticChoiceIsOneOfTheMethods<float> .....................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3225050Z         Start  85: Convolution.RejectsInvalidArguments<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3262970Z  85/262 Test  #85: Convolution.RejectsInvalidArguments<float> ..............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3264480Z         Start  86: Convolution.DirectIsExactForSmallIntegers<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3301330Z  86/262 Test  #86: Convolution.DirectIsExactForSmallIntegers<double> .......................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3302410Z         Start  87: Convolution.FftMethodWithinErrorBound<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3388870Z  87/262 Test  #87: Convolution.FftMethodWithinErrorBound<double> ...........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3390110Z         Start  88: Convolution.DirectWithinInnerProductBound<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3426410Z  88/262 Test  #88: Convolution.DirectWithinInnerProductBound<double> .......................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3427340Z         Start  89: Convolution.CircularConvolutionShiftsByImpulse<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3465090Z  89/262 Test  #89: Convolution.CircularConvolutionShiftsByImpulse<double> ..................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3466330Z         Start  90: Convolution.CorrelationMatchesDefinition<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3501840Z  90/262 Test  #90: Convolution.CorrelationMatchesDefinition<double> ........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3502950Z         Start  91: Convolution.AutomaticChoiceIsOneOfTheMethods<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3536980Z  91/262 Test  #91: Convolution.AutomaticChoiceIsOneOfTheMethods<double> ....................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3537850Z         Start  92: Convolution.RejectsInvalidArguments<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3578800Z  92/262 Test  #92: Convolution.RejectsInvalidArguments<double> .............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3579880Z         Start  93: StftTest.FrameArithmetic<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3619610Z  93/262 Test  #93: StftTest.FrameArithmetic<float> .........................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3620800Z         Start  94: StftTest.RowsAreRealFftsOfWindowedFrames<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3658500Z  94/262 Test  #94: StftTest.RowsAreRealFftsOfWindowedFrames<float> .........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3659480Z         Start  95: StftTest.SynthesisInvertsAnalysis<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3702930Z  95/262 Test  #95: StftTest.SynthesisInvertsAnalysis<float> ................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3704600Z         Start  96: StftTest.UnrecoverableSamplesAreZero<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3747940Z  96/262 Test  #96: StftTest.UnrecoverableSamplesAreZero<float> .............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3749110Z         Start  97: StftTest.ColaAndNolaConditions<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3796310Z  97/262 Test  #97: StftTest.ColaAndNolaConditions<float> ...................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3797950Z         Start  98: StftTest.RejectsInvalidArguments<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3844410Z  98/262 Test  #98: StftTest.RejectsInvalidArguments<float> .................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3845720Z         Start  99: StftTest.FrameArithmetic<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3887670Z  99/262 Test  #99: StftTest.FrameArithmetic<double> ........................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3889210Z         Start 100: StftTest.RowsAreRealFftsOfWindowedFrames<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3927950Z 100/262 Test #100: StftTest.RowsAreRealFftsOfWindowedFrames<double> ........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3928850Z         Start 101: StftTest.SynthesisInvertsAnalysis<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3974440Z 101/262 Test #101: StftTest.SynthesisInvertsAnalysis<double> ...............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.3975440Z         Start 102: StftTest.UnrecoverableSamplesAreZero<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4019350Z 102/262 Test #102: StftTest.UnrecoverableSamplesAreZero<double> ............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4020470Z         Start 103: StftTest.ColaAndNolaConditions<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4066840Z 103/262 Test #103: StftTest.ColaAndNolaConditions<double> ..................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4069150Z         Start 104: StftTest.RejectsInvalidArguments<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4114210Z 104/262 Test #104: StftTest.RejectsInvalidArguments<double> ................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4116400Z         Start 105: Filters.FirImpulseResponseIsTheTaps<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4158650Z 105/262 Test #105: Filters.FirImpulseResponseIsTheTaps<float> ..............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4159880Z         Start 106: Filters.SosMatchesThePlainRecursionBitForBit<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4207380Z 106/262 Test #106: Filters.SosMatchesThePlainRecursionBitForBit<float> .....................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4208640Z         Start 107: Filters.BlockProcessingIsBitIdentical<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4266320Z 107/262 Test #107: Filters.BlockProcessingIsBitIdentical<float> ............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4267400Z         Start 108: Filters.FirstOrderRecursionIsExact<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4313960Z 108/262 Test #108: Filters.FirstOrderRecursionIsExact<float> ...............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4315460Z         Start 109: Filters.RejectsInvalidCoefficients<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4364130Z 109/262 Test #109: Filters.RejectsInvalidCoefficients<float> ...............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4365270Z         Start 110: Filters.FirImpulseResponseIsTheTaps<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4410170Z 110/262 Test #110: Filters.FirImpulseResponseIsTheTaps<double> .............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4411510Z         Start 111: Filters.SosMatchesThePlainRecursionBitForBit<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4458800Z 111/262 Test #111: Filters.SosMatchesThePlainRecursionBitForBit<double> ....................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4460450Z         Start 112: Filters.BlockProcessingIsBitIdentical<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4517910Z 112/262 Test #112: Filters.BlockProcessingIsBitIdentical<double> ...........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4519350Z         Start 113: Filters.FirstOrderRecursionIsExact<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4564160Z 113/262 Test #113: Filters.FirstOrderRecursionIsExact<double> ..............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4565170Z         Start 114: Filters.RejectsInvalidCoefficients<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4609200Z 114/262 Test #114: Filters.RejectsInvalidCoefficients<double> ..............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4610840Z         Start 115: FilterDesignAudit.ZpkToSosKeepsZerosAtInfinityAndMatchesPairsOneToOne
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4661880Z 115/262 Test #115: FilterDesignAudit.ZpkToSosKeepsZerosAtInfinityAndMatchesPairsOneToOne ...   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4662820Z         Start 116: FilterDesign.ButterworthIsThreeDecibelsDownAtTheEdges
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4700790Z 116/262 Test #116: FilterDesign.ButterworthIsThreeDecibelsDownAtTheEdges ...................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4702050Z         Start 117: FilterDesign.RippleLevelsMatchSpecification
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4797420Z 117/262 Test #117: FilterDesign.RippleLevelsMatchSpecification .............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4798610Z         Start 118: FilterDesign.EllipticStopbandIsEquiripple
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4887660Z 118/262 Test #118: FilterDesign.EllipticStopbandIsEquiripple ...............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4888780Z         Start 119: FilterDesign.SharpEllipticMeetsSpecification
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.4999440Z 119/262 Test #119: FilterDesign.SharpEllipticMeetsSpecification ............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5000450Z         Start 120: FilterDesign.SosResponseEqualsZpkResponse
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5067470Z 120/262 Test #120: FilterDesign.SosResponseEqualsZpkResponse ...............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5069350Z         Start 121: FilterDesign.FirWindowMethod
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5110870Z 121/262 Test #121: FilterDesign.FirWindowMethod ............................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5112830Z         Start 122: FilterDesign.RejectsInvalidSpecifications
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5152550Z 122/262 Test #122: FilterDesign.RejectsInvalidSpecifications ...............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5153690Z         Start 123: FilterAnalysis.PolynomialRoots
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5192560Z 123/262 Test #123: FilterAnalysis.PolynomialRoots ..........................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5193510Z         Start 124: FilterAnalysis.StabilityTests
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5233790Z 124/262 Test #124: FilterAnalysis.StabilityTests ...........................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5234880Z         Start 125: SosFilterFloat.RunsInDoubleArithmetic
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5293900Z 125/262 Test #125: SosFilterFloat.RunsInDoubleArithmetic ...................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5295890Z         Start 126: SosFilterFloat.NarrowBandLowpassKeepsItsDcGain
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5360470Z 126/262 Test #126: SosFilterFloat.NarrowBandLowpassKeepsItsDcGain ..........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5362170Z         Start 127: Spectral.PeriodogramSatisfiesParseval<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5409070Z 127/262 Test #127: Spectral.PeriodogramSatisfiesParseval<float> ............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5410630Z         Start 128: Spectral.CentredSinusoidReadsItsPower<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5458380Z 128/262 Test #128: Spectral.CentredSinusoidReadsItsPower<float> ............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5460010Z         Start 129: Spectral.WelchIsCrossSpectrumOfSignalWithItself<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5509740Z 129/262 Test #129: Spectral.WelchIsCrossSpectrumOfSignalWithItself<float> ..................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5511200Z         Start 130: Spectral.WelchAveragesSegmentPeriodograms<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5557880Z 130/262 Test #130: Spectral.WelchAveragesSegmentPeriodograms<float> ........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5559490Z         Start 131: Spectral.CoherenceOfScaledCopyIsOne<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5607930Z 131/262 Test #131: Spectral.CoherenceOfScaledCopyIsOne<float> ..............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5608890Z         Start 132: Spectral.RejectsInvalidArguments<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5653840Z 132/262 Test #132: Spectral.RejectsInvalidArguments<float> .................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5655090Z         Start 133: Spectral.PeriodogramSatisfiesParseval<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5702770Z 133/262 Test #133: Spectral.PeriodogramSatisfiesParseval<double> ...........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5704410Z         Start 134: Spectral.CentredSinusoidReadsItsPower<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5753340Z 134/262 Test #134: Spectral.CentredSinusoidReadsItsPower<double> ...........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5754390Z         Start 135: Spectral.WelchIsCrossSpectrumOfSignalWithItself<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5806750Z 135/262 Test #135: Spectral.WelchIsCrossSpectrumOfSignalWithItself<double> .................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5808510Z         Start 136: Spectral.WelchAveragesSegmentPeriodograms<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5849630Z 136/262 Test #136: Spectral.WelchAveragesSegmentPeriodograms<double> .......................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5850950Z         Start 137: Spectral.CoherenceOfScaledCopyIsOne<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5901690Z 137/262 Test #137: Spectral.CoherenceOfScaledCopyIsOne<double> .............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5903400Z         Start 138: Spectral.RejectsInvalidArguments<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5951600Z 138/262 Test #138: Spectral.RejectsInvalidArguments<double> ................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.5953240Z         Start 139: FftAnyLength.ChoosesAlgorithmBySize
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6002120Z 139/262 Test #139: FftAnyLength.ChoosesAlgorithmBySize .....................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6003780Z         Start 140: FftAnyLength.MatchesDirectDftForEveryLength<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6214820Z 140/262 Test #140: FftAnyLength.MatchesDirectDftForEveryLength<float> ......................   Passed    0.02 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6217410Z         Start 141: FftAnyLength.LargeSizesFloatAgreesWithDouble<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6766060Z 141/262 Test #141: FftAnyLength.LargeSizesFloatAgreesWithDouble<float> .....................   Passed    0.05 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6767970Z         Start 142: FftAnyLength.RoundTripAndNormalizations<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6823430Z 142/262 Test #142: FftAnyLength.RoundTripAndNormalizations<float> ..........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6825340Z         Start 143: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6872900Z 143/262 Test #143: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<float> ..........   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6874030Z         Start 144: FftAnyLength.MixedRadixImpulseIsExact<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6917560Z 144/262 Test #144: FftAnyLength.MixedRadixImpulseIsExact<float> ............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6919490Z         Start 145: FftAnyLength.RealFftForAnyLength<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6970090Z 145/262 Test #145: FftAnyLength.RealFftForAnyLength<float> .................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.6971800Z         Start 146: FftAnyLength.MatchesDirectDftForEveryLength<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.7194900Z 146/262 Test #146: FftAnyLength.MatchesDirectDftForEveryLength<double> .....................   Passed    0.02 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.7196640Z         Start 147: FftAnyLength.LargeSizesFloatAgreesWithDouble<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.7726700Z 147/262 Test #147: FftAnyLength.LargeSizesFloatAgreesWithDouble<double> ....................   Passed    0.05 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.7728680Z         Start 148: FftAnyLength.RoundTripAndNormalizations<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.7785440Z 148/262 Test #148: FftAnyLength.RoundTripAndNormalizations<double> .........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.7787400Z         Start 149: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.7831600Z 149/262 Test #149: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<double> .........   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.7833890Z         Start 150: FftAnyLength.MixedRadixImpulseIsExact<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.7881810Z 150/262 Test #150: FftAnyLength.MixedRadixImpulseIsExact<double> ...........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.7883320Z         Start 151: FftAnyLength.RealFftForAnyLength<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.7939480Z 151/262 Test #151: FftAnyLength.RealFftForAnyLength<double> ................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.7940900Z         Start 152: Generate.SinePhaseDoesNotDrift
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.8517260Z 152/262 Test #152: Generate.SinePhaseDoesNotDrift ..........................................   Passed    0.06 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.8519590Z         Start 153: Generate.PeriodicWaveformsMatchTheirDefinitions
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.8568990Z 153/262 Test #153: Generate.PeriodicWaveformsMatchTheirDefinitions .........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.8576770Z         Start 154: Generate.DegenerateChirpIsACosine
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.8615900Z 154/262 Test #154: Generate.DegenerateChirpIsACosine .......................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.8617040Z         Start 155: Generate.WhiteNoiseIsDeterministicWithCorrectMoments
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9055570Z 155/262 Test #155: Generate.WhiteNoiseIsDeterministicWithCorrectMoments ....................   Passed    0.04 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9057960Z         Start 156: Generate.PinkNoiseHasOneOverFSpectrum
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9514400Z 156/262 Test #156: Generate.PinkNoiseHasOneOverFSpectrum ...................................   Passed    0.05 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9517240Z         Start 157: Phase3.DctMatchesDefinitionAndInverts<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9642080Z 157/262 Test #157: Phase3.DctMatchesDefinitionAndInverts<float> ............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9644500Z         Start 158: Phase3.AnalyticSignalOfCosineIsComplexExponential<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9694930Z 158/262 Test #158: Phase3.AnalyticSignalOfCosineIsComplexExponential<float> ................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9696970Z         Start 159: Phase3.GoertzelMatchesDftBin<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9742880Z 159/262 Test #159: Phase3.GoertzelMatchesDftBin<float> .....................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9745260Z         Start 160: Phase3.DctMatchesDefinitionAndInverts<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9869830Z 160/262 Test #160: Phase3.DctMatchesDefinitionAndInverts<double> ...........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9871360Z         Start 161: Phase3.AnalyticSignalOfCosineIsComplexExponential<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9920660Z 161/262 Test #161: Phase3.AnalyticSignalOfCosineIsComplexExponential<double> ...............   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9922100Z         Start 162: Phase3.GoertzelMatchesDftBin<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9967550Z 162/262 Test #162: Phase3.GoertzelMatchesDftBin<double> ....................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:11.9968940Z         Start 163: SpscRingBuffer.PartialWritesAndReadsSignalBackpressure
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0013900Z 163/262 Test #163: SpscRingBuffer.PartialWritesAndReadsSignalBackpressure ..................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0015910Z         Start 164: SpscRingBuffer.TwoThreadsTransferEveryItemInOrder
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0103300Z 164/262 Test #164: SpscRingBuffer.TwoThreadsTransferEveryItemInOrder .......................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0105020Z         Start 165: FftFirFilter.ChoosesThePowerOfTwoAboveBlockPlusTaps
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0151300Z 165/262 Test #165: FftFirFilter.ChoosesThePowerOfTwoAboveBlockPlusTaps .....................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0152720Z         Start 166: FftFir.MatchesDirectFirWithinBound<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0304860Z 166/262 Test #166: FftFir.MatchesDirectFirWithinBound<float> ...............................   Passed    0.02 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0306860Z         Start 167: FftFir.BlockInvariantInPlaceAndValidated<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0355460Z 167/262 Test #167: FftFir.BlockInvariantInPlaceAndValidated<float> .........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0357270Z         Start 168: FftFir.MatchesDirectFirWithinBound<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0504570Z 168/262 Test #168: FftFir.MatchesDirectFirWithinBound<double> ..............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0506040Z         Start 169: FftFir.BlockInvariantInPlaceAndValidated<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0559340Z 169/262 Test #169: FftFir.BlockInvariantInPlaceAndValidated<double> ........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0560840Z         Start 170: Audio.MelScalesMatchDefinitions
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0608310Z 170/262 Test #170: Audio.MelScalesMatchDefinitions .........................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0609670Z         Start 171: Audio.LinearFilterbankIsPartitionOfUnity
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0659610Z 171/262 Test #171: Audio.LinearFilterbankIsPartitionOfUnity ................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0661680Z         Start 172: Audio.FilterBankProductEqualsTheFullSumExactly
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0715840Z 172/262 Test #172: Audio.FilterBankProductEqualsTheFullSumExactly ..........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0717670Z         Start 173: Audio.PlansMatchAllocatingFunctionsExactly
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0777240Z 173/262 Test #173: Audio.PlansMatchAllocatingFunctionsExactly ..............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0779760Z         Start 174: Audio.FrameCountRejectsZeroHopAndZeroLength
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0827960Z 174/262 Test #174: Audio.FrameCountRejectsZeroHopAndZeroLength .............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.0829510Z         Start 175: Audio.YinFindsFundamentalOfHarmonicSignal
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1042860Z 175/262 Test #175: Audio.YinFindsFundamentalOfHarmonicSignal ...............................   Passed    0.02 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1044490Z         Start 176: Audio.YinMarksNoiseUnvoiced
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1120940Z 176/262 Test #176: Audio.YinMarksNoiseUnvoiced .............................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1122280Z         Start 177: Audio.VoiceActivityFindsBursts
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1176120Z 177/262 Test #177: Audio.VoiceActivityFindsBursts ..........................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1178810Z         Start 178: Resample.StreamingMatchesUpfirdnAndIsBlockInvariant
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1238620Z 178/262 Test #178: Resample.StreamingMatchesUpfirdnAndIsBlockInvariant .....................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1240370Z         Start 179: Resample.PolyMatchesNaiveScipyDefinitionOverTheWholeOutput
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1312250Z 179/262 Test #179: Resample.PolyMatchesNaiveScipyDefinitionOverTheWholeOutput ..............   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1314120Z         Start 180: Adaptive.FiltersIdentifyAnUnknownSystem
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1373940Z 180/262 Test #180: Adaptive.FiltersIdentifyAnUnknownSystem .................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1375840Z         Start 181: Adaptive.RlsConvergesForQuietInputs
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1513530Z 181/262 Test #181: Adaptive.RlsConvergesForQuietInputs .....................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1515360Z         Start 182: Adaptive.EchoCancellerReachesThirtyDbErle
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1657100Z 182/262 Test #182: Adaptive.EchoCancellerReachesThirtyDbErle ...............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1658710Z         Start 183: Adaptive.KalmanRejectsWronglySizedMatrices
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1712090Z 183/262 Test #183: Adaptive.KalmanRejectsWronglySizedMatrices ..............................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1713950Z         Start 184: Adaptive.KalmanTracksConstantVelocity
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1794060Z 184/262 Test #184: Adaptive.KalmanTracksConstantVelocity ...................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1794840Z         Start 185: Adaptive.LevinsonAndWienerSolveTheNormalEquations
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1900820Z 185/262 Test #185: Adaptive.LevinsonAndWienerSolveTheNormalEquations .......................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1902860Z         Start 186: Adaptive.KalmanUpdateMatchesClosedForm
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1948080Z 186/262 Test #186: Adaptive.KalmanUpdateMatchesClosedForm ..................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1950170Z         Start 187: Simd.AutomaticPicksASupportedLevel
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.1999340Z 187/262 Test #187: Simd.AutomaticPicksASupportedLevel ......................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.2000290Z         Start 188: Simd.AArch64SelectsNeon
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.2043630Z 188/262 Test #188: Simd.AArch64SelectsNeon .................................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.2045100Z         Start 189: Simd.AllLevelsAreBitIdenticalToScalar<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.2817880Z 189/262 Test #189: Simd.AllLevelsAreBitIdenticalToScalar<float> ............................   Passed    0.08 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.2820010Z         Start 190: Simd.BluesteinIsBitIdenticalAcrossLevels<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.2891170Z 190/262 Test #190: Simd.BluesteinIsBitIdenticalAcrossLevels<float> .........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.2892400Z         Start 191: Simd.FirKernelsAreBitIdentical<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.3010230Z 191/262 Test #191: Simd.FirKernelsAreBitIdentical<float> ...................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.3021470Z         Start 192: Simd.AllLevelsAreBitIdenticalToScalar<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4170950Z 192/262 Test #192: Simd.AllLevelsAreBitIdenticalToScalar<double> ...........................   Passed    0.12 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4174930Z         Start 193: Simd.BluesteinIsBitIdenticalAcrossLevels<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4255900Z 193/262 Test #193: Simd.BluesteinIsBitIdenticalAcrossLevels<double> ........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4258110Z         Start 194: Simd.FirKernelsAreBitIdentical<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4389100Z 194/262 Test #194: Simd.FirKernelsAreBitIdentical<double> ..................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4391420Z         Start 195: SimdSubnormal.KernelsAgreeOnSubnormalData<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4447820Z 195/262 Test #195: SimdSubnormal.KernelsAgreeOnSubnormalData<float> ........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4449440Z         Start 196: SimdSubnormal.KernelsAgreeOnSubnormalData<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4503840Z 196/262 Test #196: SimdSubnormal.KernelsAgreeOnSubnormalData<double> .......................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4505090Z         Start 197: ThreadPool.VisitsEveryIndexExactlyOnce
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4561150Z 197/262 Test #197: ThreadPool.VisitsEveryIndexExactlyOnce ..................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4564600Z         Start 198: ThreadPool.PropagatesExceptionsAndRunsNestedCallsSerially
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4614920Z 198/262 Test #198: ThreadPool.PropagatesExceptionsAndRunsNestedCallsSerially ...............   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.4616280Z         Start 199: ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5330010Z 199/262 Test #199: ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial .............***Failed    0.07 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5330720Z Running main() from /Users/runner/work/OpenDSP/OpenDSP/build/_deps/googletest-src/googletest/src/gtest_main.cc
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5331240Z Note: Google Test filter = ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5331600Z [==========] Running 1 test from 1 test suite.
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5331800Z [----------] Global test environment set-up.
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5332030Z [----------] 1 test from ThreadPool
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5332370Z [ RUN      ] ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5332730Z unknown file: Failure
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5333100Z C++ exception with description "thread constructor failed: Resource temporarily unavailable" thrown in the test body.
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5333440Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5333660Z [  FAILED  ] ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial (66 ms)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5334070Z [----------] 1 test from ThreadPool (66 ms total)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5334250Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5334340Z [----------] Global test environment tear-down
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5334570Z [==========] 1 test from 1 test suite ran. (66 ms total)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5334790Z [  PASSED  ] 0 tests.
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5334980Z [  FAILED  ] 1 test, listed below:
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5335290Z [  FAILED  ] ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5335510Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5335560Z  1 FAILED TEST
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5335630Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.5335770Z         Start 200: Threads.ParallelTransformIsBitIdenticalToSerial<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.6466540Z 200/262 Test #200: Threads.ParallelTransformIsBitIdenticalToSerial<float> ..................   Passed    0.11 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.6468380Z         Start 201: Threads.BatchIsBitIdenticalToRowByRow<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.6647920Z 201/262 Test #201: Threads.BatchIsBitIdenticalToRowByRow<float> ............................   Passed    0.02 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.6649890Z         Start 202: Threads.ParallelTransformIsBitIdenticalToSerial<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8420070Z 202/262 Test #202: Threads.ParallelTransformIsBitIdenticalToSerial<double> .................   Passed    0.18 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8421980Z         Start 203: Threads.BatchIsBitIdenticalToRowByRow<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8704430Z 203/262 Test #203: Threads.BatchIsBitIdenticalToRowByRow<double> ...........................   Passed    0.03 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8707360Z         Start 204: Cuda.ReportsDevice
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8749210Z 204/262 Test #204: Cuda.ReportsDevice ......................................................***Skipped   0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8750870Z         Start 205: Cuda.RejectsInvalidArguments
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8787580Z 205/262 Test #205: Cuda.RejectsInvalidArguments ............................................***Skipped   0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8788870Z         Start 206: Cuda.ReportsMissingBackendCleanly
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8825820Z 206/262 Test #206: Cuda.ReportsMissingBackendCleanly .......................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8826920Z         Start 207: Cuda.DeviceGuardRestoresThePreviousDevice
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8863710Z 207/262 Test #207: Cuda.DeviceGuardRestoresThePreviousDevice ...............................***Skipped   0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8864730Z         Start 208: Cuda.CpuOnlyBuildThrowsFromEveryEntryPoint
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8901940Z 208/262 Test #208: Cuda.CpuOnlyBuildThrowsFromEveryEntryPoint ..............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8902910Z         Start 209: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8938750Z 209/262 Test #209: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float> ......................***Skipped   0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8940040Z         Start 210: CudaFft.DeviceBuffersStreamsAndLargeBatches<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8975870Z 210/262 Test #210: CudaFft.DeviceBuffersStreamsAndLargeBatches<float> ......................***Skipped   0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.8976790Z         Start 211: CudaFft.BitIdenticalOnSubnormalData<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9014530Z 211/262 Test #211: CudaFft.BitIdenticalOnSubnormalData<float> ..............................***Skipped   0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9015950Z         Start 212: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9053760Z 212/262 Test #212: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double> .....................***Skipped   0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9055070Z         Start 213: CudaFft.DeviceBuffersStreamsAndLargeBatches<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9094850Z 213/262 Test #213: CudaFft.DeviceBuffersStreamsAndLargeBatches<double> .....................***Skipped   0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9096420Z         Start 214: CudaFft.BitIdenticalOnSubnormalData<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9135430Z 214/262 Test #214: CudaFft.BitIdenticalOnSubnormalData<double> .............................***Skipped   0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9136760Z         Start 215: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9176210Z 215/262 Test #215: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<float> .............   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9177610Z         Start 216: GraphTest.FusionDoesNotChangeTheOutput<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9217290Z 216/262 Test #216: GraphTest.FusionDoesNotChangeTheOutput<float> ...........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9218360Z         Start 217: GraphTest.DiamondWithTwoInputsAndOutputs<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9259250Z 217/262 Test #217: GraphTest.DiamondWithTwoInputsAndOutputs<float> .........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9260590Z         Start 218: GraphTest.ResetRestoresTheInitialState<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9304320Z 218/262 Test #218: GraphTest.ResetRestoresTheInitialState<float> ...........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9305160Z         Start 219: GraphTest.ProfilesEveryStep<float>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9345630Z 219/262 Test #219: GraphTest.ProfilesEveryStep<float> ......................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9346940Z         Start 220: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9388160Z 220/262 Test #220: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<double> ............   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9389450Z         Start 221: GraphTest.FusionDoesNotChangeTheOutput<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9431820Z 221/262 Test #221: GraphTest.FusionDoesNotChangeTheOutput<double> ..........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9433280Z         Start 222: GraphTest.DiamondWithTwoInputsAndOutputs<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9477980Z 222/262 Test #222: GraphTest.DiamondWithTwoInputsAndOutputs<double> ........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9479490Z         Start 223: GraphTest.ResetRestoresTheInitialState<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9520100Z 223/262 Test #223: GraphTest.ResetRestoresTheInitialState<double> ..........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9521010Z         Start 224: GraphTest.ProfilesEveryStep<double>
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9560620Z 224/262 Test #224: GraphTest.ProfilesEveryStep<double> .....................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9562320Z         Start 225: Graph.RejectsInvalidUse
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9605770Z 225/262 Test #225: Graph.RejectsInvalidUse .................................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9608310Z         Start 226: Graph.FirMethodChoiceFollowsTheBuiltinCostModel
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9655740Z 226/262 Test #226: Graph.FirMethodChoiceFollowsTheBuiltinCostModel .........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9657760Z         Start 227: RowView.RejectsOverlappingRowsAndNullData
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9708790Z 227/262 Test #227: RowView.RejectsOverlappingRowsAndNullData ...............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9710440Z         Start 228: RowView.OverlapRulesAllowOnlyExactInPlaceOrDisjoint
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9759020Z 228/262 Test #228: RowView.OverlapRulesAllowOnlyExactInPlaceOrDisjoint .....................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9759970Z         Start 229: RowView.ReadOnlyRowsMayOverlapWritableRowsMayNot
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9797090Z 229/262 Test #229: RowView.ReadOnlyRowsMayOverlapWritableRowsMayNot ........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9798680Z         Start 230: RowView.RejectsExtentsThatOverflowTheAddressSpace
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9837900Z 230/262 Test #230: RowView.RejectsExtentsThatOverflowTheAddressSpace .......................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9838990Z         Start 231: RowView.EmptyRowsNeverOffsetANullPointer
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9875310Z 231/262 Test #231: RowView.EmptyRowsNeverOffsetANullPointer ................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9876480Z         Start 232: RowView.InPlaceMustMatchTypeLengthAndStride
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9911810Z 232/262 Test #232: RowView.InPlaceMustMatchTypeLengthAndStride .............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9913030Z         Start 233: ForEachRow.VisitsEveryRowOnceSeriallyAndOnAPool
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9949040Z 233/262 Test #233: ForEachRow.VisitsEveryRowOnceSeriallyAndOnAPool .........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9950480Z         Start 234: FilterBank.StridedBlocksEqualPerChannelFiltersExactly
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9989020Z 234/262 Test #234: FilterBank.StridedBlocksEqualPerChannelFiltersExactly ...................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:12.9990270Z         Start 235: FilterBank.InPlaceEqualsOutOfPlaceAndChannelsAreIndependent
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0026960Z 235/262 Test #235: FilterBank.InPlaceEqualsOutOfPlaceAndChannelsAreIndependent .............   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0028030Z         Start 236: FilterBank.ValidatesShapesAndOverlap
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0062130Z 236/262 Test #236: FilterBank.ValidatesShapesAndOverlap ....................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0063440Z         Start 237: FilterBank.ConcurrentBanksOnDistinctThreads
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0106060Z 237/262 Test #237: FilterBank.ConcurrentBanksOnDistinctThreads .............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0107220Z         Start 238: Phase92.ThreadPoolRunsEveryItemOnEveryPath
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0143210Z 238/262 Test #238: Phase92.ThreadPoolRunsEveryItemOnEveryPath ..............................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0144260Z         Start 239: Phase92.MovedFromGraphIsEmptyAndThrows
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0178470Z 239/262 Test #239: Phase92.MovedFromGraphIsEmptyAndThrows ..................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0181500Z         Start 240: Phase92.OverlappingWorkspacesAndOutputsAreRejected
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0218860Z 240/262 Test #240: Phase92.OverlappingWorkspacesAndOutputsAreRejected ......................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0220010Z         Start 241: Phase92.PlanSizesAreValidatedBeforeInnerPlans
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0259830Z 241/262 Test #241: Phase92.PlanSizesAreValidatedBeforeInnerPlans ...........................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0261300Z         Start 242: Phase92.FftPlanReportsWhatItRuns
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0295920Z 242/262 Test #242: Phase92.FftPlanReportsWhatItRuns ........................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0297140Z         Start 243: Phase92.CudaWorkspaceSizeDoesNotWrap
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0330510Z 243/262 Test #243: Phase92.CudaWorkspaceSizeDoesNotWrap ....................................***Skipped   0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0331510Z         Start 244: Phase92.SpectrogramBankNeedsFilters
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0369100Z 244/262 Test #244: Phase92.SpectrogramBankNeedsFilters .....................................   Passed    0.00 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0370350Z         Start 245: Phase92.ResampleRejectsAbsurdRatiosAndPadsInClosedForm
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0778280Z 245/262 Test #245: Phase92.ResampleRejectsAbsurdRatiosAndPadsInClosedForm ..................   Passed    0.04 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0780660Z         Start 246: Phase92.NextSmoothSizeTerminates
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0838840Z 246/262 Test #246: Phase92.NextSmoothSizeTerminates ........................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0840520Z         Start 247: Concurrency.SharedFftPlanWithPrivateWorkspaces
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0961890Z 247/262 Test #247: Concurrency.SharedFftPlanWithPrivateWorkspaces ..........................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.0964300Z         Start 248: Concurrency.SharedRealFftAndStftPlans
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1096610Z 248/262 Test #248: Concurrency.SharedRealFftAndStftPlans ...................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1099620Z         Start 249: Concurrency.OnePoolUsedFromSeveralThreadsAndNested
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1349790Z 249/262 Test #249: Concurrency.OnePoolUsedFromSeveralThreadsAndNested ......................   Passed    0.02 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1352090Z         Start 250: Allocations.FftPlanExecute
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1433640Z 250/262 Test #250: Allocations.FftPlanExecute ..............................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1435910Z         Start 251: Allocations.FftPlanWithThreadPool
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1534890Z 251/262 Test #251: Allocations.FftPlanWithThreadPool .......................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1539560Z         Start 252: Allocations.RealFftAndDctWithWorkspace
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1618470Z 252/262 Test #252: Allocations.RealFftAndDctWithWorkspace ..................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1620540Z         Start 253: Allocations.StreamingFilters
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1704430Z 253/262 Test #253: Allocations.StreamingFilters ............................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1706610Z         Start 254: Allocations.AdaptiveAndResampler
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1789650Z 254/262 Test #254: Allocations.AdaptiveAndResampler ........................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1791530Z         Start 255: Allocations.FeaturePlansWithWorkspace
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1868180Z 255/262 Test #255: Allocations.FeaturePlansWithWorkspace ...................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1870250Z         Start 256: Allocations.GraphProcess
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1945520Z 256/262 Test #256: Allocations.GraphProcess ................................................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.1947190Z         Start 257: AllocationInstrumentation.EveryAllocationFormIsCountedOnce
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2009600Z 257/262 Test #257: AllocationInstrumentation.EveryAllocationFormIsCountedOnce ..............   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2012260Z         Start 258: AllocationInstrumentation.NewExpressionsAreCountedOnce
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2081210Z 258/262 Test #258: AllocationInstrumentation.NewExpressionsAreCountedOnce ..................***Failed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2081950Z Running main() from /Users/runner/work/OpenDSP/OpenDSP/build/_deps/googletest-src/googletest/src/gtest_main.cc
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2088280Z Note: Google Test filter = AllocationInstrumentation.NewExpressionsAreCountedOnce
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2088610Z [==========] Running 1 test from 1 test suite.
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2088820Z [----------] Global test environment set-up.
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2089040Z [----------] 1 test from AllocationInstrumentation
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2089320Z [ RUN      ] AllocationInstrumentation.NewExpressionsAreCountedOnce
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2089690Z /Users/runner/work/OpenDSP/OpenDSP/tests/alloc/test_allocations.cpp:297: Failure
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2090040Z Expected equality of these values:
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2090270Z   allocations([] { delete new int(1); })
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2090480Z     Which is: 0
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2090640Z   kCalls
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2090780Z     Which is: 5
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2090870Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2091070Z /Users/runner/work/OpenDSP/OpenDSP/tests/alloc/test_allocations.cpp:298: Failure
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2091420Z Expected equality of these values:
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2091690Z   allocations([] { delete[] new int[7]; })
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2091910Z     Which is: 0
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2092020Z   kCalls
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2092130Z     Which is: 5
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2092210Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2092370Z /Users/runner/work/OpenDSP/OpenDSP/tests/alloc/test_allocations.cpp:300: Failure
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2092770Z Expected equality of these values:
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2096920Z   allocations([] { delete[] new (std::nothrow) int[7]; })
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2097230Z     Which is: 0
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2097340Z   kCalls
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2097460Z     Which is: 5
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2097540Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2097740Z /Users/runner/work/OpenDSP/OpenDSP/tests/alloc/test_allocations.cpp:301: Failure
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2098100Z Expected equality of these values:
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2098350Z   allocations([] { delete new Overaligned{}; })
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2098540Z     Which is: 0
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2098690Z   kCalls
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2098830Z     Which is: 5
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2098930Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2099190Z /Users/runner/work/OpenDSP/OpenDSP/tests/alloc/test_allocations.cpp:302: Failure
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2099570Z Expected equality of these values:
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2099810Z   allocations([] { delete[] new Overaligned[3]; })
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2100070Z     Which is: 0
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2100220Z   kCalls
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2100330Z     Which is: 5
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2100410Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2100570Z /Users/runner/work/OpenDSP/OpenDSP/tests/alloc/test_allocations.cpp:304: Failure
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2100870Z Expected equality of these values:
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2101200Z   allocations([] { delete[] new (std::nothrow) Overaligned[3]; })
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2101480Z     Which is: 0
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2101640Z   kCalls
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2101780Z     Which is: 5
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2101870Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2102070Z [  FAILED  ] AllocationInstrumentation.NewExpressionsAreCountedOnce (0 ms)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2103030Z [----------] 1 test from AllocationInstrumentation (0 ms total)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2103290Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2103390Z [----------] Global test environment tear-down
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2103610Z [==========] 1 test from 1 test suite ran. (0 ms total)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2103830Z [  PASSED  ] 0 tests.
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2104020Z [  FAILED  ] 1 test, listed below:
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2104340Z [  FAILED  ] AllocationInstrumentation.NewExpressionsAreCountedOnce
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2104800Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2104860Z  1 FAILED TEST
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2104960Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2105240Z         Start 259: AllocationInstrumentation.StandardLibraryNothrowAllocationsAreCounted
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2207600Z 259/262 Test #259: AllocationInstrumentation.StandardLibraryNothrowAllocationsAreCounted ...   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2209710Z         Start 260: AllocationInstrumentation.ZeroSizeAllocationsAreDistinctAndNonNull
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2271470Z 260/262 Test #260: AllocationInstrumentation.ZeroSizeAllocationsAreDistinctAndNonNull ......   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2272770Z         Start 261: AllocationInstrumentation.ExtendedAlignmentIsHonoured
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2339480Z 261/262 Test #261: AllocationInstrumentation.ExtendedAlignmentIsHonoured ...................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2340320Z         Start 262: AllocationInstrumentation.FailureThrowsOrReturnsNull
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2413410Z 262/262 Test #262: AllocationInstrumentation.FailureThrowsOrReturnsNull ....................   Passed    0.01 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2421810Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2422070Z 99% tests passed, 2 tests failed out of 262
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2422270Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2422360Z Total Test time (real) =   2.64 sec
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2422490Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2422560Z The following tests did not run:
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2422800Z 	204 - Cuda.ReportsDevice (Skipped)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2423060Z 	205 - Cuda.RejectsInvalidArguments (Skipped)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2423400Z 	207 - Cuda.DeviceGuardRestoresThePreviousDevice (Skipped)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2423740Z 	209 - CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float> (Skipped)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2424100Z 	210 - CudaFft.DeviceBuffersStreamsAndLargeBatches<float> (Skipped)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2424450Z 	211 - CudaFft.BitIdenticalOnSubnormalData<float> (Skipped)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2424850Z 	212 - CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double> (Skipped)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2425300Z 	213 - CudaFft.DeviceBuffersStreamsAndLargeBatches<double> (Skipped)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2425700Z 	214 - CudaFft.BitIdenticalOnSubnormalData<double> (Skipped)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2426020Z 	243 - Phase92.CudaWorkspaceSizeDoesNotWrap (Skipped)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2426180Z 
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2426240Z The following tests FAILED:
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2426580Z 	199 - ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial (Failed)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2427020Z 	258 - AllocationInstrumentation.NewExpressionsAreCountedOnce (Failed)
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2429280Z Errors while running CTest
+C++ macos-26 apple-clang Release	Test	2026-12-17T11:47:13.2451380Z ##[error]Process completed with exit code 8.
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	﻿2026-12-17T11:47:13.2565390Z Post job cleanup.
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.3387630Z [command]/opt/homebrew/bin/git version
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.3445230Z git version 2.56.1
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.3460060Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/e289e9bb-03ca-49de-9a29-4807fbda960c/.gitconfig'
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.3467110Z Temporarily overriding HOME='/Users/runner/work/_temp/e289e9bb-03ca-49de-9a29-4807fbda960c' before making global git config changes
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.3467740Z Adding repository directory to the temporary git global config as a safe directory
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.3470170Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/OpenDSP/OpenDSP
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.3520650Z Removing SSH command configuration
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.3524300Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.3573160Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4184470Z Removing HTTP extra header
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4188740Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4256620Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4796630Z Removing includeIf entries pointing to credentials config files
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4800740Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4838960Z includeif.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git.path
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4839440Z includeif.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4839850Z includeif.gitdir:/github/workspace/.git.path
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4840200Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4844190Z [command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git.path
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4880750Z /Users/runner/work/_temp/git-credentials-72f00a73-e32f-44ab-b33d-da4ce1de7812.config
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4887660Z [command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git.path \/Users\/runner\/work\/_temp\/git\-credentials\-72f00a73\-e32f\-44ab\-b33d\-da4ce1de7812\.config
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4934340Z [command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4971920Z /Users/runner/work/_temp/git-credentials-72f00a73-e32f-44ab-b33d-da4ce1de7812.config
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.4978270Z [command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path \/Users\/runner\/work\/_temp\/git\-credentials\-72f00a73\-e32f\-44ab\-b33d\-da4ce1de7812\.config
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.5022600Z [command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.5061280Z /github/runner_temp/git-credentials-72f00a73-e32f-44ab-b33d-da4ce1de7812.config
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.5066370Z [command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-72f00a73\-e32f\-44ab\-b33d\-da4ce1de7812\.config
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.5111630Z [command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.5147390Z /github/runner_temp/git-credentials-72f00a73-e32f-44ab-b33d-da4ce1de7812.config
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.5152460Z [command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-72f00a73\-e32f\-44ab\-b33d\-da4ce1de7812\.config
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.5196630Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+C++ macos-26 apple-clang Release	Post Run actions/checkout@v7	2026-12-17T11:47:13.5800560Z Removing credentials config '/Users/runner/work/_temp/git-credentials-72f00a73-e32f-44ab-b33d-da4ce1de7812.config'
+C++ macos-26 apple-clang Release	Complete job	﻿2026-12-17T11:47:13.5887010Z Cleaning up orphan processes

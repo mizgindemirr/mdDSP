@@ -1,0 +1,66 @@
+Running main() from <repo>\build\msvc-release\_deps\googletest-src\googletest\src\gtest_main.cc
+[==========] Running 23 tests from 4 test suites.
+[----------] Global test environment set-up.
+[----------] 7 tests from Allocations
+[ RUN      ] Allocations.FftPlanExecute
+[       OK ] Allocations.FftPlanExecute (0 ms)
+[ RUN      ] Allocations.FftPlanWithThreadPool
+[       OK ] Allocations.FftPlanWithThreadPool (1 ms)
+[ RUN      ] Allocations.RealFftAndDctWithWorkspace
+[       OK ] Allocations.RealFftAndDctWithWorkspace (0 ms)
+[ RUN      ] Allocations.StreamingFilters
+[       OK ] Allocations.StreamingFilters (0 ms)
+[ RUN      ] Allocations.AdaptiveAndResampler
+[       OK ] Allocations.AdaptiveAndResampler (1 ms)
+[ RUN      ] Allocations.FeaturePlansWithWorkspace
+[       OK ] Allocations.FeaturePlansWithWorkspace (0 ms)
+[ RUN      ] Allocations.GraphProcess
+[       OK ] Allocations.GraphProcess (0 ms)
+[----------] 7 tests from Allocations (5 ms total)
+
+[----------] 10 tests from AllocationInstrumentation
+[ RUN      ] AllocationInstrumentation.ReportsItsBackend
+[ info ] allocation counter backend: replaced global operator new/delete
+[       OK ] AllocationInstrumentation.ReportsItsBackend (0 ms)
+[ RUN      ] AllocationInstrumentation.EveryAllocationFormIsCountedOnce
+[       OK ] AllocationInstrumentation.EveryAllocationFormIsCountedOnce (0 ms)
+[ RUN      ] AllocationInstrumentation.NewExpressionsAreCountedOnce
+[       OK ] AllocationInstrumentation.NewExpressionsAreCountedOnce (0 ms)
+[ RUN      ] AllocationInstrumentation.UnescapedNewExpressionsMayBeOmitted
+[ info ] unescaped new-expressions counted: scalar 5, array 5 (of 5 calls)
+[       OK ] AllocationInstrumentation.UnescapedNewExpressionsMayBeOmitted (0 ms)
+[ RUN      ] AllocationInstrumentation.PositiveControlsAreCounted
+[       OK ] AllocationInstrumentation.PositiveControlsAreCounted (0 ms)
+[ RUN      ] AllocationInstrumentation.NegativeControlsCountZero
+[       OK ] AllocationInstrumentation.NegativeControlsCountZero (0 ms)
+[ RUN      ] AllocationInstrumentation.StandardLibraryNothrowAllocationsAreCounted
+[       OK ] AllocationInstrumentation.StandardLibraryNothrowAllocationsAreCounted (5 ms)
+[ RUN      ] AllocationInstrumentation.ZeroSizeAllocationsAreDistinctAndNonNull
+[       OK ] AllocationInstrumentation.ZeroSizeAllocationsAreDistinctAndNonNull (0 ms)
+[ RUN      ] AllocationInstrumentation.ExtendedAlignmentIsHonoured
+[       OK ] AllocationInstrumentation.ExtendedAlignmentIsHonoured (0 ms)
+[ RUN      ] AllocationInstrumentation.FailureThrowsOrReturnsNull
+[       OK ] AllocationInstrumentation.FailureThrowsOrReturnsNull (0 ms)
+[----------] 10 tests from AllocationInstrumentation (5 ms total)
+
+[----------] 2 tests from ThreadPoolResources
+[ RUN      ] ThreadPoolResources.ConstructorFailureAtEveryAllocationIsClean
+[       OK ] ThreadPoolResources.ConstructorFailureAtEveryAllocationIsClean (11 ms)
+[ RUN      ] ThreadPoolResources.ImpossibleSizeFailsBeforeStartingThreads
+[       OK ] ThreadPoolResources.ImpossibleSizeFailsBeforeStartingThreads (0 ms)
+[----------] 2 tests from ThreadPoolResources (11 ms total)
+
+[----------] 4 tests from SizeChecksBeforeAllocation
+[ RUN      ] SizeChecksBeforeAllocation.AdaptiveFilterDimensions
+[       OK ] SizeChecksBeforeAllocation.AdaptiveFilterDimensions (0 ms)
+[ RUN      ] SizeChecksBeforeAllocation.FilterBankDimensions
+[       OK ] SizeChecksBeforeAllocation.FilterBankDimensions (0 ms)
+[ RUN      ] SizeChecksBeforeAllocation.StreamingAndFeaturePlans
+[       OK ] SizeChecksBeforeAllocation.StreamingAndFeaturePlans (0 ms)
+[ RUN      ] SizeChecksBeforeAllocation.RefusalItselfIsObserved
+[       OK ] SizeChecksBeforeAllocation.RefusalItselfIsObserved (0 ms)
+[----------] 4 tests from SizeChecksBeforeAllocation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 23 tests from 4 test suites ran. (22 ms total)
+[  PASSED  ] 23 tests.

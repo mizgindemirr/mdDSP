@@ -1,0 +1,86 @@
+| Job | Conclusion | Passed | Failed | Skipped | Not executed |
+|---|---|---|---|---|---|
+| C++ macos-26 apple-clang Release | success | 258 | 0 | 11 | 0 |
+| C++ ubuntu-24.04 clang Release | failure | - | - | - | all (build failed) |
+| C++ ubuntu-24.04 clang-tsan RelWithDebInfo | failure | - | - | - | all (build failed) |
+| C++ ubuntu-24.04 gcc Release | success | 258 | 0 | 11 | 0 |
+| C++ ubuntu-24.04 gcc-asan Debug | success | 258 | 0 | 11 | 0 |
+| C++ ubuntu-24.04-arm gcc Release | success | 259 | 0 | 10 | 0 |
+| C++ windows-2022 mingw-gcc Release | success | 258 | 0 | 11 | 0 |
+| C++ windows-2022 mingw-gcc-ubsan Debug | success | 258 | 0 | 11 | 0 |
+| C++ windows-2022 msvc Debug | success | 260 | 0 | 11 | 0 |
+| C++ windows-2022 msvc Release | success | 258 | 0 | 11 | 0 |
+| Documentation | success | Sphinx: build succeeded | - | - | Doxygen: 240 lines |
+| Packaging ubuntu-24.04 | success | 842 | 0 | 87 | 0 |
+| Packaging windows-2022 | success | 842 | 0 | 87 | 0 |
+| Python + PyTorch (CPU) ubuntu-24.04 | success | 1118 | 0 | 37 | 0 |
+| Python + PyTorch (CPU) windows-2022 | success | 1118 | 0 | 37 | 0 |
+| Python macos-26 | success | 841 | 0 | 88 | 0 |
+| Python ubuntu-24.04 | success | 842 | 0 | 87 | 0 |
+| Python ubuntu-24.04-arm | success | 842 | 0 | 87 | 0 |
+| Python windows-2022 | success | 842 | 0 | 87 | 0 |
+
+### C++ macos-26 apple-clang Release
+- failed: none
+- skipped: Cuda.DeviceGuardRestoresThePreviousDevice, Cuda.RejectsInvalidArguments, Cuda.ReportsDevice, CudaFft.BitIdenticalOnSubnormalData<double>, CudaFft.BitIdenticalOnSubnormalData<float>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>, CudaFft.DeviceBuffersStreamsAndLargeBatches<double>, CudaFft.DeviceBuffersStreamsAndLargeBatches<float>, Phase92.CudaWorkspaceSizeDoesNotWrap, ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial
+
+### C++ ubuntu-24.04 gcc Release
+- failed: none
+- skipped: Cuda.DeviceGuardRestoresThePreviousDevice, Cuda.RejectsInvalidArguments, Cuda.ReportsDevice, CudaFft.BitIdenticalOnSubnormalData<double>, CudaFft.BitIdenticalOnSubnormalData<float>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>, CudaFft.DeviceBuffersStreamsAndLargeBatches<double>, CudaFft.DeviceBuffersStreamsAndLargeBatches<float>, Phase92.CudaWorkspaceSizeDoesNotWrap, Simd.AArch64SelectsNeon
+
+### C++ ubuntu-24.04 gcc-asan Debug
+- failed: none
+- skipped: Cuda.DeviceGuardRestoresThePreviousDevice, Cuda.RejectsInvalidArguments, Cuda.ReportsDevice, CudaFft.BitIdenticalOnSubnormalData<double>, CudaFft.BitIdenticalOnSubnormalData<float>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>, CudaFft.DeviceBuffersStreamsAndLargeBatches<double>, CudaFft.DeviceBuffersStreamsAndLargeBatches<float>, Phase92.CudaWorkspaceSizeDoesNotWrap, Simd.AArch64SelectsNeon
+
+### C++ ubuntu-24.04-arm gcc Release
+- failed: none
+- skipped: Cuda.DeviceGuardRestoresThePreviousDevice, Cuda.RejectsInvalidArguments, Cuda.ReportsDevice, CudaFft.BitIdenticalOnSubnormalData<double>, CudaFft.BitIdenticalOnSubnormalData<float>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>, CudaFft.DeviceBuffersStreamsAndLargeBatches<double>, CudaFft.DeviceBuffersStreamsAndLargeBatches<float>, Phase92.CudaWorkspaceSizeDoesNotWrap
+
+### C++ windows-2022 mingw-gcc Release
+- failed: none
+- skipped: Cuda.DeviceGuardRestoresThePreviousDevice, Cuda.RejectsInvalidArguments, Cuda.ReportsDevice, CudaFft.BitIdenticalOnSubnormalData<double>, CudaFft.BitIdenticalOnSubnormalData<float>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>, CudaFft.DeviceBuffersStreamsAndLargeBatches<double>, CudaFft.DeviceBuffersStreamsAndLargeBatches<float>, Phase92.CudaWorkspaceSizeDoesNotWrap, Simd.AArch64SelectsNeon
+
+### C++ windows-2022 mingw-gcc-ubsan Debug
+- failed: none
+- skipped: Cuda.DeviceGuardRestoresThePreviousDevice, Cuda.RejectsInvalidArguments, Cuda.ReportsDevice, CudaFft.BitIdenticalOnSubnormalData<double>, CudaFft.BitIdenticalOnSubnormalData<float>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>, CudaFft.DeviceBuffersStreamsAndLargeBatches<double>, CudaFft.DeviceBuffersStreamsAndLargeBatches<float>, Phase92.CudaWorkspaceSizeDoesNotWrap, Simd.AArch64SelectsNeon
+
+### C++ windows-2022 msvc Debug
+- failed: none
+- skipped: Cuda.DeviceGuardRestoresThePreviousDevice, Cuda.RejectsInvalidArguments, Cuda.ReportsDevice, CudaFft.BitIdenticalOnSubnormalData<double>, CudaFft.BitIdenticalOnSubnormalData<float>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>, CudaFft.DeviceBuffersStreamsAndLargeBatches<double>, CudaFft.DeviceBuffersStreamsAndLargeBatches<float>, Phase92.CudaWorkspaceSizeDoesNotWrap, Simd.AArch64SelectsNeon
+
+### C++ windows-2022 msvc Release
+- failed: none
+- skipped: Cuda.DeviceGuardRestoresThePreviousDevice, Cuda.RejectsInvalidArguments, Cuda.ReportsDevice, CudaFft.BitIdenticalOnSubnormalData<double>, CudaFft.BitIdenticalOnSubnormalData<float>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>, CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>, CudaFft.DeviceBuffersStreamsAndLargeBatches<double>, CudaFft.DeviceBuffersStreamsAndLargeBatches<float>, Phase92.CudaWorkspaceSizeDoesNotWrap, Simd.AArch64SelectsNeon
+
+### Packaging ubuntu-24.04
+- failed: none
+- skipped: 46 x could not import 'torch': No module named 'torch', 32 x could not import 'torch', 5 x no CUDA, 2 x no CUDA backend or device, 1 x no CUDA backend, 1 x no CUDA device
+
+### Packaging windows-2022
+- failed: none
+- skipped: 46 x could not import 'torch': No module named 'torch', 32 x could not import 'torch', 5 x no CUDA, 2 x no CUDA backend or device, 1 x no CUDA backend, 1 x no CUDA device
+
+### Python + PyTorch (CPU) ubuntu-24.04
+- failed: none
+- skipped: 24 x no CUDA device or OpenDSP built without CUDA, 5 x no CUDA, 2 x no CUDA backend or device, 2 x no CUDA device, 1 x could not import 'torchaudio': No module named 'torchaudio', 1 x no CUDA backend, 1 x could not import 'jax': No module named 'jax', 1 x needs two CUDA devices
+
+### Python + PyTorch (CPU) windows-2022
+- failed: none
+- skipped: 24 x no CUDA device or OpenDSP built without CUDA, 5 x no CUDA, 2 x no CUDA backend or device, 2 x no CUDA device, 1 x could not import 'torchaudio': No module named 'torchaudio', 1 x no CUDA backend, 1 x could not import 'jax': No module named 'jax', 1 x needs two CUDA devices
+
+### Python macos-26
+- failed: none
+- skipped: 46 x could not import 'torch': No module named 'torch', 32 x could not import 'torch', 5 x no CUDA, 2 x no CUDA backend or device, 1 x no native thread count on this platform, 1 x no CUDA backend, 1 x no CUDA device
+
+### Python ubuntu-24.04
+- failed: none
+- skipped: 46 x could not import 'torch': No module named 'torch', 32 x could not import 'torch', 5 x no CUDA, 2 x no CUDA backend or device, 1 x no CUDA backend, 1 x no CUDA device
+
+### Python ubuntu-24.04-arm
+- failed: none
+- skipped: 46 x could not import 'torch': No module named 'torch', 32 x could not import 'torch', 5 x no CUDA, 2 x no CUDA backend or device, 1 x no CUDA backend, 1 x no CUDA device
+
+### Python windows-2022
+- failed: none
+- skipped: 46 x could not import 'torch': No module named 'torch', 32 x could not import 'torch', 5 x no CUDA, 2 x no CUDA backend or device, 1 x no CUDA backend, 1 x no CUDA device
+

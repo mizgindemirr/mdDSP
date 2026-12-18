@@ -1,0 +1,22 @@
+Running main() from <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Phase98.FeaturePlansRejectAWorkspaceOverlappingTheirData
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Phase98
+[ RUN      ] Phase98.FeaturePlansRejectAWorkspaceOverlappingTheirData
+<repo>\tests\unit\test_phase98.cpp(125): error: Expected: plan.execute(aliased, out, std::span<Complex<double>>(ws).first(plan.workspace_size(n))) throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+<repo>\tests\unit\test_phase98.cpp(128): error: Expected: plan.execute(x, out_aliased, std::span<Complex<double>>(ws).first(plan.workspace_size(n))) throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+[  FAILED  ] Phase98.FeaturePlansRejectAWorkspaceOverlappingTheirData (1 ms)
+[----------] 1 test from Phase98 (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Phase98.FeaturePlansRejectAWorkspaceOverlappingTheirData
+
+ 1 FAILED TEST

@@ -1,0 +1,329 @@
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	﻿2026-12-17T11:43:41.2316060Z Current runner version: '2.338.2'
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2355586Z ##[group]Runner Image Provisioner
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2357042Z Hosted Compute Agent
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2357935Z Version: 20261111.635
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2359130Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2360335Z Build Date: 2026-11-11T01:49:01Z
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2361503Z Worker ID: {989d6326-1ed1-4ca8-bda7-b3fd0b27817b}
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2363063Z Region: northcentralus
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2364002Z Cloud: Azure
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2364960Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2367163Z ##[group]Operating System
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2368352Z Ubuntu
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2369286Z 24.04.5
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2370119Z LTS
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2371068Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2372018Z ##[group]Runner Image
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2373195Z Image: ubuntu-24.04
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2374291Z Version: 20261129.29.1
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2376027Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2379064Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2380632Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2382651Z ##[group]GITHUB_TOKEN Permissions
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2386012Z Contents: read
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2387113Z Metadata: read
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2387985Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2391242Z Secret source: Actions
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2393074Z Cache mode: write
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2394234Z Prepare workflow directory
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.2985548Z Prepare all required actions
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.3086042Z Getting action download info
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.7336467Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:41.8842638Z Download action repository 'actions/setup-python@v7' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+Python + PyTorch (CPU) ubuntu-24.04	Set up job	2026-12-17T11:43:42.0815550Z Complete job name: Python + PyTorch (CPU) ubuntu-24.04
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	﻿2026-12-17T11:43:42.1804961Z ##[group]Run actions/checkout@v7
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1806009Z with:
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1806484Z   repository: mizgin8240/OpenDSP
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1810328Z   token: ***
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1810780Z   ssh-strict: true
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1811238Z   ssh-user: git
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1811695Z   persist-credentials: true
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1812190Z   clean: true
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1812647Z   sparse-checkout-cone-mode: true
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1813463Z   fetch-depth: 1
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1813911Z   fetch-tags: false
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1814369Z   show-progress: true
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1814814Z   lfs: false
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1815229Z   submodules: false
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1815680Z   set-safe-directory: true
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1816186Z   allow-unsafe-pr-checkout: false
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.1816938Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5931128Z Syncing repository: mizgin8240/OpenDSP
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5934555Z ##[group]Getting Git version info
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5935834Z Working directory is '/home/runner/work/OpenDSP/OpenDSP'
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5937705Z [command]/usr/bin/git version
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5938622Z git version 2.56.1
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5941412Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5948306Z Temporarily overriding HOME='/home/runner/work/_temp/18185c05-23cc-408a-bbc2-43de23401d61' before making global git config changes
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5950734Z Adding repository directory to the temporary git global config as a safe directory
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5952668Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5955615Z Deleting the contents of '/home/runner/work/OpenDSP/OpenDSP'
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5957599Z ##[group]Determining repository object format
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5959123Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5960356Z ##[group]Initializing the repository
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5961522Z [command]/usr/bin/git init /home/runner/work/OpenDSP/OpenDSP
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5973534Z hint: Using 'master' as the name for the initial branch. This default branch name
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5975976Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5977610Z hint: to use in all of your new repositories, which will suppress this warning,
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5978934Z hint: call:
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5979651Z hint:
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5980506Z hint: 	git config --global init.defaultBranch <name>
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5981591Z hint:
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5982609Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5994059Z hint: 'development'. The just-created branch can be renamed via this command:
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5995439Z hint:
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5996125Z hint: 	git branch -m <name>
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5996946Z hint:
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.5998068Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6000033Z Initialized empty Git repository in /home/runner/work/OpenDSP/OpenDSP/.git/
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6003148Z [command]/usr/bin/git remote add origin https://github.com/mizgin8240/OpenDSP
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6006083Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6007423Z ##[group]Disabling automatic garbage collection
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6008561Z [command]/usr/bin/git config --local gc.auto 0
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6010946Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6012156Z ##[group]Setting up auth
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6013455Z Removing SSH command configuration
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6014820Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6018674Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6176601Z Removing HTTP extra header
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6178207Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6206824Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6538271Z Removing includeIf entries pointing to credentials config files
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6540105Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6560195Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6930570Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-a4b98bd2-6507-4b70-9362-2bcae6f82946.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.6966391Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path /home/runner/work/_temp/git-credentials-a4b98bd2-6507-4b70-9362-2bcae6f82946.config
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.7023186Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-a4b98bd2-6507-4b70-9362-2bcae6f82946.config
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.7126280Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-a4b98bd2-6507-4b70-9362-2bcae6f82946.config
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.7198600Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-a4b98bd2-6507-4b70-9362-2bcae6f82946.config
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.7240393Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.7242470Z ##[group]Fetching the repository
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:42.7248957Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +c97e8619345cf92dffb267a1cb3bdc841f1e5314:refs/remotes/origin/main
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3513066Z From https://github.com/mizgin8240/OpenDSP
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3524420Z  * [new ref]         c97e8619345cf92dffb267a1cb3bdc841f1e5314 -> origin/main
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3700795Z [command]/usr/bin/git branch --list --remote origin/main
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3702917Z   origin/main
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3706352Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3708077Z c97e8619345cf92dffb267a1cb3bdc841f1e5314
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3711766Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3713875Z ##[group]Determining the checkout info
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3716105Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3717602Z [command]/usr/bin/git sparse-checkout disable
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3783964Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3845189Z ##[group]Checking out the ref
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.3849630Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.5070380Z Switched to a new branch 'main'
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.5079854Z branch 'main' set up to track 'origin/main'.
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.5087586Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.5152528Z [command]/usr/bin/git log -1 --format=%H
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:43:43.5199184Z c97e8619345cf92dffb267a1cb3bdc841f1e5314
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	﻿2026-12-17T11:43:43.5662154Z ##[group]Run actions/setup-python@v7
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:43:43.5663604Z with:
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:43:43.5664503Z   python-version: 3.12
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:43:43.5665802Z   check-latest: false
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:43:43.5675225Z   token: ***
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:43:43.5676601Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:43:43.5678332Z   update-environment: true
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:43:43.5679441Z   allow-prereleases: false
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:43:43.5680515Z   freethreaded: false
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:43:43.5681495Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:43:43.7010904Z ##[group]Installed versions
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:43:43.7079917Z Successfully set up CPython (3.12.16)
+Python + PyTorch (CPU) ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:43:43.7083544Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Install	﻿2026-12-17T11:43:43.7648052Z ##[group]Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:43.7652083Z ^[[36;1mpython -m pip install torch --index-url https://download.pytorch.org/whl/cpu^[[0m
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:43.7655250Z ^[[36;1mpython -m pip install ".[test]"^[[0m
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:43.7780944Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:43.7783250Z env:
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:43.7784972Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:43.7787744Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:43.7790512Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:43.7793132Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:43.7795666Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:43.7798220Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:43.7800603Z   SKBUILD_CMAKE_DEFINE: OPENDSP_ENABLE_CUDA=OFF
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:43.7802648Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:44.7974907Z Looking in indexes: https://download.pytorch.org/whl/cpu
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:44.9318625Z Collecting torch
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.0025804Z   Downloading torch-2.16.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (29 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.0414757Z Collecting filelock (from torch)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.1104204Z   Downloading filelock-4.6.1-py3-none-any.whl.metadata (2.3 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.1281238Z Collecting typing-extensions>=4.15.0 (from torch)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.1315611Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.1424319Z Collecting setuptools>=77.0.3 (from torch)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.1472498Z   Downloading setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.1743494Z Collecting sympy>=1.13.3 (from torch)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.1779187Z   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.2180842Z Collecting networkx>=2.5.1 (from torch)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.2216442Z   Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.2356713Z Collecting jinja2 (from torch)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.2406316Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.2628254Z Collecting fsspec>=0.8.5 (from torch)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.2663719Z   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.2941624Z Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.2980188Z   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.3207661Z Collecting MarkupSafe>=2.0 (from jinja2->torch)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.3255367Z   Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:45.3429080Z Downloading torch-2.16.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl (223.0 MB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.8436800Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 223.0/223.0 MB 91.9 MB/s  0:00:02
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.8474993Z Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.8619699Z Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.8730434Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 223.8 MB/s  0:00:00
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.8778743Z Downloading setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.8875157Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 187.9 MB/s  0:00:00
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.8913690Z Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.9144070Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 300.1 MB/s  0:00:00
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.9189315Z Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.9272564Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 79.6 MB/s  0:00:00
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.9303696Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.9368222Z Downloading filelock-4.6.1-py3-none-any.whl (250 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.9453674Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:47.9514619Z Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:43:48.4038352Z Installing collected packages: mpmath, typing-extensions, sympy, setuptools, networkx, MarkupSafe, fsspec, filelock, jinja2, torch
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:12.8393463Z 
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:12.8396658Z Successfully installed MarkupSafe-3.0.3 filelock-4.6.1 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 setuptools-78.1.0 sympy-1.14.0 torch-2.16.0+cpu typing-extensions-4.16.0
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:13.3742500Z Processing ./.
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:13.3763996Z   Installing build dependencies: started
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:14.1028032Z   Installing build dependencies: finished with status 'done'
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:14.1038530Z   Getting requirements to build wheel: started
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:14.9234314Z   Getting requirements to build wheel: finished with status 'done'
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:14.9245613Z   Preparing metadata (pyproject.toml): started
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.2829234Z   Preparing metadata (pyproject.toml): finished with status 'done'
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.5550810Z Collecting numpy>=1.22 (from opendsp==0.9.0)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.6018276Z   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.6284322Z Collecting pytest>=7 (from opendsp==0.9.0)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.6313826Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.7447895Z Collecting scipy>=1.10 (from opendsp==0.9.0)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.7483263Z   Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.7734945Z Requirement already satisfied: mpmath>=1.3 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from opendsp==0.9.0) (1.3.0)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.7833973Z Collecting iniconfig>=2 (from pytest>=7->opendsp==0.9.0)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.7874331Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.7965748Z Collecting packaging>=24 (from pytest>=7->opendsp==0.9.0)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.7979742Z   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.8081994Z Collecting pluggy<2,>=1.6 (from pytest>=7->opendsp==0.9.0)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.8121013Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.8278889Z Collecting pygments>=2.15 (from pytest>=7->opendsp==0.9.0)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.8311198Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.8419305Z Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.9017528Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 285.4 MB/s  0:00:00
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.9056713Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.9115816Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.9166271Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.9195152Z Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.9253747Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.9323694Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 188.7 MB/s  0:00:00
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:15.9374050Z Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:16.0433897Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 341.1 MB/s  0:00:00
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:16.1305693Z Building wheels for collected packages: opendsp
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:44:16.1315721Z   Building wheel for opendsp (pyproject.toml): started
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:45:18.0019103Z   Building wheel for opendsp (pyproject.toml): still running...
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:45:36.8733089Z   Building wheel for opendsp (pyproject.toml): finished with status 'done'
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:45:36.8747679Z   Created wheel for opendsp: filename=opendsp-0.9.0-cp312-cp312-linux_x86_64.whl size=777915 sha256=ad4789886d645b6d9079a648d40a5989bf77281546d9f853b6e29636fa965f1a
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:45:36.8750125Z   Stored in directory: /tmp/pip-ephem-wheel-cache-k1a7le1o/wheels/f3/c7/54/3ed87e23c841cb0255b0e673a9e18b466776931aaf60a55530
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:45:36.8775362Z Successfully built opendsp
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:45:36.9404878Z Installing collected packages: pygments, pluggy, packaging, numpy, iniconfig, scipy, pytest, opendsp
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:45:45.0956775Z 
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:45:45.0979777Z Successfully installed iniconfig-2.3.1 numpy-2.5.5 opendsp-0.9.0 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 scipy-1.18.1
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:45:45.0989422Z 
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:45:45.0989899Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+Python + PyTorch (CPU) ubuntu-24.04	Install	2026-12-17T11:45:45.0990641Z [notice] To update, run: pip install --upgrade pip
+Python + PyTorch (CPU) ubuntu-24.04	Test	﻿2026-12-17T11:45:45.2355873Z ##[group]Run python -c "import torch; print('torch', torch.__version__)"
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2356439Z ^[[36;1mpython -c "import torch; print('torch', torch.__version__)"^[[0m
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2356850Z ^[[36;1mpython -m pytest -q -rs 2>&1 | tee pytest.log^[[0m
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2357223Z ^[[36;1mif grep -q "could not import 'torch'" pytest.log; then^[[0m
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2357738Z ^[[36;1m  echo "opendsp.torch tests were skipped although PyTorch is installed"; exit 1^[[0m
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2358181Z ^[[36;1mfi^[[0m
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2407987Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2408349Z env:
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2408627Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2409045Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2409459Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2409832Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2410293Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2410661Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:45.2410976Z ##[endgroup]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:46.8710123Z torch 2.16.0+cpu
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:50.7990631Z ........................................................................ [  6%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:52.3877560Z ........................................................sssss.......s... [ 12%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:54.2288259Z sss..................................s............................s..... [ 18%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:54.3535431Z ........................................................................ [ 24%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:54.4810667Z ........................................................................ [ 31%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:54.5788914Z ........................................................................ [ 37%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:55.1110461Z ....................................................................s... [ 43%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:55.4999473Z ........................................................................ [ 49%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:56.0694181Z ................................s....................................... [ 56%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:57.5212657Z ..............sss....................................................... [ 62%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:45:58.0308073Z .....................s.........................ssss..................... [ 68%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:03.3968773Z ...................................................................s.... [ 74%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:06.6965404Z ........................................................................ [ 81%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:07.8231671Z .....................................ssssssssssssss..................... [ 87%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:11.9877463Z ........................................................................ [ 93%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:30.7962217Z ........................................................................ [ 99%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2459707Z .                                                                        [100%]
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2461335Z =============================== warnings summary ===============================
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2462620Z tests/python/test_audit_phase9_fixes.py::test_jvp_raises_instead_of_returning_a_zero_tangent
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2464804Z   /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/_decomp/decompositions_for_jvp.py:93: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2466423Z     graph = torch.jit._script.script(decomp_fn).graph
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2466969Z 
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2467593Z tests/python/test_audit_phase9_fixes.py::test_jvp_raises_instead_of_returning_a_zero_tangent
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2469222Z   /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/torch/jit/_recursive.py:991: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2471152Z     return torch.jit._script.script(fn, _rcb=rcb)
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2471633Z 
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2472120Z -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2482094Z =========================== short test summary info ============================
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2483614Z SKIPPED [1] tests/python/test_torch_numerics.py:35: could not import 'torchaudio': No module named 'torchaudio'
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2484931Z SKIPPED [9] tests/python/test_audit_phase9_fixes.py:152: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2486018Z SKIPPED [1] tests/python/test_audit_phase9_fixes.py:586: no CUDA backend
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2486979Z SKIPPED [1] tests/python/test_docs_examples.py:45: no CUDA backend or device
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2487931Z SKIPPED [1] tests/python/test_phase3_api.py:103: no CUDA backend or device
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2488805Z SKIPPED [1] tests/python/test_phase7_batch.py:398: no CUDA device
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2489838Z SKIPPED [3] tests/python/test_phase92_regressions.py:23: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2490864Z SKIPPED [1] tests/python/test_phase95_coverage.py:181: no CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2491667Z SKIPPED [4] tests/python/test_phase96_api.py:101: no CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2492495Z SKIPPED [1] tests/python/test_torch_autograd.py:310: no CUDA device
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2493683Z SKIPPED [1] tests/python/test_torch_integration.py:296: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2495271Z SKIPPED [1] tests/python/test_torch_integration.py:302: could not import 'jax': No module named 'jax'
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2496563Z SKIPPED [4] tests/python/test_torch_integration.py:321: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2497723Z SKIPPED [1] tests/python/test_torch_integration.py:329: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2498872Z SKIPPED [1] tests/python/test_torch_integration.py:339: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2500096Z SKIPPED [1] tests/python/test_torch_integration.py:351: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2501290Z SKIPPED [1] tests/python/test_torch_integration.py:367: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2502423Z SKIPPED [1] tests/python/test_torch_integration.py:379: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2503880Z SKIPPED [1] tests/python/test_torch_integration.py:390: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2505079Z SKIPPED [1] tests/python/test_torch_integration.py:407: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2506171Z SKIPPED [1] tests/python/test_torch_integration.py:415: needs two CUDA devices
+Python + PyTorch (CPU) ubuntu-24.04	Test	2026-12-17T11:46:36.2507003Z 1117 passed, 37 skipped, 2 warnings in 48.32s
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/setup-python@v7	﻿2026-12-17T11:46:37.5771706Z Post job cleanup.
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	﻿2026-12-17T11:46:37.7340902Z Post job cleanup.
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:37.8813008Z [command]/usr/bin/git version
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:37.9053699Z git version 2.56.1
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:37.9884343Z Temporarily overriding HOME='/home/runner/work/_temp/bd5aa3a3-85fc-487b-a62c-6915ffc29afc' before making global git config changes
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:37.9934439Z Adding repository directory to the temporary git global config as a safe directory
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:37.9943569Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:37.9960555Z Removing SSH command configuration
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:37.9961476Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:37.9965487Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0054100Z Removing HTTP extra header
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0056988Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0060888Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0420576Z Removing includeIf entries pointing to credentials config files
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0442878Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0444616Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0445625Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0446350Z includeif.gitdir:/github/workspace/.git.path
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0446955Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0448923Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0494592Z /home/runner/work/_temp/git-credentials-a4b98bd2-6507-4b70-9362-2bcae6f82946.config
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0498166Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-a4b98bd2\-6507\-4b70\-9362\-2bcae6f82946\.config
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0553442Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0617198Z /home/runner/work/_temp/git-credentials-a4b98bd2-6507-4b70-9362-2bcae6f82946.config
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0624142Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-a4b98bd2\-6507\-4b70\-9362\-2bcae6f82946\.config
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0703328Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0728238Z /github/runner_temp/git-credentials-a4b98bd2-6507-4b70-9362-2bcae6f82946.config
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0737847Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-a4b98bd2\-6507\-4b70\-9362\-2bcae6f82946\.config
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0799019Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0844269Z /github/runner_temp/git-credentials-a4b98bd2-6507-4b70-9362-2bcae6f82946.config
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0851656Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-a4b98bd2\-6507\-4b70\-9362\-2bcae6f82946\.config
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.0906093Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Python + PyTorch (CPU) ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:46:38.1211241Z Removing credentials config '/home/runner/work/_temp/git-credentials-a4b98bd2-6507-4b70-9362-2bcae6f82946.config'
+Python + PyTorch (CPU) ubuntu-24.04	Complete job	﻿2026-12-17T11:46:38.1378205Z Cleaning up orphan processes

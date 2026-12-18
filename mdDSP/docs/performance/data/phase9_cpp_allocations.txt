@@ -1,0 +1,15 @@
+# hardware threads: 24
+# allocations: heap allocations per call (after one warm-up call)
+operation length allocations
+sosfilt_row(prototype_copy+process) 48000 2
+fir_row(prototype_copy+process) 48000 3
+mel_spectrogram_row 48000 15
+cepstral_row(94x128->40) 12032 13
+SpectrogramPlan::execute(mel,workspace) 48000 0
+CepstralPlan::execute(94x128->40,workspace) 12032 0
+DctPlan::forward(128) 128 1
+DctPlan::forward(128,workspace) 128 0
+RealFftPlan::forward(48000,workspace) 48000 0
+RealFftPlan::inverse(48000,workspace) 48000 0
+resample_poly_row(147/160) 48000 9
+FilterBank::process(32ch,160) 5120 0

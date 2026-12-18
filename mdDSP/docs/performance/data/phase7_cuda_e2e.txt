@@ -1,0 +1,16 @@
+# NVIDIA GeForce RTX 5070, compute 12.0, 48 SMs, 11.9 GiB, L2 49152 KiB, bus 192 bit, driver 13030, runtime 13030
+# host build: Release, flags: /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG
+
+## end to end, complex float32, one call (ms): GPU incl. both transfers (pinned / pageable host memory) vs CPU AVX2 (1 thread / pool of 24)
+        N   batch   gpu kern gpu pinned gpu pageable    h2d+d2h  cpu 1 thr   cpu pool
+     1024       1     0.0075     0.0635     0.0492     0.0120     0.0019     0.0019
+     1024      64     0.0118     0.0981     0.1505     0.0241     0.1240     0.0691
+     1024    4096     0.1511     1.3782     3.2800     1.1755    10.1639     1.0522
+    65536       1     0.0161     0.0959     0.1474     0.0241     0.1601     0.3785
+    65536      64     0.2406     1.4970     3.3679     1.1821    16.0521     1.8484
+  1048576       1     0.0768     0.4495     0.8777     0.3014     3.3918     1.8398
+  1048576      16     1.2679     6.0178    14.0027     4.6726    84.2568    34.3079
+  4194304       1     0.3794     1.6361     3.5061     1.1826    29.4906     7.3701
+    16384     192     0.1587     1.1179     2.4257     0.8964     9.5792     0.9965
+  1048576      32     2.4895    11.8906    27.9060     9.3241   171.1220    69.1780
+

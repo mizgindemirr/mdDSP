@@ -1,0 +1,299 @@
+Python macos-26	Set up job	﻿2026-12-17T11:42:56.7433070Z Current runner version: '2.338.2'
+Python macos-26	Set up job	2026-12-17T11:42:56.7477750Z ##[group]Runner Image Provisioner
+Python macos-26	Set up job	2026-12-17T11:42:56.7478220Z Hosted Compute Agent
+Python macos-26	Set up job	2026-12-17T11:42:56.7478550Z Version: 20261111.635
+Python macos-26	Set up job	2026-12-17T11:42:56.7478900Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Python macos-26	Set up job	2026-12-17T11:42:56.7479310Z Build Date: 2026-11-11T01:49:01Z
+Python macos-26	Set up job	2026-12-17T11:42:56.7479700Z Worker ID: {59b41cf1-6334-480e-9e35-01bf84e529b1}
+Python macos-26	Set up job	2026-12-17T11:42:56.7480100Z Region: westus
+Python macos-26	Set up job	2026-12-17T11:42:56.7480410Z Cloud: MacCloud
+Python macos-26	Set up job	2026-12-17T11:42:56.7480710Z ##[endgroup]
+Python macos-26	Set up job	2026-12-17T11:42:56.7481430Z ##[group]Operating System
+Python macos-26	Set up job	2026-12-17T11:42:56.7481770Z macOS
+Python macos-26	Set up job	2026-12-17T11:42:56.7482050Z 26.7.3
+Python macos-26	Set up job	2026-12-17T11:42:56.7482330Z 25G342
+Python macos-26	Set up job	2026-12-17T11:42:56.7482620Z ##[endgroup]
+Python macos-26	Set up job	2026-12-17T11:42:56.7482920Z ##[group]Runner Image
+Python macos-26	Set up job	2026-12-17T11:42:56.7483250Z Image: macos-26-arm64
+Python macos-26	Set up job	2026-12-17T11:42:56.7483570Z Version: 20261207.0551.1
+Python macos-26	Set up job	2026-12-17T11:42:56.7484220Z Included Software: https://github.com/actions/runner-images/blob/macos-26-arm64/20261207.0551/images/macos/macos-26-arm64-Readme.md
+Python macos-26	Set up job	2026-12-17T11:42:56.7485190Z Image Release: https://github.com/actions/runner-images/releases/tag/macos-26-arm64%2F20261207.0551
+Python macos-26	Set up job	2026-12-17T11:42:56.7485770Z ##[endgroup]
+Python macos-26	Set up job	2026-12-17T11:42:56.7486380Z ##[group]GITHUB_TOKEN Permissions
+Python macos-26	Set up job	2026-12-17T11:42:56.7487190Z Contents: read
+Python macos-26	Set up job	2026-12-17T11:42:56.7487510Z Metadata: read
+Python macos-26	Set up job	2026-12-17T11:42:56.7487810Z ##[endgroup]
+Python macos-26	Set up job	2026-12-17T11:42:56.7488880Z Secret source: Actions
+Python macos-26	Set up job	2026-12-17T11:42:56.7489360Z Cache mode: write
+Python macos-26	Set up job	2026-12-17T11:42:56.7489730Z Prepare workflow directory
+Python macos-26	Set up job	2026-12-17T11:42:56.7666520Z Prepare all required actions
+Python macos-26	Set up job	2026-12-17T11:42:56.7707960Z Getting action download info
+Python macos-26	Set up job	2026-12-17T11:42:57.1079950Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Python macos-26	Set up job	2026-12-17T11:42:57.2289950Z Download action repository 'actions/setup-python@v7' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+Python macos-26	Set up job	2026-12-17T11:42:57.3424720Z Complete job name: Python macos-26
+Python macos-26	Run actions/checkout@v7	﻿2026-12-17T11:42:57.3877670Z ##[group]Run actions/checkout@v7
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3878180Z with:
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3878460Z   repository: mizgin8240/OpenDSP
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3880810Z   token: ***
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3881080Z   ssh-strict: true
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3881350Z   ssh-user: git
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3881630Z   persist-credentials: true
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3881930Z   clean: true
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3882210Z   sparse-checkout-cone-mode: true
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3882530Z   fetch-depth: 1
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3882800Z   fetch-tags: false
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3883080Z   show-progress: true
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3883350Z   lfs: false
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3883610Z   submodules: false
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3883890Z   set-safe-directory: true
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3884210Z   allow-unsafe-pr-checkout: false
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.3884610Z ##[endgroup]
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.4966700Z Syncing repository: mizgin8240/OpenDSP
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.4968230Z ##[group]Getting Git version info
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.4968840Z Working directory is '/Users/runner/work/OpenDSP/OpenDSP'
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.4969660Z [command]/opt/homebrew/bin/git version
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5138420Z git version 2.56.1
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5148870Z ##[endgroup]
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5153170Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/003c5574-f317-446c-afee-9b3862fdfe94/.gitconfig'
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5158180Z Temporarily overriding HOME='/Users/runner/work/_temp/003c5574-f317-446c-afee-9b3862fdfe94' before making global git config changes
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5159180Z Adding repository directory to the temporary git global config as a safe directory
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5161280Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/OpenDSP/OpenDSP
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5229990Z Deleting the contents of '/Users/runner/work/OpenDSP/OpenDSP'
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5231970Z ##[group]Determining repository object format
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5232860Z ##[endgroup]
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5233400Z ##[group]Initializing the repository
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5235220Z [command]/opt/homebrew/bin/git init /Users/runner/work/OpenDSP/OpenDSP
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5374930Z hint: Using 'master' as the name for the initial branch. This default branch name
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5375920Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5376670Z hint: to use in all of your new repositories, which will suppress this warning,
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5377270Z hint: call:
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5377580Z hint:
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5377930Z hint: 	git config --global init.defaultBranch <name>
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5378350Z hint:
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5378800Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5379470Z hint: 'development'. The just-created branch can be renamed via this command:
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5379960Z hint:
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5380340Z hint: 	git branch -m <name>
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5380820Z hint:
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5381410Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5382370Z Initialized empty Git repository in /Users/runner/work/OpenDSP/OpenDSP/.git/
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5387640Z [command]/opt/homebrew/bin/git remote add origin https://github.com/mizgin8240/OpenDSP
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5448990Z ##[endgroup]
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5449510Z ##[group]Disabling automatic garbage collection
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5450990Z [command]/opt/homebrew/bin/git config --local gc.auto 0
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5495980Z ##[endgroup]
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5496490Z ##[group]Setting up auth
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5496830Z Removing SSH command configuration
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5499460Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.5542590Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.6137310Z Removing HTTP extra header
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.6140730Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.6184050Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.6872790Z Removing includeIf entries pointing to credentials config files
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.6876650Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.6924780Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.7530380Z [command]/opt/homebrew/bin/git config --file /Users/runner/work/_temp/git-credentials-95c10548-4d1e-43be-b88b-9a62fd514aa9.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.7588080Z [command]/opt/homebrew/bin/git config --local includeIf.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git.path /Users/runner/work/_temp/git-credentials-95c10548-4d1e-43be-b88b-9a62fd514aa9.config
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.7638650Z [command]/opt/homebrew/bin/git config --local includeIf.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path /Users/runner/work/_temp/git-credentials-95c10548-4d1e-43be-b88b-9a62fd514aa9.config
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.7689760Z [command]/opt/homebrew/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-95c10548-4d1e-43be-b88b-9a62fd514aa9.config
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.7743100Z [command]/opt/homebrew/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-95c10548-4d1e-43be-b88b-9a62fd514aa9.config
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.7792750Z ##[endgroup]
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.7793350Z ##[group]Fetching the repository
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:57.7797780Z [command]/opt/homebrew/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +c97e8619345cf92dffb267a1cb3bdc841f1e5314:refs/remotes/origin/main
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6425930Z From https://github.com/mizgin8240/OpenDSP
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6426830Z  * [new ref]         c97e8619345cf92dffb267a1cb3bdc841f1e5314 -> origin/main
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6433160Z [command]/opt/homebrew/bin/git branch --list --remote origin/main
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6506440Z   origin/main
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6512870Z [command]/opt/homebrew/bin/git rev-parse refs/remotes/origin/main
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6567720Z c97e8619345cf92dffb267a1cb3bdc841f1e5314
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6570260Z ##[endgroup]
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6571130Z ##[group]Determining the checkout info
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6572810Z ##[endgroup]
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6574960Z [command]/opt/homebrew/bin/git sparse-checkout disable
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6647720Z [command]/opt/homebrew/bin/git config --local --unset-all extensions.worktreeConfig
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6700590Z ##[group]Checking out the ref
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.6703250Z [command]/opt/homebrew/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.7732730Z Switched to a new branch 'main'
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.7736920Z branch 'main' set up to track 'origin/main'.
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.7744940Z ##[endgroup]
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.7833190Z [command]/opt/homebrew/bin/git log -1 --format=%H
+Python macos-26	Run actions/checkout@v7	2026-12-17T11:42:58.7892360Z c97e8619345cf92dffb267a1cb3bdc841f1e5314
+Python macos-26	Run actions/setup-python@v7	﻿2026-12-17T11:42:58.8173840Z ##[group]Run actions/setup-python@v7
+Python macos-26	Run actions/setup-python@v7	2026-12-17T11:42:58.8174570Z with:
+Python macos-26	Run actions/setup-python@v7	2026-12-17T11:42:58.8175190Z   python-version: 3.12
+Python macos-26	Run actions/setup-python@v7	2026-12-17T11:42:58.8175840Z   check-latest: false
+Python macos-26	Run actions/setup-python@v7	2026-12-17T11:42:58.8182100Z   token: ***
+Python macos-26	Run actions/setup-python@v7	2026-12-17T11:42:58.8182850Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+Python macos-26	Run actions/setup-python@v7	2026-12-17T11:42:58.8183810Z   update-environment: true
+Python macos-26	Run actions/setup-python@v7	2026-12-17T11:42:58.8184410Z   allow-prereleases: false
+Python macos-26	Run actions/setup-python@v7	2026-12-17T11:42:58.8184990Z   freethreaded: false
+Python macos-26	Run actions/setup-python@v7	2026-12-17T11:42:58.8185520Z ##[endgroup]
+Python macos-26	Run actions/setup-python@v7	2026-12-17T11:42:58.9298500Z ##[group]Installed versions
+Python macos-26	Run actions/setup-python@v7	2026-12-17T11:42:58.9345010Z Successfully set up CPython (3.12.10)
+Python macos-26	Run actions/setup-python@v7	2026-12-17T11:42:58.9346320Z ##[endgroup]
+Python macos-26	Install	﻿2026-12-17T11:42:58.9449780Z ##[group]Run python -m pip install ".[test]"
+Python macos-26	Install	2026-12-17T11:42:58.9450670Z ^[[36;1mpython -m pip install ".[test]"^[[0m
+Python macos-26	Install	2026-12-17T11:42:58.9500870Z shell: /bin/bash -e {0}
+Python macos-26	Install	2026-12-17T11:42:58.9501510Z env:
+Python macos-26	Install	2026-12-17T11:42:58.9502210Z   pythonLocation: /Users/runner/hostedtoolcache/Python/3.12.10/arm64
+Python macos-26	Install	2026-12-17T11:42:58.9503380Z   PKG_CONFIG_PATH: /Users/runner/hostedtoolcache/Python/3.12.10/arm64/lib/pkgconfig
+Python macos-26	Install	2026-12-17T11:42:58.9504520Z   Python_ROOT_DIR: /Users/runner/hostedtoolcache/Python/3.12.10/arm64
+Python macos-26	Install	2026-12-17T11:42:58.9505590Z   Python2_ROOT_DIR: /Users/runner/hostedtoolcache/Python/3.12.10/arm64
+Python macos-26	Install	2026-12-17T11:42:58.9506640Z   Python3_ROOT_DIR: /Users/runner/hostedtoolcache/Python/3.12.10/arm64
+Python macos-26	Install	2026-12-17T11:42:58.9507590Z   SKBUILD_CMAKE_DEFINE: OPENDSP_ENABLE_CUDA=OFF
+Python macos-26	Install	2026-12-17T11:42:58.9508280Z ##[endgroup]
+Python macos-26	Install	2026-12-17T11:42:59.9945340Z Processing ./.
+Python macos-26	Install	2026-12-17T11:42:59.9958200Z   Installing build dependencies: started
+Python macos-26	Install	2026-12-17T11:43:00.7923240Z   Installing build dependencies: finished with status 'done'
+Python macos-26	Install	2026-12-17T11:43:00.7931730Z   Getting requirements to build wheel: started
+Python macos-26	Install	2026-12-17T11:43:01.0196610Z   Getting requirements to build wheel: finished with status 'done'
+Python macos-26	Install	2026-12-17T11:43:01.0208830Z   Preparing metadata (pyproject.toml): started
+Python macos-26	Install	2026-12-17T11:43:01.2324940Z   Preparing metadata (pyproject.toml): finished with status 'done'
+Python macos-26	Install	2026-12-17T11:43:01.4589440Z Collecting numpy>=1.22 (from opendsp==0.9.0)
+Python macos-26	Install	2026-12-17T11:43:01.5262750Z   Downloading numpy-2.5.5-cp312-cp312-macosx_14_0_arm64.whl.metadata (6.6 kB)
+Python macos-26	Install	2026-12-17T11:43:01.5598810Z Collecting pytest>=7 (from opendsp==0.9.0)
+Python macos-26	Install	2026-12-17T11:43:01.5756490Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Python macos-26	Install	2026-12-17T11:43:01.6517480Z Collecting scipy>=1.10 (from opendsp==0.9.0)
+Python macos-26	Install	2026-12-17T11:43:01.6681650Z   Downloading scipy-1.18.1-cp312-cp312-macosx_14_0_arm64.whl.metadata (62 kB)
+Python macos-26	Install	2026-12-17T11:43:01.7162880Z Collecting mpmath>=1.3 (from opendsp==0.9.0)
+Python macos-26	Install	2026-12-17T11:43:01.7319260Z   Downloading mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+Python macos-26	Install	2026-12-17T11:43:01.7547270Z Collecting iniconfig>=2 (from pytest>=7->opendsp==0.9.0)
+Python macos-26	Install	2026-12-17T11:43:01.7701190Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Python macos-26	Install	2026-12-17T11:43:01.7764600Z Collecting packaging>=24 (from pytest>=7->opendsp==0.9.0)
+Python macos-26	Install	2026-12-17T11:43:01.7774200Z   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Python macos-26	Install	2026-12-17T11:43:01.7971070Z Collecting pluggy<2,>=1.6 (from pytest>=7->opendsp==0.9.0)
+Python macos-26	Install	2026-12-17T11:43:01.8122750Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Python macos-26	Install	2026-12-17T11:43:01.8360410Z Collecting pygments>=2.15 (from pytest>=7->opendsp==0.9.0)
+Python macos-26	Install	2026-12-17T11:43:01.8513440Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Python macos-26	Install	2026-12-17T11:43:01.8726630Z Downloading mpmath-1.4.1-py3-none-any.whl (567 kB)
+Python macos-26	Install	2026-12-17T11:43:01.9089750Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 567.8/567.8 kB 18.9 MB/s  0:00:00
+Python macos-26	Install	2026-12-17T11:43:01.9252780Z Downloading numpy-2.5.5-cp312-cp312-macosx_14_0_arm64.whl (5.5 MB)
+Python macos-26	Install	2026-12-17T11:43:01.9748510Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 112.2 MB/s  0:00:00
+Python macos-26	Install	2026-12-17T11:43:01.9910660Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Python macos-26	Install	2026-12-17T11:43:02.0104100Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Python macos-26	Install	2026-12-17T11:43:02.0298030Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Python macos-26	Install	2026-12-17T11:43:02.0334820Z Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Python macos-26	Install	2026-12-17T11:43:02.0492590Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Python macos-26	Install	2026-12-17T11:43:02.0558910Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 195.0 MB/s  0:00:00
+Python macos-26	Install	2026-12-17T11:43:02.0730930Z Downloading scipy-1.18.1-cp312-cp312-macosx_14_0_arm64.whl (20.5 MB)
+Python macos-26	Install	2026-12-17T11:43:02.1618620Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 20.5/20.5 MB 235.1 MB/s  0:00:00
+Python macos-26	Install	2026-12-17T11:43:02.2067560Z Building wheels for collected packages: opendsp
+Python macos-26	Install	2026-12-17T11:43:02.2074920Z   Building wheel for opendsp (pyproject.toml): started
+Python macos-26	Install	2026-12-17T11:43:29.9072450Z   Building wheel for opendsp (pyproject.toml): finished with status 'done'
+Python macos-26	Install	2026-12-17T11:43:29.9134800Z   Created wheel for opendsp: filename=opendsp-0.9.0-cp312-cp312-macosx_26_0_arm64.whl size=618097 sha256=8e8fd14cb302bc84b9b913b0aa42817b6a39a3a14f06689457c2697c1852d05e
+Python macos-26	Install	2026-12-17T11:43:29.9138330Z   Stored in directory: /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/pip-ephem-wheel-cache-dy109_pv/wheels/05/e3/07/7e4cf8a6a8f6cc7b7994ee31a9a88a2b5b9810393fc6d79c89
+Python macos-26	Install	2026-12-17T11:43:29.9179790Z Successfully built opendsp
+Python macos-26	Install	2026-12-17T11:43:29.9552990Z Installing collected packages: pygments, pluggy, packaging, numpy, mpmath, iniconfig, scipy, pytest, opendsp
+Python macos-26	Install	2026-12-17T11:43:35.5600210Z 
+Python macos-26	Install	2026-12-17T11:43:35.5610560Z Successfully installed iniconfig-2.3.1 mpmath-1.4.1 numpy-2.5.5 opendsp-0.9.0 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 scipy-1.18.1
+Python macos-26	Install	2026-12-17T11:43:35.5620340Z 
+Python macos-26	Install	2026-12-17T11:43:35.5620950Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+Python macos-26	Install	2026-12-17T11:43:35.5621270Z [notice] To update, run: python -m pip install --upgrade pip
+Python macos-26	Interpreter architecture	﻿2026-12-17T11:43:35.6474220Z ##[group]Run python -c "import platform, sys; print(sys.version); print(platform.system(), platform.machine())"
+Python macos-26	Interpreter architecture	2026-12-17T11:43:35.6475010Z ^[[36;1mpython -c "import platform, sys; print(sys.version); print(platform.system(), platform.machine())"^[[0m
+Python macos-26	Interpreter architecture	2026-12-17T11:43:35.6513560Z shell: /bin/bash -e {0}
+Python macos-26	Interpreter architecture	2026-12-17T11:43:35.6513760Z env:
+Python macos-26	Interpreter architecture	2026-12-17T11:43:35.6514020Z   pythonLocation: /Users/runner/hostedtoolcache/Python/3.12.10/arm64
+Python macos-26	Interpreter architecture	2026-12-17T11:43:35.6514410Z   PKG_CONFIG_PATH: /Users/runner/hostedtoolcache/Python/3.12.10/arm64/lib/pkgconfig
+Python macos-26	Interpreter architecture	2026-12-17T11:43:35.6514810Z   Python_ROOT_DIR: /Users/runner/hostedtoolcache/Python/3.12.10/arm64
+Python macos-26	Interpreter architecture	2026-12-17T11:43:35.6515150Z   Python2_ROOT_DIR: /Users/runner/hostedtoolcache/Python/3.12.10/arm64
+Python macos-26	Interpreter architecture	2026-12-17T11:43:35.6515610Z   Python3_ROOT_DIR: /Users/runner/hostedtoolcache/Python/3.12.10/arm64
+Python macos-26	Interpreter architecture	2026-12-17T11:43:35.6516530Z ##[endgroup]
+Python macos-26	Interpreter architecture	2026-12-17T11:43:35.7054040Z 3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)]
+Python macos-26	Interpreter architecture	2026-12-17T11:43:35.7080450Z Darwin arm64
+Python macos-26	Test	﻿2026-12-17T11:43:35.7121700Z ##[group]Run python -m pytest -q
+Python macos-26	Test	2026-12-17T11:43:35.7121950Z ^[[36;1mpython -m pytest -q^[[0m
+Python macos-26	Test	2026-12-17T11:43:35.7153600Z shell: /bin/bash -e {0}
+Python macos-26	Test	2026-12-17T11:43:35.7153790Z env:
+Python macos-26	Test	2026-12-17T11:43:35.7154000Z   pythonLocation: /Users/runner/hostedtoolcache/Python/3.12.10/arm64
+Python macos-26	Test	2026-12-17T11:43:35.7154380Z   PKG_CONFIG_PATH: /Users/runner/hostedtoolcache/Python/3.12.10/arm64/lib/pkgconfig
+Python macos-26	Test	2026-12-17T11:43:35.7154730Z   Python_ROOT_DIR: /Users/runner/hostedtoolcache/Python/3.12.10/arm64
+Python macos-26	Test	2026-12-17T11:43:35.7155060Z   Python2_ROOT_DIR: /Users/runner/hostedtoolcache/Python/3.12.10/arm64
+Python macos-26	Test	2026-12-17T11:43:35.7155400Z   Python3_ROOT_DIR: /Users/runner/hostedtoolcache/Python/3.12.10/arm64
+Python macos-26	Test	2026-12-17T11:43:35.7155650Z ##[endgroup]
+Python macos-26	Test	2026-12-17T11:43:37.2404160Z ........................................................................ [  7%]
+Python macos-26	Test	2026-12-17T11:43:37.3026440Z ...................................ssss......s..........ssssssssssssssss [ 15%]
+Python macos-26	Test	2026-12-17T11:43:38.3360800Z sss.............................s....s............................s..... [ 23%]
+Python macos-26	Test	2026-12-17T11:43:38.3781270Z ........................................................................ [ 31%]
+Python macos-26	Test	2026-12-17T11:43:38.4181670Z ........................................................................ [ 38%]
+Python macos-26	Test	2026-12-17T11:43:38.4477480Z ........................................................................ [ 46%]
+Python macos-26	Test	2026-12-17T11:43:38.7249870Z ........F...........................................................s... [ 54%]
+Python macos-26	Test	2026-12-17T11:43:38.9739110Z ........................................................................ [ 62%]
+Python macos-26	Test	2026-12-17T11:43:39.2299440Z ................................s....................................... [ 70%]
+Python macos-26	Test	2026-12-17T11:43:39.7988610Z ............sssssssssss..........s...........................s.........s [ 77%]
+Python macos-26	Test	2026-12-17T11:43:39.8770250Z s..sss.........ssssssssssssssssssssssssssssssssssss....s................ [ 85%]
+Python macos-26	Test	2026-12-17T11:43:42.3178000Z ........................................................................ [ 93%]
+Python macos-26	Test	2026-12-17T11:43:56.7879760Z ............................................................             [100%]
+Python macos-26	Test	2026-12-17T11:43:56.7883250Z =================================== FAILURES ===================================
+Python macos-26	Test	2026-12-17T11:43:56.7884130Z _________________ test_iir_designs_match_scipy[bandpass-ellip] _________________
+Python macos-26	Test	2026-12-17T11:43:56.7884420Z 
+Python macos-26	Test	2026-12-17T11:43:56.7884520Z family = 'ellip', btype = 'bandpass'
+Python macos-26	Test	2026-12-17T11:43:56.7884680Z 
+Python macos-26	Test	2026-12-17T11:43:56.7884790Z     @pytest.mark.parametrize("family", sorted(FAMILIES))
+Python macos-26	Test	2026-12-17T11:43:56.7885050Z     @pytest.mark.parametrize("btype", sorted(BANDS))
+Python macos-26	Test	2026-12-17T11:43:56.7885410Z     def test_iir_designs_match_scipy(family, btype):
+Python macos-26	Test	2026-12-17T11:43:56.7885630Z         ours, theirs = FAMILIES[family]
+Python macos-26	Test	2026-12-17T11:43:56.7885900Z         sos = ours(BANDS[btype], btype, "sos")
+Python macos-26	Test	2026-12-17T11:43:56.7886110Z         ref = theirs(BANDS[btype], btype, "sos")
+Python macos-26	Test	2026-12-17T11:43:56.7886330Z         assert dsp.filter.is_stable(sos=sos)
+Python macos-26	Test	2026-12-17T11:43:56.7886620Z         _, h = dsp.filter.sosfreqz(sos, 1024)
+Python macos-26	Test	2026-12-17T11:43:56.7886900Z         _, h_ref = ss.sosfreqz(ref, 1024, fs=2.0)
+Python macos-26	Test	2026-12-17T11:43:56.7887200Z         assert rel(h, h_ref) < 1e-11  # section pairing differs from scipy's; responses agree
+Python macos-26	Test	2026-12-17T11:43:56.7887530Z         x = noise(3000, 10)
+Python macos-26	Test	2026-12-17T11:43:56.7887780Z         assert rel(dsp.filter.sosfilt(sos, x), ss.sosfilt(ref, x)) < 1e-10
+Python macos-26	Test	2026-12-17T11:43:56.7888100Z         z, p, k = ours(BANDS[btype], btype, "zpk")
+Python macos-26	Test	2026-12-17T11:43:56.7888340Z         zr, pr, kr = theirs(BANDS[btype], btype, "zpk")
+Python macos-26	Test	2026-12-17T11:43:56.7888700Z >       assert np.allclose(np.sort_complex(p), np.sort_complex(pr), rtol=0, atol=1e-12)
+Python macos-26	Test	2026-12-17T11:43:56.7888990Z E       assert False
+Python macos-26	Test	2026-12-17T11:43:56.7891070Z E        +  where False = <function allclose at 0x10273d3f0>(array([-0.00657081-0.95452264j, -0.00657081+0.95452264j,\n        0.14297939-0.84210018j,  0.14297939+0.84210018j,\n    ...95j,\n        0.6718017 -0.59736851j,  0.6718017 +0.59736851j,\n        0.78991516-0.56844144j,  0.78991516+0.56844144j]), array([-0.00657081-0.95452264j, -0.00657081+0.95452264j,\n        0.14297939-0.84210018j,  0.14297939+0.84210018j,\n    ...95j,\n        0.6718017 -0.59736851j,  0.6718017 +0.59736851j,\n        0.78991516-0.56844144j,  0.78991516+0.56844144j]), rtol=0, atol=1e-12)
+Python macos-26	Test	2026-12-17T11:43:56.7893190Z E        +    where <function allclose at 0x10273d3f0> = np.allclose
+Python macos-26	Test	2026-12-17T11:43:56.7894430Z E        +    and   array([-0.00657081-0.95452264j, -0.00657081+0.95452264j,\n        0.14297939-0.84210018j,  0.14297939+0.84210018j,\n    ...95j,\n        0.6718017 -0.59736851j,  0.6718017 +0.59736851j,\n        0.78991516-0.56844144j,  0.78991516+0.56844144j]) = <function sort_complex at 0x102a63f70>(array([ 0.78991516-0.56844144j, -0.00657081+0.95452264j,\n        0.78991516+0.56844144j, -0.00657081-0.95452264j,\n    ...18j,\n        0.6718017 +0.59736851j,  0.14297939-0.84210018j,\n        0.4227615 -0.69332895j,  0.4227615 +0.69332895j]))
+Python macos-26	Test	2026-12-17T11:43:56.7895710Z E        +      where <function sort_complex at 0x102a63f70> = np.sort_complex
+Python macos-26	Test	2026-12-17T11:43:56.7896970Z E        +    and   array([-0.00657081-0.95452264j, -0.00657081+0.95452264j,\n        0.14297939-0.84210018j,  0.14297939+0.84210018j,\n    ...95j,\n        0.6718017 -0.59736851j,  0.6718017 +0.59736851j,\n        0.78991516-0.56844144j,  0.78991516+0.56844144j]) = <function sort_complex at 0x102a63f70>(array([ 0.4227615 -0.69332895j,  0.6718017 +0.59736851j,\n        0.78991516+0.56844144j,  0.6718017 -0.59736851j,\n    ...95j,\n        0.14297939-0.84210018j, -0.00657081-0.95452264j,\n        0.14297939+0.84210018j, -0.00657081+0.95452264j]))
+Python macos-26	Test	2026-12-17T11:43:56.7898220Z E        +      where <function sort_complex at 0x102a63f70> = np.sort_complex
+Python macos-26	Test	2026-12-17T11:43:56.7898420Z 
+Python macos-26	Test	2026-12-17T11:43:56.7898530Z tests/python/test_phase2_api.py:205: AssertionError
+Python macos-26	Test	2026-12-17T11:43:56.7898820Z =========================== short test summary info ============================
+Python macos-26	Test	2026-12-17T11:43:56.7899430Z FAILED tests/python/test_phase2_api.py::test_iir_designs_match_scipy[bandpass-ellip] - assert False
+Python macos-26	Test	2026-12-17T11:43:56.7900950Z  +  where False = <function allclose at 0x10273d3f0>(array([-0.00657081-0.95452264j, -0.00657081+0.95452264j,\n        0.14297939-0.84210018j,  0.14297939+0.84210018j,\n    ...95j,\n        0.6718017 -0.59736851j,  0.6718017 +0.59736851j,\n        0.78991516-0.56844144j,  0.78991516+0.56844144j]), array([-0.00657081-0.95452264j, -0.00657081+0.95452264j,\n        0.14297939-0.84210018j,  0.14297939+0.84210018j,\n    ...95j,\n        0.6718017 -0.59736851j,  0.6718017 +0.59736851j,\n        0.78991516-0.56844144j,  0.78991516+0.56844144j]), rtol=0, atol=1e-12)
+Python macos-26	Test	2026-12-17T11:43:56.7902240Z  +    where <function allclose at 0x10273d3f0> = np.allclose
+Python macos-26	Test	2026-12-17T11:43:56.7903460Z  +    and   array([-0.00657081-0.95452264j, -0.00657081+0.95452264j,\n        0.14297939-0.84210018j,  0.14297939+0.84210018j,\n    ...95j,\n        0.6718017 -0.59736851j,  0.6718017 +0.59736851j,\n        0.78991516-0.56844144j,  0.78991516+0.56844144j]) = <function sort_complex at 0x102a63f70>(array([ 0.78991516-0.56844144j, -0.00657081+0.95452264j,\n        0.78991516+0.56844144j, -0.00657081-0.95452264j,\n    ...18j,\n        0.6718017 +0.59736851j,  0.14297939-0.84210018j,\n        0.4227615 -0.69332895j,  0.4227615 +0.69332895j]))
+Python macos-26	Test	2026-12-17T11:43:56.7904900Z  +      where <function sort_complex at 0x102a63f70> = np.sort_complex
+Python macos-26	Test	2026-12-17T11:43:56.7906240Z  +    and   array([-0.00657081-0.95452264j, -0.00657081+0.95452264j,\n        0.14297939-0.84210018j,  0.14297939+0.84210018j,\n    ...95j,\n        0.6718017 -0.59736851j,  0.6718017 +0.59736851j,\n        0.78991516-0.56844144j,  0.78991516+0.56844144j]) = <function sort_complex at 0x102a63f70>(array([ 0.4227615 -0.69332895j,  0.6718017 +0.59736851j,\n        0.78991516+0.56844144j,  0.6718017 -0.59736851j,\n    ...95j,\n        0.14297939-0.84210018j, -0.00657081-0.95452264j,\n        0.14297939+0.84210018j, -0.00657081+0.95452264j]))
+Python macos-26	Test	2026-12-17T11:43:56.7907940Z  +      where <function sort_complex at 0x102a63f70> = np.sort_complex
+Python macos-26	Test	2026-12-17T11:43:56.7908200Z 1 failed, 839 passed, 88 skipped in 20.85s
+Python macos-26	Test	2026-12-17T11:43:56.8998970Z ##[error]Process completed with exit code 1.
+Python macos-26	Post Run actions/checkout@v7	﻿2026-12-17T11:43:56.9114090Z Post job cleanup.
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.0228470Z [command]/opt/homebrew/bin/git version
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.0343770Z git version 2.56.1
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.0360040Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/88589da1-fc04-4b19-ba43-41c6561dac21/.gitconfig'
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.0369410Z Temporarily overriding HOME='/Users/runner/work/_temp/88589da1-fc04-4b19-ba43-41c6561dac21' before making global git config changes
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.0370130Z Adding repository directory to the temporary git global config as a safe directory
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.0372700Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/OpenDSP/OpenDSP
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.0472260Z Removing SSH command configuration
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.0477080Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.0541460Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.1344250Z Removing HTTP extra header
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.1348050Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.1458730Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2213680Z Removing includeIf entries pointing to credentials config files
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2218370Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2269760Z includeif.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git.path
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2270360Z includeif.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2270860Z includeif.gitdir:/github/workspace/.git.path
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2271240Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2276860Z [command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git.path
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2369850Z /Users/runner/work/_temp/git-credentials-95c10548-4d1e-43be-b88b-9a62fd514aa9.config
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2383220Z [command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git.path \/Users\/runner\/work\/_temp\/git\-credentials\-95c10548\-4d1e\-43be\-b88b\-9a62fd514aa9\.config
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2447430Z [command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2510370Z /Users/runner/work/_temp/git-credentials-95c10548-4d1e-43be-b88b-9a62fd514aa9.config
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2518030Z [command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/Users/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path \/Users\/runner\/work\/_temp\/git\-credentials\-95c10548\-4d1e\-43be\-b88b\-9a62fd514aa9\.config
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2628180Z [command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2696980Z /github/runner_temp/git-credentials-95c10548-4d1e-43be-b88b-9a62fd514aa9.config
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2706300Z [command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-95c10548\-4d1e\-43be\-b88b\-9a62fd514aa9\.config
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2771880Z [command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2845850Z /github/runner_temp/git-credentials-95c10548-4d1e-43be-b88b-9a62fd514aa9.config
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2856360Z [command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-95c10548\-4d1e\-43be\-b88b\-9a62fd514aa9\.config
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.2923090Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Python macos-26	Post Run actions/checkout@v7	2026-12-17T11:43:57.3725670Z Removing credentials config '/Users/runner/work/_temp/git-credentials-95c10548-4d1e-43be-b88b-9a62fd514aa9.config'
+Python macos-26	Complete job	﻿2026-12-17T11:43:57.3838030Z Cleaning up orphan processes

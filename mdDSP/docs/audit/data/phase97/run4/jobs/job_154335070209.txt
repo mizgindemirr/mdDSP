@@ -1,0 +1,892 @@
+C++ ubuntu-24.04 gcc Release	Set up job	﻿2026-12-17T13:21:23.2553674Z Current runner version: '2.338.2'
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2579037Z ##[group]Runner Image Provisioner
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2579867Z Hosted Compute Agent
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2580411Z Version: 20261111.635
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2580948Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2581545Z Build Date: 2026-11-11T01:49:01Z
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2582132Z Worker ID: {a89160b2-8b99-4986-a0db-e32de7f6bd50}
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2582713Z Region: centralus
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2583167Z Cloud: Azure
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2583652Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2584649Z ##[group]Operating System
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2585500Z Ubuntu
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2585974Z 24.04.5
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2586393Z LTS
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2586857Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2587303Z ##[group]Runner Image
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2587825Z Image: ubuntu-24.04
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2588277Z Version: 20261129.29.1
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2589122Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2590543Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2591352Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2592773Z ##[group]GITHUB_TOKEN Permissions
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2595042Z Contents: read
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2595664Z Metadata: read
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2596130Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2597970Z Secret source: Actions
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2598761Z Cache mode: write
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2599328Z Prepare workflow directory
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2913490Z Prepare all required actions
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.2973964Z Getting action download info
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.6342997Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+C++ ubuntu-24.04 gcc Release	Set up job	2026-12-17T13:21:23.8742707Z Complete job name: C++ ubuntu-24.04 gcc Release
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	﻿2026-12-17T13:21:23.9558576Z ##[group]Run actions/checkout@v7
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9560157Z with:
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9561058Z   repository: mizgin8240/OpenDSP
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9565747Z   token: ***
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9566289Z   ssh-strict: true
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9566721Z   ssh-user: git
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9567204Z   persist-credentials: true
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9567667Z   clean: true
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9568170Z   sparse-checkout-cone-mode: true
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9568661Z   fetch-depth: 1
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9569064Z   fetch-tags: false
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9569516Z   show-progress: true
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9569952Z   lfs: false
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9570482Z   submodules: false
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9570929Z   set-safe-directory: true
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9571407Z   allow-unsafe-pr-checkout: false
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:23.9572392Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2725843Z Syncing repository: mizgin8240/OpenDSP
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2728533Z ##[group]Getting Git version info
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2729526Z Working directory is '/home/runner/work/OpenDSP/OpenDSP'
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2731081Z [command]/usr/bin/git version
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2731739Z git version 2.56.1
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2733854Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2795350Z Temporarily overriding HOME='/home/runner/work/_temp/56170054-b71f-46c6-8225-a3b283ce042f' before making global git config changes
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2797400Z Adding repository directory to the temporary git global config as a safe directory
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2798735Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2801024Z Deleting the contents of '/home/runner/work/OpenDSP/OpenDSP'
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2802462Z ##[group]Determining repository object format
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2803538Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2804612Z ##[group]Initializing the repository
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2806354Z [command]/usr/bin/git init /home/runner/work/OpenDSP/OpenDSP
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2924365Z hint: Using 'master' as the name for the initial branch. This default branch name
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2935579Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2944143Z hint: to use in all of your new repositories, which will suppress this warning,
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2945892Z hint: call:
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2947455Z hint:
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2948303Z hint: 	git config --global init.defaultBranch <name>
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2949272Z hint:
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2950384Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2952036Z hint: 'development'. The just-created branch can be renamed via this command:
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2953656Z hint:
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2974217Z hint: 	git branch -m <name>
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2975517Z hint:
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2976203Z hint: Disable this message with "git config set advice.defaultBranchName false"
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2977378Z Initialized empty Git repository in /home/runner/work/OpenDSP/OpenDSP/.git/
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.2979517Z [command]/usr/bin/git remote add origin https://github.com/mizgin8240/OpenDSP
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4009812Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4033092Z ##[group]Disabling automatic garbage collection
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4034677Z [command]/usr/bin/git config --local gc.auto 0
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4038604Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4039733Z ##[group]Setting up auth
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4040592Z Removing SSH command configuration
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4041576Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4044161Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4046677Z Removing HTTP extra header
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4047764Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4050424Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4053522Z Removing includeIf entries pointing to credentials config files
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4054676Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4069073Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4236036Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-63c907a2-8b08-4dfe-bf92-f61634d1b4df.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4267441Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path /home/runner/work/_temp/git-credentials-63c907a2-8b08-4dfe-bf92-f61634d1b4df.config
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4295419Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-63c907a2-8b08-4dfe-bf92-f61634d1b4df.config
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4332727Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-63c907a2-8b08-4dfe-bf92-f61634d1b4df.config
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4356161Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-63c907a2-8b08-4dfe-bf92-f61634d1b4df.config
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4383693Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4385276Z ##[group]Fetching the repository
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:24.4389440Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7:refs/remotes/origin/main
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4058226Z From https://github.com/mizgin8240/OpenDSP
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4062511Z  * [new ref]         2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7 -> origin/main
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4068054Z [command]/usr/bin/git branch --list --remote origin/main
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4096671Z   origin/main
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4104609Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4126933Z 2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4131535Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4132938Z ##[group]Determining the checkout info
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4135081Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4136321Z [command]/usr/bin/git sparse-checkout disable
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4201679Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4234726Z ##[group]Checking out the ref
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.4237969Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.5428206Z Switched to a new branch 'main'
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.5444647Z branch 'main' set up to track 'origin/main'.
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.5449029Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.5483800Z [command]/usr/bin/git log -1 --format=%H
+C++ ubuntu-24.04 gcc Release	Run actions/checkout@v7	2026-12-17T13:21:25.5509038Z 2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	﻿2026-12-17T13:21:25.5787913Z ##[group]Run echo "runner.os=Linux runner.arch=X64 uname -m=$(uname -m)"
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5789592Z ^[[36;1mecho "runner.os=Linux runner.arch=X64 uname -m=$(uname -m)"^[[0m
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5791202Z ^[[36;1mif [ -n "$CXX" ]; then "$CXX" --version | head -1; "$CXX" -dumpmachine; else cl 2>&1 | head -1; fi^[[0m
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5792647Z ^[[36;1mif [ -n "" ] && [ "X64" != "ARM64" ]; then^[[0m
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5793684Z ^[[36;1m  echo "expected an arm64 runner, got X64"; exit 1^[[0m
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5794651Z ^[[36;1mfi^[[0m
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5795740Z ^[[36;1m# Thread limits (CI-015: a test starts 4096 workers).^[[0m
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5796697Z ^[[36;1mcase "Linux" in^[[0m
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5798052Z ^[[36;1m  macOS) sysctl hw.ncpu kern.num_taskthreads kern.num_threads kern.maxproc 2>/dev/null || true ;;^[[0m
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5800405Z ^[[36;1m  Linux) echo "nproc=$(nproc) threads-max=$(cat /proc/sys/kernel/threads-max) pid_max=$(cat /proc/sys/kernel/pid_max)" ;;^[[0m
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5802356Z ^[[36;1m  *) echo "NUMBER_OF_PROCESSORS=${NUMBER_OF_PROCESSORS:-?}" ;;^[[0m
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5803532Z ^[[36;1mesac^[[0m
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5804326Z ^[[36;1mecho "ulimit -u: $(ulimit -u 2>/dev/null || echo n/a)"^[[0m
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5839583Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5840687Z env:
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5841168Z   CXX: g++-13
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5841726Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.5926668Z runner.os=Linux runner.arch=X64 uname -m=x86_64
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.6572015Z g++-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.6580319Z x86_64-linux-gnu
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.6685255Z nproc=2 threads-max=56128 pid_max=4194304
+C++ ubuntu-24.04 gcc Release	Runner and compiler architecture	2026-12-17T13:21:25.6689681Z ulimit -u: 28064
+C++ ubuntu-24.04 gcc Release	Install Ninja	﻿2026-12-17T13:21:25.6782942Z ##[group]Run python3 -m pip install ninja || python -m pip install ninja
+C++ ubuntu-24.04 gcc Release	Install Ninja	2026-12-17T13:21:25.6784446Z ^[[36;1mpython3 -m pip install ninja || python -m pip install ninja^[[0m
+C++ ubuntu-24.04 gcc Release	Install Ninja	2026-12-17T13:21:25.6813936Z shell: /usr/bin/bash -e {0}
+C++ ubuntu-24.04 gcc Release	Install Ninja	2026-12-17T13:21:25.6814659Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Install Ninja	2026-12-17T13:21:26.9074624Z Defaulting to user installation because normal site-packages is not writeable
+C++ ubuntu-24.04 gcc Release	Install Ninja	2026-12-17T13:21:27.7556706Z Collecting ninja
+C++ ubuntu-24.04 gcc Release	Install Ninja	2026-12-17T13:21:27.8416690Z   Downloading ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.4 kB)
+C++ ubuntu-24.04 gcc Release	Install Ninja	2026-12-17T13:21:27.8604575Z Downloading ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (183 kB)
+C++ ubuntu-24.04 gcc Release	Install Ninja	2026-12-17T13:21:27.8947620Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 183.4/183.4 kB 5.7 MB/s eta 0:00:00
+C++ ubuntu-24.04 gcc Release	Install Ninja	2026-12-17T13:21:28.1280129Z Installing collected packages: ninja
+C++ ubuntu-24.04 gcc Release	Install Ninja	2026-12-17T13:21:28.1396494Z Successfully installed ninja-1.13.2
+C++ ubuntu-24.04 gcc Release	Configure	﻿2026-12-17T13:21:28.2030082Z ##[group]Run cmake -S . -B build -G Ninja -DOPENDSP_ENABLE_CUDA=OFF -DCMAKE_BUILD_TYPE=Release -DOPENDSP_WARNINGS_AS_ERRORS=ON -DOPENDSP_BUILD_BENCHMARKS=ON -DOPENDSP_SANITIZE=OFF
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:28.2031097Z ^[[36;1mcmake -S . -B build -G Ninja -DOPENDSP_ENABLE_CUDA=OFF -DCMAKE_BUILD_TYPE=Release -DOPENDSP_WARNINGS_AS_ERRORS=ON -DOPENDSP_BUILD_BENCHMARKS=ON -DOPENDSP_SANITIZE=OFF^[[0m
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:28.2057697Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:28.2058122Z env:
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:28.2058429Z   CC: gcc-13
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:28.2058691Z   CXX: g++-13
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:28.2058998Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:29.3175841Z -- The CXX compiler identification is GNU 13.3.0
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:29.3434987Z -- Detecting CXX compiler ABI info
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:29.4809936Z -- Detecting CXX compiler ABI info - done
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:29.4933864Z -- Check for working CXX compiler: /usr/bin/g++-13 - skipped
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:29.4944219Z -- Detecting CXX compile features
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:29.4960217Z -- Detecting CXX compile features - done
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:29.5245426Z -- Performing Test OPENDSP_SIZED_DEALLOCATION_BY_DEFAULT
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:29.7295564Z -- Performing Test OPENDSP_SIZED_DEALLOCATION_BY_DEFAULT - Success
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:30.6281629Z -- The C compiler identification is GNU 13.3.0
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:30.6356190Z -- Detecting C compiler ABI info
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:30.6796244Z -- Detecting C compiler ABI info - done
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:30.6918493Z -- Check for working C compiler: /usr/bin/gcc-13 - skipped
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:30.6921090Z -- Detecting C compile features
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:30.6925914Z -- Detecting C compile features - done
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:30.7294955Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:30.7885411Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:30.7916383Z -- Found Threads: TRUE
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:30.8616518Z -- Configuring done (2.6s)
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:30.8844198Z -- Generating done (0.0s)
+C++ ubuntu-24.04 gcc Release	Configure	2026-12-17T13:21:30.8847333Z -- Build files have been written to: /home/runner/work/OpenDSP/OpenDSP/build
+C++ ubuntu-24.04 gcc Release	Build	﻿2026-12-17T13:21:30.8983696Z ##[group]Run cmake --build build
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:30.8984229Z ^[[36;1mcmake --build build^[[0m
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:30.9019579Z shell: /usr/bin/bash -e {0}
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:30.9020099Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:33.2149312Z [1/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dft.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:34.5226746Z [2/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_scalar.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:35.5996595Z [3/72] Building CXX object src/CMakeFiles/opendsp.dir/core/thread_pool.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:37.4092820Z [4/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/fft.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:37.6746579Z [5/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/real_fft.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:40.1931445Z [6/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/stft.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:40.3986444Z [7/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dct.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:42.1491885Z [8/72] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/windows.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:43.5017464Z [9/72] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/convolution.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:44.3256740Z [10/72] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/generate.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:46.0493731Z [11/72] Building CXX object src/CMakeFiles/opendsp.dir/filters/filter.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:47.4237444Z [12/72] Building CXX object src/CMakeFiles/opendsp.dir/filters/design.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:48.2276704Z [13/72] Building CXX object src/CMakeFiles/opendsp.dir/filters/analysis.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:49.3518222Z [14/72] Building CXX object src/CMakeFiles/opendsp.dir/filters/fir_kernels_avx2.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:49.5456870Z [15/72] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:49.7341125Z [16/72] Building CXX object src/CMakeFiles/opendsp.dir/filters/fft_filter.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:51.5746629Z [17/72] Building CXX object src/CMakeFiles/opendsp.dir/spectral/psd.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:51.8221344Z [18/72] Building CXX object src/CMakeFiles/opendsp.dir/audio/resample.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:52.7905603Z [19/72] Building CXX object src/CMakeFiles/opendsp.dir/backends/cuda.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:54.2856439Z [20/72] Building CXX object src/CMakeFiles/opendsp.dir/audio/features.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:54.6396267Z [21/72] Building CXX object src/CMakeFiles/opendsp.dir/adaptive/adaptive.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:57.2992302Z [22/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_avx2.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:59.8514127Z [23/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_avx512.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:21:59.8886475Z [24/72] Building CXX object src/CMakeFiles/opendsp.dir/tuning/fft_cost_model.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:01.0823614Z [25/72] Building CXX object src/CMakeFiles/opendsp.dir/graph/graph.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:02.0145068Z [26/72] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:02.9885935Z [27/72] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:03.1121715Z [28/72] Building CXX object tests/alloc/counter/CMakeFiles/opendsp_alloc_counter.dir/alloc_counter_replace.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:04.3498633Z [29/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_aligned_allocator.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:06.0212400Z [30/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_unit_root.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:08.4056613Z [31/72] Linking CXX static library lib/libgtest.a
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:08.4106153Z [32/72] Linking CXX static library src/libopendsp.a
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:08.7231087Z [33/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_dft.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:14.0316557Z [34/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_real_fft.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:15.2046846Z [35/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_windows.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:18.7367124Z [36/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_fft.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:19.4244161Z [37/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_convolution.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:22.1278286Z [38/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_stft.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:25.1853379Z [39/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_spectral.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:28.0476437Z [40/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_filters.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:29.1806722Z [41/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_fft_any_length.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:30.6416960Z [42/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_generate_dct.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:34.0423966Z [43/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_streaming.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:36.5397170Z [44/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_simd.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:36.8799482Z [45/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_audio_adaptive.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:39.1696777Z [46/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_threads.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:41.8725419Z [47/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_cuda.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:43.8657705Z [48/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_graph.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:45.2560964Z [49/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_rows.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:46.5186767Z [50/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_phase92.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:46.7209880Z [51/72] Linking CXX static library lib/libgmock.a
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:47.5286940Z [52/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_concurrency.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:47.7186753Z [53/72] Linking CXX static library lib/libgtest_main.a
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:48.5903337Z [54/72] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:51.8937033Z [55/72] Building CXX object benchmarks/CMakeFiles/opendsp_fft_benchmark.dir/fft_benchmark.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:53.0883898Z [56/72] Building CXX object tests/unit/CMakeFiles/opendsp_alloc_tests.dir/__/alloc/test_allocations.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:54.6856568Z [57/72] Building CXX object benchmarks/CMakeFiles/opendsp_phase2_benchmark.dir/phase2_benchmark.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:55.6782737Z [58/72] Building CXX object benchmarks/CMakeFiles/opendsp_phase3_benchmark.dir/phase3_benchmark.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:57.1286356Z [59/72] Building CXX object benchmarks/CMakeFiles/opendsp_phase4_benchmark.dir/phase4_benchmark.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:22:59.7780707Z [60/72] Building CXX object benchmarks/CMakeFiles/opendsp_audit_benchmark.dir/audit_benchmark.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:23:00.0845944Z [61/72] Building CXX object benchmarks/CMakeFiles/opendsp_phase5_benchmark.dir/phase5_benchmark.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:23:00.2226875Z [62/72] Linking CXX executable tests/unit/opendsp_unit_tests
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:23:00.2776454Z [63/72] Linking CXX executable tests/unit/opendsp_alloc_tests
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:23:00.4070191Z [64/72] Linking CXX executable benchmarks/opendsp_fft_benchmark
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:23:00.4216571Z [65/72] Linking CXX static library lib/libgmock_main.a
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:23:00.4889872Z [66/72] Linking CXX executable benchmarks/opendsp_phase3_benchmark
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:23:00.5370087Z [67/72] Linking CXX executable benchmarks/opendsp_phase2_benchmark
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:23:00.6106482Z [68/72] Linking CXX executable benchmarks/opendsp_phase5_benchmark
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:23:00.6154057Z [69/72] Linking CXX executable benchmarks/opendsp_phase4_benchmark
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:23:00.6756504Z [70/72] Linking CXX executable benchmarks/opendsp_audit_benchmark
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:23:01.1800708Z [71/72] Building CXX object benchmarks/CMakeFiles/opendsp_phase7_benchmark.dir/phase7_benchmark.cpp.o
+C++ ubuntu-24.04 gcc Release	Build	2026-12-17T13:23:01.2303023Z [72/72] Linking CXX executable benchmarks/opendsp_phase7_benchmark
+C++ ubuntu-24.04 gcc Release	Test	﻿2026-12-17T13:23:01.2357029Z ##[group]Run ctest --test-dir build --output-on-failure
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2357490Z ^[[36;1mctest --test-dir build --output-on-failure^[[0m
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2382051Z shell: /usr/bin/bash -e {0}
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2382439Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2653283Z Internal ctest changing into directory: /home/runner/work/OpenDSP/OpenDSP/build
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2707198Z Test project /home/runner/work/OpenDSP/OpenDSP/build
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2800302Z         Start   1: AlignedAllocator.DataIsAlignedForEverySize
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2828853Z   1/269 Test   #1: AlignedAllocator.DataIsAlignedForEverySize ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2840753Z         Start   2: AlignedAllocator.StaysAlignedAfterGrowth
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2868103Z   2/269 Test   #2: AlignedAllocator.StaysAlignedAfterGrowth ................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2876086Z         Start   3: AlignedAllocator.MoveTransfersOwnershipWithoutCopy
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2889630Z   3/269 Test   #3: AlignedAllocator.MoveTransfersOwnershipWithoutCopy ......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2890896Z         Start   4: AlignedAllocator.RejectsOverflowingRequest
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2910796Z   4/269 Test   #4: AlignedAllocator.RejectsOverflowingRequest ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2911810Z         Start   5: UnitRoot.ExactAtQuadrantPoints
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2928174Z   5/269 Test   #5: UnitRoot.ExactAtQuadrantPoints ..........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2929084Z         Start   6: UnitRoot.ExactSymmetries
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2970509Z   6/269 Test   #6: UnitRoot.ExactSymmetries ................................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2971539Z         Start   7: UnitRoot.ReducesIndexModuloN
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2987911Z   7/269 Test   #7: UnitRoot.ReducesIndexModuloN ............................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.2988781Z         Start   8: UnitRoot.AgreesWithDirectEvaluation
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3015624Z   8/269 Test   #8: UnitRoot.AgreesWithDirectEvaluation .....................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3016826Z         Start   9: UnitRoot.GeneratorIsBitIdenticalToDirectEvaluation
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3049509Z   9/269 Test   #9: UnitRoot.GeneratorIsBitIdenticalToDirectEvaluation ......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3050477Z         Start  10: UnitRoot.PiOverFourIsExactlySqrtHalfOnEveryLibm
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3070603Z  10/269 Test  #10: UnitRoot.PiOverFourIsExactlySqrtHalfOnEveryLibm .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3071640Z         Start  11: Dft.ImpulseGivesFlatSpectrumExactly<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3091444Z  11/269 Test  #11: Dft.ImpulseGivesFlatSpectrumExactly<float> ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3092403Z         Start  12: Dft.ComplexExponentialLocalizesToOneBin<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3116473Z  12/269 Test  #12: Dft.ComplexExponentialLocalizesToOneBin<float> ..........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3117453Z         Start  13: Dft.RealInputGivesExactlyHermitianSpectrum<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3137041Z  13/269 Test  #13: Dft.RealInputGivesExactlyHermitianSpectrum<float> .......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3137932Z         Start  14: Dft.RoundTripRecoversInput<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3161237Z  14/269 Test  #14: Dft.RoundTripRecoversInput<float> .......................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3162192Z         Start  15: Dft.NormalizationModesScaleConsistently<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3181414Z  15/269 Test  #15: Dft.NormalizationModesScaleConsistently<float> ..........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3182380Z         Start  16: Dft.RejectsInvalidArguments<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3205171Z  16/269 Test  #16: Dft.RejectsInvalidArguments<float> ......................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3206565Z         Start  17: Dft.ImpulseGivesFlatSpectrumExactly<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3226326Z  17/269 Test  #17: Dft.ImpulseGivesFlatSpectrumExactly<double> .............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3227365Z         Start  18: Dft.ComplexExponentialLocalizesToOneBin<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3249574Z  18/269 Test  #18: Dft.ComplexExponentialLocalizesToOneBin<double> .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3250515Z         Start  19: Dft.RealInputGivesExactlyHermitianSpectrum<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3269221Z  19/269 Test  #19: Dft.RealInputGivesExactlyHermitianSpectrum<double> ......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3270095Z         Start  20: Dft.RoundTripRecoversInput<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3292469Z  20/269 Test  #20: Dft.RoundTripRecoversInput<double> ......................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3293415Z         Start  21: Dft.NormalizationModesScaleConsistently<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3312087Z  21/269 Test  #21: Dft.NormalizationModesScaleConsistently<double> .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3313079Z         Start  22: Dft.RejectsInvalidArguments<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3332408Z  22/269 Test  #22: Dft.RejectsInvalidArguments<double> .....................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3333748Z         Start  23: Fft.RejectsInvalidSizes<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3353674Z  23/269 Test  #23: Fft.RejectsInvalidSizes<float> ..........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3354559Z         Start  24: Fft.SizeOneIsIdentity<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3373163Z  24/269 Test  #24: Fft.SizeOneIsIdentity<float> ............................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3373990Z         Start  25: Fft.ImpulseGivesFlatSpectrumExactly<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3395537Z  25/269 Test  #25: Fft.ImpulseGivesFlatSpectrumExactly<float> ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3396479Z         Start  26: Fft.DelayedImpulseGivesLinearPhase<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3427113Z  26/269 Test  #26: Fft.DelayedImpulseGivesLinearPhase<float> ...............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3428179Z         Start  27: Fft.ComplexExponentialLocalizesToOneBin<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3475044Z  27/269 Test  #27: Fft.ComplexExponentialLocalizesToOneBin<float> ..........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3476150Z         Start  28: Fft.AgreesWithDirectDft<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3513121Z  28/269 Test  #28: Fft.AgreesWithDirectDft<float> ..........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3514084Z         Start  29: Fft.RoundTripRecoversInput<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3800666Z  29/269 Test  #29: Fft.RoundTripRecoversInput<float> .......................................   Passed    0.03 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3801949Z         Start  30: Fft.ParsevalIdentityHolds<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3838467Z  30/269 Test  #30: Fft.ParsevalIdentityHolds<float> ........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.3839517Z         Start  31: Fft.TraversalsAreBitIdentical<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.4268572Z  31/269 Test  #31: Fft.TraversalsAreBitIdentical<float> ....................................   Passed    0.04 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.4269741Z         Start  32: Fft.InPlaceMatchesOutOfPlaceBitwise<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.5784337Z  32/269 Test  #32: Fft.InPlaceMatchesOutOfPlaceBitwise<float> ..............................   Passed    0.15 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.5786016Z         Start  33: Fft.NormalizationsDifferOnlyByFinalScale<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.5812323Z  33/269 Test  #33: Fft.NormalizationsDifferOnlyByFinalScale<float> .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.5813390Z         Start  34: Fft.RejectsMismatchedOrOverlappingSpans<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.5836073Z  34/269 Test  #34: Fft.RejectsMismatchedOrOverlappingSpans<float> ..........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.5837226Z         Start  35: Fft.NonFiniteInputReachesEveryBin<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.5857415Z  35/269 Test  #35: Fft.NonFiniteInputReachesEveryBin<float> ................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.5858474Z         Start  36: Fft.RepeatedAndCopiedPlansAreDeterministic<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.5886707Z  36/269 Test  #36: Fft.RepeatedAndCopiedPlansAreDeterministic<float> .......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.5888081Z         Start  37: Fft.ConcurrentExecutionIsSafe<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6466031Z  37/269 Test  #37: Fft.ConcurrentExecutionIsSafe<float> ....................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6481896Z         Start  38: Fft.ConvenienceFunctionsMatchPlan<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6498040Z  38/269 Test  #38: Fft.ConvenienceFunctionsMatchPlan<float> ................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6498995Z         Start  39: Fft.RejectsInvalidSizes<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6520167Z  39/269 Test  #39: Fft.RejectsInvalidSizes<double> .........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6521187Z         Start  40: Fft.SizeOneIsIdentity<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6540781Z  40/269 Test  #40: Fft.SizeOneIsIdentity<double> ...........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6541889Z         Start  41: Fft.ImpulseGivesFlatSpectrumExactly<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6565170Z  41/269 Test  #41: Fft.ImpulseGivesFlatSpectrumExactly<double> .............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6566398Z         Start  42: Fft.DelayedImpulseGivesLinearPhase<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6590920Z  42/269 Test  #42: Fft.DelayedImpulseGivesLinearPhase<double> ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6591988Z         Start  43: Fft.ComplexExponentialLocalizesToOneBin<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6650244Z  43/269 Test  #43: Fft.ComplexExponentialLocalizesToOneBin<double> .........................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6651722Z         Start  44: Fft.AgreesWithDirectDft<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6687659Z  44/269 Test  #44: Fft.AgreesWithDirectDft<double> .........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.6688701Z         Start  45: Fft.RoundTripRecoversInput<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.7075889Z  45/269 Test  #45: Fft.RoundTripRecoversInput<double> ......................................   Passed    0.04 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.7077286Z         Start  46: Fft.ParsevalIdentityHolds<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.7120900Z  46/269 Test  #46: Fft.ParsevalIdentityHolds<double> .......................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.7121985Z         Start  47: Fft.TraversalsAreBitIdentical<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.7816599Z  47/269 Test  #47: Fft.TraversalsAreBitIdentical<double> ...................................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:01.7817973Z         Start  48: Fft.InPlaceMatchesOutOfPlaceBitwise<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.0329762Z  48/269 Test  #48: Fft.InPlaceMatchesOutOfPlaceBitwise<double> .............................   Passed    0.25 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.0346189Z         Start  49: Fft.NormalizationsDifferOnlyByFinalScale<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.0366042Z  49/269 Test  #49: Fft.NormalizationsDifferOnlyByFinalScale<double> ........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.0376059Z         Start  50: Fft.RejectsMismatchedOrOverlappingSpans<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.0385385Z  50/269 Test  #50: Fft.RejectsMismatchedOrOverlappingSpans<double> .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.0386337Z         Start  51: Fft.NonFiniteInputReachesEveryBin<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.0406679Z  51/269 Test  #51: Fft.NonFiniteInputReachesEveryBin<double> ...............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.0407680Z         Start  52: Fft.RepeatedAndCopiedPlansAreDeterministic<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.0439919Z  52/269 Test  #52: Fft.RepeatedAndCopiedPlansAreDeterministic<double> ......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.0440955Z         Start  53: Fft.ConcurrentExecutionIsSafe<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.0990289Z  53/269 Test  #53: Fft.ConcurrentExecutionIsSafe<double> ...................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.0991359Z         Start  54: Fft.ConvenienceFunctionsMatchPlan<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1014414Z  54/269 Test  #54: Fft.ConvenienceFunctionsMatchPlan<double> ...............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1015863Z         Start  55: FftAccuracy.FloatAgreesWithDoubleWithinErrorBounds
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1156078Z  55/269 Test  #55: FftAccuracy.FloatAgreesWithDoubleWithinErrorBounds ......................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1157092Z         Start  56: RealFft.SmallCasesAreExact<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1176928Z  56/269 Test  #56: RealFft.SmallCasesAreExact<float> .......................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1178054Z         Start  57: RealFft.MatchesComplexFftWithinBound<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1277175Z  57/269 Test  #57: RealFft.MatchesComplexFftWithinBound<float> .............................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1278329Z         Start  58: RealFft.RoundTripRecoversInput<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1423837Z  58/269 Test  #58: RealFft.RoundTripRecoversInput<float> ...................................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1425052Z         Start  59: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1446923Z  59/269 Test  #59: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<float> ......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1447890Z         Start  60: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1467265Z  60/269 Test  #60: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<float> ...............   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1468165Z         Start  61: RealFft.RejectsInvalidArguments<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1487943Z  61/269 Test  #61: RealFft.RejectsInvalidArguments<float> ..................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1489038Z         Start  62: RealFft.SmallCasesAreExact<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1507824Z  62/269 Test  #62: RealFft.SmallCasesAreExact<double> ......................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1508712Z         Start  63: RealFft.MatchesComplexFftWithinBound<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1609041Z  63/269 Test  #63: RealFft.MatchesComplexFftWithinBound<double> ............................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1610197Z         Start  64: RealFft.RoundTripRecoversInput<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1810277Z  64/269 Test  #64: RealFft.RoundTripRecoversInput<double> ..................................   Passed    0.02 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1811507Z         Start  65: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1834119Z  65/269 Test  #65: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<double> .....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1835473Z         Start  66: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1855062Z  66/269 Test  #66: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<double> ..............   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1856006Z         Start  67: RealFft.RejectsInvalidArguments<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1875846Z  67/269 Test  #67: RealFft.RejectsInvalidArguments<double> .................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1876778Z         Start  68: Windows.SymmetricWindowsAreExactlySymmetric<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1906125Z  68/269 Test  #68: Windows.SymmetricWindowsAreExactlySymmetric<float> ......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1906979Z         Start  69: Windows.PeriodicIsTruncatedSymmetric<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1926409Z  69/269 Test  #69: Windows.PeriodicIsTruncatedSymmetric<float> .............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1927524Z         Start  70: Windows.HannHasExactZerosAndPeak<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1946248Z  70/269 Test  #70: Windows.HannHasExactZerosAndPeak<float> .................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1947128Z         Start  71: Windows.EquivalentNoiseBandwidthMatchesTheory<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1968543Z  71/269 Test  #71: Windows.EquivalentNoiseBandwidthMatchesTheory<float> ....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1969525Z         Start  72: Windows.KaiserLimitsAndValidation<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1988451Z  72/269 Test  #72: Windows.KaiserLimitsAndValidation<float> ................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.1989409Z         Start  73: Windows.SymmetricWindowsAreExactlySymmetric<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2016569Z  73/269 Test  #73: Windows.SymmetricWindowsAreExactlySymmetric<double> .....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2017455Z         Start  74: Windows.PeriodicIsTruncatedSymmetric<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2036994Z  74/269 Test  #74: Windows.PeriodicIsTruncatedSymmetric<double> ............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2037918Z         Start  75: Windows.HannHasExactZerosAndPeak<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2056456Z  75/269 Test  #75: Windows.HannHasExactZerosAndPeak<double> ................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2057333Z         Start  76: Windows.EquivalentNoiseBandwidthMatchesTheory<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2078764Z  76/269 Test  #76: Windows.EquivalentNoiseBandwidthMatchesTheory<double> ...................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2079674Z         Start  77: Windows.KaiserLimitsAndValidation<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2098815Z  77/269 Test  #77: Windows.KaiserLimitsAndValidation<double> ...............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2099821Z         Start  78: BesselI0.MatchesHighPrecisionValues
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2118339Z  78/269 Test  #78: BesselI0.MatchesHighPrecisionValues .....................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2119581Z         Start  79: Convolution.DirectIsExactForSmallIntegers<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2138453Z  79/269 Test  #79: Convolution.DirectIsExactForSmallIntegers<float> ........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2139325Z         Start  80: Convolution.FftMethodWithinErrorBound<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2256399Z  80/269 Test  #80: Convolution.FftMethodWithinErrorBound<float> ............................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2257399Z         Start  81: Convolution.DirectWithinInnerProductBound<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2279369Z  81/269 Test  #81: Convolution.DirectWithinInnerProductBound<float> ........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2280391Z         Start  82: Convolution.CircularConvolutionShiftsByImpulse<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2299794Z  82/269 Test  #82: Convolution.CircularConvolutionShiftsByImpulse<float> ...................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2300800Z         Start  83: Convolution.CorrelationMatchesDefinition<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2318950Z  83/269 Test  #83: Convolution.CorrelationMatchesDefinition<float> .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2319898Z         Start  84: Convolution.AutomaticChoiceIsOneOfTheMethods<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2339020Z  84/269 Test  #84: Convolution.AutomaticChoiceIsOneOfTheMethods<float> .....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2339885Z         Start  85: Convolution.RejectsInvalidArguments<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2358814Z  85/269 Test  #85: Convolution.RejectsInvalidArguments<float> ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2359709Z         Start  86: Convolution.DirectIsExactForSmallIntegers<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2378281Z  86/269 Test  #86: Convolution.DirectIsExactForSmallIntegers<double> .......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2379545Z         Start  87: Convolution.FftMethodWithinErrorBound<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2492313Z  87/269 Test  #87: Convolution.FftMethodWithinErrorBound<double> ...........................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2493483Z         Start  88: Convolution.DirectWithinInnerProductBound<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2516357Z  88/269 Test  #88: Convolution.DirectWithinInnerProductBound<double> .......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2517491Z         Start  89: Convolution.CircularConvolutionShiftsByImpulse<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2537383Z  89/269 Test  #89: Convolution.CircularConvolutionShiftsByImpulse<double> ..................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2538329Z         Start  90: Convolution.CorrelationMatchesDefinition<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2557440Z  90/269 Test  #90: Convolution.CorrelationMatchesDefinition<double> ........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2558496Z         Start  91: Convolution.AutomaticChoiceIsOneOfTheMethods<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2576540Z  91/269 Test  #91: Convolution.AutomaticChoiceIsOneOfTheMethods<double> ....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2577437Z         Start  92: Convolution.RejectsInvalidArguments<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2597182Z  92/269 Test  #92: Convolution.RejectsInvalidArguments<double> .............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2598150Z         Start  93: StftTest.FrameArithmetic<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2616510Z  93/269 Test  #93: StftTest.FrameArithmetic<float> .........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2617461Z         Start  94: StftTest.RowsAreRealFftsOfWindowedFrames<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2636391Z  94/269 Test  #94: StftTest.RowsAreRealFftsOfWindowedFrames<float> .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2637213Z         Start  95: StftTest.SynthesisInvertsAnalysis<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2665345Z  95/269 Test  #95: StftTest.SynthesisInvertsAnalysis<float> ................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2666856Z         Start  96: StftTest.UnrecoverableSamplesAreZero<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2686251Z  96/269 Test  #96: StftTest.UnrecoverableSamplesAreZero<float> .............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2687163Z         Start  97: StftTest.ColaAndNolaConditions<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2705668Z  97/269 Test  #97: StftTest.ColaAndNolaConditions<float> ...................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2706510Z         Start  98: StftTest.RejectsInvalidArguments<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2726853Z  98/269 Test  #98: StftTest.RejectsInvalidArguments<float> .................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2727779Z         Start  99: StftTest.FrameArithmetic<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2746427Z  99/269 Test  #99: StftTest.FrameArithmetic<double> ........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2747309Z         Start 100: StftTest.RowsAreRealFftsOfWindowedFrames<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2766317Z 100/269 Test #100: StftTest.RowsAreRealFftsOfWindowedFrames<double> ........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2767225Z         Start 101: StftTest.SynthesisInvertsAnalysis<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2798554Z 101/269 Test #101: StftTest.SynthesisInvertsAnalysis<double> ...............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2799649Z         Start 102: StftTest.UnrecoverableSamplesAreZero<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2818914Z 102/269 Test #102: StftTest.UnrecoverableSamplesAreZero<double> ............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2819988Z         Start 103: StftTest.ColaAndNolaConditions<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2838516Z 103/269 Test #103: StftTest.ColaAndNolaConditions<double> ..................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2839502Z         Start 104: StftTest.RejectsInvalidArguments<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2858422Z 104/269 Test #104: StftTest.RejectsInvalidArguments<double> ................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2859380Z         Start 105: Filters.FirImpulseResponseIsTheTaps<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2877639Z 105/269 Test #105: Filters.FirImpulseResponseIsTheTaps<float> ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2878667Z         Start 106: Filters.SosMatchesThePlainRecursionBitForBit<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2898155Z 106/269 Test #106: Filters.SosMatchesThePlainRecursionBitForBit<float> .....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2899066Z         Start 107: Filters.BlockProcessingIsBitIdentical<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2926630Z 107/269 Test #107: Filters.BlockProcessingIsBitIdentical<float> ............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2927561Z         Start 108: Filters.FirstOrderRecursionIsExact<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2945874Z 108/269 Test #108: Filters.FirstOrderRecursionIsExact<float> ...............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2946860Z         Start 109: Filters.RejectsInvalidCoefficients<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2965910Z 109/269 Test #109: Filters.RejectsInvalidCoefficients<float> ...............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2966900Z         Start 110: Filters.FirImpulseResponseIsTheTaps<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2985309Z 110/269 Test #110: Filters.FirImpulseResponseIsTheTaps<double> .............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.2986147Z         Start 111: Filters.SosMatchesThePlainRecursionBitForBit<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3005660Z 111/269 Test #111: Filters.SosMatchesThePlainRecursionBitForBit<double> ....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3006472Z         Start 112: Filters.BlockProcessingIsBitIdentical<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3033909Z 112/269 Test #112: Filters.BlockProcessingIsBitIdentical<double> ...........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3035374Z         Start 113: Filters.FirstOrderRecursionIsExact<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3053163Z 113/269 Test #113: Filters.FirstOrderRecursionIsExact<double> ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3054376Z         Start 114: Filters.RejectsInvalidCoefficients<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3073593Z 114/269 Test #114: Filters.RejectsInvalidCoefficients<double> ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3074593Z         Start 115: FilterDesignAudit.ZpkToSosKeepsZerosAtInfinityAndMatchesPairsOneToOne
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3093712Z 115/269 Test #115: FilterDesignAudit.ZpkToSosKeepsZerosAtInfinityAndMatchesPairsOneToOne ...   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3094710Z         Start 116: FilterDesign.ButterworthIsThreeDecibelsDownAtTheEdges
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3113994Z 116/269 Test #116: FilterDesign.ButterworthIsThreeDecibelsDownAtTheEdges ...................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3115347Z         Start 117: FilterDesign.RippleLevelsMatchSpecification
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3164214Z 117/269 Test #117: FilterDesign.RippleLevelsMatchSpecification .............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3165407Z         Start 118: FilterDesign.EllipticStopbandIsEquiripple
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3207038Z 118/269 Test #118: FilterDesign.EllipticStopbandIsEquiripple ...............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3208040Z         Start 119: FilterDesign.SharpEllipticMeetsSpecification
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3264773Z 119/269 Test #119: FilterDesign.SharpEllipticMeetsSpecification ............................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3266256Z         Start 120: FilterDesign.SosResponseEqualsZpkResponse
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3299812Z 120/269 Test #120: FilterDesign.SosResponseEqualsZpkResponse ...............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3300725Z         Start 121: FilterDesign.FirWindowMethod
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3320139Z 121/269 Test #121: FilterDesign.FirWindowMethod ............................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3321256Z         Start 122: FilterDesign.RejectsInvalidSpecifications
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3340268Z 122/269 Test #122: FilterDesign.RejectsInvalidSpecifications ...............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3341145Z         Start 123: FilterAnalysis.PolynomialRoots
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3359481Z 123/269 Test #123: FilterAnalysis.PolynomialRoots ..........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3360407Z         Start 124: FilterAnalysis.StabilityTests
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3379144Z 124/269 Test #124: FilterAnalysis.StabilityTests ...........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3380088Z         Start 125: SosFilterFloat.RunsInDoubleArithmetic
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3410663Z 125/269 Test #125: SosFilterFloat.RunsInDoubleArithmetic ...................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3411579Z         Start 126: SosFilterFloat.NarrowBandLowpassKeepsItsDcGain
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3452679Z 126/269 Test #126: SosFilterFloat.NarrowBandLowpassKeepsItsDcGain ..........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3453628Z         Start 127: Spectral.PeriodogramSatisfiesParseval<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3474422Z 127/269 Test #127: Spectral.PeriodogramSatisfiesParseval<float> ............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3475617Z         Start 128: Spectral.CentredSinusoidReadsItsPower<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3494710Z 128/269 Test #128: Spectral.CentredSinusoidReadsItsPower<float> ............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3496055Z         Start 129: Spectral.WelchIsCrossSpectrumOfSignalWithItself<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3518670Z 129/269 Test #129: Spectral.WelchIsCrossSpectrumOfSignalWithItself<float> ..................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3519653Z         Start 130: Spectral.WelchAveragesSegmentPeriodograms<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3539104Z 130/269 Test #130: Spectral.WelchAveragesSegmentPeriodograms<float> ........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3540231Z         Start 131: Spectral.CoherenceOfScaledCopyIsOne<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3561104Z 131/269 Test #131: Spectral.CoherenceOfScaledCopyIsOne<float> ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3561963Z         Start 132: Spectral.RejectsInvalidArguments<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3581612Z 132/269 Test #132: Spectral.RejectsInvalidArguments<float> .................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3582505Z         Start 133: Spectral.PeriodogramSatisfiesParseval<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3603571Z 133/269 Test #133: Spectral.PeriodogramSatisfiesParseval<double> ...........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3604564Z         Start 134: Spectral.CentredSinusoidReadsItsPower<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3627222Z 134/269 Test #134: Spectral.CentredSinusoidReadsItsPower<double> ...........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3628354Z         Start 135: Spectral.WelchIsCrossSpectrumOfSignalWithItself<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3656733Z 135/269 Test #135: Spectral.WelchIsCrossSpectrumOfSignalWithItself<double> .................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3657825Z         Start 136: Spectral.WelchAveragesSegmentPeriodograms<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3677737Z 136/269 Test #136: Spectral.WelchAveragesSegmentPeriodograms<double> .......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3678610Z         Start 137: Spectral.CoherenceOfScaledCopyIsOne<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3699683Z 137/269 Test #137: Spectral.CoherenceOfScaledCopyIsOne<double> .............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3700625Z         Start 138: Spectral.RejectsInvalidArguments<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3720275Z 138/269 Test #138: Spectral.RejectsInvalidArguments<double> ................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3721584Z         Start 139: FftAnyLength.ChoosesAlgorithmBySize
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3742728Z 139/269 Test #139: FftAnyLength.ChoosesAlgorithmBySize .....................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3743706Z         Start 140: FftAnyLength.MatchesDirectDftForEveryLength<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3912549Z 140/269 Test #140: FftAnyLength.MatchesDirectDftForEveryLength<float> ......................   Passed    0.02 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.3913442Z         Start 141: FftAnyLength.LargeSizesFloatAgreesWithDouble<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.4805925Z 141/269 Test #141: FftAnyLength.LargeSizesFloatAgreesWithDouble<float> .....................   Passed    0.09 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.4807913Z         Start 142: FftAnyLength.RoundTripAndNormalizations<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.4838997Z 142/269 Test #142: FftAnyLength.RoundTripAndNormalizations<float> ..........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.4840102Z         Start 143: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.4866421Z 143/269 Test #143: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<float> ..........   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.4867734Z         Start 144: FftAnyLength.MixedRadixImpulseIsExact<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.4889039Z 144/269 Test #144: FftAnyLength.MixedRadixImpulseIsExact<float> ............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.4890174Z         Start 145: FftAnyLength.RealFftForAnyLength<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.4924411Z 145/269 Test #145: FftAnyLength.RealFftForAnyLength<float> .................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.4925840Z         Start 146: FftAnyLength.MatchesDirectDftForEveryLength<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.5105751Z 146/269 Test #146: FftAnyLength.MatchesDirectDftForEveryLength<double> .....................   Passed    0.02 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.5106888Z         Start 147: FftAnyLength.LargeSizesFloatAgreesWithDouble<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.6006615Z 147/269 Test #147: FftAnyLength.LargeSizesFloatAgreesWithDouble<double> ....................   Passed    0.09 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.6007864Z         Start 148: FftAnyLength.RoundTripAndNormalizations<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.6047697Z 148/269 Test #148: FftAnyLength.RoundTripAndNormalizations<double> .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.6048851Z         Start 149: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.6075112Z 149/269 Test #149: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<double> .........   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.6076382Z         Start 150: FftAnyLength.MixedRadixImpulseIsExact<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.6096838Z 150/269 Test #150: FftAnyLength.MixedRadixImpulseIsExact<double> ...........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.6098634Z         Start 151: FftAnyLength.RealFftForAnyLength<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.6140562Z 151/269 Test #151: FftAnyLength.RealFftForAnyLength<double> ................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.6141868Z         Start 152: Generate.SinePhaseDoesNotDrift
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.7464407Z 152/269 Test #152: Generate.SinePhaseDoesNotDrift ..........................................   Passed    0.13 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.7465975Z         Start 153: Generate.PeriodicWaveformsMatchTheirDefinitions
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.7491526Z 153/269 Test #153: Generate.PeriodicWaveformsMatchTheirDefinitions .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.7493205Z         Start 154: Generate.DegenerateChirpIsACosine
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.7515215Z 154/269 Test #154: Generate.DegenerateChirpIsACosine .......................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.7516285Z         Start 155: Generate.WhiteNoiseIsDeterministicWithCorrectMoments
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.8147530Z 155/269 Test #155: Generate.WhiteNoiseIsDeterministicWithCorrectMoments ....................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.8148680Z         Start 156: Generate.PinkNoiseHasOneOverFSpectrum
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.8811736Z 156/269 Test #156: Generate.PinkNoiseHasOneOverFSpectrum ...................................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.8813199Z         Start 157: Phase3.DctMatchesDefinitionAndInverts<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.8985741Z 157/269 Test #157: Phase3.DctMatchesDefinitionAndInverts<float> ............................   Passed    0.02 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.8987099Z         Start 158: Phase3.AnalyticSignalOfCosineIsComplexExponential<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9011069Z 158/269 Test #158: Phase3.AnalyticSignalOfCosineIsComplexExponential<float> ................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9012046Z         Start 159: Phase3.GoertzelMatchesDftBin<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9042785Z 159/269 Test #159: Phase3.GoertzelMatchesDftBin<float> .....................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9043952Z         Start 160: Phase3.DctMatchesDefinitionAndInverts<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9202826Z 160/269 Test #160: Phase3.DctMatchesDefinitionAndInverts<double> ...........................   Passed    0.02 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9205578Z         Start 161: Phase3.AnalyticSignalOfCosineIsComplexExponential<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9230208Z 161/269 Test #161: Phase3.AnalyticSignalOfCosineIsComplexExponential<double> ...............   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9231402Z         Start 162: Phase3.GoertzelMatchesDftBin<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9248457Z 162/269 Test #162: Phase3.GoertzelMatchesDftBin<double> ....................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9249511Z         Start 163: SpscRingBuffer.PartialWritesAndReadsSignalBackpressure
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9269055Z 163/269 Test #163: SpscRingBuffer.PartialWritesAndReadsSignalBackpressure ..................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9270062Z         Start 164: SpscRingBuffer.TwoThreadsTransferEveryItemInOrder
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9353993Z 164/269 Test #164: SpscRingBuffer.TwoThreadsTransferEveryItemInOrder .......................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9355208Z         Start 165: FftFirFilter.ChoosesThePowerOfTwoAboveBlockPlusTaps
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9374721Z 165/269 Test #165: FftFirFilter.ChoosesThePowerOfTwoAboveBlockPlusTaps .....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9375877Z         Start 166: FftFir.MatchesDirectFirWithinBound<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9456207Z 166/269 Test #166: FftFir.MatchesDirectFirWithinBound<float> ...............................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9457240Z         Start 167: FftFir.BlockInvariantInPlaceAndValidated<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9481529Z 167/269 Test #167: FftFir.BlockInvariantInPlaceAndValidated<float> .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9482561Z         Start 168: FftFir.MatchesDirectFirWithinBound<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9563707Z 168/269 Test #168: FftFir.MatchesDirectFirWithinBound<double> ..............................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9566462Z         Start 169: FftFir.BlockInvariantInPlaceAndValidated<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9593500Z 169/269 Test #169: FftFir.BlockInvariantInPlaceAndValidated<double> ........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9595692Z         Start 170: Audio.MelScalesMatchDefinitions
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9614606Z 170/269 Test #170: Audio.MelScalesMatchDefinitions .........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9615769Z         Start 171: Audio.LinearFilterbankIsPartitionOfUnity
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9635062Z 171/269 Test #171: Audio.LinearFilterbankIsPartitionOfUnity ................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9636081Z         Start 172: Audio.FilterBankProductEqualsTheFullSumExactly
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9663292Z 172/269 Test #172: Audio.FilterBankProductEqualsTheFullSumExactly ..........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9665692Z         Start 173: Audio.PlansMatchAllocatingFunctionsExactly
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9701197Z 173/269 Test #173: Audio.PlansMatchAllocatingFunctionsExactly ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9702187Z         Start 174: Audio.FrameCountRejectsZeroHopAndZeroLength
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9721490Z 174/269 Test #174: Audio.FrameCountRejectsZeroHopAndZeroLength .............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9722437Z         Start 175: Audio.YinFindsFundamentalOfHarmonicSignal
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9863415Z 175/269 Test #175: Audio.YinFindsFundamentalOfHarmonicSignal ...............................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9864390Z         Start 176: Audio.YinMarksNoiseUnvoiced
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9900385Z 176/269 Test #176: Audio.YinMarksNoiseUnvoiced .............................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9901368Z         Start 177: Audio.VoiceActivityFindsBursts
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9932783Z 177/269 Test #177: Audio.VoiceActivityFindsBursts ..........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9933925Z         Start 178: Resample.StreamingMatchesUpfirdnAndIsBlockInvariant
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9972382Z 178/269 Test #178: Resample.StreamingMatchesUpfirdnAndIsBlockInvariant .....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:02.9973597Z         Start 179: Resample.PolyMatchesNaiveScipyDefinitionOverTheWholeOutput
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0063587Z 179/269 Test #179: Resample.PolyMatchesNaiveScipyDefinitionOverTheWholeOutput ..............   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0064664Z         Start 180: Adaptive.FiltersIdentifyAnUnknownSystem
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0097722Z 180/269 Test #180: Adaptive.FiltersIdentifyAnUnknownSystem .................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0098765Z         Start 181: Adaptive.RlsConvergesForQuietInputs
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0251583Z 181/269 Test #181: Adaptive.RlsConvergesForQuietInputs .....................................   Passed    0.02 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0253458Z         Start 182: Adaptive.EchoCancellerReachesThirtyDbErle
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0352136Z 182/269 Test #182: Adaptive.EchoCancellerReachesThirtyDbErle ...............................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0354660Z         Start 183: Adaptive.KalmanRejectsWronglySizedMatrices
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0375495Z 183/269 Test #183: Adaptive.KalmanRejectsWronglySizedMatrices ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0376567Z         Start 184: Adaptive.KalmanTracksConstantVelocity
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0413377Z 184/269 Test #184: Adaptive.KalmanTracksConstantVelocity ...................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0415654Z         Start 185: Adaptive.LevinsonAndWienerSolveTheNormalEquations
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0507526Z 185/269 Test #185: Adaptive.LevinsonAndWienerSolveTheNormalEquations .......................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0509561Z         Start 186: Adaptive.KalmanUpdateMatchesClosedForm
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0529380Z 186/269 Test #186: Adaptive.KalmanUpdateMatchesClosedForm ..................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0530392Z         Start 187: Simd.AutomaticPicksASupportedLevel
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0549988Z 187/269 Test #187: Simd.AutomaticPicksASupportedLevel ......................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0550969Z         Start 188: Simd.AArch64SelectsNeon
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0569920Z 188/269 Test #188: Simd.AArch64SelectsNeon .................................................***Skipped   0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.0570866Z         Start 189: Simd.AllLevelsAreBitIdenticalToScalar<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.2159365Z 189/269 Test #189: Simd.AllLevelsAreBitIdenticalToScalar<float> ............................   Passed    0.16 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.2160141Z         Start 190: Simd.BluesteinIsBitIdenticalAcrossLevels<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.2228957Z 190/269 Test #190: Simd.BluesteinIsBitIdenticalAcrossLevels<float> .........................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.2230462Z         Start 191: Simd.FirKernelsAreBitIdentical<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.2306663Z 191/269 Test #191: Simd.FirKernelsAreBitIdentical<float> ...................................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.2307686Z         Start 192: Simd.AllLevelsAreBitIdenticalToScalar<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.4713085Z 192/269 Test #192: Simd.AllLevelsAreBitIdenticalToScalar<double> ...........................   Passed    0.24 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.4715864Z         Start 193: Simd.BluesteinIsBitIdenticalAcrossLevels<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.4795591Z 193/269 Test #193: Simd.BluesteinIsBitIdenticalAcrossLevels<double> ........................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.4806231Z         Start 194: Simd.FirKernelsAreBitIdentical<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.4881813Z 194/269 Test #194: Simd.FirKernelsAreBitIdentical<double> ..................................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.4882720Z         Start 195: SimdSubnormal.KernelsAgreeOnSubnormalData<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.4922525Z 195/269 Test #195: SimdSubnormal.KernelsAgreeOnSubnormalData<float> ........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.4923555Z         Start 196: SimdSubnormal.KernelsAgreeOnSubnormalData<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.4976859Z 196/269 Test #196: SimdSubnormal.KernelsAgreeOnSubnormalData<double> .......................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.4977855Z         Start 197: ThreadPool.VisitsEveryIndexExactlyOnce
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.5002517Z 197/269 Test #197: ThreadPool.VisitsEveryIndexExactlyOnce ..................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.5003723Z         Start 198: ThreadPool.PropagatesExceptionsAndRunsNestedCallsSerially
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.5026742Z 198/269 Test #198: ThreadPool.PropagatesExceptionsAndRunsNestedCallsSerially ...............   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.5029118Z         Start 199: ThreadPool.ParallelFftSplitCoversEveryStageForAnyPoolSize
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.5048703Z 199/269 Test #199: ThreadPool.ParallelFftSplitCoversEveryStageForAnyPoolSize ...............   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.5050825Z         Start 200: ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.9160759Z 200/269 Test #200: ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial .............   Passed    0.41 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:03.9168494Z         Start 201: Threads.ParallelTransformIsBitIdenticalToSerial<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.2621028Z 201/269 Test #201: Threads.ParallelTransformIsBitIdenticalToSerial<float> ..................   Passed    0.35 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.2622404Z         Start 202: Threads.BatchIsBitIdenticalToRowByRow<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.3068214Z 202/269 Test #202: Threads.BatchIsBitIdenticalToRowByRow<float> ............................   Passed    0.04 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.3069329Z         Start 203: Threads.ParallelTransformIsBitIdenticalToSerial<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9046267Z 203/269 Test #203: Threads.ParallelTransformIsBitIdenticalToSerial<double> .................   Passed    0.60 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9047730Z         Start 204: Threads.BatchIsBitIdenticalToRowByRow<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9746761Z 204/269 Test #204: Threads.BatchIsBitIdenticalToRowByRow<double> ...........................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9748018Z         Start 205: Cuda.ReportsDevice
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9775073Z 205/269 Test #205: Cuda.ReportsDevice ......................................................***Skipped   0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9781062Z         Start 206: Cuda.RejectsInvalidArguments
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9796202Z 206/269 Test #206: Cuda.RejectsInvalidArguments ............................................***Skipped   0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9797109Z         Start 207: Cuda.ReportsMissingBackendCleanly
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9817652Z 207/269 Test #207: Cuda.ReportsMissingBackendCleanly .......................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9818845Z         Start 208: Cuda.DeviceGuardRestoresThePreviousDevice
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9842250Z 208/269 Test #208: Cuda.DeviceGuardRestoresThePreviousDevice ...............................***Skipped   0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9856873Z         Start 209: Cuda.CpuOnlyBuildThrowsFromEveryEntryPoint
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9860880Z 209/269 Test #209: Cuda.CpuOnlyBuildThrowsFromEveryEntryPoint ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9861811Z         Start 210: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9881561Z 210/269 Test #210: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float> ......................***Skipped   0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9882675Z         Start 211: CudaFft.DeviceBuffersStreamsAndLargeBatches<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9901560Z 211/269 Test #211: CudaFft.DeviceBuffersStreamsAndLargeBatches<float> ......................***Skipped   0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9902615Z         Start 212: CudaFft.BitIdenticalOnSubnormalData<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9924536Z 212/269 Test #212: CudaFft.BitIdenticalOnSubnormalData<float> ..............................***Skipped   0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9936211Z         Start 213: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9945539Z 213/269 Test #213: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double> .....................***Skipped   0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9956132Z         Start 214: CudaFft.DeviceBuffersStreamsAndLargeBatches<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9965906Z 214/269 Test #214: CudaFft.DeviceBuffersStreamsAndLargeBatches<double> .....................***Skipped   0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9976091Z         Start 215: CudaFft.BitIdenticalOnSubnormalData<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9985861Z 215/269 Test #215: CudaFft.BitIdenticalOnSubnormalData<double> .............................***Skipped   0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:04.9996235Z         Start 216: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0005741Z 216/269 Test #216: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<float> .............   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0006727Z         Start 217: GraphTest.FusionDoesNotChangeTheOutput<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0029007Z 217/269 Test #217: GraphTest.FusionDoesNotChangeTheOutput<float> ...........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0030630Z         Start 218: GraphTest.DiamondWithTwoInputsAndOutputs<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0050748Z 218/269 Test #218: GraphTest.DiamondWithTwoInputsAndOutputs<float> .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0051808Z         Start 219: GraphTest.ResetRestoresTheInitialState<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0070738Z 219/269 Test #219: GraphTest.ResetRestoresTheInitialState<float> ...........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0071620Z         Start 220: GraphTest.ProfilesEveryStep<float>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0090425Z 220/269 Test #220: GraphTest.ProfilesEveryStep<float> ......................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0091493Z         Start 221: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0111982Z 221/269 Test #221: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<double> ............   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0113046Z         Start 222: GraphTest.FusionDoesNotChangeTheOutput<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0130298Z 222/269 Test #222: GraphTest.FusionDoesNotChangeTheOutput<double> ..........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0131345Z         Start 223: GraphTest.DiamondWithTwoInputsAndOutputs<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0150754Z 223/269 Test #223: GraphTest.DiamondWithTwoInputsAndOutputs<double> ........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0151912Z         Start 224: GraphTest.ResetRestoresTheInitialState<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0172744Z 224/269 Test #224: GraphTest.ResetRestoresTheInitialState<double> ..........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0173671Z         Start 225: GraphTest.ProfilesEveryStep<double>
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0195619Z 225/269 Test #225: GraphTest.ProfilesEveryStep<double> .....................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0205981Z         Start 226: Graph.RejectsInvalidUse
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0214232Z 226/269 Test #226: Graph.RejectsInvalidUse .................................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0215466Z         Start 227: Graph.FirMethodChoiceFollowsTheBuiltinCostModel
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0233866Z 227/269 Test #227: Graph.FirMethodChoiceFollowsTheBuiltinCostModel .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0235101Z         Start 228: RowView.RejectsOverlappingRowsAndNullData
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0255858Z 228/269 Test #228: RowView.RejectsOverlappingRowsAndNullData ...............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0256948Z         Start 229: RowView.OverlapRulesAllowOnlyExactInPlaceOrDisjoint
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0273307Z 229/269 Test #229: RowView.OverlapRulesAllowOnlyExactInPlaceOrDisjoint .....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0274443Z         Start 230: RowView.ReadOnlyRowsMayOverlapWritableRowsMayNot
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0294440Z 230/269 Test #230: RowView.ReadOnlyRowsMayOverlapWritableRowsMayNot ........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0295779Z         Start 231: RowView.RejectsExtentsThatOverflowTheAddressSpace
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0315791Z 231/269 Test #231: RowView.RejectsExtentsThatOverflowTheAddressSpace .......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0316985Z         Start 232: RowView.EmptyRowsNeverOffsetANullPointer
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0335254Z 232/269 Test #232: RowView.EmptyRowsNeverOffsetANullPointer ................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0336316Z         Start 233: RowView.InPlaceMustMatchTypeLengthAndStride
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0355781Z 233/269 Test #233: RowView.InPlaceMustMatchTypeLengthAndStride .............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0357035Z         Start 234: ForEachRow.VisitsEveryRowOnceSeriallyAndOnAPool
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0378415Z 234/269 Test #234: ForEachRow.VisitsEveryRowOnceSeriallyAndOnAPool .........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0379618Z         Start 235: FilterBank.StridedBlocksEqualPerChannelFiltersExactly
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0402378Z 235/269 Test #235: FilterBank.StridedBlocksEqualPerChannelFiltersExactly ...................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0403567Z         Start 236: FilterBank.InPlaceEqualsOutOfPlaceAndChannelsAreIndependent
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0422793Z 236/269 Test #236: FilterBank.InPlaceEqualsOutOfPlaceAndChannelsAreIndependent .............   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0423742Z         Start 237: FilterBank.ValidatesShapesAndOverlap
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0442750Z 237/269 Test #237: FilterBank.ValidatesShapesAndOverlap ....................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0443829Z         Start 238: FilterBank.ConcurrentBanksOnDistinctThreads
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0483898Z 238/269 Test #238: FilterBank.ConcurrentBanksOnDistinctThreads .............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0485280Z         Start 239: Phase92.ThreadPoolRunsEveryItemOnEveryPath
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0503303Z 239/269 Test #239: Phase92.ThreadPoolRunsEveryItemOnEveryPath ..............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0504207Z         Start 240: Phase92.MovedFromGraphIsEmptyAndThrows
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0525525Z 240/269 Test #240: Phase92.MovedFromGraphIsEmptyAndThrows ..................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0526606Z         Start 241: Phase92.OverlappingWorkspacesAndOutputsAreRejected
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0544630Z 241/269 Test #241: Phase92.OverlappingWorkspacesAndOutputsAreRejected ......................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0545897Z         Start 242: Phase92.PlanSizesAreValidatedBeforeInnerPlans
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0566139Z 242/269 Test #242: Phase92.PlanSizesAreValidatedBeforeInnerPlans ...........................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0567474Z         Start 243: Phase92.FftPlanReportsWhatItRuns
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0588229Z 243/269 Test #243: Phase92.FftPlanReportsWhatItRuns ........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0589407Z         Start 244: Phase92.CudaWorkspaceSizeDoesNotWrap
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0605795Z 244/269 Test #244: Phase92.CudaWorkspaceSizeDoesNotWrap ....................................***Skipped   0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0606896Z         Start 245: Phase92.SpectrogramBankNeedsFilters
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0626830Z 245/269 Test #245: Phase92.SpectrogramBankNeedsFilters .....................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.0627799Z         Start 246: Phase92.ResampleRejectsAbsurdRatiosAndPadsInClosedForm
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.1343976Z 246/269 Test #246: Phase92.ResampleRejectsAbsurdRatiosAndPadsInClosedForm ..................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.1345560Z         Start 247: Phase92.NextSmoothSizeTerminates
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.1379235Z 247/269 Test #247: Phase92.NextSmoothSizeTerminates ........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.1380292Z         Start 248: Concurrency.SharedFftPlanWithPrivateWorkspaces
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.1666513Z 248/269 Test #248: Concurrency.SharedFftPlanWithPrivateWorkspaces ..........................   Passed    0.03 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.1668047Z         Start 249: Concurrency.SharedRealFftAndStftPlans
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2015787Z 249/269 Test #249: Concurrency.SharedRealFftAndStftPlans ...................................   Passed    0.03 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2017037Z         Start 250: Concurrency.OnePoolUsedFromSeveralThreadsAndNested
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2268010Z 250/269 Test #250: Concurrency.OnePoolUsedFromSeveralThreadsAndNested ......................   Passed    0.02 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2269441Z         Start 251: Allocations.FftPlanExecute
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2290556Z 251/269 Test #251: Allocations.FftPlanExecute ..............................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2291752Z         Start 252: Allocations.FftPlanWithThreadPool
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2345946Z 252/269 Test #252: Allocations.FftPlanWithThreadPool .......................................   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2347311Z         Start 253: Allocations.RealFftAndDctWithWorkspace
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2364021Z 253/269 Test #253: Allocations.RealFftAndDctWithWorkspace ..................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2365257Z         Start 254: Allocations.StreamingFilters
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2391975Z 254/269 Test #254: Allocations.StreamingFilters ............................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2393056Z         Start 255: Allocations.AdaptiveAndResampler
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2431244Z 255/269 Test #255: Allocations.AdaptiveAndResampler ........................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2432234Z         Start 256: Allocations.FeaturePlansWithWorkspace
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2453931Z 256/269 Test #256: Allocations.FeaturePlansWithWorkspace ...................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2455274Z         Start 257: Allocations.GraphProcess
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2470909Z 257/269 Test #257: Allocations.GraphProcess ................................................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2471876Z         Start 258: AllocationInstrumentation.ReportsItsBackend
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2486712Z 258/269 Test #258: AllocationInstrumentation.ReportsItsBackend .............................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2487798Z         Start 259: AllocationInstrumentation.EveryAllocationFormIsCountedOnce
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2502510Z 259/269 Test #259: AllocationInstrumentation.EveryAllocationFormIsCountedOnce ..............   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2503606Z         Start 260: AllocationInstrumentation.NewExpressionsAreCountedOnce
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2518063Z 260/269 Test #260: AllocationInstrumentation.NewExpressionsAreCountedOnce ..................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2519298Z         Start 261: AllocationInstrumentation.UnescapedNewExpressionsMayBeOmitted
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2535416Z 261/269 Test #261: AllocationInstrumentation.UnescapedNewExpressionsMayBeOmitted ...........   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2536541Z         Start 262: AllocationInstrumentation.PositiveControlsAreCounted
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2552687Z 262/269 Test #262: AllocationInstrumentation.PositiveControlsAreCounted ....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2553684Z         Start 263: AllocationInstrumentation.NegativeControlsCountZero
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2568674Z 263/269 Test #263: AllocationInstrumentation.NegativeControlsCountZero .....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2570540Z         Start 264: AllocationInstrumentation.StandardLibraryNothrowAllocationsAreCounted
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2671536Z 264/269 Test #264: AllocationInstrumentation.StandardLibraryNothrowAllocationsAreCounted ...   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2674324Z         Start 265: AllocationInstrumentation.ZeroSizeAllocationsAreDistinctAndNonNull
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2686929Z 265/269 Test #265: AllocationInstrumentation.ZeroSizeAllocationsAreDistinctAndNonNull ......   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2687961Z         Start 266: AllocationInstrumentation.ExtendedAlignmentIsHonoured
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2701975Z 266/269 Test #266: AllocationInstrumentation.ExtendedAlignmentIsHonoured ...................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2703166Z         Start 267: AllocationInstrumentation.FailureThrowsOrReturnsNull
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2719131Z 267/269 Test #267: AllocationInstrumentation.FailureThrowsOrReturnsNull ....................   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2721601Z         Start 268: ThreadPoolResources.ConstructorFailureAtEveryAllocationIsClean
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2811670Z 268/269 Test #268: ThreadPoolResources.ConstructorFailureAtEveryAllocationIsClean ..........   Passed    0.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2812812Z         Start 269: ThreadPoolResources.ImpossibleSizeFailsBeforeStartingThreads
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2839232Z 269/269 Test #269: ThreadPoolResources.ImpossibleSizeFailsBeforeStartingThreads ............   Passed    0.00 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2843917Z 
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2844392Z 100% tests passed, 0 tests failed out of 269
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2845065Z 
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2845366Z Total Test time (real) =   4.01 sec
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2845826Z 
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2846167Z The following tests did not run:
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2846859Z 	188 - Simd.AArch64SelectsNeon (Skipped)
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2847469Z 	205 - Cuda.ReportsDevice (Skipped)
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2848175Z 	206 - Cuda.RejectsInvalidArguments (Skipped)
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2848905Z 	208 - Cuda.DeviceGuardRestoresThePreviousDevice (Skipped)
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2849848Z 	210 - CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float> (Skipped)
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2850511Z 	211 - CudaFft.DeviceBuffersStreamsAndLargeBatches<float> (Skipped)
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2851101Z 	212 - CudaFft.BitIdenticalOnSubnormalData<float> (Skipped)
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2851952Z 	213 - CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double> (Skipped)
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2852592Z 	214 - CudaFft.DeviceBuffersStreamsAndLargeBatches<double> (Skipped)
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2853220Z 	215 - CudaFft.BitIdenticalOnSubnormalData<double> (Skipped)
+C++ ubuntu-24.04 gcc Release	Test	2026-12-17T13:23:05.2853792Z 	244 - Phase92.CudaWorkspaceSizeDoesNotWrap (Skipped)
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	﻿2026-12-17T13:23:05.2934402Z ##[group]Run bash tools/alloc-elision-probe.sh "$CXX" -O3
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.2935094Z ^[[36;1mbash tools/alloc-elision-probe.sh "$CXX" -O3^[[0m
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.2960236Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.2960593Z env:
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.2960850Z   CXX: g++-13
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.2961097Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.3071500Z compiler: g++-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0; target: x86_64-linux-gnu; -O3
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.3072119Z   probe                       object   asm   ir
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.3744574Z   probe_scalar_unescaped           0     0    -
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.4413517Z   probe_array_unescaped            0     0    -
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.5202611Z   probe_aligned_unescaped          0     0    -
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.5954150Z   probe_nothrow_unescaped          1     1    -
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.6619677Z   probe_scalar_escaped             1     1    -
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.7280847Z   probe_array_escaped              1     1    -
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.7971982Z   probe_aligned_escaped            1     1    -
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.8656297Z   probe_nothrow_escaped            1     1    -
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.8663280Z allocation references in the escaped scalar probe's assembly:
+C++ ubuntu-24.04 gcc Release	Allocation elision probe	2026-12-17T13:23:05.8664207Z     13:	call	_Znwm@PLT
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	﻿2026-12-17T13:23:05.8724722Z ##[group]Run exe=build/tests/unit/opendsp_unit_tests
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8725467Z ^[[36;1mexe=build/tests/unit/opendsp_unit_tests^[[0m
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8725834Z ^[[36;1mif [ -f "$exe.exe" ]; then exe="$exe.exe"; fi^[[0m
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8726636Z ^[[36;1m"$exe" --gtest_filter='Simd.AutomaticPicksASupportedLevel:Simd.AArch64SelectsNeon:Simd.FirKernelsAreBitIdentical*'^[[0m
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8751914Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8752302Z ##[endgroup]
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8809098Z Running main() from /home/runner/work/OpenDSP/OpenDSP/build/_deps/googletest-src/googletest/src/gtest_main.cc
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8810064Z Note: Google Test filter = Simd.AutomaticPicksASupportedLevel:Simd.AArch64SelectsNeon:Simd.FirKernelsAreBitIdentical*
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8810887Z [==========] Running 2 tests from 1 test suite.
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8811589Z [----------] Global test environment set-up.
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8812412Z [----------] 2 tests from Simd
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8813358Z [ RUN      ] Simd.AutomaticPicksASupportedLevel
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8813828Z [ info ] SIMD levels available: scalar, avx2, avx512; automatic chooses 2
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8814238Z [       OK ] Simd.AutomaticPicksASupportedLevel (0 ms)
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8814652Z [ RUN      ] Simd.AArch64SelectsNeon
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8815300Z /home/runner/work/OpenDSP/OpenDSP/tests/unit/test_simd.cpp:51: Skipped
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8815844Z not an AArch64 processor
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8816032Z 
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8816176Z [  SKIPPED ] Simd.AArch64SelectsNeon (0 ms)
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8816501Z [----------] 2 tests from Simd (0 ms total)
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8816707Z 
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8816837Z [----------] Global test environment tear-down
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8817196Z [==========] 2 tests from 1 test suite ran. (0 ms total)
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8817524Z [  PASSED  ] 1 test.
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8817830Z [  SKIPPED ] 1 test, listed below:
+C++ ubuntu-24.04 gcc Release	SIMD level selected on this processor	2026-12-17T13:23:05.8818137Z [  SKIPPED ] Simd.AArch64SelectsNeon
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	﻿2026-12-17T13:23:05.8925149Z Post job cleanup.
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:05.9809937Z [command]/usr/bin/git version
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:05.9866757Z git version 2.56.1
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:05.9893944Z Temporarily overriding HOME='/home/runner/work/_temp/40c299bb-b699-48f4-ae54-6dffb5f60c84' before making global git config changes
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:05.9895550Z Adding repository directory to the temporary git global config as a safe directory
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:05.9896679Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:05.9975858Z Removing SSH command configuration
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:05.9976507Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0052064Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0457688Z Removing HTTP extra header
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0461861Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0465381Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0757749Z Removing includeIf entries pointing to credentials config files
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0758712Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0836610Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0848329Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0861120Z includeif.gitdir:/github/workspace/.git.path
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0862026Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0864454Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0897718Z /home/runner/work/_temp/git-credentials-63c907a2-8b08-4dfe-bf92-f61634d1b4df.config
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0910497Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-63c907a2\-8b08\-4dfe\-bf92\-f61634d1b4df\.config
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0912343Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0983842Z /home/runner/work/_temp/git-credentials-63c907a2-8b08-4dfe-bf92-f61634d1b4df.config
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.0986944Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-63c907a2\-8b08\-4dfe\-bf92\-f61634d1b4df\.config
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.1010455Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.1037285Z /github/runner_temp/git-credentials-63c907a2-8b08-4dfe-bf92-f61634d1b4df.config
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.1042588Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-63c907a2\-8b08\-4dfe\-bf92\-f61634d1b4df\.config
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.1074441Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.1093569Z /github/runner_temp/git-credentials-63c907a2-8b08-4dfe-bf92-f61634d1b4df.config
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.1106719Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-63c907a2\-8b08\-4dfe\-bf92\-f61634d1b4df\.config
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.1137805Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+C++ ubuntu-24.04 gcc Release	Post Run actions/checkout@v7	2026-12-17T13:23:06.1338902Z Removing credentials config '/home/runner/work/_temp/git-credentials-63c907a2-8b08-4dfe-bf92-f61634d1b4df.config'
+C++ ubuntu-24.04 gcc Release	Complete job	﻿2026-12-17T13:23:06.1453291Z Cleaning up orphan processes

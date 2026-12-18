@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-16 21:24",
+ "python": "3.12.10",
+ "numpy": "2.5.5",
+ "scipy": "1.18.1",
+ "machine": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+ "threads": 1,
+ "rows": [
+  {
+   "kind": "rfft",
+   "case": "pow2",
+   "n": 4096,
+   "batch": 8,
+   "us": {
+    "opendsp": 70.57500018466574,
+    "numpy": 91.5916668115339,
+    "scipy": 53.83333336794749
+   },
+   "ratio_vs_scipy": 1.3109907146616762,
+   "max_rel_err_vs_scipy": 3.3580375446046033e-16
+  },
+  {
+   "kind": "fft",
+   "case": "pow2",
+   "n": 4096,
+   "batch": 8,
+   "us": {
+    "opendsp": 93.23333385206449,
+    "numpy": 245.79166589925688,
+    "scipy": 93.18333347133982
+   },
+   "ratio_vs_scipy": 1.0005365807259947,
+   "max_rel_err_vs_scipy": 4.132545827363476e-16
+  },
+  {
+   "kind": "rfft",
+   "case": "pow2_large",
+   "n": 65536,
+   "batch": 8,
+   "us": {
+    "opendsp": 2587.299997685477,
+    "numpy": 2834.0999997453764,
+    "scipy": 2755.0999948289245
+   },
+   "ratio_vs_scipy": 0.9390947706223394,
+   "max_rel_err_vs_scipy": 4.946397774019701e-16
+  },
+  {
+   "kind": "fft",
+   "case": "pow2_large",
+   "n": 65536,
+   "batch": 8,
+   "us": {
+    "opendsp": 6891.800003359094,
+    "numpy": 9195.399994496256,
+    "scipy": 6451.3000106671825
+   },
+   "ratio_vs_scipy": 1.068280810373653,
+   "max_rel_err_vs_scipy": 4.55009360806503e-16
+  },
+  {
+   "kind": "rfft",
+   "case": "mixed_48000",
+   "n": 48000,
+   "batch": 8,
+   "us": {
+    "opendsp": 2811.6000030422583,
+    "numpy": 1889.8999987868592,
+    "scipy": 2161.199998226948
+   },
+   "ratio_vs_scipy": 1.300943922519387,
+   "max_rel_err_vs_scipy": 5.987787836964958e-16
+  },
+  {
+   "kind": "fft",
+   "case": "mixed_48000",
+   "n": 48000,
+   "batch": 8,
+   "us": {
+    "opendsp": 5363.799995393492,
+    "numpy": 3843.7000039266422,
+    "scipy": 3368.8000112306327
+   },
+   "ratio_vs_scipy": 1.592198995936859,
+   "max_rel_err_vs_scipy": 4.861003318055232e-16
+  },
+  {
+   "kind": "rfft",
+   "case": "mixed_160000",
+   "n": 160000,
+   "batch": 8,
+   "us": {
+    "opendsp": 13148.600002750754,
+    "numpy": 8658.099992317148,
+    "scipy": 6600.59999790974
+   },
+   "ratio_vs_scipy": 1.9920310285299243,
+   "max_rel_err_vs_scipy": 5.417311007945298e-16
+  },
+  {
+   "kind": "fft",
+   "case": "mixed_160000",
+   "n": 160000,
+   "batch": 8,
+   "us": {
+    "opendsp": 27916.49999562651,
+    "numpy": 25384.699998539872,
+    "scipy": 21245.60000083875
+   },
+   "ratio_vs_scipy": 1.3139897199666943,
+   "max_rel_err_vs_scipy": 4.81382642932507e-16
+  },
+  {
+   "kind": "rfft",
+   "case": "odd_3^9",
+   "n": 19683,
+   "batch": 8,
+   "us": {
+    "opendsp": 2812.149999954272,
+    "numpy": 1366.9499967363663,
+    "scipy": 744.8999967891723
+   },
+   "ratio_vs_scipy": 3.7752047416778147,
+   "max_rel_err_vs_scipy": 5.887224634000761e-16
+  },
+  {
+   "kind": "fft",
+   "case": "odd_3^9",
+   "n": 19683,
+   "batch": 8,
+   "us": {
+    "opendsp": 2918.650003266521,
+    "numpy": 2242.7000003517605,
+    "scipy": 2074.500000162516
+   },
+   "ratio_vs_scipy": 1.4069173309413712,
+   "max_rel_err_vs_scipy": 6.493905604775275e-16
+  },
+  {
+   "kind": "rfft",
+   "case": "prime_1009",
+   "n": 1009,
+   "batch": 8,
+   "us": {
+    "opendsp": 203.7204082755904,
+    "numpy": 319.81428542259926,
+    "scipy": 152.0081631107522
+   },
+   "ratio_vs_scipy": 1.3401938692408313,
+   "max_rel_err_vs_scipy": 7.777060165550837e-16
+  },
+  {
+   "kind": "fft",
+   "case": "prime_1009",
+   "n": 1009,
+   "batch": 8,
+   "us": {
+    "opendsp": 184.84897974507922,
+    "numpy": 316.1877551120801,
+    "scipy": 155.22244924498835
+   },
+   "ratio_vs_scipy": 1.190864985343268,
+   "max_rel_err_vs_scipy": 7.721657566678289e-16
+  },
+  {
+   "kind": "rfft",
+   "case": "prime_65521",
+   "n": 65521,
+   "batch": 8,
+   "us": {
+    "opendsp": 22852.200010675006,
+    "numpy": 60613.5000125505,
+    "scipy": 28196.40000234358
+   },
+   "ratio_vs_scipy": 0.8104651660770742,
+   "max_rel_err_vs_scipy": 9.433446700073701e-16
+  },
+  {
+   "kind": "fft",
+   "case": "prime_65521",
+   "n": 65521,
+   "batch": 8,
+   "us": {
+    "opendsp": 26011.80000056047,
+    "numpy": 58145.00000269618,
+    "scipy": 32630.60000608675
+   },
+   "ratio_vs_scipy": 0.7971597211117282,
+   "max_rel_err_vs_scipy": 8.136584959600749e-16
+  }
+ ]
+}

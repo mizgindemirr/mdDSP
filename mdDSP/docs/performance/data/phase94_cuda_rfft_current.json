@@ -1,0 +1,86 @@
+{
+ "environment": {
+  "date": "2026-12-16 21:34:58",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "cpu_count": 24,
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "torch": "2.11.0+cu128",
+  "opendsp": "0.9.0",
+  "opendsp_path": [
+   "<scratch>",
+   "benchpkg",
+   "opendsp"
+  ],
+  "simd_level": "SimdLevel.avx2",
+  "cuda_available": true,
+  "cpu_load_percent_at_start": "6"
+ },
+ "gpu": "NVIDIA GeForce RTX 5070",
+ "unit": "ms (median of CUDA-event timings)",
+ "rows": [
+  {
+   "batch": 64,
+   "n": 65536,
+   "rfft_ms": 0.3355039954185486,
+   "torch_rfft_ms": 0.07366400212049484,
+   "irfft_ms": 0.43540801107883453,
+   "torch_irfft_ms": 0.11620799824595451,
+   "rfft_fwd_bwd_ms": 1.1131200194358826,
+   "torch_rfft_fwd_bwd_ms": 0.46303999423980713,
+   "rfft_peak_MiB": 96.0,
+   "torch_rfft_peak_MiB": 32.0009765625
+  },
+  {
+   "batch": 256,
+   "n": 4096,
+   "rfft_ms": 0.12300800159573555,
+   "torch_rfft_ms": 0.0307839997112751,
+   "irfft_ms": 0.25707200169563293,
+   "torch_irfft_ms": 0.0753760002553463,
+   "rfft_fwd_bwd_ms": 0.8215200006961823,
+   "torch_rfft_fwd_bwd_ms": 0.3773279935121536,
+   "rfft_peak_MiB": 16.0,
+   "torch_rfft_peak_MiB": 8.00390625
+  },
+  {
+   "batch": 8,
+   "n": 32768,
+   "rfft_ms": 0.1172959990799427,
+   "torch_rfft_ms": 0.027728000655770302,
+   "irfft_ms": 0.28224000334739685,
+   "torch_irfft_ms": 0.07235199958086014,
+   "rfft_fwd_bwd_ms": 0.8320160210132599,
+   "torch_rfft_fwd_bwd_ms": 0.3551360070705414,
+   "rfft_peak_MiB": 6.001953125,
+   "torch_rfft_peak_MiB": 2.0009765625
+  },
+  {
+   "batch": 1,
+   "n": 1048576,
+   "rfft_ms": 0.1295199990272522,
+   "torch_rfft_ms": 0.06439999863505363,
+   "irfft_ms": 0.2698719948530197,
+   "torch_irfft_ms": 0.11211200058460236,
+   "rfft_fwd_bwd_ms": 0.9652319848537445,
+   "torch_rfft_fwd_bwd_ms": 0.45380799472332,
+   "rfft_peak_MiB": 24.0,
+   "torch_rfft_peak_MiB": 8.0009765625
+  },
+  {
+   "batch": 64,
+   "n": 1024,
+   "rfft_ms": 0.12355199828743935,
+   "torch_rfft_ms": 0.040463998913764954,
+   "irfft_ms": 0.26209600269794464,
+   "torch_irfft_ms": 0.08051200211048126,
+   "rfft_fwd_bwd_ms": 0.7932959794998169,
+   "torch_rfft_fwd_bwd_ms": 0.3553760051727295,
+   "rfft_peak_MiB": 1.0,
+   "torch_rfft_peak_MiB": 0.5009765625
+  }
+ ]
+}

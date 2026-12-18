@@ -1,0 +1,88 @@
+Running main() from <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Phase98.FftFirFilterRejectsBlockSizesItCannotPlan
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Phase98
+[ RUN      ] Phase98.FftFirFilterRejectsBlockSizesItCannotPlan
+=================================================================
+==42640==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x120152ca0150 at pc 0x7ffb86796814 bp 0x00189cd5e280 sp 0x00189cd5da20
+WRITE of size 64 at 0x120152ca0150 thread T0
+    #0 0x7ffb86796813 in __asan_memmove D:\a\_work\1\s\src\vctools\asan\llvm\compiler-rt\lib\asan\asan_interceptors_memintrinsics.cpp:72
+    #1 0x7ff767507278 in std::_Copy_memmove_tail<double *>(char const *const, double *const, unsigned __int64, unsigned __int64) C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xutility:4751
+    #2 0x7ff767574d0b in std::_Copy_memmove<double const *, double *>(double const *, double const *, double *) C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xutility:4770
+    #3 0x7ff76778aee4 in opendsp::FftFirFilter<double>::FftFirFilter<double>(class std::span<double const, -1>, unsigned __int64) <repo>\src\filters\fft_filter.cpp:53
+    #4 0x7ff767709c93 in opendsp::`anonymous namespace'::Phase98_FftFirFilterRejectsBlockSizesItCannotPlan_Test::TestBody <repo>\tests\unit\test_phase98.cpp:181
+    #5 0x7ff76783c816 in testing::internal::HandleSehExceptionsInMethodIfSupported<class testing::Test, void>(class testing::Test *, void (__cdecl testing::Test::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2657
+    #6 0x7ff76783c31b in testing::internal::HandleExceptionsInMethodIfSupported<class testing::Test, void>(class testing::Test *, void (__cdecl testing::Test::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2700
+    #7 0x7ff7678af8ff in testing::Test::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2739
+    #8 0x7ff7678afc01 in testing::TestInfo::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2885
+    #9 0x7ff7678b008d in testing::TestSuite::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:3063
+    #10 0x7ff7678b14b5 in testing::internal::UnitTestImpl::RunAllTests(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:6054
+    #11 0x7ff76783c876 in testing::internal::HandleSehExceptionsInMethodIfSupported<class testing::internal::UnitTestImpl, bool>(class testing::internal::UnitTestImpl *, bool (__cdecl testing::internal::UnitTestImpl::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2657
+    #12 0x7ff76783c759 in testing::internal::HandleExceptionsInMethodIfSupported<class testing::internal::UnitTestImpl, bool>(class testing::internal::UnitTestImpl *, bool (__cdecl testing::internal::UnitTestImpl::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2700
+    #13 0x7ff7678b04a5 in testing::UnitTest::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:5594
+    #14 0x7ff7678f9b78 in RUN_ALL_TESTS <repo>\build\msvc-asan\_deps\googletest-src\googletest\include\gtest\gtest.h:2334
+    #15 0x7ff7678f9b78 in main <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest_main.cc:64
+    #16 0x7ff7678f6f27 in invoke_main D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:78
+    #17 0x7ff7678f6f27 in __scrt_common_main_seh D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+    #18 0x7ffcb35bdda6  (C:\WINDOWS\System32\KERNEL32.DLL+0x18002dda6)
+    #19 0x7ffcb4dd9c6b  (C:\WINDOWS\SYSTEM32\ntdll.dll+0x1800c9c6b)
+
+0x120152ca0150 is located 0 bytes after 16-byte region [0x120152ca0140,0x120152ca0150)
+allocated by thread T0 here:
+    #0 0x7ff7678f5f8a in operator new(unsigned __int64, enum std::align_val_t) D:\a\_work\1\s\src\vctools\asan\llvm\compiler-rt\lib\asan\asan_win_new_scalar_align_thunk.cpp:40
+    #1 0x7ff767510ac6 in opendsp::AlignedAllocator<double, 64>::allocate(unsigned __int64) <repo>\include\opendsp\core\aligned_allocator.hpp:37
+    #2 0x7ff76750e8db in std::_Allocate_at_least_helper C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xmemory:2303
+    #3 0x7ff76750e8db in std::vector<double, class opendsp::AlignedAllocator<double, 64>>::_Buy_raw(unsigned __int64) C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vector:2034
+    #4 0x7ff76778acf7 in std::vector<double,opendsp::AlignedAllocator<double,64> >::{ctor} C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vector:688
+    #5 0x7ff76778acf7 in opendsp::FftFirFilter<double>::FftFirFilter<double>(class std::span<double const, -1>, unsigned __int64) <repo>\src\filters\fft_filter.cpp:52
+    #6 0x7ff767709c93 in opendsp::`anonymous namespace'::Phase98_FftFirFilterRejectsBlockSizesItCannotPlan_Test::TestBody <repo>\tests\unit\test_phase98.cpp:181
+    #7 0x7ff76783c816 in testing::internal::HandleSehExceptionsInMethodIfSupported<class testing::Test, void>(class testing::Test *, void (__cdecl testing::Test::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2657
+    #8 0x7ff76783c31b in testing::internal::HandleExceptionsInMethodIfSupported<class testing::Test, void>(class testing::Test *, void (__cdecl testing::Test::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2700
+    #9 0x7ff7678af8ff in testing::Test::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2739
+    #10 0x7ff7678afc01 in testing::TestInfo::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2885
+    #11 0x7ff7678b008d in testing::TestSuite::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:3063
+    #12 0x7ff7678b14b5 in testing::internal::UnitTestImpl::RunAllTests(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:6054
+    #13 0x7ff76783c876 in testing::internal::HandleSehExceptionsInMethodIfSupported<class testing::internal::UnitTestImpl, bool>(class testing::internal::UnitTestImpl *, bool (__cdecl testing::internal::UnitTestImpl::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2657
+    #14 0x7ff76783c759 in testing::internal::HandleExceptionsInMethodIfSupported<class testing::internal::UnitTestImpl, bool>(class testing::internal::UnitTestImpl *, bool (__cdecl testing::internal::UnitTestImpl::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2700
+    #15 0x7ff7678b04a5 in testing::UnitTest::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:5594
+    #16 0x7ff7678f9b78 in RUN_ALL_TESTS <repo>\build\msvc-asan\_deps\googletest-src\googletest\include\gtest\gtest.h:2334
+    #17 0x7ff7678f9b78 in main <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest_main.cc:64
+    #18 0x7ff7678f6f27 in invoke_main D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:78
+    #19 0x7ff7678f6f27 in __scrt_common_main_seh D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+    #20 0x7ffcb35bdda6  (C:\WINDOWS\System32\KERNEL32.DLL+0x18002dda6)
+    #21 0x7ffcb4dd9c6b  (C:\WINDOWS\SYSTEM32\ntdll.dll+0x1800c9c6b)
+
+SUMMARY: AddressSanitizer: heap-buffer-overflow C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xutility:4751 in std::_Copy_memmove_tail<double *>(char const *const, double *const, unsigned __int64, unsigned __int64)
+Shadow bytes around the buggy address:
+  0x120152c9fe80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x120152c9ff00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x120152c9ff80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x120152ca0000: fa fa fa fa fa fa fa fa 04 fa fa fa fa fa fa fa
+  0x120152ca0080: fa fa fa fa fa fa fa fa 00 00 fa fa fa fa fa fa
+=>0x120152ca0100: fa fa fa fa fa fa fa fa 00 00[fa]fa fa fa fa fa
+  0x120152ca0180: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x120152ca0200: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x120152ca0280: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x120152ca0300: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x120152ca0380: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==42640==ABORTING

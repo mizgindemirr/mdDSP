@@ -1,0 +1,34 @@
+Running main() from <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Phase98.AdaptiveFloatParametersAreValidatedAfterNarrowing
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Phase98
+[ RUN      ] Phase98.AdaptiveFloatParametersAreValidatedAfterNarrowing
+<repo>\tests\unit\test_phase98.cpp(59): error: Expected: adaptive::LmsFilter<float>(4, 1e39) throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+<repo>\tests\unit\test_phase98.cpp(60): error: Expected: adaptive::NlmsFilter<float>(4, 0.5, 1e-50) throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+<repo>\tests\unit\test_phase98.cpp(61): error: Expected: adaptive::NlmsFilter<float>(4, 0.5, 1e39) throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+<repo>\tests\unit\test_phase98.cpp(62): error: Expected: adaptive::RlsFilter<float>(4, 0.99, 1e-50) throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+<repo>\tests\unit\test_phase98.cpp(63): error: Expected: adaptive::RlsFilter<float>(4, 0.99, 1e39) throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+<repo>\tests\unit\test_phase98.cpp(64): error: Expected: adaptive::RlsFilter<float>(4, 1e-50, 1.0) throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+[  FAILED  ] Phase98.AdaptiveFloatParametersAreValidatedAfterNarrowing (1 ms)
+[----------] 1 test from Phase98 (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Phase98.AdaptiveFloatParametersAreValidatedAfterNarrowing
+
+ 1 FAILED TEST

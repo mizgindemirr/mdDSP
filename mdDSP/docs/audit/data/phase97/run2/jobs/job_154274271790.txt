@@ -1,0 +1,310 @@
+Python + PyTorch (CPU) windows-2022	Set up job	﻿2026-12-17T11:42:55.1139446Z Current runner version: '2.338.2'
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1193030Z ##[group]Runner Image Provisioner
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1194286Z Hosted Compute Agent
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1195530Z Version: 20261207.648
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1196511Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1197639Z Build Date: 2026-12-07T12:11:09Z
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1198721Z Worker ID: {f218a238-dfef-4baa-821a-cdadc9f3c95d}
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1199857Z Region: eastus
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1200669Z Cloud: Azure
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1201435Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1203656Z ##[group]Operating System
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1204671Z Microsoft Windows Server 2022
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1205610Z 10.0.20348
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1206437Z Datacenter
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1207184Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1207987Z ##[group]Runner Image
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1208820Z Image: windows-2022
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1209576Z Version: 20261213.394.1
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1211306Z Included Software: https://github.com/actions/runner-images/blob/win22/20261213.394/images/windows/Windows2022-Readme.md
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1214441Z Image Release: https://github.com/actions/runner-images/releases/tag/win22%2F20261213.394
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1216041Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1217784Z ##[group]GITHUB_TOKEN Permissions
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1220340Z Contents: read
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1221194Z Metadata: read
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1222045Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1224832Z Secret source: Actions
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1226297Z Cache mode: write
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1227349Z Prepare workflow directory
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1707986Z Prepare all required actions
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.1808564Z Getting action download info
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.4561897Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.6102573Z Download action repository 'actions/setup-python@v7' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+Python + PyTorch (CPU) windows-2022	Set up job	2026-12-17T11:42:55.8876264Z Complete job name: Python + PyTorch (CPU) windows-2022
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	﻿2026-12-17T11:42:56.0712917Z ##[group]Run actions/checkout@v7
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0714199Z with:
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0714735Z   repository: mizgin8240/OpenDSP
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0719178Z   token: ***
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0719585Z   ssh-strict: true
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0720000Z   ssh-user: git
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0720419Z   persist-credentials: true
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0720894Z   clean: true
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0721320Z   sparse-checkout-cone-mode: true
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0721819Z   fetch-depth: 1
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0722221Z   fetch-tags: false
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0722645Z   show-progress: true
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0723071Z   lfs: false
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0723455Z   submodules: false
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0723876Z   set-safe-directory: true
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0724407Z   allow-unsafe-pr-checkout: false
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.0725114Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.2533691Z Syncing repository: mizgin8240/OpenDSP
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.2535482Z ##[group]Getting Git version info
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.2536166Z Working directory is 'D:\a\OpenDSP\OpenDSP'
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.3785656Z [command]"C:\Program Files\Git\bin\git.exe" version
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.6983995Z git version 2.56.1.windows.2
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.6989123Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.6997656Z Temporarily overriding HOME='D:\a\_temp\ba32ba54-4f82-4e51-8ea2-5fb1b82c1008' before making global git config changes
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.7000475Z Adding repository directory to the temporary git global config as a safe directory
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:56.7051069Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\OpenDSP\OpenDSP
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:57.8292794Z Deleting the contents of 'D:\a\OpenDSP\OpenDSP'
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8338442Z ##[group]Determining repository object format
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8366539Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8372360Z ##[group]Initializing the repository
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8380887Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\OpenDSP\OpenDSP
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8387378Z Initialized empty Git repository in D:/a/OpenDSP/OpenDSP/.git/
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8507116Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/mizgin8240/OpenDSP
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8516700Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8517682Z ##[group]Disabling automatic garbage collection
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8518711Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8519945Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8520359Z ##[group]Setting up auth
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8520682Z Removing SSH command configuration
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8521192Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8522592Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8523778Z Removing HTTP extra header
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8524369Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8526000Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8907209Z Removing includeIf entries pointing to credentials config files
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.8918089Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:58.9199972Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:59.5476045Z [command]"C:\Program Files\Git\bin\git.exe" config --file D:\a\_temp\git-credentials-795e9efb-e1a1-4247-abf2-9985fb508409.config http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:59.5764127Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/OpenDSP/OpenDSP/.git.path D:\a\_temp\git-credentials-795e9efb-e1a1-4247-abf2-9985fb508409.config
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:59.6045466Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/OpenDSP/OpenDSP/.git/worktrees/*.path D:\a\_temp\git-credentials-795e9efb-e1a1-4247-abf2-9985fb508409.config
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:59.6373959Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-795e9efb-e1a1-4247-abf2-9985fb508409.config
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:59.6720492Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-795e9efb-e1a1-4247-abf2-9985fb508409.config
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:59.7049091Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:59.7050029Z ##[group]Fetching the repository
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:42:59.7051821Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +c97e8619345cf92dffb267a1cb3bdc841f1e5314:refs/remotes/origin/main
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.7823340Z From https://github.com/mizgin8240/OpenDSP
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.7826541Z  * [new ref]         c97e8619345cf92dffb267a1cb3bdc841f1e5314 -> origin/main
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.7864472Z [command]"C:\Program Files\Git\bin\git.exe" branch --list --remote origin/main
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.8238311Z   origin/main
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.8302366Z [command]"C:\Program Files\Git\bin\git.exe" rev-parse refs/remotes/origin/main
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.8727174Z c97e8619345cf92dffb267a1cb3bdc841f1e5314
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.8756735Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.8788343Z ##[group]Determining the checkout info
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.8795558Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.8809924Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.9281225Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.9558493Z ##[group]Checking out the ref
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:00.9566786Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force -B main refs/remotes/origin/main
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:01.2048343Z Switched to a new branch 'main'
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:01.2106602Z branch 'main' set up to track 'origin/main'.
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:01.2209064Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:01.2803939Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+Python + PyTorch (CPU) windows-2022	Run actions/checkout@v7	2026-12-17T11:43:01.3095692Z c97e8619345cf92dffb267a1cb3bdc841f1e5314
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	﻿2026-12-17T11:43:01.3535925Z ##[group]Run actions/setup-python@v7
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	2026-12-17T11:43:01.3536287Z with:
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	2026-12-17T11:43:01.3536477Z   python-version: 3.12
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	2026-12-17T11:43:01.3536693Z   check-latest: false
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	2026-12-17T11:43:01.3539294Z   token: ***
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	2026-12-17T11:43:01.3539617Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	2026-12-17T11:43:01.3540031Z   update-environment: true
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	2026-12-17T11:43:01.3540252Z   allow-prereleases: false
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	2026-12-17T11:43:01.3540476Z   freethreaded: false
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	2026-12-17T11:43:01.3540704Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	2026-12-17T11:43:01.4995544Z ##[group]Installed versions
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	2026-12-17T11:43:01.5170984Z Successfully set up CPython (3.12.10)
+Python + PyTorch (CPU) windows-2022	Run actions/setup-python@v7	2026-12-17T11:43:01.5171989Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Install	﻿2026-12-17T11:43:01.5539450Z ##[group]Run python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:01.5540312Z ^[[36;1mpython -m pip install torch --index-url https://download.pytorch.org/whl/cpu^[[0m
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:01.5540795Z ^[[36;1mpython -m pip install ".[test]"^[[0m
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:01.5562533Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:01.5562959Z env:
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:01.5563229Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:01.5563688Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:01.5564147Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:01.5564545Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:01.5564954Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:01.5565314Z   SKBUILD_CMAKE_DEFINE: OPENDSP_ENABLE_CUDA=OFF
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:01.5565575Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:06.3694107Z Looking in indexes: https://download.pytorch.org/whl/cpu
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:06.6423423Z Collecting torch
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:06.9603517Z   Downloading torch-2.16.0%2Bcpu-cp312-cp312-win_amd64.whl.metadata (29 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:06.9803912Z Requirement already satisfied: filelock in C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages (from torch) (4.5.3)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.0156593Z Collecting typing-extensions>=4.15.0 (from torch)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.1960586Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.2364479Z Collecting setuptools>=77.0.3 (from torch)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.2493763Z   Downloading setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.2994126Z Collecting sympy>=1.13.3 (from torch)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.3057253Z   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.3780455Z Collecting networkx>=2.5.1 (from torch)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.3832125Z   Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.4292576Z Collecting jinja2 (from torch)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.4350030Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.4895120Z Collecting fsspec>=0.8.5 (from torch)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.4962418Z   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.5668032Z Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.5729485Z   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.6477640Z Collecting MarkupSafe>=2.0 (from jinja2->torch)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.6533084Z   Downloading markupsafe-3.0.3-cp312-cp312-win_amd64.whl.metadata (2.8 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:07.6833874Z Downloading torch-2.16.0%2Bcpu-cp312-cp312-win_amd64.whl (132.0 MB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:09.8245303Z    ---------------------------------------- 132.0/132.0 MB 62.0 MB/s  0:00:02
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:09.8294219Z Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:09.8952792Z Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:09.9527303Z    ---------------------------------------- 2.1/2.1 MB 40.0 MB/s  0:00:00
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:09.9591502Z Downloading setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:09.9897391Z    ---------------------------------------- 1.3/1.3 MB 62.1 MB/s  0:00:00
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:09.9952993Z Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:10.0808967Z    ---------------------------------------- 6.3/6.3 MB 77.4 MB/s  0:00:00
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:10.0871404Z Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:10.1098163Z    ---------------------------------------- 536.2/536.2 kB 17.1 MB/s  0:00:00
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:10.1147534Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:10.1416620Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:10.1663443Z Downloading markupsafe-3.0.3-cp312-cp312-win_amd64.whl (15 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:43:10.7550848Z Installing collected packages: mpmath, typing-extensions, sympy, setuptools, networkx, MarkupSafe, fsspec, jinja2, torch
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:08.9267482Z 
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:08.9291502Z Successfully installed MarkupSafe-3.0.3 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 setuptools-78.1.0 sympy-1.14.0 torch-2.16.0+cpu typing-extensions-4.16.0
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:10.4806862Z Processing .\.
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:10.4840557Z   Installing build dependencies: started
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:12.8730347Z   Installing build dependencies: finished with status 'done'
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:12.8747414Z   Getting requirements to build wheel: started
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:13.9035662Z   Getting requirements to build wheel: finished with status 'done'
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:13.9066731Z   Preparing metadata (pyproject.toml): started
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:14.4828091Z   Preparing metadata (pyproject.toml): finished with status 'done'
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.0052064Z Collecting numpy>=1.22 (from opendsp==0.9.0)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.1622440Z   Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.2310550Z Collecting pytest>=7 (from opendsp==0.9.0)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.2366856Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.4020272Z Collecting scipy>=1.10 (from opendsp==0.9.0)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.4118512Z   Downloading scipy-1.18.1-cp312-cp312-win_amd64.whl.metadata (61 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.4891646Z Requirement already satisfied: mpmath>=1.3 in C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages (from opendsp==0.9.0) (1.3.0)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.4913364Z Requirement already satisfied: colorama>=0.4 in C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages (from pytest>=7->opendsp==0.9.0) (0.4.6)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.5128990Z Collecting iniconfig>=2 (from pytest>=7->opendsp==0.9.0)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.5182905Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.5345576Z Requirement already satisfied: packaging>=24 in C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages (from pytest>=7->opendsp==0.9.0) (26.4)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.5566248Z Collecting pluggy<2,>=1.6 (from pytest>=7->opendsp==0.9.0)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.5622414Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.6076419Z Collecting pygments>=2.15 (from pytest>=7->opendsp==0.9.0)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.6135938Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.6530975Z Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl (12.6 MB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.8471472Z    ---------------------------------------- 12.6/12.6 MB 71.6 MB/s  0:00:00
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.9513039Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.9787030Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:15.9983043Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:16.0169720Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:16.0417158Z    ---------------------------------------- 1.3/1.3 MB 65.9 MB/s  0:00:00
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:16.0513797Z Downloading scipy-1.18.1-cp312-cp312-win_amd64.whl (36.7 MB)
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:16.7374179Z    ---------------------------------------- 36.7/36.7 MB 52.9 MB/s  0:00:00
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:16.8456788Z Building wheels for collected packages: opendsp
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:44:16.8493552Z   Building wheel for opendsp (pyproject.toml): started
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:45:17.1752141Z   Building wheel for opendsp (pyproject.toml): still running...
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:46:38.6016958Z   Building wheel for opendsp (pyproject.toml): still running...
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:46:40.0233695Z   Building wheel for opendsp (pyproject.toml): finished with status 'done'
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:46:40.0259345Z   Created wheel for opendsp: filename=opendsp-0.9.0-cp312-cp312-win_amd64.whl size=549100 sha256=881ed5e20a8216595888adda06ddc6bcbd2ee840e083030aa05e47ff7f82e928
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:46:40.0261694Z   Stored in directory: C:\Users\runneradmin\AppData\Local\Temp\pip-ephem-wheel-cache-gd42qevu\wheels\9e\6b\ce\9d44321acd464a8afb16f39d285e532190f46dd6333d49ce84
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:46:40.0319588Z Successfully built opendsp
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:46:40.1130726Z Installing collected packages: pygments, pluggy, numpy, iniconfig, scipy, pytest, opendsp
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:46:56.8268842Z 
+Python + PyTorch (CPU) windows-2022	Install	2026-12-17T11:46:56.8298718Z Successfully installed iniconfig-2.3.1 numpy-2.5.5 opendsp-0.9.0 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 scipy-1.18.1
+Python + PyTorch (CPU) windows-2022	Test	﻿2026-12-17T11:46:57.0295450Z ##[group]Run python -c "import torch; print('torch', torch.__version__)"
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0296105Z ^[[36;1mpython -c "import torch; print('torch', torch.__version__)"^[[0m
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0297232Z ^[[36;1mpython -m pytest -q -rs 2>&1 | tee pytest.log^[[0m
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0297750Z ^[[36;1mif grep -q "could not import 'torch'" pytest.log; then^[[0m
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0298276Z ^[[36;1m  echo "opendsp.torch tests were skipped although PyTorch is installed"; exit 1^[[0m
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0298742Z ^[[36;1mfi^[[0m
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0314058Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0314519Z env:
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0314838Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0315358Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0315859Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0316721Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0317307Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:46:57.0317685Z ##[endgroup]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:03.9114317Z torch 2.16.0+cpu
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:09.7921843Z ........................................................................ [  6%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:11.4915116Z ........................................................sssss.......s... [ 12%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:13.1572119Z sss..................................s............................s..... [ 18%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:13.2987703Z ........................................................................ [ 24%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:13.4384358Z ........................................................................ [ 31%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:13.5636181Z ........................................................................ [ 37%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:14.2064567Z ....................................................................s... [ 43%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:14.6283969Z ........................................................................ [ 49%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:15.1435336Z ................................s....................................... [ 56%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:16.4728177Z ..............sss....................................................... [ 62%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:16.9733759Z .....................s.........................ssss..................... [ 68%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:23.7495176Z ...................................................................s.... [ 74%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:27.2686198Z ........................................................................ [ 81%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:28.3786697Z .....................................ssssssssssssss..................... [ 87%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:32.9168543Z ........................................................................ [ 93%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:52.2759251Z ........................................................................ [ 99%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7524033Z .                                                                        [100%]
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7528697Z ============================== warnings summary ===============================
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7530111Z tests/python/test_audit_phase9_fixes.py::test_jvp_raises_instead_of_returning_a_zero_tangent
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7532116Z   C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\torch\_decomp\decompositions_for_jvp.py:93: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7533930Z     graph = torch.jit._script.script(decomp_fn).graph
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7534446Z 
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7535072Z tests/python/test_audit_phase9_fixes.py::test_jvp_raises_instead_of_returning_a_zero_tangent
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7536941Z   C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\torch\jit\_recursive.py:991: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7538582Z     return torch.jit._script.script(fn, _rcb=rcb)
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7541964Z 
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7542460Z -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7543433Z =========================== short test summary info ===========================
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7544671Z SKIPPED [1] tests\python\test_torch_numerics.py:35: could not import 'torchaudio': No module named 'torchaudio'
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7546039Z SKIPPED [9] tests\python\test_audit_phase9_fixes.py:152: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7547183Z SKIPPED [1] tests\python\test_audit_phase9_fixes.py:586: no CUDA backend
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7548162Z SKIPPED [1] tests\python\test_docs_examples.py:45: no CUDA backend or device
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7549640Z SKIPPED [1] tests\python\test_phase3_api.py:103: no CUDA backend or device
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7559631Z SKIPPED [1] tests\python\test_phase7_batch.py:398: no CUDA device
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7560826Z SKIPPED [3] tests\python\test_phase92_regressions.py:23: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7561928Z SKIPPED [1] tests\python\test_phase95_coverage.py:181: no CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7562772Z SKIPPED [4] tests\python\test_phase96_api.py:101: no CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7563671Z SKIPPED [1] tests\python\test_torch_autograd.py:310: no CUDA device
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7564735Z SKIPPED [1] tests\python\test_torch_integration.py:296: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7566063Z SKIPPED [1] tests\python\test_torch_integration.py:302: could not import 'jax': No module named 'jax'
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7567297Z SKIPPED [4] tests\python\test_torch_integration.py:321: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7568514Z SKIPPED [1] tests\python\test_torch_integration.py:329: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7569739Z SKIPPED [1] tests\python\test_torch_integration.py:339: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7570959Z SKIPPED [1] tests\python\test_torch_integration.py:351: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7572211Z SKIPPED [1] tests\python\test_torch_integration.py:367: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7573764Z SKIPPED [1] tests\python\test_torch_integration.py:379: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7574934Z SKIPPED [1] tests\python\test_torch_integration.py:390: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7576148Z SKIPPED [1] tests\python\test_torch_integration.py:407: no CUDA device or OpenDSP built without CUDA
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7577248Z SKIPPED [1] tests\python\test_torch_integration.py:415: needs two CUDA devices
+Python + PyTorch (CPU) windows-2022	Test	2026-12-17T11:47:57.7578080Z 1117 passed, 37 skipped, 2 warnings in 51.87s
+Python + PyTorch (CPU) windows-2022	Post Run actions/setup-python@v7	﻿2026-12-17T11:47:58.8345033Z Post job cleanup.
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	﻿2026-12-17T11:47:59.0060857Z Post job cleanup.
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:47:59.2559045Z [command]"C:\Program Files\Git\bin\git.exe" version
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:47:59.2896080Z git version 2.56.1.windows.2
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:47:59.3000405Z Temporarily overriding HOME='D:\a\_temp\d3ed325e-c8f8-47e6-84dc-47c9cdc1fd1f' before making global git config changes
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:47:59.3001933Z Adding repository directory to the temporary git global config as a safe directory
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:47:59.3008671Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\OpenDSP\OpenDSP
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:47:59.3285301Z Removing SSH command configuration
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:47:59.3297049Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:47:59.3626259Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:47:59.9420844Z Removing HTTP extra header
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:47:59.9433342Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:47:59.9742468Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.4698332Z Removing includeIf entries pointing to credentials config files
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.4710381Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.4964147Z includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git.path
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.4965096Z includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git/worktrees/*.path
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.4966519Z includeif.gitdir:/github/workspace/.git.path
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.4968055Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.4998149Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git.path
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.5255801Z D:\a\_temp\git-credentials-795e9efb-e1a1-4247-abf2-9985fb508409.config
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.5291435Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git.path D\:\\a\\_temp\\git\-credentials\-795e9efb\-e1a1\-4247\-abf2\-9985fb508409\.config
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.5608102Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git/worktrees/*.path
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.5875805Z D:\a\_temp\git-credentials-795e9efb-e1a1-4247-abf2-9985fb508409.config
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.5917037Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git/worktrees/*.path D\:\\a\\_temp\\git\-credentials\-795e9efb\-e1a1\-4247\-abf2\-9985fb508409\.config
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.6209883Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.6465597Z /github/runner_temp/git-credentials-795e9efb-e1a1-4247-abf2-9985fb508409.config
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.6501176Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-795e9efb\-e1a1\-4247\-abf2\-9985fb508409\.config
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.6798992Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.7061119Z /github/runner_temp/git-credentials-795e9efb-e1a1-4247-abf2-9985fb508409.config
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.7196123Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-795e9efb\-e1a1\-4247\-abf2\-9985fb508409\.config
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:00.7505629Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+Python + PyTorch (CPU) windows-2022	Post Run actions/checkout@v7	2026-12-17T11:48:01.2526369Z Removing credentials config 'D:\a\_temp\git-credentials-795e9efb-e1a1-4247-abf2-9985fb508409.config'
+Python + PyTorch (CPU) windows-2022	Complete job	﻿2026-12-17T11:48:01.2771476Z Cleaning up orphan processes
+Python + PyTorch (CPU) windows-2022	Complete job	2026-12-17T11:48:01.3043624Z Terminate orphan process: pid (5512) (vctip)

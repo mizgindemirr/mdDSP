@@ -1,0 +1,46 @@
+name: Wheels
+
+# Builds CPU-only wheels for Linux (x86-64, aarch64), macOS (arm64, x86-64)
+# and Windows (x86-64), and tests each one with the Python test suite.
+# Publishing is a separate, manual step.
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  wheels:
+    name: Wheels ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        # macos-14 (arm64) and macos-13 (x86-64) are retired; macos-26 is arm64,
+        # macos-26-intel x86-64 (CI-005).
+        os: [ubuntu-24.04, ubuntu-24.04-arm, macos-26, macos-26-intel, windows-2022]
+    steps:
+      - uses: actions/checkout@v7
+      # cibuildwheel is kept at v2.23: moving to the current major (v4) changes
+      # its supported Python versions and build defaults and needs its own
+      # validated run of this workflow (Phase 9.7, CI-006 remaining risk).
+      - uses: pypa/cibuildwheel@v2.23
+        env:
+          CIBW_BUILD: "cp39-* cp310-* cp311-* cp312-* cp313-*"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: wheels-${{ matrix.os }}
+          path: wheelhouse/*.whl
+
+  sdist:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - run: pipx run build --sdist
+      - uses: actions/upload-artifact@v7
+        with:
+          name: sdist
+          path: dist/*.tar.gz

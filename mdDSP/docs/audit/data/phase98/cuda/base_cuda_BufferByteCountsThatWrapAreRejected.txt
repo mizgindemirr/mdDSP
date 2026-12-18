@@ -1,0 +1,25 @@
+Running main() from <repo>\build\msvc-debug\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Cuda.BufferByteCountsThatWrapAreRejected
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Cuda
+[ RUN      ] Cuda.BufferByteCountsThatWrapAreRejected
+<scratch>\p98\base\tests\unit\test_cuda.cpp(160): error: Expected: cuda::DeviceBuffer<Complex<float>>{wrapping} throws an exception of type std::length_error.
+  Actual: it throws nothing.
+
+<scratch>\p98\base\tests\unit\test_cuda.cpp(161): error: Expected: cuda::PinnedBuffer<Complex<float>>{wrapping} throws an exception of type std::length_error.
+  Actual: it throws nothing.
+
+<scratch>\p98\base\tests\unit\test_cuda.cpp(162): error: Expected: cuda::DeviceBuffer<double>{std::numeric_limits<std::size_t>::max()} throws an exception of type std::length_error.
+  Actual: it throws std::runtime_error with description "CUDA: cudaMalloc: out of memory".
+
+[  FAILED  ] Cuda.BufferByteCountsThatWrapAreRejected (90 ms)
+[----------] 1 test from Cuda (90 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (90 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Cuda.BufferByteCountsThatWrapAreRejected
+
+ 1 FAILED TEST

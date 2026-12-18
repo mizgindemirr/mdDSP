@@ -1,0 +1,12 @@
+system load samples (%): 100 99 100 99 100
+# python 3.12.10, numpy 2.5.5, scipy 1.18.1, opendsp 0.3.0.dev0, cpus 24
+fft n=1000 (mixed_radix), plan reused          opendsp       15.4 us   reference        7.4 us   ratio(min)  2.09   ratio(median)  1.93
+fft n=1009 (bluestein), plan reused            opendsp       50.7 us   reference       43.3 us   ratio(min)  1.17   ratio(median)  1.22
+fft n=4097 (bluestein), plan reused            opendsp      499.4 us   reference      172.2 us   ratio(min)  2.90   ratio(median)  3.26
+fft n=44100 (mixed_radix), plan reused         opendsp     1435.0 us   reference      586.1 us   ratio(min)  2.45   ratio(median)  2.39
+dct type 2 n=48000                             opendsp     1636.5 us   reference      227.3 us   ratio(min)  7.20   ratio(median)  5.36
+hilbert n=48000                                opendsp     3706.0 us   reference     1208.6 us   ratio(min)  3.07   ratio(median)  3.41
+resample_poly 48000 -> 44100 (147/160)         opendsp     3360.6 us   reference      912.2 us   ratio(min)  3.68   ratio(median)  4.15
+resample_poly x2 up                            opendsp     7797.0 us   reference     1146.1 us   ratio(min)  6.80   ratio(median)  6.19
+autocorrelation n=48000                        opendsp     8386.9 us   reference     3492.0 us   ratio(min)  2.40   ratio(median)  2.37
+system load samples (%): 99 100 100 99 97

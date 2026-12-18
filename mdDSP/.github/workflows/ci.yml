@@ -1,0 +1,337 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Read-only token: the jobs only check out, build and test (CI-006).
+permissions:
+  contents: read
+
+jobs:
+  cpp:
+    name: C++ ${{ matrix.os }} ${{ matrix.compiler }} ${{ matrix.config }}
+    runs-on: ${{ matrix.os }}
+    # Phase 9.8: the slowest job of the 19/19 baseline run (50072599843) took
+    # 4.8 min; the MSVC Debug job of run 50086836825 hung for 88 min.
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-24.04, compiler: gcc, cc: gcc-13, cxx: g++-13, config: Release }
+          - { os: ubuntu-24.04, compiler: clang, cc: clang-18, cxx: clang++-18, config: Release }
+          - { os: ubuntu-24.04, compiler: gcc-asan, cc: gcc-13, cxx: g++-13, config: Debug, sanitize: "ON" }
+          # Thread pool, parallel batches, FilterBank on a pool, concurrent plans.
+          - { os: ubuntu-24.04, compiler: clang-tsan, cc: clang-18, cxx: clang++-18, config: RelWithDebInfo, sanitize: "thread" }
+          # AArch64: runs the NEON kernels (never executed on the development machine).
+          - { os: ubuntu-24.04-arm, compiler: gcc, cc: gcc-13, cxx: g++-13, config: Release, arch: arm64 }
+          # Apple Silicon (arm64): NEON. macos-14 was retired from GitHub-hosted
+          # runners in November 2026 (actions/runner-images#13518); macos-26 is
+          # a standard arm64 runner (CI-005). The job checks the architecture.
+          - { os: macos-26, compiler: apple-clang, cc: clang, cxx: clang++, config: Release, arch: arm64 }
+          - { os: windows-2022, compiler: msvc, config: Release }
+          - { os: windows-2022, compiler: msvc, config: Debug }
+          # MinGW-w64 GCC (the runner's C:\mingw64): AVX kernels need the
+          # unaligned-spill workaround for GCC bug 54412 (Phase 9.3, S1).
+          - { os: windows-2022, compiler: mingw-gcc, cc: gcc, cxx: g++, config: Release }
+          - { os: windows-2022, compiler: mingw-gcc-ubsan, cc: gcc, cxx: g++, config: Debug, sanitize: "undefined" }
+    steps:
+      - uses: actions/checkout@v7
+      - name: MSVC environment
+        if: runner.os == 'Windows' && matrix.compiler == 'msvc'
+        shell: pwsh
+        run: ./.github/scripts/msvc-env.ps1
+      - name: Runner and compiler architecture
+        shell: bash
+        env:
+          CXX: ${{ matrix.cxx }}
+        run: |
+          echo "runner.os=${{ runner.os }} runner.arch=${{ runner.arch }} uname -m=$(uname -m)"
+          if [ -n "$CXX" ]; then "$CXX" --version | head -1; "$CXX" -dumpmachine; else cl 2>&1 | head -1; fi
+          if [ -n "${{ matrix.arch }}" ] && [ "${{ runner.arch }}" != "ARM64" ]; then
+            echo "expected an arm64 runner, got ${{ runner.arch }}"; exit 1
+          fi
+          # Thread limits (CI-015: a test starts 4096 workers).
+          case "${{ runner.os }}" in
+            macOS) sysctl hw.ncpu kern.num_taskthreads kern.num_threads kern.maxproc 2>/dev/null || true ;;
+            Linux) echo "nproc=$(nproc) threads-max=$(cat /proc/sys/kernel/threads-max) pid_max=$(cat /proc/sys/kernel/pid_max)" ;;
+            *) echo "NUMBER_OF_PROCESSORS=${NUMBER_OF_PROCESSORS:-?}" ;;
+          esac
+          echo "ulimit -u: $(ulimit -u 2>/dev/null || echo n/a)"
+      - name: ThreadSanitizer runtime smoke test
+        # Checks the TSan runtime on this runner independently of mdDSP: a
+        # data-race-free two-thread program must run cleanly. Kernels with
+        # 32 bits of mmap randomisation break older TSan runtimes ("unexpected
+        # memory mapping"); then the documented setting vm.mmap_rnd_bits=28 is
+        # applied to this ephemeral runner and logged (CI-014).
+        if: matrix.sanitize == 'thread'
+        shell: bash
+        run: |
+          printf '%s\n' '#include <thread>' '#include <atomic>' 'int main(){std::atomic<int> n{0};' \
+            'std::thread t([&]{n++;}); n++; t.join(); return n.load()==2 ? 0 : 1;}' > "$RUNNER_TEMP/tsan_smoke.cpp"
+          "$CXX" -std=c++20 -fsanitize=thread -g -O1 "$RUNNER_TEMP/tsan_smoke.cpp" -o "$RUNNER_TEMP/tsan_smoke"
+          echo "vm.mmap_rnd_bits=$(sysctl -n vm.mmap_rnd_bits 2>/dev/null || sudo sysctl -n vm.mmap_rnd_bits)"
+          if ! "$RUNNER_TEMP/tsan_smoke" 2> "$RUNNER_TEMP/tsan_smoke.err"; then
+            cat "$RUNNER_TEMP/tsan_smoke.err"
+            if grep -q "unexpected memory mapping" "$RUNNER_TEMP/tsan_smoke.err"; then
+              sudo sysctl -w vm.mmap_rnd_bits=28
+              "$RUNNER_TEMP/tsan_smoke"
+            else
+              exit 1
+            fi
+          fi
+          echo "TSan runtime OK"
+        env:
+          CXX: ${{ matrix.cxx }}
+      - name: Install Ninja
+        run: python3 -m pip install ninja || python -m pip install ninja
+      - name: Configure
+        shell: bash
+        env:
+          CC: ${{ matrix.cc }}
+          CXX: ${{ matrix.cxx }}
+        run: >
+          cmake -S . -B build -G Ninja
+          -DMDDSP_ENABLE_CUDA=OFF
+          -DCMAKE_BUILD_TYPE=${{ matrix.config }}
+          -DMDDSP_WARNINGS_AS_ERRORS=ON
+          -DMDDSP_BUILD_BENCHMARKS=ON
+          -DMDDSP_SANITIZE=${{ matrix.sanitize || 'OFF' }}
+      - name: Build
+        id: build
+        run: cmake --build build
+      - name: Test
+        # Each test has a 300 s CTest timeout (tests/unit, tests/fuzz); a
+        # timed-out test fails the step.
+        run: ctest --test-dir build --output-on-failure --timeout 300
+      - name: Allocation elision probe
+        # Which new-expressions this compiler omits at -O3 (CI-013); fails if
+        # an escaped allocation, as used by the allocation tests, is omitted.
+        if: ${{ !cancelled() && matrix.compiler != 'msvc' }}
+        shell: bash
+        env:
+          CXX: ${{ matrix.cxx }}
+        run: bash tools/alloc-elision-probe.sh "$CXX" -O3
+      - name: SIMD level selected on this processor
+        # Prints the "[ info ]" lines that ctest hides for passing tests; on
+        # arm64 Simd.AArch64SelectsNeon fails unless NEON is selected. Runs
+        # whenever the build succeeded, also after a ctest failure, so the
+        # dispatch is always logged; after a failed build there is no binary
+        # and the step is skipped (run 50056367561 reported a missing file).
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        shell: bash
+        run: |
+          exe=build/tests/unit/mddsp_unit_tests
+          if [ -f "$exe.exe" ]; then exe="$exe.exe"; fi
+          "$exe" --gtest_filter='Simd.AutomaticPicksASupportedLevel:Simd.AArch64SelectsNeon:Simd.FirKernelsAreBitIdentical*'
+
+  fuzz:
+    # Phase 9.8: the six structured fuzz targets (tests/fuzz) under libFuzzer
+    # with AddressSanitizer + UndefinedBehaviorSanitizer, 60 s each from a
+    # fixed seed, starting from the regression corpus. Crash inputs are
+    # uploaded as an artifact.
+    name: Fuzz (libFuzzer, Clang 18, ASan + UBSan)
+    runs-on: ubuntu-24.04
+    # Phase 9.8: the slowest job of the 19/19 baseline run (50072599843) took
+    # 4.8 min; the MSVC Debug job of run 50086836825 hung for 88 min.
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install Ninja
+        run: python3 -m pip install ninja
+      - name: Configure
+        run: >
+          cmake -S . -B build -G Ninja
+          -DCMAKE_C_COMPILER=clang-18 -DCMAKE_CXX_COMPILER=clang++-18
+          -DCMAKE_BUILD_TYPE=RelWithDebInfo -DMDDSP_ENABLE_CUDA=OFF
+          -DMDDSP_WARNINGS_AS_ERRORS=ON -DMDDSP_SANITIZE=ON -DMDDSP_FUZZ_ENGINE=libfuzzer
+      - name: Build fuzz targets
+        run: >
+          cmake --build build --target mddsp_fuzz_fft mddsp_fuzz_filters mddsp_fuzz_resample
+          mddsp_fuzz_rows mddsp_fuzz_graph mddsp_fuzz_features
+      - name: Fuzz (60 s per target)
+        shell: bash
+        run: |
+          mkdir -p crashes
+          status=0
+          for t in fft filters resample rows graph features; do
+            mkdir -p "corpus/$t"
+            echo "== $t"
+            # -timeout: one input running over 25 s is a finding; the outer
+            # timeout bounds the whole target if libFuzzer itself stalls.
+            timeout --signal=KILL 300 ./build/tests/fuzz/mddsp_fuzz_$t -seed=1 -max_total_time=60 -timeout=25 \
+              -rss_limit_mb=2048 -malloc_limit_mb=2048 -max_len=4096 \
+              -print_final_stats=1 -artifact_prefix="crashes/$t-" "corpus/$t" "tests/fuzz/corpus/$t" || status=1
+          done
+          exit $status
+      - name: Upload crash inputs
+        if: ${{ failure() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: fuzz-crashes
+          path: crashes/
+
+  python:
+    name: Python ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    # Phase 9.8: the slowest job of the 19/19 baseline run (50072599843) took
+    # 4.8 min; the MSVC Debug job of run 50086836825 hung for 88 min.
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, ubuntu-24.04-arm, macos-26, windows-2022]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: python -m pip install ".[test]"
+        env:
+          SKBUILD_CMAKE_DEFINE: MDDSP_ENABLE_CUDA=OFF
+      - name: Interpreter architecture
+        run: python -c "import platform, sys; print(sys.version); print(platform.system(), platform.machine())"
+      - name: Test
+        run: python -m pytest -q -rs
+      - name: IIR pole report
+        # Full-precision mdDSP/SciPy pole and zero comparison (CI-016).
+        if: ${{ !cancelled() }}
+        run: python tools/iir_pole_report.py
+
+  python-torch:
+    # The `python` job installs no PyTorch, so every mddsp.torch test
+    # (about a quarter of the Python suite) is skipped there (Phase 9.1
+    # audit, T1). This job installs CPU wheels and fails if any torch test is
+    # skipped for want of PyTorch. CUDA tests skip: runners have no GPU.
+    name: Python + PyTorch (CPU) ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    # Phase 9.8: the slowest job of the 19/19 baseline run (50072599843) took
+    # 4.8 min; the MSVC Debug job of run 50086836825 hung for 88 min.
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2022]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install
+        shell: bash
+        run: |
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install ".[test]"
+        env:
+          SKBUILD_CMAKE_DEFINE: MDDSP_ENABLE_CUDA=OFF
+      - name: Test
+        shell: bash
+        run: |
+          python -c "import torch; print('torch', torch.__version__)"
+          python -m pytest -q -rs 2>&1 | tee pytest.log
+          if grep -q "could not import 'torch'" pytest.log; then
+            echo "mddsp.torch tests were skipped although PyTorch is installed"; exit 1
+          fi
+
+  package:
+    # sdist -> wheel, installed into a clean virtual environment without
+    # PyTorch (torch, torchaudio and JAX are optional); then the C++ library
+    # is installed and an external find_package(mdDSP) consumer is built
+    # and run (Phase 9.5).
+    name: Packaging ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    # Phase 9.8: the slowest job of the 19/19 baseline run (50072599843) took
+    # 4.8 min; the MSVC Debug job of run 50086836825 hung for 88 min.
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2022]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: MSVC environment
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./.github/scripts/msvc-env.ps1
+      - name: Build sdist and wheel
+        shell: bash
+        env:
+          SKBUILD_CMAKE_DEFINE: MDDSP_ENABLE_CUDA=OFF
+        run: |
+          python -m pip install build ninja
+          python -m build --outdir dist .
+      - name: Clean install and test (no PyTorch)
+        shell: bash
+        run: |
+          python -m venv "$RUNNER_TEMP/venv"
+          if [ "$RUNNER_OS" = Windows ]; then PY="$RUNNER_TEMP/venv/Scripts/python"; else PY="$RUNNER_TEMP/venv/bin/python"; fi
+          "$PY" -m pip install "$(ls dist/*.whl)[test]"
+          "$PY" -c "import sys, mddsp; assert 'torch' not in sys.modules and 'jax' not in sys.modules; print(mddsp.__version__)"
+          cd "$RUNNER_TEMP" && cp -r "$GITHUB_WORKSPACE/tests" tests && "$PY" -m pytest -q -rs tests/python tests/numerical
+      - name: CMake install and external consumer
+        shell: bash
+        run: |
+          cmake -S . -B build-lib -G Ninja -DCMAKE_BUILD_TYPE=Release -DMDDSP_ENABLE_CUDA=OFF \
+            -DMDDSP_BUILD_TESTS=OFF -DMDDSP_BUILD_PYTHON=OFF -DCMAKE_INSTALL_PREFIX="$RUNNER_TEMP/prefix"
+          cmake --build build-lib
+          cmake --install build-lib
+          cmake -S tests/package/consumer -B build-consumer -G Ninja -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_PREFIX_PATH="$RUNNER_TEMP/prefix"
+          cmake --build build-consumer
+          ./build-consumer/consumer
+
+  docs:
+    name: Documentation
+    runs-on: ubuntu-24.04
+    # Phase 9.8: the slowest job of the 19/19 baseline run (50072599843) took
+    # 4.8 min; the MSVC Debug job of run 50086836825 hung for 88 min.
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install
+        # The docs extra includes PyTorch (autodoc imports mddsp.torch);
+        # the CPU wheel is installed first so that pip does not fetch the
+        # much larger CUDA build from PyPI (CI-004).
+        run: |
+          sudo apt-get update && sudo apt-get install -y doxygen graphviz
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install ".[docs]"
+        env:
+          SKBUILD_CMAKE_DEFINE: MDDSP_ENABLE_CUDA=OFF
+      - name: Documented modules import
+        run: python -c "import torch, mddsp, mddsp.torch, mddsp.torch.nn; print('torch', torch.__version__, 'mddsp', mddsp.__version__)"
+      - name: Sphinx (warnings are errors)
+        run: python -m sphinx -W --keep-going -b html docs build/docs
+      - name: Doxygen
+        # Runs even when Sphinx fails, so that both are reported. Doxygen has
+        # not run on this code base yet (no Doxygen on the development
+        # machine): warnings are listed and counted, not fatal, until the
+        # first run has been reviewed (Phase 6 report, Phase 9.7 CI-004).
+        if: ${{ !cancelled() }}
+        run: |
+          doxygen --version
+          dot -V
+          mkdir -p build/doxygen
+          doxygen Doxyfile 2> build/doxygen/stderr.txt
+          cat build/doxygen/stderr.txt
+          # Graphviz was missing until Phase 9.8 ("sh: 1: dot: not found", 13
+          # times in every run since 9.7): diagrams must now render.
+          if grep -qE "dot: not found|Problems running dot" build/doxygen/stderr.txt; then
+            echo "::error::Doxygen could not run Graphviz dot"
+            exit 1
+          fi
+          if [ -s build/doxygen/warnings.txt ]; then
+            echo "Doxygen warnings: $(wc -l < build/doxygen/warnings.txt) lines"
+            cat build/doxygen/warnings.txt
+          else
+            echo "Doxygen warnings: none"
+          fi

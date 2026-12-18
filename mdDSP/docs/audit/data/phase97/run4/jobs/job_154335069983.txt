@@ -1,0 +1,628 @@
+Packaging windows-2022	Set up job	﻿2026-12-17T13:18:14.8848730Z Current runner version: '2.338.2'
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9054630Z ##[group]Runner Image Provisioner
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9055481Z Hosted Compute Agent
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9055960Z Version: 20261207.648
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9056454Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9057050Z Build Date: 2026-12-07T12:11:09Z
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9057677Z Worker ID: {fdf78082-e70d-4d22-b65a-12be91296d26}
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9058266Z Region: eastus2
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9058713Z Cloud: Azure
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9059116Z ##[endgroup]
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9060275Z ##[group]Operating System
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9060912Z Microsoft Windows Server 2022
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9061473Z 10.0.20348
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9061870Z Datacenter
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9062257Z ##[endgroup]
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9062714Z ##[group]Runner Image
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9063204Z Image: windows-2022
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9063644Z Version: 20261207.389.1
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9064585Z Included Software: https://github.com/actions/runner-images/blob/win22/20261207.389/images/windows/Windows2022-Readme.md
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9066418Z Image Release: https://github.com/actions/runner-images/releases/tag/win22%2F20261207.389
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9067293Z ##[endgroup]
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9068269Z ##[group]GITHUB_TOKEN Permissions
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9069870Z Contents: read
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9070406Z Metadata: read
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9070839Z ##[endgroup]
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9072741Z Secret source: Actions
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9073587Z Cache mode: write
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9074191Z Prepare workflow directory
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9870248Z Prepare all required actions
+Packaging windows-2022	Set up job	2026-12-17T13:18:14.9937925Z Getting action download info
+Packaging windows-2022	Set up job	2026-12-17T13:18:15.2508336Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Packaging windows-2022	Set up job	2026-12-17T13:18:15.3570358Z Download action repository 'actions/setup-python@v7' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+Packaging windows-2022	Set up job	2026-12-17T13:18:15.7693852Z Complete job name: Packaging windows-2022
+Packaging windows-2022	Run actions/checkout@v7	﻿2026-12-17T13:18:16.3215241Z ##[group]Run actions/checkout@v7
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3216143Z with:
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3216407Z   repository: mizgin8240/OpenDSP
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3219020Z   token: ***
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3219259Z   ssh-strict: true
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3219490Z   ssh-user: git
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3219738Z   persist-credentials: true
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3220012Z   clean: true
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3220252Z   sparse-checkout-cone-mode: true
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3220542Z   fetch-depth: 1
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3220767Z   fetch-tags: false
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3221009Z   show-progress: true
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3221253Z   lfs: false
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3221482Z   submodules: false
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3221732Z   set-safe-directory: true
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3222014Z   allow-unsafe-pr-checkout: false
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:16.3222409Z ##[endgroup]
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5435866Z Syncing repository: mizgin8240/OpenDSP
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5437381Z ##[group]Getting Git version info
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5437795Z Working directory is 'D:\a\OpenDSP\OpenDSP'
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5438330Z [command]"C:\Program Files\Git\bin\git.exe" version
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5438634Z git version 2.56.1.windows.2
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5439528Z ##[endgroup]
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5443490Z Temporarily overriding HOME='D:\a\_temp\c0641547-d084-49b0-b2d2-65536f9dcafe' before making global git config changes
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5444200Z Adding repository directory to the temporary git global config as a safe directory
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5444790Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\OpenDSP\OpenDSP
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5445634Z Deleting the contents of 'D:\a\OpenDSP\OpenDSP'
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5446169Z ##[group]Determining repository object format
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5446605Z ##[endgroup]
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5446956Z ##[group]Initializing the repository
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5447338Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\OpenDSP\OpenDSP
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5449934Z Initialized empty Git repository in D:/a/OpenDSP/OpenDSP/.git/
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5450808Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/mizgin8240/OpenDSP
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5451759Z ##[endgroup]
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5452125Z ##[group]Disabling automatic garbage collection
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5452507Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5453255Z ##[endgroup]
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5453596Z ##[group]Setting up auth
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5453858Z Removing SSH command configuration
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5454300Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:18.5455505Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:19.1924792Z Removing HTTP extra header
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:19.1932795Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:19.2176469Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:19.8629265Z Removing includeIf entries pointing to credentials config files
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:19.8630096Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:19.8875690Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:20.4614246Z [command]"C:\Program Files\Git\bin\git.exe" config --file D:\a\_temp\git-credentials-5cccccaa-f4d4-4bd6-a0fb-fe12b15d47f2.config http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:20.5070813Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/OpenDSP/OpenDSP/.git.path D:\a\_temp\git-credentials-5cccccaa-f4d4-4bd6-a0fb-fe12b15d47f2.config
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:20.5355371Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/OpenDSP/OpenDSP/.git/worktrees/*.path D:\a\_temp\git-credentials-5cccccaa-f4d4-4bd6-a0fb-fe12b15d47f2.config
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:20.5690028Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-5cccccaa-f4d4-4bd6-a0fb-fe12b15d47f2.config
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:20.5961936Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-5cccccaa-f4d4-4bd6-a0fb-fe12b15d47f2.config
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:20.6206086Z ##[endgroup]
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:20.6206638Z ##[group]Fetching the repository
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:20.6217731Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7:refs/remotes/origin/main
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:21.9831708Z From https://github.com/mizgin8240/OpenDSP
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:21.9848683Z  * [new ref]         2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7 -> origin/main
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:21.9875349Z [command]"C:\Program Files\Git\bin\git.exe" branch --list --remote origin/main
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.0176224Z   origin/main
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.0208541Z [command]"C:\Program Files\Git\bin\git.exe" rev-parse refs/remotes/origin/main
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.0407661Z 2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.0430086Z ##[endgroup]
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.0430551Z ##[group]Determining the checkout info
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.0431062Z ##[endgroup]
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.0437781Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.0778856Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.1007551Z ##[group]Checking out the ref
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.1014592Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force -B main refs/remotes/origin/main
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.3074023Z Switched to a new branch 'main'
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.3133618Z branch 'main' set up to track 'origin/main'.
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.3179280Z ##[endgroup]
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.3548994Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+Packaging windows-2022	Run actions/checkout@v7	2026-12-17T13:18:22.3765222Z 2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7
+Packaging windows-2022	Run actions/setup-python@v7	﻿2026-12-17T13:18:22.4160230Z ##[group]Run actions/setup-python@v7
+Packaging windows-2022	Run actions/setup-python@v7	2026-12-17T13:18:22.4160516Z with:
+Packaging windows-2022	Run actions/setup-python@v7	2026-12-17T13:18:22.4160648Z   python-version: 3.12
+Packaging windows-2022	Run actions/setup-python@v7	2026-12-17T13:18:22.4160792Z   check-latest: false
+Packaging windows-2022	Run actions/setup-python@v7	2026-12-17T13:18:22.4162410Z   token: ***
+Packaging windows-2022	Run actions/setup-python@v7	2026-12-17T13:18:22.4162604Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+Packaging windows-2022	Run actions/setup-python@v7	2026-12-17T13:18:22.4162859Z   update-environment: true
+Packaging windows-2022	Run actions/setup-python@v7	2026-12-17T13:18:22.4163031Z   allow-prereleases: false
+Packaging windows-2022	Run actions/setup-python@v7	2026-12-17T13:18:22.4163158Z   freethreaded: false
+Packaging windows-2022	Run actions/setup-python@v7	2026-12-17T13:18:22.4163279Z ##[endgroup]
+Packaging windows-2022	Run actions/setup-python@v7	2026-12-17T13:18:22.5208875Z ##[group]Installed versions
+Packaging windows-2022	Run actions/setup-python@v7	2026-12-17T13:18:22.5264191Z Successfully set up CPython (3.12.10)
+Packaging windows-2022	Run actions/setup-python@v7	2026-12-17T13:18:22.5264822Z ##[endgroup]
+Packaging windows-2022	MSVC environment	﻿2026-12-17T13:18:22.5566501Z ##[group]Run ./.github/scripts/msvc-env.ps1
+Packaging windows-2022	MSVC environment	2026-12-17T13:18:22.5566924Z ^[[36;1m./.github/scripts/msvc-env.ps1^[[0m
+Packaging windows-2022	MSVC environment	2026-12-17T13:18:22.5810442Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+Packaging windows-2022	MSVC environment	2026-12-17T13:18:22.5810737Z env:
+Packaging windows-2022	MSVC environment	2026-12-17T13:18:22.5810954Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	MSVC environment	2026-12-17T13:18:22.5811277Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+Packaging windows-2022	MSVC environment	2026-12-17T13:18:22.5811574Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	MSVC environment	2026-12-17T13:18:22.5811832Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	MSVC environment	2026-12-17T13:18:22.5812089Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	MSVC environment	2026-12-17T13:18:22.5812302Z ##[endgroup]
+Packaging windows-2022	MSVC environment	2026-12-17T13:18:28.4574079Z MSVC environment from C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\Build\vcvars64.bat (48 variables exported)
+Packaging windows-2022	Build sdist and wheel	﻿2026-12-17T13:18:28.5079908Z ##[group]Run python -m pip install build ninja
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5080249Z ^[[36;1mpython -m pip install build ninja^[[0m
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5080413Z ^[[36;1mpython -m build --outdir dist .^[[0m
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5088933Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5089151Z env:
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5089309Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5089558Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5089803Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5090024Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5090267Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5090449Z   CommandPromptType: Native
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5090647Z   DevEnvDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5090957Z   ExtensionSdkDir: C:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5092228Z   EXTERNAL_INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5093559Z   Framework40Version: v4.0
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5093711Z   FrameworkDir: C:\Windows\Microsoft.NET\Framework64\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5093900Z   FrameworkDir64: C:\Windows\Microsoft.NET\Framework64\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5094070Z   FrameworkVersion: v4.0.30319
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5094205Z   FrameworkVersion64: v4.0.30319
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5094486Z   FSHARPINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5094811Z   HTMLHelpDir: C:\Program Files (x86)\HTML Help Workshop
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5095080Z   IFCPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ifc\x64
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5096336Z   INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5097503Z   is_x64_arch: true
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5098160Z   LIB: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\lib\um\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5099554Z   LIBPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5101607Z   NETFXSDKDir: C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5109749Z   Path: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\;C:\Program Files (x86)\HTML Help Workshop;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\Llvm\x64\bin;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\;C:\Program Files\PowerShell\7;C:\Users\runneradmin\AppData\Roaming\Python\Python312\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.11\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5118424Z   Platform: x64
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5118531Z   PROMPT: $P$G
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5118639Z   UCRTVersion: 10.0.26100.0
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5118806Z   UniversalCRTSdkDir: C:\Program Files (x86)\Windows Kits\10\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5119098Z   VCIDEInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5119418Z   VCINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5119686Z   VCPKG_ROOT: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5120005Z   VCToolsInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5120357Z   VCToolsRedistDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Redist\MSVC\14.44.35112\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5120950Z   VCToolsVersion: 14.44.35207
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5121079Z   VisualStudioVersion: 17.0
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5121280Z   VS170COMNTOOLS: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5121506Z   VSCMD_ARG_app_plat: Desktop
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5121633Z   VSCMD_ARG_HOST_ARCH: x64
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5121752Z   VSCMD_ARG_TGT_ARCH: x64
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5121868Z   VSCMD_VER: 17.14.45
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5122043Z   VSINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5122308Z   VSSDK150INSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5122586Z   VSSDKINSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5122970Z   WindowsLibPath: C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5123327Z   WindowsSdkBinPath: C:\Program Files (x86)\Windows Kits\10\bin\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5123541Z   WindowsSdkDir: C:\Program Files (x86)\Windows Kits\10\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5123715Z   WindowsSDKLibVersion: 10.0.26100.0\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5123929Z   WindowsSdkVerBinPath: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5124147Z   WindowsSDKVersion: 10.0.26100.0\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5124399Z   WindowsSDK_ExecutablePath_x64: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5124765Z   WindowsSDK_ExecutablePath_x86: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5125010Z   __DOTNET_ADD_64BIT: 1
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5125131Z   __DOTNET_PREFERRED_BITNESS: 64
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5130140Z   __VSCMD_PREINIT_PATH: C:\Program Files\PowerShell\7;C:\Users\runneradmin\AppData\Roaming\Python\Python312\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.11\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5135381Z   SKBUILD_CMAKE_DEFINE: OPENDSP_ENABLE_CUDA=OFF
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:28.5135536Z ##[endgroup]
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:32.7838867Z Collecting build
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:32.9175578Z   Downloading build-1.6.1-py3-none-any.whl.metadata (5.6 kB)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.0357978Z Collecting ninja
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.0443866Z   Downloading ninja-1.13.2-py3-none-win_amd64.whl.metadata (5.4 kB)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.0602904Z Requirement already satisfied: packaging>=24.0 in C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages (from build) (26.4)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.0834724Z Collecting pyproject_hooks (from build)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.0915696Z   Downloading pyproject_hooks-1.3.3-py3-none-any.whl.metadata (1.3 kB)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.1055703Z Requirement already satisfied: colorama in C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages (from build) (0.4.6)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.1449536Z Downloading build-1.6.1-py3-none-any.whl (31 kB)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.1846165Z Downloading ninja-1.13.2-py3-none-win_amd64.whl (311 kB)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.2494506Z Downloading pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.4881104Z Installing collected packages: pyproject_hooks, ninja, build
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.6557740Z 
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.6569429Z Successfully installed build-1.6.1 ninja-1.13.2 pyproject_hooks-1.3.3
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.6585979Z 
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.6586486Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.6592463Z [notice] To update, run: python.exe -m pip install --upgrade pip
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.9682102Z * Creating isolated environment: venv+pip...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.9949362Z * Installing packages in isolated environment:
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.9950103Z   - pybind11>=2.12
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:33.9955061Z   - scikit-build-core>=0.11
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:36.1902369Z * Getting build dependencies for sdist...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:36.5465918Z * Installed build dependency versions:
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:36.5466556Z   - pybind11==3.1.0
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:36.5466889Z   - scikit-build-core==1.2.0
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:36.5467217Z * Building sdist...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:36.8630675Z *** scikit-build-core 1.2.0 (sdist)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:37.9081040Z * Building wheel from sdist
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:37.9356695Z * Creating isolated environment: venv+pip...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:37.9458709Z * Installing packages in isolated environment:
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:37.9459369Z   - pybind11>=2.12
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:37.9459708Z   - scikit-build-core>=0.11
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:40.3193190Z * Getting build dependencies for wheel...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:42.1527914Z * Installed build dependency versions:
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:42.1528476Z   - pybind11==3.1.0
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:42.1528794Z   - scikit-build-core==1.2.0
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:42.1529089Z * Building wheel...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:42.2377205Z *** scikit-build-core 1.2.0 using CMake 3.31.6 (wheel)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:42.3210629Z *** Configuring CMake...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:43.0219038Z loading initial cache file C:\Users\RUNNER~1\AppData\Local\Temp\tmp_1ssm2vu\build\CMakeInit.txt
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:43.0480902Z -- Building for: Visual Studio 17 2022
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:43.1629144Z -- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.20348.
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:52.8759243Z -- The CXX compiler identification is MSVC 19.44.35230.0
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:52.9972600Z -- Detecting CXX compiler ABI info
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:53.9233037Z -- Detecting CXX compiler ABI info - done
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:53.9370410Z -- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Enterprise/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:53.9381063Z -- Detecting CXX compile features
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:53.9431218Z -- Detecting CXX compile features - done
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:54.2287507Z -- Found Python: C:/Users/runneradmin/AppData/Local/Temp/build-env-x2_jiv6l/Scripts/python.exe (found suitable version "3.12.10", minimum required is "3.9") found components: Interpreter Development.Module
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:54.2947724Z -- Performing Test HAS_MSVC_GL_LTCG
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:54.9543837Z -- Performing Test HAS_MSVC_GL_LTCG - Success
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:54.9555487Z -- Found pybind11: C:/Users/runneradmin/AppData/Local/Temp/build-env-x2_jiv6l/Lib/site-packages/pybind11/include (found version "3.1.0")
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:54.9611813Z -- Configuring done (11.9s)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:55.0071658Z -- Generating done (0.0s)
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:55.0825868Z -- Build files have been written to: C:/Users/runneradmin/AppData/Local/Temp/tmp_1ssm2vu/build
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:55.1061897Z *** Building project with Visual Studio 17 2022...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:55.2027717Z MSBuild version 17.14.60+43b635718 for .NET Framework
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:55.2339828Z 
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:55.5399898Z   1>Checking Build System
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:55.7181174Z   Building Custom Rule C:/Users/runneradmin/AppData/Local/Temp/build-via-sdist-pvqx1au8/opendsp-0.9.0/src/CMakeLists.txt
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:55.8403259Z   dft.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:57.6109422Z   fft.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:58.5110779Z   kernels_scalar.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:59.0926571Z   thread_pool.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:18:59.5461982Z   real_fft.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:00.2533724Z   stft.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:01.0382459Z   dct.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:01.7975949Z   windows.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:02.3861777Z   convolution.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:03.1862642Z   generate.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:03.8475888Z   filter.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:04.6335888Z   design.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:05.2975339Z   analysis.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:05.9226462Z   fft_filter.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:06.6683914Z   psd.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:07.3495595Z   features.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:08.2119267Z   resample.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:08.8714628Z   adaptive.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:09.5084547Z   cuda.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:10.0970411Z   graph.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:11.8397987Z   Generating Code...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:22.3691415Z   Compiling...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:22.3692156Z   fft_cost_model.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:24.6454064Z   Generating Code...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:25.6467731Z   fir_kernels_avx2.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:25.6467987Z   kernels_avx2.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:25.6468177Z   Generating Code...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:25.7028930Z   kernels_avx512.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:26.4396957Z   opendsp.vcxproj -> C:\Users\runneradmin\AppData\Local\Temp\tmp_1ssm2vu\build\src\Release\opendsp.lib
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:26.4831015Z   Building Custom Rule C:/Users/runneradmin/AppData/Local/Temp/build-via-sdist-pvqx1au8/opendsp-0.9.0/python/CMakeLists.txt
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:26.5573664Z   module.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:26.5598504Z   batch.cpp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:45.1122065Z      Creating library C:/Users/runneradmin/AppData/Local/Temp/tmp_1ssm2vu/build/python/Release/_opendsp.lib and object C:/Users/runneradmin/AppData/Local/Temp/tmp_1ssm2vu/build/python/Release/_opendsp.exp
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:19:45.1301101Z   Generating code
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:20:21.4416289Z   Finished generating code
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:20:22.4645757Z   _opendsp.vcxproj -> C:\Users\runneradmin\AppData\Local\Temp\tmp_1ssm2vu\build\python\Release\_opendsp.cp312-win_amd64.pyd
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:20:22.5060493Z   Building Custom Rule C:/Users/runneradmin/AppData/Local/Temp/build-via-sdist-pvqx1au8/opendsp-0.9.0/CMakeLists.txt
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:20:22.5580345Z *** Installing project into wheel...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:20:22.5717451Z -- Installing: C:\Users\RUNNER~1\AppData\Local\Temp\tmp_1ssm2vu\wheel\platlib/opendsp/_opendsp.cp312-win_amd64.pyd
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:20:22.5779328Z *** Making wheel...
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:20:22.6906057Z *** Created opendsp-0.9.0-cp312-cp312-win_amd64.whl
+Packaging windows-2022	Build sdist and wheel	2026-12-17T13:20:22.8238532Z Successfully built opendsp-0.9.0.tar.gz and opendsp-0.9.0-cp312-cp312-win_amd64.whl
+Packaging windows-2022	Clean install and test (no PyTorch)	﻿2026-12-17T13:20:22.8582554Z ##[group]Run python -m venv "$RUNNER_TEMP/venv"
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8582951Z ^[[36;1mpython -m venv "$RUNNER_TEMP/venv"^[[0m
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8583337Z ^[[36;1mif [ "$RUNNER_OS" = Windows ]; then PY="$RUNNER_TEMP/venv/Scripts/python"; else PY="$RUNNER_TEMP/venv/bin/python"; fi^[[0m
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8583705Z ^[[36;1m"$PY" -m pip install "$(ls dist/*.whl)[test]"^[[0m
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8584077Z ^[[36;1m"$PY" -c "import sys, opendsp; assert 'torch' not in sys.modules and 'jax' not in sys.modules; print(opendsp.__version__)"^[[0m
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8584561Z ^[[36;1mcd "$RUNNER_TEMP" && cp -r "$GITHUB_WORKSPACE/tests" tests && "$PY" -m pytest -q -rs tests/python tests/numerical^[[0m
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8593538Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8593836Z env:
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8594042Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8594347Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8594716Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8594990Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8595263Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8595496Z   CommandPromptType: Native
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8595748Z   DevEnvDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8596082Z   ExtensionSdkDir: C:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8597436Z   EXTERNAL_INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8598720Z   Framework40Version: v4.0
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8598921Z   FrameworkDir: C:\Windows\Microsoft.NET\Framework64\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8599185Z   FrameworkDir64: C:\Windows\Microsoft.NET\Framework64\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8599404Z   FrameworkVersion: v4.0.30319
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8599586Z   FrameworkVersion64: v4.0.30319
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8599924Z   FSHARPINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8600303Z   HTMLHelpDir: C:\Program Files (x86)\HTML Help Workshop
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8600622Z   IFCPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ifc\x64
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8602014Z   INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8603268Z   is_x64_arch: true
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8603987Z   LIB: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\lib\um\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8607433Z   LIBPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8608579Z   NETFXSDKDir: C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8617416Z   Path: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\;C:\Program Files (x86)\HTML Help Workshop;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\Llvm\x64\bin;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\;C:\Program Files\PowerShell\7;C:\Users\runneradmin\AppData\Roaming\Python\Python312\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.11\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8626455Z   Platform: x64
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8626613Z   PROMPT: $P$G
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8626793Z   UCRTVersion: 10.0.26100.0
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8627010Z   UniversalCRTSdkDir: C:\Program Files (x86)\Windows Kits\10\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8627328Z   VCIDEInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8627679Z   VCINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8627994Z   VCPKG_ROOT: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8628353Z   VCToolsInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8628769Z   VCToolsRedistDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Redist\MSVC\14.44.35112\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8629091Z   VCToolsVersion: 14.44.35207
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8629270Z   VisualStudioVersion: 17.0
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8629525Z   VS170COMNTOOLS: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8629802Z   VSCMD_ARG_app_plat: Desktop
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8629978Z   VSCMD_ARG_HOST_ARCH: x64
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8630149Z   VSCMD_ARG_TGT_ARCH: x64
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8630307Z   VSCMD_VER: 17.14.45
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8630525Z   VSINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8630840Z   VSSDK150INSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8631185Z   VSSDKINSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8631606Z   WindowsLibPath: C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8632009Z   WindowsSdkBinPath: C:\Program Files (x86)\Windows Kits\10\bin\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8632268Z   WindowsSdkDir: C:\Program Files (x86)\Windows Kits\10\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8632488Z   WindowsSDKLibVersion: 10.0.26100.0\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8632745Z   WindowsSdkVerBinPath: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8633022Z   WindowsSDKVersion: 10.0.26100.0\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8633344Z   WindowsSDK_ExecutablePath_x64: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8633759Z   WindowsSDK_ExecutablePath_x86: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8634179Z   __DOTNET_ADD_64BIT: 1
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8634353Z   __DOTNET_PREFERRED_BITNESS: 64
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8640051Z   __VSCMD_PREINIT_PATH: C:\Program Files\PowerShell\7;C:\Users\runneradmin\AppData\Roaming\Python\Python312\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.11\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:22.8645726Z ##[endgroup]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.0871946Z Processing d:\a\opendsp\opendsp\dist\opendsp-0.9.0-cp312-cp312-win_amd64.whl (from opendsp==0.9.0)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.2782919Z Collecting numpy>=1.22 (from opendsp==0.9.0->opendsp==0.9.0)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.3211791Z   Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.3706311Z Collecting pytest>=7 (from opendsp==0.9.0->opendsp==0.9.0)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.3777933Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.4631545Z Collecting scipy>=1.10 (from opendsp==0.9.0->opendsp==0.9.0)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.4706137Z   Downloading scipy-1.18.1-cp312-cp312-win_amd64.whl.metadata (61 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.5220085Z Collecting mpmath>=1.3 (from opendsp==0.9.0->opendsp==0.9.0)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.5292116Z   Downloading mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.5715266Z Collecting colorama>=0.4 (from pytest>=7->opendsp==0.9.0->opendsp==0.9.0)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.5785811Z   Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.6105686Z Collecting iniconfig>=2 (from pytest>=7->opendsp==0.9.0->opendsp==0.9.0)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.6177491Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.6472467Z Collecting packaging>=24 (from pytest>=7->opendsp==0.9.0->opendsp==0.9.0)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.6485539Z   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.6709902Z Collecting pluggy<2,>=1.6 (from pytest>=7->opendsp==0.9.0->opendsp==0.9.0)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.6784648Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.7153198Z Collecting pygments>=2.15 (from pytest>=7->opendsp==0.9.0->opendsp==0.9.0)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.7223706Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.7532709Z Downloading mpmath-1.4.1-py3-none-any.whl (567 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.7807978Z    --------------------------------------- 567.8/567.8 kB 19.1 MB/s eta 0:00:00
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.7879852Z Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl (12.6 MB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.8896475Z    ---------------------------------------- 12.6/12.6 MB 113.0 MB/s eta 0:00:00
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.8969382Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:27.9212558Z Downloading scipy-1.18.1-cp312-cp312-win_amd64.whl (36.7 MB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:28.3905363Z    ---------------------------------------- 36.7/36.7 MB 77.6 MB/s eta 0:00:00
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:28.3979006Z Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:28.4169806Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:28.4297959Z Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:28.4388684Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:28.4573754Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:28.4836602Z    ---------------------------------------- 1.3/1.3 MB 61.8 MB/s eta 0:00:00
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:28.5691644Z Installing collected packages: pygments, pluggy, packaging, numpy, mpmath, iniconfig, colorama, scipy, pytest, opendsp
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:36.3025470Z Successfully installed colorama-0.4.6 iniconfig-2.3.1 mpmath-1.4.1 numpy-2.5.5 opendsp-0.9.0 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 scipy-1.18.1
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:36.4818535Z 
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:36.4819476Z [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:36.4820065Z [notice] To update, run: D:\a\_temp\venv\Scripts\python.exe -m pip install --upgrade pip
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:36.6650900Z 0.9.0
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:38.7933622Z ........................................................................ [  7%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:38.9030200Z ...................................ssss.................ssssssssssssssss [ 15%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:40.0035251Z sss.............................s....s............................s..... [ 23%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:40.0787610Z ........................................................................ [ 31%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:40.1480535Z ........................................................................ [ 38%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:40.2032464Z ........................................................................ [ 46%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:40.5615873Z .....................................................................s.. [ 54%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:40.8553185Z ........................................................................ [ 62%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:41.2241522Z .................................s...................................... [ 70%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:41.8247181Z .............sssssssssss..........s...........................s......... [ 77%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:41.9442435Z ss..sss.........ssssssssssssssssssssssssssssssssssss....s............... [ 85%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:44.9577591Z ........................................................................ [ 93%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4253111Z .............................................................            [100%]
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4253893Z =========================== short test summary info ===========================
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4254492Z SKIPPED [1] tests\python\test_torch_autograd.py:26: could not import 'torch': No module named 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4256578Z SKIPPED [1] tests\python\test_torch_examples.py:20: could not import 'torch': No module named 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4257261Z SKIPPED [1] tests\python\test_torch_integration.py:19: could not import 'torch': No module named 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4257950Z SKIPPED [1] tests\python\test_torch_numerics.py:34: could not import 'torch': No module named 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4258617Z SKIPPED [4] tests\python\test_audit_phase9_fixes.py:39: could not import 'torch': No module named 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4259325Z SKIPPED [9] tests\python\test_audit_phase9_fixes.py:150: could not import 'torch': No module named 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4259992Z SKIPPED [11] tests\python\test_audit_phase9_fixes.py:186: could not import 'torch': No module named 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4260603Z SKIPPED [1] tests\python\test_audit_phase9_fixes.py:586: no CUDA backend
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4261131Z SKIPPED [1] tests\python\test_docs_examples.py:45: no CUDA backend or device
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4261653Z SKIPPED [1] tests\python\test_phase3_api.py:103: no CUDA backend or device
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4262130Z SKIPPED [1] tests\python\test_phase7_batch.py:398: no CUDA device
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4262725Z SKIPPED [13] tests\python\test_phase92_regressions.py:17: could not import 'torch': No module named 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4263392Z SKIPPED [1] tests\python\test_phase93_memory.py:80: could not import 'torch': No module named 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4264045Z SKIPPED [1] tests\python\test_phase93_memory.py:95: could not import 'torch': No module named 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4264697Z SKIPPED [3] tests\python\test_phase93_memory.py:147: could not import 'torch': No module named 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4265299Z SKIPPED [3] tests\python\test_phase95_coverage.py:135: could not import 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4265843Z SKIPPED [2] tests\python\test_phase95_coverage.py:149: could not import 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4266377Z SKIPPED [1] tests\python\test_phase95_coverage.py:163: could not import 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4266842Z SKIPPED [1] tests\python\test_phase95_coverage.py:181: no CUDA
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4267317Z SKIPPED [1] tests\python\test_phase96_api.py:23: could not import 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4267812Z SKIPPED [1] tests\python\test_phase96_api.py:34: could not import 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4268330Z SKIPPED [1] tests\python\test_phase96_api.py:41: could not import 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4268848Z SKIPPED [5] tests\python\test_phase96_api.py:49: could not import 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4269339Z SKIPPED [1] tests\python\test_phase96_api.py:62: could not import 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4269853Z SKIPPED [2] tests\python\test_phase96_api.py:73: could not import 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4270366Z SKIPPED [14] tests\python\test_phase96_api.py:88: could not import 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4270816Z SKIPPED [4] tests\python\test_phase96_api.py:101: no CUDA
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4271275Z SKIPPED [1] tests\python\test_phase96_api.py:143: could not import 'torch'
+Packaging windows-2022	Clean install and test (no PyTorch)	2026-12-17T13:20:57.4271704Z 842 passed, 87 skipped in 20.32s
+Packaging windows-2022	CMake install and external consumer	﻿2026-12-17T13:20:57.5855689Z ##[group]Run cmake -S . -B build-lib -G Ninja -DCMAKE_BUILD_TYPE=Release -DOPENDSP_ENABLE_CUDA=OFF \
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5856220Z ^[[36;1mcmake -S . -B build-lib -G Ninja -DCMAKE_BUILD_TYPE=Release -DOPENDSP_ENABLE_CUDA=OFF \^[[0m
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5856595Z ^[[36;1m  -DOPENDSP_BUILD_TESTS=OFF -DOPENDSP_BUILD_PYTHON=OFF -DCMAKE_INSTALL_PREFIX="$RUNNER_TEMP/prefix"^[[0m
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5856869Z ^[[36;1mcmake --build build-lib^[[0m
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5857014Z ^[[36;1mcmake --install build-lib^[[0m
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5857258Z ^[[36;1mcmake -S tests/package/consumer -B build-consumer -G Ninja -DCMAKE_BUILD_TYPE=Release \^[[0m
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5857707Z ^[[36;1m  -DCMAKE_PREFIX_PATH="$RUNNER_TEMP/prefix"^[[0m
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5857885Z ^[[36;1mcmake --build build-consumer^[[0m
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5858033Z ^[[36;1m./build-consumer/consumer^[[0m
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5866502Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5866725Z env:
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5866903Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5867154Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.12.10\x64/lib/pkgconfig
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5867404Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5867626Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5867842Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.12.10\x64
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5868033Z   CommandPromptType: Native
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5868232Z   DevEnvDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5868523Z   ExtensionSdkDir: C:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5869794Z   EXTERNAL_INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5870991Z   Framework40Version: v4.0
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5871143Z   FrameworkDir: C:\Windows\Microsoft.NET\Framework64\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5871336Z   FrameworkDir64: C:\Windows\Microsoft.NET\Framework64\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5871506Z   FrameworkVersion: v4.0.30319
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5871645Z   FrameworkVersion64: v4.0.30319
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5871939Z   FSHARPINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5872268Z   HTMLHelpDir: C:\Program Files (x86)\HTML Help Workshop
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5872537Z   IFCPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ifc\x64
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5873805Z   INCLUDE: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5874997Z   is_x64_arch: true
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5875650Z   LIB: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\lib\um\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5878441Z   LIBPATH: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5879459Z   NETFXSDKDir: C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5887546Z   Path: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\;C:\Program Files (x86)\HTML Help Workshop;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\Llvm\x64\bin;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\;C:\Program Files\PowerShell\7;C:\Users\runneradmin\AppData\Roaming\Python\Python312\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.11\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5896454Z   Platform: x64
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5896571Z   PROMPT: $P$G
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5896684Z   UCRTVersion: 10.0.26100.0
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5896851Z   UniversalCRTSdkDir: C:\Program Files (x86)\Windows Kits\10\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5897118Z   VCIDEInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5897413Z   VCINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5897677Z   VCPKG_ROOT: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\vcpkg
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5897991Z   VCToolsInstallDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5898345Z   VCToolsRedistDir: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Redist\MSVC\14.44.35112\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5898593Z   VCToolsVersion: 14.44.35207
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5898729Z   VisualStudioVersion: 17.0
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5898933Z   VS170COMNTOOLS: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5899169Z   VSCMD_ARG_app_plat: Desktop
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5899295Z   VSCMD_ARG_HOST_ARCH: x64
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5899416Z   VSCMD_ARG_TGT_ARCH: x64
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5899533Z   VSCMD_VER: 17.14.45
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5899702Z   VSINSTALLDIR: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5899970Z   VSSDK150INSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5900243Z   VSSDKINSTALL: C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VSSDK
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5900616Z   WindowsLibPath: C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5900977Z   WindowsSdkBinPath: C:\Program Files (x86)\Windows Kits\10\bin\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5901188Z   WindowsSdkDir: C:\Program Files (x86)\Windows Kits\10\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5901369Z   WindowsSDKLibVersion: 10.0.26100.0\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5901581Z   WindowsSdkVerBinPath: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5901799Z   WindowsSDKVersion: 10.0.26100.0\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5902050Z   WindowsSDK_ExecutablePath_x64: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\x64\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5902413Z   WindowsSDK_ExecutablePath_x86: C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5902664Z   __DOTNET_ADD_64BIT: 1
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5902872Z   __DOTNET_PREFERRED_BITNESS: 64
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5907852Z   __VSCMD_PREINIT_PATH: C:\Program Files\PowerShell\7;C:\Users\runneradmin\AppData\Roaming\Python\Python312\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\Program Files\MongoDB\Server\7.0\bin;C:\aliyun-cli;C:\vcpkg;C:\Program Files (x86)\NSIS\;C:\tools\zstd;C:\Program Files\Mercurial\;C:\hostedtoolcache\windows\stack\3.11.1\x64;C:\cabal\bin;C:\\ghcup\bin;C:\mingw64\bin;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.4\bin;C:\Program Files\R\R-4.6.2\bin\x64;C:\SeleniumWebDrivers\GeckoDriver;C:\SeleniumWebDrivers\EdgeDriver\;C:\SeleniumWebDrivers\ChromeDriver;C:\Program Files (x86)\sbt\bin;C:\Program Files (x86)\GitHub CLI;C:\Program Files\Git\bin;C:\Program Files (x86)\pipx_bin;C:\npm\prefix;C:\hostedtoolcache\windows\go\1.26.11\x64\bin;C:\hostedtoolcache\windows\Python\3.12.10\x64\Scripts;C:\hostedtoolcache\windows\Python\3.12.10\x64;C:\hostedtoolcache\windows\Ruby\3.3.14\x64\bin;C:\Program Files\OpenSSL\bin;C:\tools\kotlinc\bin;C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\8.0.514-1\x64\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Microsoft SDKs\Azure\CLI2\wbin;C:\ProgramData\kind;C:\ProgramData\Chocolatey\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\PowerShell\7\;C:\Program Files\Microsoft\Web Platform Installer\;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files (x86)\WiX Toolset v3.14\bin;C:\Program Files\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\ProgramData\chocolatey\lib\pulumi\tools\Pulumi\bin;C:\Program Files\CMake\bin;C:\ProgramData\chocolatey\lib\maven\apache-maven-3.9.16\bin;C:\Program Files\Microsoft Service Fabric\bin\Fabric\Fabric.Code;C:\Program Files\Microsoft SDKs\Service Fabric\Tools\ServiceFabricLocalClusterManager;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Program Files\GitHub CLI\;c:\tools\php;C:\Program Files (x86)\sbt\bin;C:\Program Files\Amazon\AWSCLIV2\;C:\Program Files\Amazon\SessionManagerPlugin\bin\;C:\Program Files\Amazon\AWSSAMCLI\bin\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\mongosh\;C:\Program Files\LLVM\bin;C:\Program Files (x86)\LLVM\bin;C:\Users\runneradmin\.dotnet\tools;C:\Users\runneradmin\.cargo\bin;C:\Users\runneradmin\AppData\Local\Microsoft\WindowsApps
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:57.5913408Z ##[endgroup]
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:59.4693034Z -- The CXX compiler identification is MSVC 19.44.35230.0
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:20:59.4831041Z -- Detecting CXX compiler ABI info
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:00.2262710Z -- Detecting CXX compiler ABI info - done
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:00.2356329Z -- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Enterprise/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:00.2359618Z -- Detecting CXX compile features
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:00.2372253Z -- Detecting CXX compile features - done
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:00.2576840Z -- Configuring done (2.6s)
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:00.2849422Z -- Generating done (0.0s)
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:00.2855555Z -- Build files have been written to: D:/a/OpenDSP/OpenDSP/build-lib
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:02.0711989Z [1/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\dft.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:02.9727579Z [2/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\kernels_scalar.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:03.6731633Z [3/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\fft.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:04.0590469Z [4/25] Building CXX object src\CMakeFiles\opendsp.dir\core\thread_pool.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:05.8736734Z [5/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\real_fft.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:06.6679633Z [6/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\stft.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:06.9250550Z [7/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\dct.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:08.5296944Z [8/25] Building CXX object src\CMakeFiles\opendsp.dir\mathematics\windows.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:08.6304610Z [9/25] Building CXX object src\CMakeFiles\opendsp.dir\mathematics\convolution.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:09.5530960Z [10/25] Building CXX object src\CMakeFiles\opendsp.dir\mathematics\generate.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:11.2909264Z [11/25] Building CXX object src\CMakeFiles\opendsp.dir\filters\filter.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:11.7807613Z [12/25] Building CXX object src\CMakeFiles\opendsp.dir\filters\design.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:11.8944876Z [13/25] Building CXX object src\CMakeFiles\opendsp.dir\filters\analysis.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:12.9675609Z [14/25] Building CXX object src\CMakeFiles\opendsp.dir\filters\fir_kernels_avx2.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:13.9815994Z [15/25] Building CXX object src\CMakeFiles\opendsp.dir\spectral\psd.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:14.3908149Z [16/25] Building CXX object src\CMakeFiles\opendsp.dir\filters\fft_filter.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:16.8135912Z [17/25] Building CXX object src\CMakeFiles\opendsp.dir\audio\resample.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:16.9829425Z [18/25] Building CXX object src\CMakeFiles\opendsp.dir\audio\features.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:17.0125039Z [19/25] Building CXX object src\CMakeFiles\opendsp.dir\adaptive\adaptive.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:18.8337109Z [20/25] Building CXX object src\CMakeFiles\opendsp.dir\backends\cuda.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:23.8341679Z [21/25] Building CXX object src\CMakeFiles\opendsp.dir\graph\graph.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:23.8342417Z [22/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\kernels_avx2.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:23.8343018Z [23/25] Building CXX object src\CMakeFiles\opendsp.dir\tuning\fft_cost_model.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:23.8343600Z [24/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\kernels_avx512.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8399776Z [25/25] Linking CXX static library src\opendsp.lib
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8400214Z -- Install configuration: "Release"
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8400577Z -- Installing: D:/a/_temp/prefix/lib/opendsp.lib
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8400968Z -- Installing: D:/a/_temp/prefix/include/opendsp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8401356Z -- Installing: D:/a/_temp/prefix/include/opendsp/adaptive
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8401814Z -- Installing: D:/a/_temp/prefix/include/opendsp/adaptive/adaptive.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8402281Z -- Installing: D:/a/_temp/prefix/include/opendsp/audio
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8402747Z -- Installing: D:/a/_temp/prefix/include/opendsp/audio/features.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8403249Z -- Installing: D:/a/_temp/prefix/include/opendsp/audio/resample.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8403689Z -- Installing: D:/a/_temp/prefix/include/opendsp/backends
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8404121Z -- Installing: D:/a/_temp/prefix/include/opendsp/backends/cuda.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8404555Z -- Installing: D:/a/_temp/prefix/include/opendsp/core
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8404999Z -- Installing: D:/a/_temp/prefix/include/opendsp/core/aligned_allocator.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8405457Z -- Installing: D:/a/_temp/prefix/include/opendsp/core/rows.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8405906Z -- Installing: D:/a/_temp/prefix/include/opendsp/core/thread_pool.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8406400Z -- Installing: D:/a/_temp/prefix/include/opendsp/core/types.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8406817Z -- Installing: D:/a/_temp/prefix/include/opendsp/filters
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8407245Z -- Installing: D:/a/_temp/prefix/include/opendsp/filters/analysis.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8407713Z -- Installing: D:/a/_temp/prefix/include/opendsp/filters/design.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8409734Z -- Installing: D:/a/_temp/prefix/include/opendsp/filters/fft_filter.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8410192Z -- Installing: D:/a/_temp/prefix/include/opendsp/filters/filter.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8410654Z -- Installing: D:/a/_temp/prefix/include/opendsp/filters/filter_bank.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8411083Z -- Installing: D:/a/_temp/prefix/include/opendsp/graph
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8411526Z -- Installing: D:/a/_temp/prefix/include/opendsp/graph/graph.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8411952Z -- Installing: D:/a/_temp/prefix/include/opendsp/mathematics
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8412652Z -- Installing: D:/a/_temp/prefix/include/opendsp/mathematics/convolution.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8413162Z -- Installing: D:/a/_temp/prefix/include/opendsp/mathematics/generate.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8413665Z -- Installing: D:/a/_temp/prefix/include/opendsp/mathematics/windows.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8414126Z -- Installing: D:/a/_temp/prefix/include/opendsp/opendsp.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8414549Z -- Installing: D:/a/_temp/prefix/include/opendsp/spectral
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8414995Z -- Installing: D:/a/_temp/prefix/include/opendsp/spectral/psd.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8415452Z -- Installing: D:/a/_temp/prefix/include/opendsp/streaming
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8415899Z -- Installing: D:/a/_temp/prefix/include/opendsp/streaming/ring_buffer.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8416363Z -- Installing: D:/a/_temp/prefix/include/opendsp/transforms
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8416800Z -- Installing: D:/a/_temp/prefix/include/opendsp/transforms/dct.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8417256Z -- Installing: D:/a/_temp/prefix/include/opendsp/transforms/dft.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8417714Z -- Installing: D:/a/_temp/prefix/include/opendsp/transforms/fft.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8418175Z -- Installing: D:/a/_temp/prefix/include/opendsp/transforms/real_fft.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8418652Z -- Installing: D:/a/_temp/prefix/include/opendsp/transforms/stft.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8419090Z -- Installing: D:/a/_temp/prefix/include/opendsp/tuning
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8419570Z -- Installing: D:/a/_temp/prefix/include/opendsp/tuning/fft_cost_model.hpp
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8420053Z -- Installing: D:/a/_temp/prefix/lib/cmake/OpenDSP/OpenDSPTargets.cmake
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8420558Z -- Installing: D:/a/_temp/prefix/lib/cmake/OpenDSP/OpenDSPTargets-release.cmake
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8421032Z -- Installing: D:/a/_temp/prefix/share/doc/opendsp/LICENSE
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8421473Z -- Installing: D:/a/_temp/prefix/share/doc/opendsp/THIRD_PARTY_NOTICES.md
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8421961Z -- Installing: D:/a/_temp/prefix/lib/cmake/OpenDSP/OpenDSPConfig.cmake
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8422470Z -- Installing: D:/a/_temp/prefix/lib/cmake/OpenDSP/OpenDSPConfigVersion.cmake
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8422941Z -- The CXX compiler identification is MSVC 19.44.35230.0
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8423339Z -- Detecting CXX compiler ABI info
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8423661Z -- Detecting CXX compiler ABI info - done
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8424327Z -- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Enterprise/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8425008Z -- Detecting CXX compile features
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8425318Z -- Detecting CXX compile features - done
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8425599Z -- Configuring done (0.4s)
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8425827Z -- Generating done (0.0s)
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:24.8426177Z -- Build files have been written to: D:/a/OpenDSP/OpenDSP/build-consumer
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:25.2422347Z [1/2] Building CXX object CMakeFiles\consumer.dir\main.cpp.obj
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:25.3577287Z [2/2] Linking CXX executable consumer.exe
+Packaging windows-2022	CMake install and external consumer	2026-12-17T13:21:25.3580158Z bin1000=24000.000000 bin999=2.458e-09
+Packaging windows-2022	Post Run actions/setup-python@v7	﻿2026-12-17T13:21:25.3750476Z Post job cleanup.
+Packaging windows-2022	Post Run actions/checkout@v7	﻿2026-12-17T13:21:25.5171964Z Post job cleanup.
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.3473253Z [command]"C:\Program Files\Git\bin\git.exe" version
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.3490545Z git version 2.56.1.windows.2
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.3551562Z Temporarily overriding HOME='D:\a\_temp\14722be6-3d12-4c54-8d17-4f94f0eb193b' before making global git config changes
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.3552891Z Adding repository directory to the temporary git global config as a safe directory
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.3553545Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\OpenDSP\OpenDSP
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.3555114Z Removing SSH command configuration
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.3555590Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.3558271Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.3560334Z Removing HTTP extra header
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.3560986Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.3563704Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.8160335Z Removing includeIf entries pointing to credentials config files
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.8171482Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.8368238Z includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git.path
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.8369143Z includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git/worktrees/*.path
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.8369799Z includeif.gitdir:/github/workspace/.git.path
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.8370353Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.8398923Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git.path
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.8597391Z D:\a\_temp\git-credentials-5cccccaa-f4d4-4bd6-a0fb-fe12b15d47f2.config
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.8627996Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git.path D\:\\a\\_temp\\git\-credentials\-5cccccaa\-f4d4\-4bd6\-a0fb\-fe12b15d47f2\.config
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.8903633Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git/worktrees/*.path
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.9125433Z D:\a\_temp\git-credentials-5cccccaa-f4d4-4bd6-a0fb-fe12b15d47f2.config
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.9157198Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/OpenDSP/OpenDSP/.git/worktrees/*.path D\:\\a\\_temp\\git\-credentials\-5cccccaa\-f4d4\-4bd6\-a0fb\-fe12b15d47f2\.config
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.9388198Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.9583834Z /github/runner_temp/git-credentials-5cccccaa-f4d4-4bd6-a0fb-fe12b15d47f2.config
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.9614082Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-5cccccaa\-f4d4\-4bd6\-a0fb\-fe12b15d47f2\.config
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:26.9858332Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:27.0066538Z /github/runner_temp/git-credentials-5cccccaa-f4d4-4bd6-a0fb-fe12b15d47f2.config
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:27.0097158Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-5cccccaa\-f4d4\-4bd6\-a0fb\-fe12b15d47f2\.config
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:27.0329449Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+Packaging windows-2022	Post Run actions/checkout@v7	2026-12-17T13:21:27.5975507Z Removing credentials config 'D:\a\_temp\git-credentials-5cccccaa-f4d4-4bd6-a0fb-fe12b15d47f2.config'
+Packaging windows-2022	Complete job	﻿2026-12-17T13:21:27.6166453Z Cleaning up orphan processes
+Packaging windows-2022	Complete job	2026-12-17T13:21:27.6525361Z Terminate orphan process: pid (5528) (vctip)
+Packaging windows-2022	Complete job	2026-12-17T13:21:27.6678081Z Terminate orphan process: pid (4068) (mspdbsrv)

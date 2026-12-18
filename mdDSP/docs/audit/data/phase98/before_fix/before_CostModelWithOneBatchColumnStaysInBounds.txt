@@ -1,0 +1,90 @@
+Running main() from <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Phase98.CostModelWithOneBatchColumnStaysInBounds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Phase98
+[ RUN      ] Phase98.CostModelWithOneBatchColumnStaysInBounds
+=================================================================
+==40788==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x1200567a8454 at pc 0x7ff7678136b8 bp 0x003fd659efc0 sp 0x003fd659efc0
+READ of size 4 at 0x1200567a8454 thread T0
+    #0 0x7ff7678136b7 in `opendsp::FftCostModel::interpolate'::`2'::<lambda_1>::operator() <repo>\src\tuning\fft_cost_model.cpp:85
+    #1 0x7ff767818b34 in opendsp::FftCostModel::interpolate(struct opendsp::FftCostModel::Table const &, double, double) <repo>\src\tuning\fft_cost_model.cpp:98
+    #2 0x7ff767818d94 in opendsp::FftCostModel::predict_ns(enum opendsp::FftExecutor, unsigned __int64, unsigned __int64, unsigned __int64, bool, enum opendsp::DataLocation) const <repo>\src\tuning\fft_cost_model.cpp:111
+    #3 0x7ff767707f01 in opendsp::`anonymous namespace'::Phase98_CostModelWithOneBatchColumnStaysInBounds_Test::TestBody <repo>\tests\unit\test_phase98.cpp:162
+    #4 0x7ff76783c816 in testing::internal::HandleSehExceptionsInMethodIfSupported<class testing::Test, void>(class testing::Test *, void (__cdecl testing::Test::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2657
+    #5 0x7ff76783c31b in testing::internal::HandleExceptionsInMethodIfSupported<class testing::Test, void>(class testing::Test *, void (__cdecl testing::Test::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2700
+    #6 0x7ff7678af8ff in testing::Test::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2739
+    #7 0x7ff7678afc01 in testing::TestInfo::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2885
+    #8 0x7ff7678b008d in testing::TestSuite::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:3063
+    #9 0x7ff7678b14b5 in testing::internal::UnitTestImpl::RunAllTests(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:6054
+    #10 0x7ff76783c876 in testing::internal::HandleSehExceptionsInMethodIfSupported<class testing::internal::UnitTestImpl, bool>(class testing::internal::UnitTestImpl *, bool (__cdecl testing::internal::UnitTestImpl::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2657
+    #11 0x7ff76783c759 in testing::internal::HandleExceptionsInMethodIfSupported<class testing::internal::UnitTestImpl, bool>(class testing::internal::UnitTestImpl *, bool (__cdecl testing::internal::UnitTestImpl::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2700
+    #12 0x7ff7678b04a5 in testing::UnitTest::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:5594
+    #13 0x7ff7678f9b78 in RUN_ALL_TESTS <repo>\build\msvc-asan\_deps\googletest-src\googletest\include\gtest\gtest.h:2334
+    #14 0x7ff7678f9b78 in main <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest_main.cc:64
+    #15 0x7ff7678f6f27 in invoke_main D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:78
+    #16 0x7ff7678f6f27 in __scrt_common_main_seh D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+    #17 0x7ffcb35bdda6  (C:\WINDOWS\System32\KERNEL32.DLL+0x18002dda6)
+    #18 0x7ffcb4dd9c6b  (C:\WINDOWS\SYSTEM32\ntdll.dll+0x1800c9c6b)
+
+0x1200567a8454 is located 0 bytes after 4-byte region [0x1200567a8450,0x1200567a8454)
+allocated by thread T0 here:
+    #0 0x7ff7678f5ee5 in operator new(unsigned __int64) D:\a\_work\1\s\src\vctools\asan\llvm\compiler-rt\lib\asan\asan_win_new_scalar_thunk.cpp:40
+    #1 0x7ff76780abce in std::_Default_allocate_traits::_Allocate C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xmemory:136
+    #2 0x7ff76780abce in std::_Allocate C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xmemory:256
+    #3 0x7ff76780abce in std::allocator<unsigned int>::allocate C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xmemory:990
+    #4 0x7ff76780abce in std::_Allocate_at_least_helper C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xmemory:2303
+    #5 0x7ff76780abce in std::vector<unsigned int, class std::allocator<unsigned int>>::_Resize_reallocate<struct std::_Value_init_tag>(unsigned __int64, struct std::_Value_init_tag const &) C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vector:1565
+    #6 0x7ff76780aa61 in std::vector<unsigned int, class std::allocator<unsigned int>>::_Resize<struct std::_Value_init_tag>(unsigned __int64, struct std::_Value_init_tag const &) C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vector:1608
+    #7 0x7ff7678178b3 in std::vector<unsigned int,std::allocator<unsigned int> >::resize C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vector:1630
+    #8 0x7ff7678178b3 in opendsp::FftCostModel::deserialize(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &) <repo>\src\tuning\fft_cost_model.cpp:298
+    #9 0x7ff767707ed6 in opendsp::`anonymous namespace'::Phase98_CostModelWithOneBatchColumnStaysInBounds_Test::TestBody <repo>\tests\unit\test_phase98.cpp:161
+    #10 0x7ff76783c816 in testing::internal::HandleSehExceptionsInMethodIfSupported<class testing::Test, void>(class testing::Test *, void (__cdecl testing::Test::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2657
+    #11 0x7ff76783c31b in testing::internal::HandleExceptionsInMethodIfSupported<class testing::Test, void>(class testing::Test *, void (__cdecl testing::Test::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2700
+    #12 0x7ff7678af8ff in testing::Test::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2739
+    #13 0x7ff7678afc01 in testing::TestInfo::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2885
+    #14 0x7ff7678b008d in testing::TestSuite::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:3063
+    #15 0x7ff7678b14b5 in testing::internal::UnitTestImpl::RunAllTests(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:6054
+    #16 0x7ff76783c876 in testing::internal::HandleSehExceptionsInMethodIfSupported<class testing::internal::UnitTestImpl, bool>(class testing::internal::UnitTestImpl *, bool (__cdecl testing::internal::UnitTestImpl::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2657
+    #17 0x7ff76783c759 in testing::internal::HandleExceptionsInMethodIfSupported<class testing::internal::UnitTestImpl, bool>(class testing::internal::UnitTestImpl *, bool (__cdecl testing::internal::UnitTestImpl::*)(void), char const *) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:2700
+    #18 0x7ff7678b04a5 in testing::UnitTest::Run(void) <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest.cc:5594
+    #19 0x7ff7678f9b78 in RUN_ALL_TESTS <repo>\build\msvc-asan\_deps\googletest-src\googletest\include\gtest\gtest.h:2334
+    #20 0x7ff7678f9b78 in main <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest_main.cc:64
+    #21 0x7ff7678f6f27 in invoke_main D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:78
+    #22 0x7ff7678f6f27 in __scrt_common_main_seh D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+    #23 0x7ffcb35bdda6  (C:\WINDOWS\System32\KERNEL32.DLL+0x18002dda6)
+    #24 0x7ffcb4dd9c6b  (C:\WINDOWS\SYSTEM32\ntdll.dll+0x1800c9c6b)
+
+SUMMARY: AddressSanitizer: heap-buffer-overflow <repo>\src\tuning\fft_cost_model.cpp:85 in `opendsp::FftCostModel::interpolate'::`2'::<lambda_1>::operator()
+Shadow bytes around the buggy address:
+  0x1200567a8180: fa fa fd fd fa fa fd fd fa fa fd fd fa fa fd fd
+  0x1200567a8200: fa fa fd fd fa fa fd fd fa fa 00 fa fa fa 00 00
+  0x1200567a8280: fa fa fd fd fa fa fd fd fa fa fd fa fa fa fd fa
+  0x1200567a8300: fa fa fd fa fa fa fd fa fa fa 00 00 fa fa 00 00
+  0x1200567a8380: fa fa fd fa fa fa fd fa fa fa fd fa fa fa fd fa
+=>0x1200567a8400: fa fa 00 00 fa fa 00 fa fa fa[04]fa fa fa 00 00
+  0x1200567a8480: fa fa fd fd fa fa fa fa fa fa fa fa fa fa fa fa
+  0x1200567a8500: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x1200567a8580: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x1200567a8600: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x1200567a8680: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==40788==ABORTING

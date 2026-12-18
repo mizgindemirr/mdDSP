@@ -1,0 +1,52 @@
+[build-system]
+requires = ["scikit-build-core>=0.11", "pybind11>=2.12"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "mddsp"
+version = "0.9.0"
+authors = [{name = "Mizgin Demir"}]
+description = "Digital signal processing library implemented from first principles in C++20"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7", "scipy>=1.10", "mpmath>=1.3"]
+# The API reference documents mddsp.torch and mddsp.torch.nn, which
+# autodoc imports, so building the documentation needs PyTorch (CPU wheels
+# suffice). PyTorch stays optional for `import mddsp` (CI-004).
+docs = ["sphinx>=7", "myst-parser>=3", "torch>=2.4"]
+# mddsp.torch: custom operators need torch.library.custom_op (PyTorch 2.4);
+# tested with 2.11. Not needed by `import mddsp`.
+torch = ["torch>=2.4"]
+
+[tool.scikit-build]
+cmake.version = ">=3.21"
+wheel.packages = ["python/mddsp"]
+# Raw per-run logs of the Phase 9 research experiment (several MB) are kept in
+# the repository as evidence but are not needed to build or test.
+sdist.exclude = ["docs/performance/data/phase9_research/*.jsonl"]
+
+[tool.scikit-build.cmake.define]
+MDDSP_BUILD_PYTHON = "ON"
+MDDSP_BUILD_TESTS = "OFF"
+
+[tool.cibuildwheel]
+# Portable CPU wheels: the CUDA backend is built only from source on machines
+# with the toolkit (docs/guide/installation.md).
+environment = { SKBUILD_CMAKE_DEFINE = "MDDSP_ENABLE_CUDA=OFF" }
+test-extras = ["test"]
+test-command = "pytest -q {project}/tests/python {project}/tests/numerical"
+skip = ["*-musllinux_*", "pp*", "*-win32", "*_i686"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/python", "tests/numerical"]

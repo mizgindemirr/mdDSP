@@ -1,0 +1,911 @@
+Documentation	Set up job	﻿2026-12-17T13:18:15.0769620Z Current runner version: '2.338.2'
+Documentation	Set up job	2026-12-17T13:18:15.0873737Z ##[group]Runner Image Provisioner
+Documentation	Set up job	2026-12-17T13:18:15.0875482Z Hosted Compute Agent
+Documentation	Set up job	2026-12-17T13:18:15.0876677Z Version: 20261111.635
+Documentation	Set up job	2026-12-17T13:18:15.0877946Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Documentation	Set up job	2026-12-17T13:18:15.0879345Z Build Date: 2026-11-11T01:49:01Z
+Documentation	Set up job	2026-12-17T13:18:15.0880690Z Worker ID: {dd0886ee-756d-437c-ad12-c3d85545a64e}
+Documentation	Set up job	2026-12-17T13:18:15.0882992Z Region: eastus
+Documentation	Set up job	2026-12-17T13:18:15.0884077Z Cloud: Azure
+Documentation	Set up job	2026-12-17T13:18:15.0885081Z ##[endgroup]
+Documentation	Set up job	2026-12-17T13:18:15.0887859Z ##[group]Operating System
+Documentation	Set up job	2026-12-17T13:18:15.0889154Z Ubuntu
+Documentation	Set up job	2026-12-17T13:18:15.0890178Z 24.04.5
+Documentation	Set up job	2026-12-17T13:18:15.0907024Z LTS
+Documentation	Set up job	2026-12-17T13:18:15.0908221Z ##[endgroup]
+Documentation	Set up job	2026-12-17T13:18:15.0909222Z ##[group]Runner Image
+Documentation	Set up job	2026-12-17T13:18:15.0910276Z Image: ubuntu-24.04
+Documentation	Set up job	2026-12-17T13:18:15.0911853Z Version: 20261129.29.1
+Documentation	Set up job	2026-12-17T13:18:15.0913755Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+Documentation	Set up job	2026-12-17T13:18:15.0917088Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+Documentation	Set up job	2026-12-17T13:18:15.0918861Z ##[endgroup]
+Documentation	Set up job	2026-12-17T13:18:15.0920941Z ##[group]GITHUB_TOKEN Permissions
+Documentation	Set up job	2026-12-17T13:18:15.0924559Z Contents: read
+Documentation	Set up job	2026-12-17T13:18:15.0925798Z Metadata: read
+Documentation	Set up job	2026-12-17T13:18:15.0926827Z ##[endgroup]
+Documentation	Set up job	2026-12-17T13:18:15.0930446Z Secret source: Actions
+Documentation	Set up job	2026-12-17T13:18:15.0952571Z Cache mode: write
+Documentation	Set up job	2026-12-17T13:18:15.0954511Z Prepare workflow directory
+Documentation	Set up job	2026-12-17T13:18:15.1755297Z Prepare all required actions
+Documentation	Set up job	2026-12-17T13:18:15.1866789Z Getting action download info
+Documentation	Set up job	2026-12-17T13:18:15.4818879Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Documentation	Set up job	2026-12-17T13:18:15.6120858Z Download action repository 'actions/setup-python@v7' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+Documentation	Set up job	2026-12-17T13:18:15.8141845Z Complete job name: Documentation
+Documentation	Run actions/checkout@v7	﻿2026-12-17T13:18:15.9137822Z ##[group]Run actions/checkout@v7
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9138822Z with:
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9139302Z   repository: mizgin8240/OpenDSP
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9143556Z   token: ***
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9144015Z   ssh-strict: true
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9144463Z   ssh-user: git
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9144922Z   persist-credentials: true
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9145426Z   clean: true
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9145886Z   sparse-checkout-cone-mode: true
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9146431Z   fetch-depth: 1
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9146866Z   fetch-tags: false
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9147337Z   show-progress: true
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9147800Z   lfs: false
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9148221Z   submodules: false
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9148676Z   set-safe-directory: true
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9149196Z   allow-unsafe-pr-checkout: false
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:15.9150003Z ##[endgroup]
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.2275738Z Syncing repository: mizgin8240/OpenDSP
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.2279051Z ##[group]Getting Git version info
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.2280469Z Working directory is '/home/runner/work/OpenDSP/OpenDSP'
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.2282746Z [command]/usr/bin/git version
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.2342783Z git version 2.56.1
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.2433158Z ##[endgroup]
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3693279Z Temporarily overriding HOME='/home/runner/work/_temp/695664f0-08c4-4c5e-977d-4b4403c5f4e7' before making global git config changes
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3703500Z Adding repository directory to the temporary git global config as a safe directory
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3715940Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3722916Z Deleting the contents of '/home/runner/work/OpenDSP/OpenDSP'
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3735666Z ##[group]Determining repository object format
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3737725Z ##[endgroup]
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3739485Z ##[group]Initializing the repository
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3741425Z [command]/usr/bin/git init /home/runner/work/OpenDSP/OpenDSP
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3743448Z hint: Using 'master' as the name for the initial branch. This default branch name
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3752963Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3755173Z hint: to use in all of your new repositories, which will suppress this warning,
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3756943Z hint: call:
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3758185Z hint:
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3759399Z hint: 	git config --global init.defaultBranch <name>
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3760840Z hint:
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3762829Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3765009Z hint: 'development'. The just-created branch can be renamed via this command:
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3766832Z hint:
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3767928Z hint: 	git branch -m <name>
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3769258Z hint:
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3770717Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3773131Z Initialized empty Git repository in /home/runner/work/OpenDSP/OpenDSP/.git/
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3776928Z [command]/usr/bin/git remote add origin https://github.com/mizgin8240/OpenDSP
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3780598Z ##[endgroup]
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3782801Z ##[group]Disabling automatic garbage collection
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3784248Z [command]/usr/bin/git config --local gc.auto 0
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3787454Z ##[endgroup]
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3789376Z ##[group]Setting up auth
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3790554Z Removing SSH command configuration
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3792444Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.3797883Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.4374421Z Removing HTTP extra header
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.4376963Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.4384496Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.4789071Z Removing includeIf entries pointing to credentials config files
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.4792936Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.4799351Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.5003089Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-d7038403-be5e-458b-bf4c-72e86c67b51b.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.5063681Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path /home/runner/work/_temp/git-credentials-d7038403-be5e-458b-bf4c-72e86c67b51b.config
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.5115189Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-d7038403-be5e-458b-bf4c-72e86c67b51b.config
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.5170101Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-d7038403-be5e-458b-bf4c-72e86c67b51b.config
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.5228069Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-d7038403-be5e-458b-bf4c-72e86c67b51b.config
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.5288493Z ##[endgroup]
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.5291627Z ##[group]Fetching the repository
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:16.5298588Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7:refs/remotes/origin/main
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.0995529Z From https://github.com/mizgin8240/OpenDSP
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.1009145Z  * [new ref]         2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7 -> origin/main
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.1021646Z [command]/usr/bin/git branch --list --remote origin/main
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.1042893Z   origin/main
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.1072720Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.1102141Z 2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.1110402Z ##[endgroup]
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.1113781Z ##[group]Determining the checkout info
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.1117357Z ##[endgroup]
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.1119530Z [command]/usr/bin/git sparse-checkout disable
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.1204504Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.1260019Z ##[group]Checking out the ref
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.1264873Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.2567271Z Switched to a new branch 'main'
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.2572875Z branch 'main' set up to track 'origin/main'.
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.2591249Z ##[endgroup]
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.2653314Z [command]/usr/bin/git log -1 --format=%H
+Documentation	Run actions/checkout@v7	2026-12-17T13:18:17.2696159Z 2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7
+Documentation	Run actions/setup-python@v7	﻿2026-12-17T13:18:17.3160871Z ##[group]Run actions/setup-python@v7
+Documentation	Run actions/setup-python@v7	2026-12-17T13:18:17.3162317Z with:
+Documentation	Run actions/setup-python@v7	2026-12-17T13:18:17.3163209Z   python-version: 3.12
+Documentation	Run actions/setup-python@v7	2026-12-17T13:18:17.3164232Z   check-latest: false
+Documentation	Run actions/setup-python@v7	2026-12-17T13:18:17.3173948Z   token: ***
+Documentation	Run actions/setup-python@v7	2026-12-17T13:18:17.3175475Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+Documentation	Run actions/setup-python@v7	2026-12-17T13:18:17.3177295Z   update-environment: true
+Documentation	Run actions/setup-python@v7	2026-12-17T13:18:17.3178428Z   allow-prereleases: false
+Documentation	Run actions/setup-python@v7	2026-12-17T13:18:17.3179511Z   freethreaded: false
+Documentation	Run actions/setup-python@v7	2026-12-17T13:18:17.3180514Z ##[endgroup]
+Documentation	Run actions/setup-python@v7	2026-12-17T13:18:17.4548117Z ##[group]Installed versions
+Documentation	Run actions/setup-python@v7	2026-12-17T13:18:17.4682597Z Successfully set up CPython (3.12.16)
+Documentation	Run actions/setup-python@v7	2026-12-17T13:18:17.4686388Z ##[endgroup]
+Documentation	Install	﻿2026-12-17T13:18:17.5160802Z ##[group]Run sudo apt-get update && sudo apt-get install -y doxygen
+Documentation	Install	2026-12-17T13:18:17.5164552Z ^[[36;1msudo apt-get update && sudo apt-get install -y doxygen^[[0m
+Documentation	Install	2026-12-17T13:18:17.5168116Z ^[[36;1mpython -m pip install torch --index-url https://download.pytorch.org/whl/cpu^[[0m
+Documentation	Install	2026-12-17T13:18:17.5170388Z ^[[36;1mpython -m pip install ".[docs]"^[[0m
+Documentation	Install	2026-12-17T13:18:17.5264951Z shell: /usr/bin/bash -e {0}
+Documentation	Install	2026-12-17T13:18:17.5266731Z env:
+Documentation	Install	2026-12-17T13:18:17.5268571Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Install	2026-12-17T13:18:17.5271861Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Documentation	Install	2026-12-17T13:18:17.5274992Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Install	2026-12-17T13:18:17.5277767Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Install	2026-12-17T13:18:17.5280570Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Install	2026-12-17T13:18:17.5283548Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Documentation	Install	2026-12-17T13:18:17.5286170Z   SKBUILD_CMAKE_DEFINE: OPENDSP_ENABLE_CUDA=OFF
+Documentation	Install	2026-12-17T13:18:17.5288420Z ##[endgroup]
+Documentation	Install	2026-12-17T13:18:17.6315590Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+Documentation	Install	2026-12-17T13:18:17.7154491Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+Documentation	Install	2026-12-17T13:18:17.7184546Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+Documentation	Install	2026-12-17T13:18:17.7203984Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Documentation	Install	2026-12-17T13:18:17.7377714Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Documentation	Install	2026-12-17T13:18:17.7532095Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Documentation	Install	2026-12-17T13:18:17.9863381Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [899 kB]
+Documentation	Install	2026-12-17T13:18:18.0092796Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [977 kB]
+Documentation	Install	2026-12-17T13:18:18.0244478Z Get:9 https://packages.microsoft.com/ubuntu/24.04/prod noble/main armhf Packages [12.7 kB]
+Documentation	Install	2026-12-17T13:18:18.0845740Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1553 kB]
+Documentation	Install	2026-12-17T13:18:18.0944855Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [330 kB]
+Documentation	Install	2026-12-17T13:18:18.1004653Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1761 kB]
+Documentation	Install	2026-12-17T13:18:18.1134573Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [365 kB]
+Documentation	Install	2026-12-17T13:18:18.1214228Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2082 kB]
+Documentation	Install	2026-12-17T13:18:18.1359666Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [471 kB]
+Documentation	Install	2026-12-17T13:18:18.1472263Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [50.7 kB]
+Documentation	Install	2026-12-17T13:18:18.1512154Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.9 kB]
+Documentation	Install	2026-12-17T13:18:18.2437841Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+Documentation	Install	2026-12-17T13:18:18.4443388Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1315 kB]
+Documentation	Install	2026-12-17T13:18:18.5053562Z Get:20 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [261 kB]
+Documentation	Install	2026-12-17T13:18:18.5103357Z Get:21 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1292 kB]
+Documentation	Install	2026-12-17T13:18:18.5233197Z Get:22 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [275 kB]
+Documentation	Install	2026-12-17T13:18:18.5253453Z Get:23 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1979 kB]
+Documentation	Install	2026-12-17T13:18:18.5392189Z Get:24 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [451 kB]
+Documentation	Install	2026-12-17T13:18:18.5465011Z Get:25 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+Documentation	Install	2026-12-17T13:18:18.5489396Z Get:26 http://azure.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.5 kB]
+Documentation	Install	2026-12-17T13:18:24.5152535Z Fetched 14.6 MB in 2s (6524 kB/s)
+Documentation	Install	2026-12-17T13:18:26.2286142Z Reading package lists...
+Documentation	Install	2026-12-17T13:18:26.2772867Z Reading package lists...
+Documentation	Install	2026-12-17T13:18:26.6501838Z Building dependency tree...
+Documentation	Install	2026-12-17T13:18:26.6522068Z Reading state information...
+Documentation	Install	2026-12-17T13:18:26.8171953Z The following additional packages will be installed:
+Documentation	Install	2026-12-17T13:18:26.8184744Z   libfmt9 libxapian30
+Documentation	Install	2026-12-17T13:18:26.8189421Z Suggested packages:
+Documentation	Install	2026-12-17T13:18:26.8192013Z   doxygen-latex doxygen-doc doxygen-gui graphviz xapian-tools
+Documentation	Install	2026-12-17T13:18:26.8479976Z The following NEW packages will be installed:
+Documentation	Install	2026-12-17T13:18:26.8498485Z   doxygen libfmt9 libxapian30
+Documentation	Install	2026-12-17T13:18:26.8719873Z 0 upgraded, 3 newly installed, 0 to remove and 205 not upgraded.
+Documentation	Install	2026-12-17T13:18:26.8720949Z Need to get 5979 kB of archives.
+Documentation	Install	2026-12-17T13:18:26.8722368Z After this operation, 22.9 MB of additional disk space will be used.
+Documentation	Install	2026-12-17T13:18:26.8723419Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+Documentation	Install	2026-12-17T13:18:26.8918873Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libfmt9 amd64 9.1.0+ds1-2 [63.0 kB]
+Documentation	Install	2026-12-17T13:18:26.8958235Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 libxapian30 amd64 1.4.22-1build1 [716 kB]
+Documentation	Install	2026-12-17T13:18:26.9041506Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 doxygen amd64 1.9.8+ds-2ubuntu0.1 [5200 kB]
+Documentation	Install	2026-12-17T13:18:27.2656352Z Fetched 5979 kB in 0s (56.8 MB/s)
+Documentation	Install	2026-12-17T13:18:27.2908359Z Selecting previously unselected package libfmt9:amd64.
+Documentation	Install	2026-12-17T13:18:27.3165962Z (Reading database ... 
+Documentation	Install	2026-12-17T13:18:27.3167245Z (Reading database ... 5%
+Documentation	Install	2026-12-17T13:18:27.3167800Z (Reading database ... 10%
+Documentation	Install	2026-12-17T13:18:27.3168323Z (Reading database ... 15%
+Documentation	Install	2026-12-17T13:18:27.3168849Z (Reading database ... 20%
+Documentation	Install	2026-12-17T13:18:27.3169353Z (Reading database ... 25%
+Documentation	Install	2026-12-17T13:18:27.3169986Z (Reading database ... 30%
+Documentation	Install	2026-12-17T13:18:27.3170703Z (Reading database ... 35%
+Documentation	Install	2026-12-17T13:18:27.3171461Z (Reading database ... 40%
+Documentation	Install	2026-12-17T13:18:27.3171902Z (Reading database ... 45%
+Documentation	Install	2026-12-17T13:18:27.3172191Z (Reading database ... 50%
+Documentation	Install	2026-12-17T13:18:27.3221294Z (Reading database ... 55%
+Documentation	Install	2026-12-17T13:18:27.4347117Z (Reading database ... 60%
+Documentation	Install	2026-12-17T13:18:27.5086137Z (Reading database ... 65%
+Documentation	Install	2026-12-17T13:18:27.6012141Z (Reading database ... 70%
+Documentation	Install	2026-12-17T13:18:27.7904102Z (Reading database ... 75%
+Documentation	Install	2026-12-17T13:18:27.9075677Z (Reading database ... 80%
+Documentation	Install	2026-12-17T13:18:28.0199785Z (Reading database ... 85%
+Documentation	Install	2026-12-17T13:18:28.0992457Z (Reading database ... 90%
+Documentation	Install	2026-12-17T13:18:28.2035341Z (Reading database ... 95%
+Documentation	Install	2026-12-17T13:18:28.2036593Z (Reading database ... 100%
+Documentation	Install	2026-12-17T13:18:28.2037975Z (Reading database ... 217194 files and directories currently installed.)
+Documentation	Install	2026-12-17T13:18:28.2091674Z Preparing to unpack .../libfmt9_9.1.0+ds1-2_amd64.deb ...
+Documentation	Install	2026-12-17T13:18:28.2142158Z Unpacking libfmt9:amd64 (9.1.0+ds1-2) ...
+Documentation	Install	2026-12-17T13:18:28.2418182Z Selecting previously unselected package libxapian30:amd64.
+Documentation	Install	2026-12-17T13:18:28.2571985Z Preparing to unpack .../libxapian30_1.4.22-1build1_amd64.deb ...
+Documentation	Install	2026-12-17T13:18:28.2583742Z Unpacking libxapian30:amd64 (1.4.22-1build1) ...
+Documentation	Install	2026-12-17T13:18:28.2939991Z Selecting previously unselected package doxygen.
+Documentation	Install	2026-12-17T13:18:28.3095932Z Preparing to unpack .../doxygen_1.9.8+ds-2ubuntu0.1_amd64.deb ...
+Documentation	Install	2026-12-17T13:18:28.3104152Z Unpacking doxygen (1.9.8+ds-2ubuntu0.1) ...
+Documentation	Install	2026-12-17T13:18:28.4481016Z Setting up libxapian30:amd64 (1.4.22-1build1) ...
+Documentation	Install	2026-12-17T13:18:28.4512309Z Setting up libfmt9:amd64 (9.1.0+ds1-2) ...
+Documentation	Install	2026-12-17T13:18:28.4534018Z Setting up doxygen (1.9.8+ds-2ubuntu0.1) ...
+Documentation	Install	2026-12-17T13:18:28.4559904Z Processing triggers for man-db (2.12.0-4build2) ...
+Documentation	Install	2026-12-17T13:18:28.4582748Z Not building database; man-db/auto-update is not 'true'.
+Documentation	Install	2026-12-17T13:18:28.4597132Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+Documentation	Install	2026-12-17T13:18:29.2066059Z 
+Documentation	Install	2026-12-17T13:18:29.2067513Z Running kernel seems to be up-to-date.
+Documentation	Install	2026-12-17T13:18:29.2068452Z 
+Documentation	Install	2026-12-17T13:18:29.2068918Z No services need to be restarted.
+Documentation	Install	2026-12-17T13:18:29.2069471Z 
+Documentation	Install	2026-12-17T13:18:29.2069883Z No containers need to be restarted.
+Documentation	Install	2026-12-17T13:18:29.2070419Z 
+Documentation	Install	2026-12-17T13:18:29.2070807Z No user sessions are running outdated binaries.
+Documentation	Install	2026-12-17T13:18:29.2071711Z 
+Documentation	Install	2026-12-17T13:18:29.2072255Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Documentation	Install	2026-12-17T13:18:31.6205995Z Looking in indexes: https://download.pytorch.org/whl/cpu
+Documentation	Install	2026-12-17T13:18:31.7811653Z Collecting torch
+Documentation	Install	2026-12-17T13:18:31.8468506Z   Downloading torch-2.16.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (29 kB)
+Documentation	Install	2026-12-17T13:18:31.8872228Z Collecting filelock (from torch)
+Documentation	Install	2026-12-17T13:18:31.9425818Z   Downloading filelock-4.6.1-py3-none-any.whl.metadata (2.3 kB)
+Documentation	Install	2026-12-17T13:18:31.9633442Z Collecting typing-extensions>=4.15.0 (from torch)
+Documentation	Install	2026-12-17T13:18:31.9674521Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Documentation	Install	2026-12-17T13:18:31.9795274Z Collecting setuptools>=77.0.3 (from torch)
+Documentation	Install	2026-12-17T13:18:31.9845697Z   Downloading setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+Documentation	Install	2026-12-17T13:18:32.0095589Z Collecting sympy>=1.13.3 (from torch)
+Documentation	Install	2026-12-17T13:18:32.0159185Z   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Documentation	Install	2026-12-17T13:18:32.0612387Z Collecting networkx>=2.5.1 (from torch)
+Documentation	Install	2026-12-17T13:18:32.0650752Z   Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Documentation	Install	2026-12-17T13:18:32.0821953Z Collecting jinja2 (from torch)
+Documentation	Install	2026-12-17T13:18:32.0874192Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Documentation	Install	2026-12-17T13:18:32.1119290Z Collecting fsspec>=0.8.5 (from torch)
+Documentation	Install	2026-12-17T13:18:32.1158305Z   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Documentation	Install	2026-12-17T13:18:32.1462562Z Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch)
+Documentation	Install	2026-12-17T13:18:32.1513259Z   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Documentation	Install	2026-12-17T13:18:32.1764528Z Collecting MarkupSafe>=2.0 (from jinja2->torch)
+Documentation	Install	2026-12-17T13:18:32.1814535Z   Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Documentation	Install	2026-12-17T13:18:32.2030713Z Downloading torch-2.16.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl (223.0 MB)
+Documentation	Install	2026-12-17T13:18:34.7576880Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 223.0/223.0 MB 87.6 MB/s  0:00:02
+Documentation	Install	2026-12-17T13:18:34.7628502Z Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Documentation	Install	2026-12-17T13:18:34.7795409Z Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+Documentation	Install	2026-12-17T13:18:34.8041229Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 88.1 MB/s  0:00:00
+Documentation	Install	2026-12-17T13:18:34.8096744Z Downloading setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+Documentation	Install	2026-12-17T13:18:34.8185471Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 162.4 MB/s  0:00:00
+Documentation	Install	2026-12-17T13:18:34.8244003Z Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Documentation	Install	2026-12-17T13:18:34.8713705Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 141.4 MB/s  0:00:00
+Documentation	Install	2026-12-17T13:18:34.8771255Z Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+Documentation	Install	2026-12-17T13:18:34.8856041Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 47.3 MB/s  0:00:00
+Documentation	Install	2026-12-17T13:18:34.9009144Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Documentation	Install	2026-12-17T13:18:34.9083562Z Downloading filelock-4.6.1-py3-none-any.whl (250 kB)
+Documentation	Install	2026-12-17T13:18:34.9162796Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Documentation	Install	2026-12-17T13:18:34.9245477Z Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Documentation	Install	2026-12-17T13:18:35.3587542Z Installing collected packages: mpmath, typing-extensions, sympy, setuptools, networkx, MarkupSafe, fsspec, filelock, jinja2, torch
+Documentation	Install	2026-12-17T13:18:58.9440845Z 
+Documentation	Install	2026-12-17T13:18:58.9460106Z Successfully installed MarkupSafe-3.0.3 filelock-4.6.1 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 setuptools-78.1.0 sympy-1.14.0 torch-2.16.0+cpu typing-extensions-4.16.0
+Documentation	Install	2026-12-17T13:18:59.4250086Z Processing ./.
+Documentation	Install	2026-12-17T13:18:59.4269365Z   Installing build dependencies: started
+Documentation	Install	2026-12-17T13:19:00.1517738Z   Installing build dependencies: finished with status 'done'
+Documentation	Install	2026-12-17T13:19:00.1524269Z   Getting requirements to build wheel: started
+Documentation	Install	2026-12-17T13:19:00.4722633Z   Getting requirements to build wheel: finished with status 'done'
+Documentation	Install	2026-12-17T13:19:00.4732738Z   Preparing metadata (pyproject.toml): started
+Documentation	Install	2026-12-17T13:19:00.8152512Z   Preparing metadata (pyproject.toml): finished with status 'done'
+Documentation	Install	2026-12-17T13:19:01.1050764Z Collecting numpy>=1.22 (from opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.1552628Z   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Documentation	Install	2026-12-17T13:19:01.1899027Z Collecting sphinx>=7 (from opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.1953484Z   Downloading sphinx-9.1.1-py3-none-any.whl.metadata (5.9 kB)
+Documentation	Install	2026-12-17T13:19:01.2128920Z Collecting myst-parser>=3 (from opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.2172157Z   Downloading myst_parser-5.2.0-py3-none-any.whl.metadata (5.6 kB)
+Documentation	Install	2026-12-17T13:19:01.2232434Z Requirement already satisfied: torch>=2.4 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from opendsp==0.9.0) (2.16.0+cpu)
+Documentation	Install	2026-12-17T13:19:01.2367011Z Collecting docutils<0.24,>=0.20 (from myst-parser>=3->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.2405420Z   Downloading docutils-0.23.1-py3-none-any.whl.metadata (15 kB)
+Documentation	Install	2026-12-17T13:19:01.2457931Z Requirement already satisfied: jinja2 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from myst-parser>=3->opendsp==0.9.0) (3.1.6)
+Documentation	Install	2026-12-17T13:19:01.2574545Z Collecting markdown-it-py~=4.2 (from myst-parser>=3->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.2614498Z   Downloading markdown_it_py-4.4.0-py3-none-any.whl.metadata (8.1 kB)
+Documentation	Install	2026-12-17T13:19:01.2769248Z Collecting mdit-py-plugins~=0.7 (from myst-parser>=3->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.2807041Z   Downloading mdit_py_plugins-0.8.0-py3-none-any.whl.metadata (2.9 kB)
+Documentation	Install	2026-12-17T13:19:01.3237395Z Collecting pyyaml (from myst-parser>=3->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.3275812Z   Downloading pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+Documentation	Install	2026-12-17T13:19:01.3405341Z Collecting mdurl~=0.1 (from markdown-it-py~=4.2->myst-parser>=3->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.3445725Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Documentation	Install	2026-12-17T13:19:01.3588244Z Collecting sphinxcontrib-applehelp>=1.0.7 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.3642510Z   Downloading sphinxcontrib_applehelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+Documentation	Install	2026-12-17T13:19:01.3778937Z Collecting sphinxcontrib-devhelp>=1.0.6 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.3815428Z   Downloading sphinxcontrib_devhelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+Documentation	Install	2026-12-17T13:19:01.3928177Z Collecting sphinxcontrib-htmlhelp>=2.0.6 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.3967529Z   Downloading sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl.metadata (2.3 kB)
+Documentation	Install	2026-12-17T13:19:01.4084249Z Collecting sphinxcontrib-jsmath>=1.0.1 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.4132433Z   Downloading sphinxcontrib_jsmath-2.0.0-py3-none-any.whl.metadata (2.6 kB)
+Documentation	Install	2026-12-17T13:19:01.4268440Z Collecting sphinxcontrib-qthelp>=1.0.6 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.4310815Z   Downloading sphinxcontrib_qthelp-2.0.0-py3-none-any.whl.metadata (2.3 kB)
+Documentation	Install	2026-12-17T13:19:01.4436621Z Collecting sphinxcontrib-serializinghtml>=1.1.9 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.4477045Z   Downloading sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl.metadata (2.4 kB)
+Documentation	Install	2026-12-17T13:19:01.4664891Z Collecting Pygments>=2.17 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.4702788Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Documentation	Install	2026-12-17T13:19:01.4751785Z Collecting docutils<0.24,>=0.20 (from myst-parser>=3->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.4789103Z   Downloading docutils-0.22.4-py3-none-any.whl.metadata (15 kB)
+Documentation	Install	2026-12-17T13:19:01.4942109Z Collecting snowballstemmer>=2.2 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.4973796Z   Downloading snowballstemmer-3.2.1-py3-none-any.whl.metadata (8.1 kB)
+Documentation	Install	2026-12-17T13:19:01.5120868Z Collecting babel>=2.13 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.5161531Z   Downloading babel-2.19.0-py3-none-any.whl.metadata (2.6 kB)
+Documentation	Install	2026-12-17T13:19:01.5297591Z Collecting alabaster>=0.7.14 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.5345909Z   Downloading alabaster-1.0.0-py3-none-any.whl.metadata (2.8 kB)
+Documentation	Install	2026-12-17T13:19:01.5464293Z Collecting imagesize>=1.3 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.5511691Z   Downloading imagesize-2.0.1-py3-none-any.whl.metadata (7.0 kB)
+Documentation	Install	2026-12-17T13:19:01.5714581Z Collecting requests>=2.30.0 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.5763646Z   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Documentation	Install	2026-12-17T13:19:01.5876338Z Collecting roman-numerals>=1.0.0 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.5928320Z   Downloading roman_numerals-4.1.0-py3-none-any.whl.metadata (3.3 kB)
+Documentation	Install	2026-12-17T13:19:01.6031670Z Collecting packaging>=23.0 (from sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.6045156Z   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Documentation	Install	2026-12-17T13:19:01.6085410Z Requirement already satisfied: MarkupSafe>=2.0 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from jinja2->myst-parser>=3->opendsp==0.9.0) (3.0.3)
+Documentation	Install	2026-12-17T13:19:01.7369129Z Collecting charset_normalizer<4,>=2 (from requests>=2.30.0->sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.7414417Z   Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Documentation	Install	2026-12-17T13:19:01.7596810Z Collecting idna<4,>=2.5 (from requests>=2.30.0->sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.7638286Z   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Documentation	Install	2026-12-17T13:19:01.7894424Z Collecting urllib3<3,>=1.26 (from requests>=2.30.0->sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.7931886Z   Downloading urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+Documentation	Install	2026-12-17T13:19:01.8132117Z Collecting certifi>=2023.5.7 (from requests>=2.30.0->sphinx>=7->opendsp==0.9.0)
+Documentation	Install	2026-12-17T13:19:01.8168576Z   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Documentation	Install	2026-12-17T13:19:01.8262995Z Requirement already satisfied: filelock in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from torch>=2.4->opendsp==0.9.0) (4.6.1)
+Documentation	Install	2026-12-17T13:19:01.8269262Z Requirement already satisfied: typing-extensions>=4.15.0 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from torch>=2.4->opendsp==0.9.0) (4.16.0)
+Documentation	Install	2026-12-17T13:19:01.8275668Z Requirement already satisfied: setuptools>=77.0.3 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from torch>=2.4->opendsp==0.9.0) (78.1.0)
+Documentation	Install	2026-12-17T13:19:01.8281964Z Requirement already satisfied: sympy>=1.13.3 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from torch>=2.4->opendsp==0.9.0) (1.14.0)
+Documentation	Install	2026-12-17T13:19:01.8288124Z Requirement already satisfied: networkx>=2.5.1 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from torch>=2.4->opendsp==0.9.0) (3.7)
+Documentation	Install	2026-12-17T13:19:01.8295960Z Requirement already satisfied: fsspec>=0.8.5 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from torch>=2.4->opendsp==0.9.0) (2026.9.0)
+Documentation	Install	2026-12-17T13:19:01.8432995Z Requirement already satisfied: mpmath<1.4,>=1.1.0 in /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages (from sympy>=1.13.3->torch>=2.4->opendsp==0.9.0) (1.3.0)
+Documentation	Install	2026-12-17T13:19:01.8528687Z Downloading myst_parser-5.2.0-py3-none-any.whl (103 kB)
+Documentation	Install	2026-12-17T13:19:01.8594831Z Downloading markdown_it_py-4.4.0-py3-none-any.whl (100 kB)
+Documentation	Install	2026-12-17T13:19:01.8657053Z Downloading mdit_py_plugins-0.8.0-py3-none-any.whl (78 kB)
+Documentation	Install	2026-12-17T13:19:01.8715242Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Documentation	Install	2026-12-17T13:19:01.8807188Z Downloading sphinx-9.1.1-py3-none-any.whl (3.9 MB)
+Documentation	Install	2026-12-17T13:19:01.9033974Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 230.7 MB/s  0:00:00
+Documentation	Install	2026-12-17T13:19:01.9073364Z Downloading docutils-0.22.4-py3-none-any.whl (633 kB)
+Documentation	Install	2026-12-17T13:19:01.9126563Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 633.2/633.2 kB 126.3 MB/s  0:00:00
+Documentation	Install	2026-12-17T13:19:01.9163269Z Downloading alabaster-1.0.0-py3-none-any.whl (13 kB)
+Documentation	Install	2026-12-17T13:19:01.9220213Z Downloading babel-2.19.0-py3-none-any.whl (11.0 MB)
+Documentation	Install	2026-12-17T13:19:01.9598551Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.0/11.0 MB 314.7 MB/s  0:00:00
+Documentation	Install	2026-12-17T13:19:01.9634903Z Downloading imagesize-2.0.1-py3-none-any.whl (14 kB)
+Documentation	Install	2026-12-17T13:19:01.9685897Z Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+Documentation	Install	2026-12-17T13:19:02.0213628Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 308.7 MB/s  0:00:00
+Documentation	Install	2026-12-17T13:19:02.0227424Z Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Documentation	Install	2026-12-17T13:19:02.0292008Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Documentation	Install	2026-12-17T13:19:02.0394302Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 150.1 MB/s  0:00:00
+Documentation	Install	2026-12-17T13:19:02.0432219Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Documentation	Install	2026-12-17T13:19:02.0493878Z Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+Documentation	Install	2026-12-17T13:19:02.0567120Z Downloading idna-3.22-py3-none-any.whl (70 kB)
+Documentation	Install	2026-12-17T13:19:02.0618364Z Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+Documentation	Install	2026-12-17T13:19:02.0690630Z Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Documentation	Install	2026-12-17T13:19:02.0741679Z Downloading roman_numerals-4.1.0-py3-none-any.whl (7.7 kB)
+Documentation	Install	2026-12-17T13:19:02.0809855Z Downloading snowballstemmer-3.2.1-py3-none-any.whl (115 kB)
+Documentation	Install	2026-12-17T13:19:02.0877744Z Downloading sphinxcontrib_applehelp-2.0.0-py3-none-any.whl (119 kB)
+Documentation	Install	2026-12-17T13:19:02.0942503Z Downloading sphinxcontrib_devhelp-2.0.0-py3-none-any.whl (82 kB)
+Documentation	Install	2026-12-17T13:19:02.1020032Z Downloading sphinxcontrib_htmlhelp-2.1.0-py3-none-any.whl (98 kB)
+Documentation	Install	2026-12-17T13:19:02.1085780Z Downloading sphinxcontrib_jsmath-2.0.0-py3-none-any.whl (78 kB)
+Documentation	Install	2026-12-17T13:19:02.1159693Z Downloading sphinxcontrib_qthelp-2.0.0-py3-none-any.whl (88 kB)
+Documentation	Install	2026-12-17T13:19:02.1230206Z Downloading sphinxcontrib_serializinghtml-2.0.0-py3-none-any.whl (92 kB)
+Documentation	Install	2026-12-17T13:19:02.1295781Z Downloading pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (848 kB)
+Documentation	Install	2026-12-17T13:19:02.1362603Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 848.8/848.8 kB 169.2 MB/s  0:00:00
+Documentation	Install	2026-12-17T13:19:02.2411990Z Building wheels for collected packages: opendsp
+Documentation	Install	2026-12-17T13:19:02.2422047Z   Building wheel for opendsp (pyproject.toml): started
+Documentation	Install	2026-12-17T13:20:02.7949157Z   Building wheel for opendsp (pyproject.toml): still running...
+Documentation	Install	2026-12-17T13:20:22.4361927Z   Building wheel for opendsp (pyproject.toml): finished with status 'done'
+Documentation	Install	2026-12-17T13:20:22.4375947Z   Created wheel for opendsp: filename=opendsp-0.9.0-cp312-cp312-linux_x86_64.whl size=777916 sha256=7ab13bbc343ea8186cb1efed78b2f2466f287a3d19fcf7f0bf595ff1fc8d1261
+Documentation	Install	2026-12-17T13:20:22.4378284Z   Stored in directory: /tmp/pip-ephem-wheel-cache-2jb_bckm/wheels/f3/c7/54/3ed87e23c841cb0255b0e673a9e18b466776931aaf60a55530
+Documentation	Install	2026-12-17T13:20:22.4412026Z Successfully built opendsp
+Documentation	Install	2026-12-17T13:20:22.5171447Z Installing collected packages: urllib3, sphinxcontrib-serializinghtml, sphinxcontrib-qthelp, sphinxcontrib-jsmath, sphinxcontrib-htmlhelp, sphinxcontrib-devhelp, sphinxcontrib-applehelp, snowballstemmer, roman-numerals, pyyaml, Pygments, packaging, numpy, mdurl, imagesize, idna, docutils, charset_normalizer, certifi, babel, alabaster, requests, opendsp, markdown-it-py, sphinx, mdit-py-plugins, myst-parser
+Documentation	Install	2026-12-17T13:20:27.9514476Z 
+Documentation	Install	2026-12-17T13:20:27.9552740Z Successfully installed Pygments-2.21.0 alabaster-1.0.0 babel-2.19.0 certifi-2026.11.20 charset_normalizer-3.5.3 docutils-0.22.4 idna-3.22 imagesize-2.0.1 markdown-it-py-4.4.0 mdit-py-plugins-0.8.0 mdurl-0.1.2 myst-parser-5.2.0 numpy-2.5.5 opendsp-0.9.0 packaging-26.4 pyyaml-6.0.5 requests-2.34.2 roman-numerals-4.1.0 snowballstemmer-3.2.1 sphinx-9.1.1 sphinxcontrib-applehelp-2.0.0 sphinxcontrib-devhelp-2.0.0 sphinxcontrib-htmlhelp-2.1.0 sphinxcontrib-jsmath-2.0.0 sphinxcontrib-qthelp-2.0.0 sphinxcontrib-serializinghtml-2.0.0 urllib3-2.8.1
+Documentation	Install	2026-12-17T13:20:27.9564075Z 
+Documentation	Install	2026-12-17T13:20:27.9564647Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+Documentation	Install	2026-12-17T13:20:27.9565843Z [notice] To update, run: pip install --upgrade pip
+Documentation	Documented modules import	﻿2026-12-17T13:20:28.1068524Z ##[group]Run python -c "import torch, opendsp, opendsp.torch, opendsp.torch.nn; print('torch', torch.__version__, 'opendsp', opendsp.__version__)"
+Documentation	Documented modules import	2026-12-17T13:20:28.1069880Z ^[[36;1mpython -c "import torch, opendsp, opendsp.torch, opendsp.torch.nn; print('torch', torch.__version__, 'opendsp', opendsp.__version__)"^[[0m
+Documentation	Documented modules import	2026-12-17T13:20:28.1117415Z shell: /usr/bin/bash -e {0}
+Documentation	Documented modules import	2026-12-17T13:20:28.1117758Z env:
+Documentation	Documented modules import	2026-12-17T13:20:28.1118125Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Documented modules import	2026-12-17T13:20:28.1118745Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Documentation	Documented modules import	2026-12-17T13:20:28.1119383Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Documented modules import	2026-12-17T13:20:28.1119928Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Documented modules import	2026-12-17T13:20:28.1120478Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Documented modules import	2026-12-17T13:20:28.1121044Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Documentation	Documented modules import	2026-12-17T13:20:28.1121767Z ##[endgroup]
+Documentation	Documented modules import	2026-12-17T13:20:29.7975544Z torch 2.16.0+cpu opendsp 0.9.0
+Documentation	Sphinx (warnings are errors)	﻿2026-12-17T13:20:30.0535377Z ##[group]Run python -m sphinx -W --keep-going -b html docs build/docs
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.0536046Z ^[[36;1mpython -m sphinx -W --keep-going -b html docs build/docs^[[0m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.0580771Z shell: /usr/bin/bash -e {0}
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.0581297Z env:
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.0581670Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.0582303Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.0582917Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.0583690Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.0584248Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.0584802Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.0585260Z ##[endgroup]
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.2463361Z ^[[01mRunning Sphinx v9.1.1^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.2473017Z ^[[01mloading translations [en]... ^[[39;49;00mdone
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.6061804Z ^[[01mmaking output directory... ^[[39;49;00mdone
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.6282981Z ^[[01mmyst v5.2.0:^[[39;49;00m MdParserConfig(commonmark_only=False, gfm_only=False, enable_extensions={'dollarmath', 'amsmath', 'colon_fence'}, disable_syntax=[], all_links_external=False, links_external_new_tab=False, url_schemes=('http', 'https', 'mailto', 'ftp'), ref_domains=None, fence_as_directive=set(), number_code_blocks=[], title_to_header=False, heading_anchors=3, heading_slug_func=None, heading_anchors_html_ids=True, html_meta={}, footnote_sort=True, footnote_transition=True, words_per_minute=200, substitutions={}, linkify_fuzzy_links=True, dmath_allow_labels=True, dmath_allow_space=True, dmath_allow_digits=True, dmath_double_inline=False, update_mathjax=True, mathjax_classes='tex2jax_process|mathjax_process|math|output_area', enable_checkboxes=False, strikethrough_single_tilde=False, colon_fence_exact_match=False, suppress_warnings=[], highlight_code_blocks=True)
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.6289968Z ^[[01mbuilding [mo]: ^[[39;49;00mtargets for 0 po files that are out of date
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.6291332Z ^[[01mwriting output... ^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.6301033Z ^[[01mbuilding [html]: ^[[39;49;00mtargets for 73 source files that are out of date
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.6401762Z ^[[01mupdating environment: ^[[39;49;00m[new config] 73 added, 0 changed, 0 removed
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:30.6721934Z ^[[2K^[[01mreading sources... ^[[39;49;00m[  1%] ^[[35mapi/cpp^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.4793421Z ^[[2K^[[01mreading sources... ^[[39;49;00m[  3%] ^[[35mapi/python^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.4896875Z ^[[2K^[[01mreading sources... ^[[39;49;00m[  4%] ^[[35marchitecture/adr/0001-cpp20-core-with-python-bindings^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.4986535Z ^[[2K^[[01mreading sources... ^[[39;49;00m[  5%] ^[[35marchitecture/adr/0002-interleaved-complex-layout^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.5089541Z ^[[2K^[[01mreading sources... ^[[39;49;00m[  7%] ^[[35marchitecture/adr/0003-plan-execute-split^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.5213857Z ^[[2K^[[01mreading sources... ^[[39;49;00m[  8%] ^[[35marchitecture/adr/0004-numerical-conventions^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.5296229Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 10%] ^[[35marchitecture/adr/0005-defer-backend-abstraction^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.5384144Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 11%] ^[[35marchitecture/adr/0006-radix2-traversal-variants^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.5468599Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 12%] ^[[35marchitecture/adr/0007-real-fft-packing-and-in-place-mode^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.5570861Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 14%] ^[[35marchitecture/adr/0008-filter-design-in-zpk-and-sections^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.5652538Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 15%] ^[[35marchitecture/adr/0009-stateful-filters-for-streaming^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.5748675Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 16%] ^[[35marchitecture/adr/0010-any-length-fft-and-workspaces^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.5842978Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 18%] ^[[35marchitecture/adr/0011-streaming-primitives^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.6015956Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 19%] ^[[35marchitecture/adr/0012-simd-kernels-bit-identical-dispatch^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.6180257Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 21%] ^[[35marchitecture/adr/0013-thread-parallelism^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.6368282Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 22%] ^[[35marchitecture/adr/0014-cuda-backend-and-backend-interface^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.6539322Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 23%] ^[[35marchitecture/adr/0015-processing-graph^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.6738466Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 25%] ^[[35marchitecture/adr/0016-measured-cost-models^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.8278931Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 26%] ^[[35marchitecture/adr/0017-metal-and-jetson^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.8559257Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 27%] ^[[35marchitecture/adr/0018-row-views-and-batch-processing^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.8870339Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 29%] ^[[35marchitecture/adr/0019-pytorch-integration^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:33.9171980Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 30%] ^[[35marchitecture/overview^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:34.0676914Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 32%] ^[[35maudit/issue-registry^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:34.5671568Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 33%] ^[[35maudit/phase9-architecture-audit^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:34.6303107Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 34%] ^[[35maudit/phase9-memory-safety^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:34.7705025Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 36%] ^[[35maudit/phase9-numerical-validation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.1023092Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 37%] ^[[35maudit/phase9-performance-validation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.1845407Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 38%] ^[[35maudit/phase9-platform-validation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.3557089Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 40%] ^[[35maudit/phase9-research-validation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.4958336Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 41%] ^[[35maudit/phase9.7-ci-resolution^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.7476862Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 42%] ^[[35mguide/arrays^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.7647589Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 44%] ^[[35mguide/backends^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.7873008Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 45%] ^[[35mguide/edge-hardware^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.7966816Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 47%] ^[[35mguide/graph^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.8128240Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 48%] ^[[35mguide/installation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.8190178Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 49%] ^[[35mguide/jetson^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.8483283Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 51%] ^[[35mguide/memory^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.8548829Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 52%] ^[[35mguide/quickstart^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.9333686Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 53%] ^[[35mguide/torch^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.9395577Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 55%] ^[[35mindex^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:35.9995362Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 56%] ^[[35mmath/differentiable-dsp^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.0359861Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 58%] ^[[35mmath/operator-costs^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.0602478Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 59%] ^[[35mmathematics/adaptive-filters^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.0850273Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 60%] ^[[35mmathematics/audio-features^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.1055572Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 62%] ^[[35mmathematics/convolution^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.1223149Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 63%] ^[[35mmathematics/dct-hilbert-goertzel^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.1703061Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 64%] ^[[35mmathematics/dft-and-fft^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.2078589Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 66%] ^[[35mmathematics/digital-filters^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.2337539Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 67%] ^[[35mmathematics/fft-any-length^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.2695928Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 68%] ^[[35mmathematics/gpu-fft^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.3125490Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 70%] ^[[35mmathematics/processing-graph^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.3287197Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 71%] ^[[35mmathematics/real-fft^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.3412599Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 73%] ^[[35mmathematics/signal-generation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.3773845Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 74%] ^[[35mmathematics/simd-and-parallel-execution^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.3957034Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 75%] ^[[35mmathematics/spectral-estimation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.4143010Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 77%] ^[[35mmathematics/stft^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.4297045Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 78%] ^[[35mmathematics/streaming^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.4438629Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 79%] ^[[35mmathematics/windows^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.5177838Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 81%] ^[[35mperformance/audit-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.5998321Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 82%] ^[[35mperformance/phase1-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:36.9286268Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 84%] ^[[35mperformance/phase2-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:37.0189833Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 85%] ^[[35mperformance/phase3-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:37.1760600Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 86%] ^[[35mperformance/phase4-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:37.2470855Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 88%] ^[[35mperformance/phase5-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:37.2756188Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 89%] ^[[35mperformance/phase6-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:37.3878654Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 90%] ^[[35mperformance/phase7-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:37.7673697Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 92%] ^[[35mperformance/phase8-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:37.8767094Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 93%] ^[[35mphase9-final-validation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.0023044Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 95%] ^[[35mphase9-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.0251942Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 96%] ^[[35mpolicy/api-stability^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.0538925Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 97%] ^[[35mresearch/ai-integration^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.0818408Z ^[[2K^[[01mreading sources... ^[[39;49;00m[ 99%] ^[[35mresearch/heterogeneous-placement^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1126631Z ^[[2K^[[01mreading sources... ^[[39;49;00m[100%] ^[[35mresearch/landscape^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1130256Z ^[[01mlooking for now-outdated files... ^[[39;49;00mnone found
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1320566Z ^[[01mpickling environment... ^[[39;49;00mdone
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1322553Z ^[[01mchecking consistency... ^[[39;49;00mdone
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1345351Z ^[[01mpreparing documents... ^[[39;49;00mdone
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1346409Z ^[[01mcopying assets... ^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1355416Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[  8%] ^[[33mperformance/data/phase3_cpp_idle.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1360979Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[ 15%] ^[[33mperformance/data/phase4_decompose_baseline.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1366970Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[ 23%] ^[[33mperformance/data/phase4_kernels.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1372830Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[ 31%] ^[[33mperformance/data/phase4_kernels_blocked.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1378185Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[ 38%] ^[[33mperformance/data/phase4_threads.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1383984Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[ 46%] ^[[33mperformance/data/phase4_filters.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1389495Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[ 54%] ^[[33mperformance/data/phase2_cpp_misc.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1395217Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[ 62%] ^[[33mperformance/data/phase4_latency.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1400736Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[ 69%] ^[[33mperformance/data/phase4_python_fft.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1406479Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[ 77%] ^[[33mperformance/data/phase1_python_fft.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1412372Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[ 85%] ^[[33mperformance/data/phase4_python_compare.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1417802Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[ 92%] ^[[33mperformance/data/phase4_python_workers.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1423477Z ^[[2K^[[01mcopying downloadable files... ^[[39;49;00m[100%] ^[[33mperformance/data/phase4_cuda.txt^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1424927Z ^[[01mcopying static files... ^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1483040Z Writing evaluated template result to /home/runner/work/OpenDSP/OpenDSP/build/docs/_static/language_data.js
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1536730Z Writing evaluated template result to /home/runner/work/OpenDSP/OpenDSP/build/docs/_static/documentation_options.js
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1573769Z Writing evaluated template result to /home/runner/work/OpenDSP/OpenDSP/build/docs/_static/basic.css
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1779287Z Writing evaluated template result to /home/runner/work/OpenDSP/OpenDSP/build/docs/_static/alabaster.css
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1788424Z ^[[01mcopying static files: ^[[39;49;00mdone
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1789656Z ^[[01mcopying extra files... ^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1790825Z ^[[01mcopying extra files: ^[[39;49;00mdone
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.1791976Z ^[[01mcopying assets: ^[[39;49;00mdone
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.3039336Z ^[[2K^[[01mwriting output... ^[[39;49;00m[  1%] ^[[32mapi/cpp^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.7193539Z ^[[2K^[[01mwriting output... ^[[39;49;00m[  3%] ^[[32mapi/python^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.7392918Z ^[[2K^[[01mwriting output... ^[[39;49;00m[  4%] ^[[32marchitecture/adr/0001-cpp20-core-with-python-bindings^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.7595537Z ^[[2K^[[01mwriting output... ^[[39;49;00m[  5%] ^[[32marchitecture/adr/0002-interleaved-complex-layout^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.7808830Z ^[[2K^[[01mwriting output... ^[[39;49;00m[  7%] ^[[32marchitecture/adr/0003-plan-execute-split^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.8039817Z ^[[2K^[[01mwriting output... ^[[39;49;00m[  8%] ^[[32marchitecture/adr/0004-numerical-conventions^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.8221034Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 10%] ^[[32marchitecture/adr/0005-defer-backend-abstraction^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.8421980Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 11%] ^[[32marchitecture/adr/0006-radix2-traversal-variants^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.8606706Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 12%] ^[[32marchitecture/adr/0007-real-fft-packing-and-in-place-mode^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.8808587Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 14%] ^[[32marchitecture/adr/0008-filter-design-in-zpk-and-sections^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.8993991Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 15%] ^[[32marchitecture/adr/0009-stateful-filters-for-streaming^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.9198197Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 16%] ^[[32marchitecture/adr/0010-any-length-fft-and-workspaces^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.9393767Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 18%] ^[[32marchitecture/adr/0011-streaming-primitives^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:38.9744869Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 19%] ^[[32marchitecture/adr/0012-simd-kernels-bit-identical-dispatch^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.0000090Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 21%] ^[[32marchitecture/adr/0013-thread-parallelism^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.0266566Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 22%] ^[[32marchitecture/adr/0014-cuda-backend-and-backend-interface^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.0547876Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 23%] ^[[32marchitecture/adr/0015-processing-graph^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.0825783Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 25%] ^[[32marchitecture/adr/0016-measured-cost-models^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.1097001Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 26%] ^[[32marchitecture/adr/0017-metal-and-jetson^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.1493069Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 27%] ^[[32marchitecture/adr/0018-row-views-and-batch-processing^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.1916928Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 29%] ^[[32marchitecture/adr/0019-pytorch-integration^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.2354191Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 30%] ^[[32marchitecture/overview^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.3466415Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 32%] ^[[32maudit/issue-registry^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.5863295Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 33%] ^[[32maudit/phase9-architecture-audit^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.6524203Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 34%] ^[[32maudit/phase9-memory-safety^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.7718021Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 36%] ^[[32maudit/phase9-numerical-validation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.8795472Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 37%] ^[[32maudit/phase9-performance-validation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:39.9543798Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 38%] ^[[32maudit/phase9-platform-validation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.0867255Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 40%] ^[[32maudit/phase9-research-validation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.1889577Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 41%] ^[[32maudit/phase9.7-ci-resolution^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.2443208Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 42%] ^[[32mguide/arrays^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.2776348Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 44%] ^[[32mguide/backends^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.3122369Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 45%] ^[[32mguide/edge-hardware^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.3367269Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 47%] ^[[32mguide/graph^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.3625626Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 48%] ^[[32mguide/installation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.3764287Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 49%] ^[[32mguide/jetson^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.4127174Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 51%] ^[[32mguide/memory^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.4352390Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 52%] ^[[32mguide/quickstart^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.5093910Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 53%] ^[[32mguide/torch^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.5589053Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 55%] ^[[32mindex^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.6183520Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 56%] ^[[32mmath/differentiable-dsp^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.6578197Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 58%] ^[[32mmath/operator-costs^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:40.6921758Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 59%] ^[[32mmathematics/adaptive-filters^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.1913151Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 60%] ^[[32mmathematics/audio-features^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.2274101Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 62%] ^[[32mmathematics/convolution^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.2558013Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 63%] ^[[32mmathematics/dct-hilbert-goertzel^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.3185430Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 64%] ^[[32mmathematics/dft-and-fft^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.3678844Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 66%] ^[[32mmathematics/digital-filters^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.4044582Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 67%] ^[[32mmathematics/fft-any-length^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.4458865Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 68%] ^[[32mmathematics/gpu-fft^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.4918904Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 70%] ^[[32mmathematics/processing-graph^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.5187656Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 71%] ^[[32mmathematics/real-fft^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.5421952Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 73%] ^[[32mmathematics/signal-generation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.5869043Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 74%] ^[[32mmathematics/simd-and-parallel-execution^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.6165274Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 75%] ^[[32mmathematics/spectral-estimation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.6453965Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 77%] ^[[32mmathematics/stft^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.6739343Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 78%] ^[[32mmathematics/streaming^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.6989317Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 79%] ^[[32mmathematics/windows^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.7741861Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 81%] ^[[32mperformance/audit-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.8463472Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 82%] ^[[32mperformance/phase1-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:41.9241364Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 84%] ^[[32mperformance/phase2-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.0073493Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 85%] ^[[32mperformance/phase3-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.1092224Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 86%] ^[[32mperformance/phase4-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.1658241Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 88%] ^[[32mperformance/phase5-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.1990322Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 89%] ^[[32mperformance/phase6-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.2884333Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 90%] ^[[32mperformance/phase7-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.3729827Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 92%] ^[[32mperformance/phase8-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.4724604Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 93%] ^[[32mphase9-final-validation^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.5748716Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 95%] ^[[32mphase9-report^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.6043212Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 96%] ^[[32mpolicy/api-stability^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.6438462Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 97%] ^[[32mresearch/ai-integration^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.6810608Z ^[[2K^[[01mwriting output... ^[[39;49;00m[ 99%] ^[[32mresearch/heterogeneous-placement^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.7260522Z ^[[2K^[[01mwriting output... ^[[39;49;00m[100%] ^[[32mresearch/landscape^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.7686436Z ^[[01mgenerating indices... ^[[39;49;00mgenindex py-modindex done
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.7824101Z ^[[01mwriting additional pages... ^[[39;49;00msearch done
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.8047089Z ^[[01mdumping search index in English (code: en)... ^[[39;49;00mdone
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.8069515Z ^[[01mdumping object inventory... ^[[39;49;00mdone
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.8070521Z ^[[01mbuild succeeded.^[[39;49;00m
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.8071552Z 
+Documentation	Sphinx (warnings are errors)	2026-12-17T13:20:42.8072056Z The HTML pages are in build/docs.
+Documentation	Doxygen	﻿2026-12-17T13:20:43.6353146Z ##[group]Run doxygen --version
+Documentation	Doxygen	2026-12-17T13:20:43.6353528Z ^[[36;1mdoxygen --version^[[0m
+Documentation	Doxygen	2026-12-17T13:20:43.6353822Z ^[[36;1mdoxygen Doxyfile^[[0m
+Documentation	Doxygen	2026-12-17T13:20:43.6354147Z ^[[36;1mif [ -s build/doxygen/warnings.txt ]; then^[[0m
+Documentation	Doxygen	2026-12-17T13:20:43.6354653Z ^[[36;1m  echo "Doxygen warnings: $(wc -l < build/doxygen/warnings.txt) lines"^[[0m
+Documentation	Doxygen	2026-12-17T13:20:43.6355145Z ^[[36;1m  cat build/doxygen/warnings.txt^[[0m
+Documentation	Doxygen	2026-12-17T13:20:43.6355462Z ^[[36;1melse^[[0m
+Documentation	Doxygen	2026-12-17T13:20:43.6355720Z ^[[36;1m  echo "Doxygen warnings: none"^[[0m
+Documentation	Doxygen	2026-12-17T13:20:43.6356061Z ^[[36;1mfi^[[0m
+Documentation	Doxygen	2026-12-17T13:20:43.6400006Z shell: /usr/bin/bash -e {0}
+Documentation	Doxygen	2026-12-17T13:20:43.6400298Z env:
+Documentation	Doxygen	2026-12-17T13:20:43.6400613Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Doxygen	2026-12-17T13:20:43.6401402Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Documentation	Doxygen	2026-12-17T13:20:43.6401999Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Doxygen	2026-12-17T13:20:43.6402505Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Doxygen	2026-12-17T13:20:43.6403031Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Documentation	Doxygen	2026-12-17T13:20:43.6403531Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Documentation	Doxygen	2026-12-17T13:20:43.6403951Z ##[endgroup]
+Documentation	Doxygen	2026-12-17T13:20:43.8042877Z 1.9.8
+Documentation	Doxygen	2026-12-17T13:20:44.0149017Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0171900Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0172649Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0173367Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0207528Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0215098Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0215803Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0252911Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0259632Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0260388Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0294391Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0300211Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0303121Z sh: 1: dot: not found
+Documentation	Doxygen	2026-12-17T13:20:44.0427885Z Doxygen warnings: 240 lines
+Documentation	Doxygen	2026-12-17T13:20:44.0440136Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/aligned_allocator.hpp:24: warning: Compound opendsp::AlignedAllocator::rebind is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0443077Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/tuning/fft_cost_model.hpp:30: warning: Compound opendsp::FftChoice is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0452664Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/tuning/fft_cost_model.hpp:36: warning: Compound opendsp::FftCostModel is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0454996Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/tuning/fft_cost_model.hpp:38: warning: Compound opendsp::FftCostModel::Options is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0457060Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:69: warning: Compound opendsp::Graph is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0459060Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:74: warning: Compound opendsp::Graph::StepProfile is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0460979Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/rows.hpp:30: warning: Compound opendsp::RowView is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0462898Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/stft.hpp:36: warning: Compound opendsp::Stft is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0464533Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:154: warning: Compound opendsp::audio::PitchTrack is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0466283Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:40: warning: Compound opendsp::audio::SpectrogramOptions is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0467966Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:30: warning: Compound opendsp::cuda::DeviceInfo is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0468985Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/design.hpp:68: warning: Compound opendsp::design::IirSpec is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0470044Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/aligned_allocator.hpp:51: warning: Member AlignedVector (typedef) of namespace opendsp is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0471716Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/types.hpp:13: warning: Member Complex (typedef) of namespace opendsp is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0472738Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/types.hpp:15: warning: Member Direction (enumeration) of namespace opendsp is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0473835Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/mathematics/convolution.hpp:10: warning: Member ConvolutionMethod (enumeration) of namespace opendsp is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0475020Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/tuning/fft_cost_model.hpp:18: warning: Member FftExecutor (enumeration) of namespace opendsp is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0476359Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/fft.hpp:162: warning: Member ifft(std::span< const Complex< T > > in, Normalization norm=Normalization::backward) (function) of namespace opendsp is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0477740Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/aligned_allocator.hpp:21: warning: Member value_type (typedef) of class opendsp::AlignedAllocator is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0479125Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/aligned_allocator.hpp:31: warning: Member AlignedAllocator(const AlignedAllocator< U, Alignment > &) noexcept (function) of class opendsp::AlignedAllocator is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0480776Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/aligned_allocator.hpp:33: warning: Member allocate(std::size_t count) (function) of class opendsp::AlignedAllocator is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0482518Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/aligned_allocator.hpp:40: warning: Member deallocate(T *ptr, std::size_t) noexcept (function) of class opendsp::AlignedAllocator is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0484065Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/aligned_allocator.hpp:45: warning: Member operator==(const AlignedAllocator &, const AlignedAllocator< U, Alignment > &) noexcept (friend) of class opendsp::AlignedAllocator is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0485519Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/aligned_allocator.hpp:25: warning: Member other (typedef) of struct opendsp::AlignedAllocator::rebind is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0486699Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/dct.hpp:29: warning: Member DctPlan(std::size_t size) (function) of class opendsp::DctPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0487838Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/dct.hpp:31: warning: Member size() const noexcept (function) of class opendsp::DctPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0489230Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/dct.hpp:37: warning: Member forward(std::span< const T > in, std::span< T > out, Normalization norm=Normalization::backward) const (function) of class opendsp::DctPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0490857Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/dct.hpp:40: warning: Member inverse(std::span< const T > in, std::span< T > out, Normalization norm=Normalization::backward) const (function) of class opendsp::DctPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0492477Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/tuning/fft_cost_model.hpp:31: warning: Member executor (variable) of struct opendsp::FftChoice is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0493612Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/tuning/fft_cost_model.hpp:33: warning: Member predicted_ns (variable) of struct opendsp::FftChoice is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0494840Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/tuning/fft_cost_model.hpp:62: warning: Member calibration_seconds() const noexcept (function) of class opendsp::FftCostModel is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0496105Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/tuning/fft_cost_model.hpp:48: warning: Member calibrate() (function) of class opendsp::FftCostModel is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0497496Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/tuning/fft_cost_model.hpp:66: warning: Member deserialize(const std::string &text) (function) of class opendsp::FftCostModel is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0498863Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/fft_filter.hpp:27: warning: Member FftFirFilter(std::span< const T > taps, std::size_t block_size) (function) of class opendsp::FftFirFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0500237Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/fft_filter.hpp:29: warning: Member block_size() const noexcept (function) of class opendsp::FftFirFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0501699Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/fft_filter.hpp:30: warning: Member fft_size() const noexcept (function) of class opendsp::FftFirFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0502952Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/fft_filter.hpp:31: warning: Member taps() const noexcept (function) of class opendsp::FftFirFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0504141Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/fft_filter.hpp:35: warning: Member reset() noexcept (function) of class opendsp::FftFirFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0505303Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/fft.hpp:73: warning: Member size() const noexcept (function) of class opendsp::FftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0506586Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/fft.hpp:74: warning: Member traversal() const noexcept (function) of class opendsp::FftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0507785Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/fft.hpp:75: warning: Member algorithm() const noexcept (function) of class opendsp::FftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0509364Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/fft.hpp:89: warning: Member execute(std::span< const Complex< T > > in, std::span< Complex< T > > out, Direction direction, Normalization norm, std::span< Complex< T > > workspace) const (function) of class opendsp::FftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0511525Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/fft.hpp:109: warning: Member execute_inplace(std::span< Complex< T > > data, Direction direction, Normalization norm, std::span< Complex< T > > workspace) const (function) of class opendsp::FftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0513109Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter_bank.hpp:30: warning: Member channels() const noexcept (function) of class opendsp::FilterBank is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0514310Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter_bank.hpp:31: warning: Member channel(std::size_t c) (function) of class opendsp::FilterBank is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0515464Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter_bank.hpp:47: warning: Member reset() noexcept (function) of class opendsp::FilterBank is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0516678Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:51: warning: Member direct_ns(std::size_t taps) const noexcept (function) of struct opendsp::FirCostModel is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0518033Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:52: warning: Member overlap_save_ns(std::size_t taps, std::size_t block) const noexcept (function) of struct opendsp::FirCostModel is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0519455Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:53: warning: Member choose(std::size_t taps, std::size_t block) const noexcept (function) of struct opendsp::FirCostModel is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0520698Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:50: warning: Member direct_base (variable) of struct opendsp::FirCostModel is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0522374Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:50: warning: Member direct_per_tap (variable) of struct opendsp::FirCostModel is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0523533Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:50: warning: Member os_base (variable) of struct opendsp::FirCostModel is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0524596Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:50: warning: Member os_per_point (variable) of struct opendsp::FirCostModel is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0525888Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter.hpp:31: warning: Member FirFilter(std::span< const T > taps, SimdLevel simd=SimdLevel::automatic) (function) of class opendsp::FirFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0527272Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter.hpp:33: warning: Member process(std::span< const T > in, std::span< T > out) (function) of class opendsp::FirFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0528471Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter.hpp:34: warning: Member reset() noexcept (function) of class opendsp::FirFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0529607Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter.hpp:35: warning: Member taps() const noexcept (function) of class opendsp::FirFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0530977Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:80: warning: Member Graph(std::size_t block_size) (function) of class opendsp::Graph is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0532349Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:82: warning: Member Graph(Graph &&) noexcept (function) of class opendsp::Graph is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0533465Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:83: warning: Member operator=(Graph &&) noexcept (function) of class opendsp::Graph is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0534601Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:87: warning: Member block_size() const noexcept (function) of class opendsp::Graph is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0535908Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:94: warning: Member add_fir(Node in, std::span< const T > taps, FirMethod method=FirMethod::automatic) (function) of class opendsp::Graph is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0537213Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:119: warning: Member compiled() const noexcept (function) of class opendsp::Graph is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0538317Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:137: warning: Member profile() const (function) of class opendsp::Graph is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0539398Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:138: warning: Member clear_profile() noexcept (function) of class opendsp::Graph is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0540544Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/graph/graph.hpp:76: warning: Member calls (variable) of struct opendsp::Graph::StepProfile is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0541978Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter.hpp:87: warning: Member IirFilter(std::span< const T > b, std::span< const T > a) (function) of class opendsp::IirFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0543286Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter.hpp:89: warning: Member process(std::span< const T > in, std::span< T > out) (function) of class opendsp::IirFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0544491Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter.hpp:90: warning: Member reset() noexcept (function) of class opendsp::IirFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0545667Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/thread_pool.hpp:27: warning: Member IndexFunction(F &&f) noexcept (function) of class opendsp::IndexFunction is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0547088Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/thread_pool.hpp:31: warning: Member operator()(std::size_t i) const (function) of class opendsp::IndexFunction is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0548527Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/resample.hpp:34: warning: Member PolyphaseResampler(std::size_t up, std::size_t down, std::span< const double > filter) (function) of class opendsp::PolyphaseResampler is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0549939Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/resample.hpp:43: warning: Member reset() noexcept (function) of class opendsp::PolyphaseResampler is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0551411Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/real_fft.hpp:27: warning: Member RealFftPlan(std::size_t size) (function) of class opendsp::RealFftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0552712Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/real_fft.hpp:29: warning: Member size() const noexcept (function) of class opendsp::RealFftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0554229Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/real_fft.hpp:41: warning: Member forward(std::span< const T > in, std::span< Complex< T > > out, Normalization norm, std::span< Complex< T > > workspace) const (function) of class opendsp::RealFftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0556181Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/real_fft.hpp:48: warning: Member inverse(std::span< const Complex< T > > in, std::span< T > out, Normalization norm, std::span< Complex< T > > workspace) const (function) of class opendsp::RealFftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0557594Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/rows.hpp:32: warning: Member element_type (typedef) of class opendsp::RowView is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0558651Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/rows.hpp:64: warning: Member data() const noexcept (function) of class opendsp::RowView is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0559734Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/rows.hpp:65: warning: Member rows() const noexcept (function) of class opendsp::RowView is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0560834Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/rows.hpp:66: warning: Member length() const noexcept (function) of class opendsp::RowView is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0562204Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/rows.hpp:74: warning: Member end_address() const noexcept (function) of class opendsp::RowView is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0563384Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter.hpp:63: warning: Member SosFilter(std::span< const T > sos) (function) of class opendsp::SosFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0564637Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter.hpp:68: warning: Member process(std::span< const T > in, std::span< T > out) (function) of class opendsp::SosFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0565837Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter.hpp:69: warning: Member reset() noexcept (function) of class opendsp::SosFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0566982Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/filter.hpp:70: warning: Member sections() const noexcept (function) of class opendsp::SosFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0568236Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/streaming/ring_buffer.hpp:35: warning: Member SpscRingBuffer(std::size_t capacity) (function) of class opendsp::SpscRingBuffer is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0569537Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/streaming/ring_buffer.hpp:39: warning: Member capacity() const noexcept (function) of class opendsp::SpscRingBuffer is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0570744Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/stft.hpp:42: warning: Member frame_size() const noexcept (function) of class opendsp::Stft is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0572257Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/stft.hpp:43: warning: Member hop() const noexcept (function) of class opendsp::Stft is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0573369Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/transforms/stft.hpp:44: warning: Member bins() const noexcept (function) of class opendsp::Stft is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0574507Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/core/thread_pool.hpp:56: warning: Member size() const noexcept (function) of class opendsp::ThreadPool is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0575842Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:92: warning: Member KalmanFilter(std::size_t states, std::size_t measurements) (function) of class opendsp::adaptive::KalmanFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0577178Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:103: warning: Member predict() (function) of class opendsp::adaptive::KalmanFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0578329Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:100: warning: Member H (variable) of class opendsp::adaptive::KalmanFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0579454Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:100: warning: Member Q (variable) of class opendsp::adaptive::KalmanFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0580692Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:100: warning: Member R (variable) of class opendsp::adaptive::KalmanFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0581936Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:101: warning: Member x (variable) of class opendsp::adaptive::KalmanFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0583051Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:101: warning: Member P (variable) of class opendsp::adaptive::KalmanFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0584184Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:119: warning: Member a (variable) of struct opendsp::adaptive::LevinsonResult is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0585365Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:119: warning: Member reflection (variable) of struct opendsp::adaptive::LevinsonResult is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0586554Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:120: warning: Member error (variable) of struct opendsp::adaptive::LevinsonResult is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0587819Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:23: warning: Member LmsFilter(std::size_t taps, double step) (function) of class opendsp::adaptive::LmsFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0589287Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:24: warning: Member process(std::span< const T > x, std::span< const T > d, std::span< T > y, std::span< T > e) (function) of class opendsp::adaptive::LmsFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0590717Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:25: warning: Member weights() const noexcept (function) of class opendsp::adaptive::LmsFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0592100Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:26: warning: Member reset() noexcept (function) of class opendsp::adaptive::LmsFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0593485Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:39: warning: Member NlmsFilter(std::size_t taps, double step, double regularization=1e-6) (function) of class opendsp::adaptive::NlmsFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0595049Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:40: warning: Member process(std::span< const T > x, std::span< const T > d, std::span< T > y, std::span< T > e) (function) of class opendsp::adaptive::NlmsFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0596609Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:41: warning: Member weights() const noexcept (function) of class opendsp::adaptive::NlmsFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0597856Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:42: warning: Member reset() noexcept (function) of class opendsp::adaptive::NlmsFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0599235Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:72: warning: Member RlsFilter(std::size_t taps, double forgetting=0.999, double delta=1e-2) (function) of class opendsp::adaptive::RlsFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0600795Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:73: warning: Member process(std::span< const T > x, std::span< const T > d, std::span< T > y, std::span< T > e) (function) of class opendsp::adaptive::RlsFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0602338Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:74: warning: Member weights() const noexcept (function) of class opendsp::adaptive::RlsFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0603572Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/adaptive/adaptive.hpp:75: warning: Member reset() noexcept (function) of class opendsp::adaptive::RlsFilter is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0605105Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:94: warning: Member CepstralPlan(std::size_t filters, std::size_t n_coefficients, double top_db=80.0) (function) of class opendsp::audio::CepstralPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0606513Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:96: warning: Member filters() const noexcept (function) of class opendsp::audio::CepstralPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0607773Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:97: warning: Member n_coefficients() const noexcept (function) of class opendsp::audio::CepstralPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0609116Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:98: warning: Member workspace_size(std::size_t frames) const noexcept (function) of class opendsp::audio::CepstralPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0610368Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:155: warning: Member f0 (variable) of struct opendsp::audio::PitchTrack is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0611607Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:156: warning: Member aperiodicity (variable) of struct opendsp::audio::PitchTrack is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0612780Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:41: warning: Member n_fft (variable) of struct opendsp::audio::SpectrogramOptions is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0613928Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:42: warning: Member hop (variable) of struct opendsp::audio::SpectrogramOptions is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0615431Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:70: warning: Member SpectrogramPlan(const SpectrogramOptions &options, std::span< const double > filterbank={}, std::size_t filters=0) (function) of class opendsp::audio::SpectrogramPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0617061Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:74: warning: Member output_size(std::size_t length) const noexcept (function) of class opendsp::audio::SpectrogramPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0619263Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/audio/features.hpp:75: warning: Member workspace_size(std::size_t length) const noexcept (function) of class opendsp::audio::SpectrogramPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0621468Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:121: warning: Member DeviceBuffer(std::size_t size) (function) of class opendsp::cuda::DeviceBuffer is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0623948Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:124: warning: Member DeviceBuffer(DeviceBuffer &&o) noexcept (function) of class opendsp::cuda::DeviceBuffer is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0626129Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:125: warning: Member operator=(DeviceBuffer &&o) noexcept (function) of class opendsp::cuda::DeviceBuffer is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0628360Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:136: warning: Member data() noexcept (function) of class opendsp::cuda::DeviceBuffer is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0630211Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:137: warning: Member data() const noexcept (function) of class opendsp::cuda::DeviceBuffer is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0631788Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:138: warning: Member size() const noexcept (function) of class opendsp::cuda::DeviceBuffer is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0633055Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:75: warning: Member DeviceGuard(int device) (function) of class opendsp::cuda::DeviceGuard is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0634235Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:31: warning: Member name (variable) of struct opendsp::cuda::DeviceInfo is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0635559Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:32: warning: Member compute_major (variable) of struct opendsp::cuda::DeviceInfo is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0636724Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:33: warning: Member compute_minor (variable) of struct opendsp::cuda::DeviceInfo is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0637892Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:34: warning: Member multiprocessors (variable) of struct opendsp::cuda::DeviceInfo is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0639072Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:39: warning: Member runtime_version (variable) of struct opendsp::cuda::DeviceInfo is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0640259Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:187: warning: Member FftPlan(std::size_t size) (function) of class opendsp::cuda::FftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0641680Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:189: warning: Member FftPlan(FftPlan &&) noexcept (function) of class opendsp::cuda::FftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0642936Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:190: warning: Member operator=(FftPlan &&) noexcept (function) of class opendsp::cuda::FftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0644149Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:194: warning: Member size() const noexcept (function) of class opendsp::cuda::FftPlan is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0645396Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:163: warning: Member PinnedBuffer(std::size_t size) (function) of class opendsp::cuda::PinnedBuffer is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0646728Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:166: warning: Member PinnedBuffer(PinnedBuffer &&o) noexcept (function) of class opendsp::cuda::PinnedBuffer is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0648021Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:171: warning: Member span() noexcept (function) of class opendsp::cuda::PinnedBuffer is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0649233Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:172: warning: Member span() const noexcept (function) of class opendsp::cuda::PinnedBuffer is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0650593Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:93: warning: Member Stream(Stream &&other) noexcept (function) of class opendsp::cuda::Stream is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0652135Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/backends/cuda.hpp:94: warning: Member operator=(Stream &&other) noexcept (function) of class opendsp::cuda::Stream is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0653314Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/design.hpp:69: warning: Member family (variable) of struct opendsp::design::IirSpec is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0654394Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/design.hpp:70: warning: Member order (variable) of struct opendsp::design::IirSpec is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0655486Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/design.hpp:71: warning: Member response (variable) of struct opendsp::design::IirSpec is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0656610Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/design.hpp:75: warning: Member sample_rate (variable) of struct opendsp::design::IirSpec is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0657762Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/design.hpp:76: warning: Member passband_ripple_db (variable) of struct opendsp::design::IirSpec is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0658980Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/design.hpp:77: warning: Member stopband_attenuation_db (variable) of struct opendsp::design::IirSpec is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0660299Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/design.hpp:28: warning: Member zeros (variable) of struct opendsp::design::Zpk is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0661605Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/design.hpp:29: warning: Member poles (variable) of struct opendsp::design::Zpk is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0662663Z /home/runner/work/OpenDSP/OpenDSP/include/opendsp/filters/design.hpp:30: warning: Member gain (variable) of struct opendsp::design::Zpk is not documented.
+Documentation	Doxygen	2026-12-17T13:20:44.0663779Z /home/runner/work/OpenDSP/OpenDSP/README.md:23: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/performance/audit-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0664986Z /home/runner/work/OpenDSP/OpenDSP/README.md:27: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/audit/phase9-platform-validation.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0666192Z /home/runner/work/OpenDSP/OpenDSP/README.md:28: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/performance/phase6-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0667346Z /home/runner/work/OpenDSP/OpenDSP/README.md:71: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/guide/edge-hardware.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0668439Z /home/runner/work/OpenDSP/OpenDSP/README.md:92: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/guide/arrays.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0669514Z /home/runner/work/OpenDSP/OpenDSP/README.md:103: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/guide/torch.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0670635Z /home/runner/work/OpenDSP/OpenDSP/README.md:105: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/math/differentiable-dsp.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0671985Z /home/runner/work/OpenDSP/OpenDSP/README.md:123: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/guide/quickstart.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0673107Z /home/runner/work/OpenDSP/OpenDSP/README.md:134: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/guide/installation.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0674207Z /home/runner/work/OpenDSP/OpenDSP/README.md:141: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/guide/memory.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0675524Z /home/runner/work/OpenDSP/OpenDSP/README.md:170: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/audit/phase9-performance-validation.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0676767Z /home/runner/work/OpenDSP/OpenDSP/README.md:186: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/performance/phase4-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0677947Z /home/runner/work/OpenDSP/OpenDSP/README.md:187: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/performance/phase5-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0679057Z /home/runner/work/OpenDSP/OpenDSP/README.md:191: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/index.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0680177Z /home/runner/work/OpenDSP/OpenDSP/README.md:197: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/policy/api-stability.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0681462Z /home/runner/work/OpenDSP/OpenDSP/README.md:198: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/performance/phase1-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0682632Z /home/runner/work/OpenDSP/OpenDSP/README.md:199: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/performance/phase2-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0683805Z /home/runner/work/OpenDSP/OpenDSP/README.md:199: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/performance/phase3-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0685105Z /home/runner/work/OpenDSP/OpenDSP/README.md:200: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/performance/phase4-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0686270Z /home/runner/work/OpenDSP/OpenDSP/README.md:200: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/performance/phase5-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0687431Z /home/runner/work/OpenDSP/OpenDSP/README.md:201: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/performance/phase6-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0688589Z /home/runner/work/OpenDSP/OpenDSP/README.md:201: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/performance/phase7-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0689778Z /home/runner/work/OpenDSP/OpenDSP/README.md:202: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/performance/phase8-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0690900Z /home/runner/work/OpenDSP/OpenDSP/README.md:202: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/phase9-report.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0692184Z /home/runner/work/OpenDSP/OpenDSP/README.md:205: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/audit/phase9-architecture-audit.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0693424Z /home/runner/work/OpenDSP/OpenDSP/README.md:206: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/audit/phase9-numerical-validation.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0694622Z /home/runner/work/OpenDSP/OpenDSP/README.md:207: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/audit/phase9-memory-safety.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0695864Z /home/runner/work/OpenDSP/OpenDSP/README.md:208: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/audit/phase9-performance-validation.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0697107Z /home/runner/work/OpenDSP/OpenDSP/README.md:209: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/audit/phase9-platform-validation.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0698338Z /home/runner/work/OpenDSP/OpenDSP/README.md:210: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/audit/phase9-research-validation.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0699664Z /home/runner/work/OpenDSP/OpenDSP/README.md:211: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/phase9-final-validation.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0700789Z /home/runner/work/OpenDSP/OpenDSP/README.md:212: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/guide/memory.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0701990Z /home/runner/work/OpenDSP/OpenDSP/README.md:213: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/docs/guide/edge-hardware.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0703076Z /home/runner/work/OpenDSP/OpenDSP/README.md:217: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/CONTRIBUTING.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0704144Z /home/runner/work/OpenDSP/OpenDSP/README.md:225: warning: unable to resolve reference to '/home/runner/work/OpenDSP/OpenDSP/THIRD_PARTY_NOTICES.md' for \ref command
+Documentation	Doxygen	2026-12-17T13:20:44.0706013Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_1425d8531666615e7acf0fe05f64d597_dep.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_1425d8531666615e7acf0fe05f64d597_dep.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_1425d8531666615e7acf0fe05f64d597_dep.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0708592Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_21223d7d2fdc1a7a84c2f85eaea7fa25_dep.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_21223d7d2fdc1a7a84c2f85eaea7fa25_dep.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_21223d7d2fdc1a7a84c2f85eaea7fa25_dep.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0711424Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_2fc48b8559a27b1cd80128713c9f276a_dep.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_2fc48b8559a27b1cd80128713c9f276a_dep.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_2fc48b8559a27b1cd80128713c9f276a_dep.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0713981Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_04afcc41f28c2d28d847e069d6d64307_dep.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_04afcc41f28c2d28d847e069d6d64307_dep.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_04afcc41f28c2d28d847e069d6d64307_dep.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0716550Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_3653590ff91e721b9b271ad3d317e245_dep.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_3653590ff91e721b9b271ad3d317e245_dep.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_3653590ff91e721b9b271ad3d317e245_dep.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0719099Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_53e2fc0646861068dbf2f24f4d2dae9b_dep.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_53e2fc0646861068dbf2f24f4d2dae9b_dep.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_53e2fc0646861068dbf2f24f4d2dae9b_dep.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0721734Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_648d7dcc780033b12040d1c6bb65e923_dep.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_648d7dcc780033b12040d1c6bb65e923_dep.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_648d7dcc780033b12040d1c6bb65e923_dep.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0724283Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_8a473fb06a7a908c675cdf057d6b48da_dep.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_8a473fb06a7a908c675cdf057d6b48da_dep.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_8a473fb06a7a908c675cdf057d6b48da_dep.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0726993Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_eb96138fd747dd3fa79d92af76e1a773_dep.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_eb96138fd747dd3fa79d92af76e1a773_dep.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_eb96138fd747dd3fa79d92af76e1a773_dep.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0729576Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_f439397cd6dc6356aeec19f956e702b8_dep.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_f439397cd6dc6356aeec19f956e702b8_dep.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_f439397cd6dc6356aeec19f956e702b8_dep.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0731951Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/graph_legend.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/graph_legend.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/graph_legend.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0734217Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_f68b6a31b4082310187680d1117e12b7_dep.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_f68b6a31b4082310187680d1117e12b7_dep.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_f68b6a31b4082310187680d1117e12b7_dep.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0736876Z /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_f4a37bcc56f0c7a6d7851b81b9924a8b_dep.dot:1: error: Problems running dot: exit code=127, command='dot', arguments='"/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_f4a37bcc56f0c7a6d7851b81b9924a8b_dep.dot" -Tpng -o "/home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_f4a37bcc56f0c7a6d7851b81b9924a8b_dep.png"'
+Documentation	Doxygen	2026-12-17T13:20:44.0738708Z error: problems opening map file /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_04afcc41f28c2d28d847e069d6d64307_dep.map for inclusion in the docs!
+Documentation	Doxygen	2026-12-17T13:20:44.0739478Z If you installed Graphviz/dot after a previous failing run, 
+Documentation	Doxygen	2026-12-17T13:20:44.0739867Z try deleting the output directory and rerun doxygen.
+Documentation	Doxygen	2026-12-17T13:20:44.0740582Z error: problems opening map file /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_1425d8531666615e7acf0fe05f64d597_dep.map for inclusion in the docs!
+Documentation	Doxygen	2026-12-17T13:20:44.0741419Z If you installed Graphviz/dot after a previous failing run, 
+Documentation	Doxygen	2026-12-17T13:20:44.0741790Z try deleting the output directory and rerun doxygen.
+Documentation	Doxygen	2026-12-17T13:20:44.0742499Z error: problems opening map file /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_21223d7d2fdc1a7a84c2f85eaea7fa25_dep.map for inclusion in the docs!
+Documentation	Doxygen	2026-12-17T13:20:44.0743251Z If you installed Graphviz/dot after a previous failing run, 
+Documentation	Doxygen	2026-12-17T13:20:44.0743635Z try deleting the output directory and rerun doxygen.
+Documentation	Doxygen	2026-12-17T13:20:44.0744347Z error: problems opening map file /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_2fc48b8559a27b1cd80128713c9f276a_dep.map for inclusion in the docs!
+Documentation	Doxygen	2026-12-17T13:20:44.0745075Z If you installed Graphviz/dot after a previous failing run, 
+Documentation	Doxygen	2026-12-17T13:20:44.0745441Z try deleting the output directory and rerun doxygen.
+Documentation	Doxygen	2026-12-17T13:20:44.0746141Z error: problems opening map file /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_3653590ff91e721b9b271ad3d317e245_dep.map for inclusion in the docs!
+Documentation	Doxygen	2026-12-17T13:20:44.0746868Z If you installed Graphviz/dot after a previous failing run, 
+Documentation	Doxygen	2026-12-17T13:20:44.0747235Z try deleting the output directory and rerun doxygen.
+Documentation	Doxygen	2026-12-17T13:20:44.0747937Z error: problems opening map file /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_53e2fc0646861068dbf2f24f4d2dae9b_dep.map for inclusion in the docs!
+Documentation	Doxygen	2026-12-17T13:20:44.0748805Z If you installed Graphviz/dot after a previous failing run, 
+Documentation	Doxygen	2026-12-17T13:20:44.0749173Z try deleting the output directory and rerun doxygen.
+Documentation	Doxygen	2026-12-17T13:20:44.0749876Z error: problems opening map file /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_648d7dcc780033b12040d1c6bb65e923_dep.map for inclusion in the docs!
+Documentation	Doxygen	2026-12-17T13:20:44.0750604Z If you installed Graphviz/dot after a previous failing run, 
+Documentation	Doxygen	2026-12-17T13:20:44.0751011Z try deleting the output directory and rerun doxygen.
+Documentation	Doxygen	2026-12-17T13:20:44.0751816Z error: problems opening map file /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_8a473fb06a7a908c675cdf057d6b48da_dep.map for inclusion in the docs!
+Documentation	Doxygen	2026-12-17T13:20:44.0752549Z If you installed Graphviz/dot after a previous failing run, 
+Documentation	Doxygen	2026-12-17T13:20:44.0752927Z try deleting the output directory and rerun doxygen.
+Documentation	Doxygen	2026-12-17T13:20:44.0753629Z error: problems opening map file /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_eb96138fd747dd3fa79d92af76e1a773_dep.map for inclusion in the docs!
+Documentation	Doxygen	2026-12-17T13:20:44.0754367Z If you installed Graphviz/dot after a previous failing run, 
+Documentation	Doxygen	2026-12-17T13:20:44.0754737Z try deleting the output directory and rerun doxygen.
+Documentation	Doxygen	2026-12-17T13:20:44.0755433Z error: problems opening map file /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_f439397cd6dc6356aeec19f956e702b8_dep.map for inclusion in the docs!
+Documentation	Doxygen	2026-12-17T13:20:44.0756174Z If you installed Graphviz/dot after a previous failing run, 
+Documentation	Doxygen	2026-12-17T13:20:44.0756678Z try deleting the output directory and rerun doxygen.
+Documentation	Doxygen	2026-12-17T13:20:44.0757378Z error: problems opening map file /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_f4a37bcc56f0c7a6d7851b81b9924a8b_dep.map for inclusion in the docs!
+Documentation	Doxygen	2026-12-17T13:20:44.0758116Z If you installed Graphviz/dot after a previous failing run, 
+Documentation	Doxygen	2026-12-17T13:20:44.0758553Z try deleting the output directory and rerun doxygen.
+Documentation	Doxygen	2026-12-17T13:20:44.0759255Z error: problems opening map file /home/runner/work/OpenDSP/OpenDSP/build/doxygen/html/dir_f68b6a31b4082310187680d1117e12b7_dep.map for inclusion in the docs!
+Documentation	Doxygen	2026-12-17T13:20:44.0759995Z If you installed Graphviz/dot after a previous failing run, 
+Documentation	Doxygen	2026-12-17T13:20:44.0760364Z try deleting the output directory and rerun doxygen.
+Documentation	Post Run actions/setup-python@v7	﻿2026-12-17T13:20:44.0868508Z Post job cleanup.
+Documentation	Post Run actions/checkout@v7	﻿2026-12-17T13:20:44.2556978Z Post job cleanup.
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.3822033Z [command]/usr/bin/git version
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.3891861Z git version 2.56.1
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.4032367Z Temporarily overriding HOME='/home/runner/work/_temp/04b8f90d-f243-4510-a173-586b4011d99e' before making global git config changes
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.4060551Z Adding repository directory to the temporary git global config as a safe directory
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.4079076Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.4181885Z Removing SSH command configuration
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.4185329Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.4237532Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.4551628Z Removing HTTP extra header
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.4562255Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.4693990Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.5552743Z Removing includeIf entries pointing to credentials config files
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.5581856Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.5647680Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.5662042Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.5671649Z includeif.gitdir:/github/workspace/.git.path
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.5692031Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.5732072Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.5792009Z /home/runner/work/_temp/git-credentials-d7038403-be5e-458b-bf4c-72e86c67b51b.config
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.5854920Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-d7038403\-be5e\-458b\-bf4c\-72e86c67b51b\.config
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.6072392Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.6175096Z /home/runner/work/_temp/git-credentials-d7038403-be5e-458b-bf4c-72e86c67b51b.config
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.6302650Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-d7038403\-be5e\-458b\-bf4c\-72e86c67b51b\.config
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.6421960Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.6502667Z /github/runner_temp/git-credentials-d7038403-be5e-458b-bf4c-72e86c67b51b.config
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.6552593Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-d7038403\-be5e\-458b\-bf4c\-72e86c67b51b\.config
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.6612892Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.6684923Z /github/runner_temp/git-credentials-d7038403-be5e-458b-bf4c-72e86c67b51b.config
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.6763805Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-d7038403\-be5e\-458b\-bf4c\-72e86c67b51b\.config
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.6767100Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Documentation	Post Run actions/checkout@v7	2026-12-17T13:20:44.7180232Z Removing credentials config '/home/runner/work/_temp/git-credentials-d7038403-be5e-458b-bf4c-72e86c67b51b.config'
+Documentation	Complete job	﻿2026-12-17T13:20:44.7385175Z Cleaning up orphan processes

@@ -1,0 +1,14 @@
+== before (a.cpp)
+#include <stdexcept>
+class G { public: explicit G(int); ~G(); G(const G&)=delete; G& operator=(const G&)=delete; private: int previous_ = -1; };
+[[noreturn]] static void missing() { throw std::runtime_error("x"); }
+G::G(int) { missing(); }
+G::~G() = default;
+1 warning generated.
+<scratch>\p97\mini\a.cpp:2:106: error: private field 'previous_' is not used [clang-diagnostic-unused-private-field,-warnings-as-errors]
+    2 | class G { public: explicit G(int); ~G(); G(const G&)=delete; G& operator=(const G&)=delete; private: int previous_ = -1; };
+      |                                                                                                          ^
+1 warning treated as error
+rc=1
+== after (b.cpp)
+rc=0

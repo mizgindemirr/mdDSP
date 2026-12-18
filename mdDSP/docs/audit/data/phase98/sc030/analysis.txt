@@ -1,0 +1,26 @@
+numpy 2.5.5, scipy 1.18.1, mpmath 1.3.0
+spec: Chebyshev II low-pass, order 2, fs 21846.340442 Hz, stopband edge 8468.209560170693 Hz (0.775252 x Nyquist), rs 397.642 dB (rp 1.3730724200000002 decoded, unused)
+double precision: u = 2^-53 = 1.110e-16; 20 log10(u) = -319.1 dB
+
+60-digit reference
+  pole                0.999999999378304012217125 +/- 6.21696e-10 j
+  |p|                 0.9999999993783040124103779   (1 - |p| = 6.21696e-10)
+  |1 - p|             8.79211e-10
+  a1                  -1.99999999875660802443425
+  a2                  0.9999999987566080252072618
+  1 + a1 + a2         7.73012e-19   (= |1 - p|^2; compare u = 1.1e-16)
+  pole shift from a coefficient error of u:  about 8.93e-8 (144.0 x the distance to the circle)
+
+SciPy (double)
+  sos                 [2.0637192837045787e-19, 3.602679452291547e-19, 2.0637192837045792e-19, 1.0, -1.999999998756608, 0.9999999987566079]
+  a1, a2              np.float64(-1.999999998756608), np.float64(0.9999999987566079)
+  a1, a2 rel. error   4.02e-17, 8.12e-17
+  1 + a1 + a2 (exact in mpmath from the stored doubles)  0.0
+  roots               [1. 1.]
+  max |root|          np.float64(0.9999999993783039)
+  stable as stored    False
+
+OpenDSP iir_zpk (double, this build)
+  pole                np.complex128(0.999999999378304+6.216959873963687e-10j)  |p| = np.float64(0.999999999378304)
+  rel. error vs ref.  4.02e-17
+  iir_sos: ValueError: iir_sos: a second-order section is not stable once rounded to double precision (poles too close to z = 1 or -1); lower the order or the stopband attenuation, or move the band edges away from 0 and fs/2

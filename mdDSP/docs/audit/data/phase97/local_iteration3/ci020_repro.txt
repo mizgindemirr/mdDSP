@@ -1,0 +1,27 @@
+Minimal reproduction of CI-020 (tests: <scratch>/p97/ci020/sized.cpp, shown below), clang-tidy 19 frontend, --target=x86_64-w64-mingw32, libstdc++ 14.2 headers (MinGW), -std=c++20:
+    // CI-020 minimal reproduction: explicit sized deallocation calls with libstdc++.
+    #include <new>
+    #if defined(__cpp_sized_deallocation)
+    static_assert(__cpp_sized_deallocation >= 201309L);
+    #endif
+    int main() {
+        void* p = ::operator new(24);
+        ::operator delete(p, 24);                                   // sized
+        void* q = ::operator new[](24, std::align_val_t{128});
+        ::operator delete[](q, 24, std::align_val_t{128});          // sized + aligned
+        return 0;
+    }
+== clang 19 frontend, libstdc++ 14 (MinGW), flags: -fno-sized-deallocation
+2 errors generated.
+<scratch>\p97\ci020\sized.cpp:8:5: error: no matching function for call to 'operator delete' [clang-diagnostic-error]
+<scratch>\p97\ci020\sized.cpp:10:5: error: no matching function for call to 'operator delete[]' [clang-diagnostic-error]
+Found compiler error(s).
+rc=1
+== clang 19 frontend, libstdc++ 14 (MinGW), flags: -fsized-deallocation
+rc=0
+== clang 19 frontend, libstdc++ 14 (MinGW), flags: <default>
+2 errors generated.
+<scratch>\p97\ci020\sized.cpp:8:5: error: no matching function for call to 'operator delete' [clang-diagnostic-error]
+<scratch>\p97\ci020\sized.cpp:10:5: error: no matching function for call to 'operator delete[]' [clang-diagnostic-error]
+Found compiler error(s).
+rc=1

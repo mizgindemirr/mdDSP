@@ -1,0 +1,11 @@
+add_executable(mddsp_example_tone_spectrum cpp/tone_spectrum.cpp)
+target_link_libraries(mddsp_example_tone_spectrum PRIVATE mddsp)
+mddsp_target_options(mddsp_example_tone_spectrum)
+
+add_executable(mddsp_example_filter_stream cpp/filter_stream.cpp)
+target_link_libraries(mddsp_example_filter_stream PRIVATE mddsp)
+mddsp_target_options(mddsp_example_filter_stream)
+
+add_executable(mddsp_example_graph_pipeline cpp/graph_pipeline.cpp)
+target_link_libraries(mddsp_example_graph_pipeline PRIVATE mddsp)
+mddsp_target_options(mddsp_example_graph_pipeline)

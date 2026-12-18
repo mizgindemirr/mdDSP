@@ -1,0 +1,892 @@
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	﻿2026-12-17T13:18:15.8891993Z Current runner version: '2.338.2'
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8914124Z ##[group]Runner Image Provisioner
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8914781Z Hosted Compute Agent
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8915180Z Version: 20261111.635
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8915576Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8916107Z Build Date: 2026-11-11T01:49:01Z
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8916539Z Worker ID: {441c5f0e-c7a2-48be-ab26-11a4776532d5}
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8916969Z Region: centralus
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8917591Z Cloud: Azure
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8917945Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8918831Z ##[group]Operating System
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8919299Z Ubuntu
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8919623Z 24.04.5
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8920003Z LTS
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8920335Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8920754Z ##[group]Runner Image
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8921140Z Image: ubuntu-24.04
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8921498Z Version: 20261129.29.1
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8922156Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8923292Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8923880Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8924604Z ##[group]GITHUB_TOKEN Permissions
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8925874Z Contents: read
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8926242Z Metadata: read
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8926689Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8928445Z Secret source: Actions
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8929090Z Cache mode: write
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.8929535Z Prepare workflow directory
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.9178323Z Prepare all required actions
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:15.9223872Z Getting action download info
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:16.2264403Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+C++ ubuntu-24.04 gcc-asan Debug	Set up job	2026-12-17T13:18:16.4506155Z Complete job name: C++ ubuntu-24.04 gcc-asan Debug
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	﻿2026-12-17T13:18:16.5171026Z ##[group]Run actions/checkout@v7
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5171994Z with:
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5172358Z   repository: mizgin8240/OpenDSP
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5174832Z   token: ***
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5175091Z   ssh-strict: true
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5175356Z   ssh-user: git
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5175639Z   persist-credentials: true
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5175940Z   clean: true
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5176218Z   sparse-checkout-cone-mode: true
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5176535Z   fetch-depth: 1
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5176796Z   fetch-tags: false
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5177062Z   show-progress: true
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5177527Z   lfs: false
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5177796Z   submodules: false
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5178067Z   set-safe-directory: true
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5178378Z   allow-unsafe-pr-checkout: false
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.5178829Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.7962178Z Syncing repository: mizgin8240/OpenDSP
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.7974396Z ##[group]Getting Git version info
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.7975999Z Working directory is '/home/runner/work/OpenDSP/OpenDSP'
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.7978474Z [command]/usr/bin/git version
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8022671Z git version 2.56.1
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8024548Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8061525Z Temporarily overriding HOME='/home/runner/work/_temp/dd4748d2-ab65-4d73-aa19-60d8bc0fda98' before making global git config changes
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8094803Z Adding repository directory to the temporary git global config as a safe directory
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8156657Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8245249Z Deleting the contents of '/home/runner/work/OpenDSP/OpenDSP'
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8247530Z ##[group]Determining repository object format
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8250005Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8256722Z ##[group]Initializing the repository
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8257874Z [command]/usr/bin/git init /home/runner/work/OpenDSP/OpenDSP
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8369627Z hint: Using 'master' as the name for the initial branch. This default branch name
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8379393Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8380945Z hint: to use in all of your new repositories, which will suppress this warning,
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8381811Z hint: call:
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8382261Z hint:
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8382823Z hint: 	git config --global init.defaultBranch <name>
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8383580Z hint:
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8384242Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8385204Z hint: 'development'. The just-created branch can be renamed via this command:
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8386028Z hint:
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8386496Z hint: 	git branch -m <name>
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8387020Z hint:
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8387808Z hint: Disable this message with "git config set advice.defaultBranchName false"
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8389788Z Initialized empty Git repository in /home/runner/work/OpenDSP/OpenDSP/.git/
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8395975Z [command]/usr/bin/git remote add origin https://github.com/mizgin8240/OpenDSP
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8578653Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8579478Z ##[group]Disabling automatic garbage collection
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8580190Z [command]/usr/bin/git config --local gc.auto 0
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8581470Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8582265Z ##[group]Setting up auth
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8736488Z Removing SSH command configuration
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8890691Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.8896684Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.9973230Z Removing HTTP extra header
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.9975013Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.9979360Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.9983202Z Removing includeIf entries pointing to credentials config files
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.9984533Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.9987920Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.9993981Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-f324ea57-6c30-470c-b202-a90a0b124608.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:16.9997877Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path /home/runner/work/_temp/git-credentials-f324ea57-6c30-470c-b202-a90a0b124608.config
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.0049436Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-f324ea57-6c30-470c-b202-a90a0b124608.config
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.0093835Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-f324ea57-6c30-470c-b202-a90a0b124608.config
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.0139680Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-f324ea57-6c30-470c-b202-a90a0b124608.config
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.0183162Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.0184961Z ##[group]Fetching the repository
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.0198865Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7:refs/remotes/origin/main
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.8206191Z From https://github.com/mizgin8240/OpenDSP
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.8209039Z  * [new ref]         2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7 -> origin/main
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.8212582Z [command]/usr/bin/git branch --list --remote origin/main
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.8256200Z   origin/main
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.8264083Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.8298358Z 2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.8306843Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.8319049Z ##[group]Determining the checkout info
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.8320651Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:17.8321663Z [command]/usr/bin/git sparse-checkout disable
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:18.0273100Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:18.0323069Z ##[group]Checking out the ref
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:18.0325404Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:18.1319955Z Switched to a new branch 'main'
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:18.1322201Z branch 'main' set up to track 'origin/main'.
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:18.1332759Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:18.1389155Z [command]/usr/bin/git log -1 --format=%H
+C++ ubuntu-24.04 gcc-asan Debug	Run actions/checkout@v7	2026-12-17T13:18:18.1429835Z 2a3a651f3a89e6e5f2cb9e5bc7a590aaba4bb5b7
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	﻿2026-12-17T13:18:18.1732157Z ##[group]Run echo "runner.os=Linux runner.arch=X64 uname -m=$(uname -m)"
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1733729Z ^[[36;1mecho "runner.os=Linux runner.arch=X64 uname -m=$(uname -m)"^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1735268Z ^[[36;1mif [ -n "$CXX" ]; then "$CXX" --version | head -1; "$CXX" -dumpmachine; else cl 2>&1 | head -1; fi^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1736638Z ^[[36;1mif [ -n "" ] && [ "X64" != "ARM64" ]; then^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1737776Z ^[[36;1m  echo "expected an arm64 runner, got X64"; exit 1^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1738716Z ^[[36;1mfi^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1739486Z ^[[36;1m# Thread limits (CI-015: a test starts 4096 workers).^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1741037Z ^[[36;1mcase "Linux" in^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1742271Z ^[[36;1m  macOS) sysctl hw.ncpu kern.num_taskthreads kern.num_threads kern.maxproc 2>/dev/null || true ;;^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1744353Z ^[[36;1m  Linux) echo "nproc=$(nproc) threads-max=$(cat /proc/sys/kernel/threads-max) pid_max=$(cat /proc/sys/kernel/pid_max)" ;;^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1746067Z ^[[36;1m  *) echo "NUMBER_OF_PROCESSORS=${NUMBER_OF_PROCESSORS:-?}" ;;^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1747116Z ^[[36;1mesac^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1747969Z ^[[36;1mecho "ulimit -u: $(ulimit -u 2>/dev/null || echo n/a)"^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1792101Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1793079Z env:
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1793640Z   CXX: g++-13
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1794221Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1902014Z runner.os=Linux runner.arch=X64 uname -m=x86_64
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1967857Z g++-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.1974841Z x86_64-linux-gnu
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.2016791Z nproc=2 threads-max=56151 pid_max=4194304
+C++ ubuntu-24.04 gcc-asan Debug	Runner and compiler architecture	2026-12-17T13:18:18.2024419Z ulimit -u: 28075
+C++ ubuntu-24.04 gcc-asan Debug	Install Ninja	﻿2026-12-17T13:18:18.2103553Z ##[group]Run python3 -m pip install ninja || python -m pip install ninja
+C++ ubuntu-24.04 gcc-asan Debug	Install Ninja	2026-12-17T13:18:18.2104927Z ^[[36;1mpython3 -m pip install ninja || python -m pip install ninja^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Install Ninja	2026-12-17T13:18:18.2223488Z shell: /usr/bin/bash -e {0}
+C++ ubuntu-24.04 gcc-asan Debug	Install Ninja	2026-12-17T13:18:18.2224428Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Install Ninja	2026-12-17T13:18:18.6126315Z Defaulting to user installation because normal site-packages is not writeable
+C++ ubuntu-24.04 gcc-asan Debug	Install Ninja	2026-12-17T13:18:19.0542976Z Collecting ninja
+C++ ubuntu-24.04 gcc-asan Debug	Install Ninja	2026-12-17T13:18:19.1170696Z   Downloading ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.4 kB)
+C++ ubuntu-24.04 gcc-asan Debug	Install Ninja	2026-12-17T13:18:19.1363070Z Downloading ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (183 kB)
+C++ ubuntu-24.04 gcc-asan Debug	Install Ninja	2026-12-17T13:18:19.1713070Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 183.4/183.4 kB 5.7 MB/s eta 0:00:00
+C++ ubuntu-24.04 gcc-asan Debug	Install Ninja	2026-12-17T13:18:19.3077806Z Installing collected packages: ninja
+C++ ubuntu-24.04 gcc-asan Debug	Install Ninja	2026-12-17T13:18:19.3168098Z Successfully installed ninja-1.13.2
+C++ ubuntu-24.04 gcc-asan Debug	Configure	﻿2026-12-17T13:18:19.4228748Z ##[group]Run cmake -S . -B build -G Ninja -DOPENDSP_ENABLE_CUDA=OFF -DCMAKE_BUILD_TYPE=Debug -DOPENDSP_WARNINGS_AS_ERRORS=ON -DOPENDSP_BUILD_BENCHMARKS=ON -DOPENDSP_SANITIZE=ON
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:19.4229489Z ^[[36;1mcmake -S . -B build -G Ninja -DOPENDSP_ENABLE_CUDA=OFF -DCMAKE_BUILD_TYPE=Debug -DOPENDSP_WARNINGS_AS_ERRORS=ON -DOPENDSP_BUILD_BENCHMARKS=ON -DOPENDSP_SANITIZE=ON^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:19.4265573Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:19.4265796Z env:
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:19.4265927Z   CC: gcc-13
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:19.4266050Z   CXX: g++-13
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:19.4266173Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:20.2089725Z -- The CXX compiler identification is GNU 13.3.0
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:20.3113353Z -- Detecting CXX compiler ABI info
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:20.4945614Z -- Detecting CXX compiler ABI info - done
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:20.5066365Z -- Check for working CXX compiler: /usr/bin/g++-13 - skipped
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:20.5110594Z -- Detecting CXX compile features
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:20.5156791Z -- Detecting CXX compile features - done
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:20.5642082Z -- Performing Test OPENDSP_SIZED_DEALLOCATION_BY_DEFAULT
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:20.6578180Z -- Performing Test OPENDSP_SIZED_DEALLOCATION_BY_DEFAULT - Success
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:21.3686350Z -- The C compiler identification is GNU 13.3.0
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:21.3935210Z -- Detecting C compiler ABI info
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:21.4494713Z -- Detecting C compiler ABI info - done
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:21.4611482Z -- Check for working C compiler: /usr/bin/gcc-13 - skipped
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:21.4613521Z -- Detecting C compile features
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:21.4618210Z -- Detecting C compile features - done
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:21.4948192Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:21.5593164Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:21.5723638Z -- Found Threads: TRUE
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:21.6070260Z -- Configuring done (1.8s)
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:21.6347469Z -- Generating done (0.0s)
+C++ ubuntu-24.04 gcc-asan Debug	Configure	2026-12-17T13:18:21.6368444Z -- Build files have been written to: /home/runner/work/OpenDSP/OpenDSP/build
+C++ ubuntu-24.04 gcc-asan Debug	Build	﻿2026-12-17T13:18:21.6468642Z ##[group]Run cmake --build build
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:21.6468969Z ^[[36;1mcmake --build build^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:21.6516858Z shell: /usr/bin/bash -e {0}
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:21.6517120Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:23.4420340Z [1/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dft.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:24.7418709Z [2/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_scalar.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:25.7639181Z [3/72] Building CXX object src/CMakeFiles/opendsp.dir/core/thread_pool.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:26.9543609Z [4/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/fft.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:27.9938574Z [5/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/real_fft.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:30.0528628Z [6/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/stft.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:30.4538588Z [7/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dct.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:31.6093489Z [8/72] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/windows.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:33.7268515Z [9/72] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/convolution.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:33.7968486Z [10/72] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/generate.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:36.3719347Z [11/72] Building CXX object src/CMakeFiles/opendsp.dir/filters/design.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:36.8205896Z [12/72] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:36.9239627Z [13/72] Building CXX object src/CMakeFiles/opendsp.dir/filters/filter.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:37.7359501Z [14/72] Building CXX object src/CMakeFiles/opendsp.dir/filters/fir_kernels_avx2.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:37.9952530Z [15/72] Building CXX object src/CMakeFiles/opendsp.dir/filters/analysis.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:39.8376115Z [16/72] Building CXX object src/CMakeFiles/opendsp.dir/spectral/psd.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:39.8589177Z [17/72] Building CXX object src/CMakeFiles/opendsp.dir/filters/fft_filter.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:41.3577993Z [18/72] Building CXX object src/CMakeFiles/opendsp.dir/audio/features.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:41.7858870Z [19/72] Building CXX object src/CMakeFiles/opendsp.dir/audio/resample.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:42.0808679Z [20/72] Building CXX object src/CMakeFiles/opendsp.dir/adaptive/adaptive.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:42.5594097Z [21/72] Building CXX object src/CMakeFiles/opendsp.dir/backends/cuda.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:44.4078599Z [22/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_avx2.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:46.1712235Z [23/72] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_avx512.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:47.7268863Z [24/72] Building CXX object src/CMakeFiles/opendsp.dir/tuning/fft_cost_model.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:48.7898481Z [25/72] Linking CXX static library lib/libgtest.a
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:50.2455655Z [26/72] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:50.3728740Z [27/72] Building CXX object tests/alloc/counter/CMakeFiles/opendsp_alloc_counter.dir/alloc_counter_replace.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:50.6811356Z [28/72] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:51.1879165Z [29/72] Building CXX object src/CMakeFiles/opendsp.dir/graph/graph.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:51.9877864Z [30/72] Linking CXX static library src/libopendsp.a
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:52.6383155Z [31/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_aligned_allocator.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:53.4419398Z [32/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_unit_root.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:55.7930351Z [33/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_dft.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:18:58.2618643Z [34/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_real_fft.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:00.8498847Z [35/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_windows.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:01.0038546Z [36/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_fft.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:01.8779027Z [37/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_convolution.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:06.2353453Z [38/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_spectral.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:06.6949188Z [39/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_stft.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:08.1579445Z [40/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_filters.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:10.9189892Z [41/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_generate_dct.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:11.4028504Z [42/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_fft_any_length.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:14.4248487Z [43/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_streaming.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:16.1028596Z [44/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_simd.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:16.7918752Z [45/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_audio_adaptive.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:19.1128200Z [46/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_threads.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:20.0658800Z [47/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_cuda.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:22.2739141Z [48/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_graph.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:23.8979078Z [49/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_phase92.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:24.9338539Z [50/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_rows.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:25.0988350Z [51/72] Linking CXX static library lib/libgmock.a
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:26.4409323Z [52/72] Building CXX object tests/unit/CMakeFiles/opendsp_unit_tests.dir/test_concurrency.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:26.6312316Z [53/72] Linking CXX static library lib/libgtest_main.a
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:27.0941491Z [54/72] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:30.2228525Z [55/72] Building CXX object benchmarks/CMakeFiles/opendsp_fft_benchmark.dir/fft_benchmark.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:30.4488594Z [56/72] Building CXX object tests/unit/CMakeFiles/opendsp_alloc_tests.dir/__/alloc/test_allocations.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:32.5976063Z [57/72] Building CXX object benchmarks/CMakeFiles/opendsp_phase2_benchmark.dir/phase2_benchmark.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:32.8903062Z [58/72] Building CXX object benchmarks/CMakeFiles/opendsp_phase4_benchmark.dir/phase4_benchmark.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:34.7258743Z [59/72] Building CXX object benchmarks/CMakeFiles/opendsp_phase3_benchmark.dir/phase3_benchmark.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:35.7093420Z [60/72] Building CXX object benchmarks/CMakeFiles/opendsp_audit_benchmark.dir/audit_benchmark.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:37.3635362Z [61/72] Linking CXX executable tests/unit/opendsp_unit_tests
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:37.8229240Z [62/72] Building CXX object benchmarks/CMakeFiles/opendsp_phase5_benchmark.dir/phase5_benchmark.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:38.0589584Z [63/72] Linking CXX static library lib/libgmock_main.a
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:38.0598109Z [64/72] Linking CXX executable tests/unit/opendsp_alloc_tests
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:38.1429968Z [65/72] Linking CXX executable benchmarks/opendsp_fft_benchmark
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:38.3346568Z [66/72] Linking CXX executable benchmarks/opendsp_phase2_benchmark
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:38.3759752Z [67/72] Linking CXX executable benchmarks/opendsp_phase3_benchmark
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:38.5679288Z [68/72] Linking CXX executable benchmarks/opendsp_phase4_benchmark
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:38.7078520Z [69/72] Linking CXX executable benchmarks/opendsp_phase5_benchmark
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:38.7788559Z [70/72] Linking CXX executable benchmarks/opendsp_audit_benchmark
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:38.7888354Z [71/72] Building CXX object benchmarks/CMakeFiles/opendsp_phase7_benchmark.dir/phase7_benchmark.cpp.o
+C++ ubuntu-24.04 gcc-asan Debug	Build	2026-12-17T13:19:38.9141106Z [72/72] Linking CXX executable benchmarks/opendsp_phase7_benchmark
+C++ ubuntu-24.04 gcc-asan Debug	Test	﻿2026-12-17T13:19:38.9190056Z ##[group]Run ctest --test-dir build --output-on-failure
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:38.9190333Z ^[[36;1mctest --test-dir build --output-on-failure^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:38.9225587Z shell: /usr/bin/bash -e {0}
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:38.9225746Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.2409180Z Internal ctest changing into directory: /home/runner/work/OpenDSP/OpenDSP/build
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.2941778Z Test project /home/runner/work/OpenDSP/OpenDSP/build
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.3419905Z         Start   1: AlignedAllocator.DataIsAlignedForEverySize
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.4324975Z   1/269 Test   #1: AlignedAllocator.DataIsAlignedForEverySize ..............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.4352261Z         Start   2: AlignedAllocator.StaysAlignedAfterGrowth
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.4901601Z   2/269 Test   #2: AlignedAllocator.StaysAlignedAfterGrowth ................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.5098663Z         Start   3: AlignedAllocator.MoveTransfersOwnershipWithoutCopy
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.5172476Z   3/269 Test   #3: AlignedAllocator.MoveTransfersOwnershipWithoutCopy ......................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.5190471Z         Start   4: AlignedAllocator.RejectsOverflowingRequest
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.5781656Z   4/269 Test   #4: AlignedAllocator.RejectsOverflowingRequest ..............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.5788026Z         Start   5: UnitRoot.ExactAtQuadrantPoints
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.6309665Z   5/269 Test   #5: UnitRoot.ExactAtQuadrantPoints ..........................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.6338045Z         Start   6: UnitRoot.ExactSymmetries
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.7213280Z   6/269 Test   #6: UnitRoot.ExactSymmetries ................................................   Passed    0.09 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.7240693Z         Start   7: UnitRoot.ReducesIndexModuloN
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.7933837Z   7/269 Test   #7: UnitRoot.ReducesIndexModuloN ............................................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.7944404Z         Start   8: UnitRoot.AgreesWithDirectEvaluation
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.8639235Z   8/269 Test   #8: UnitRoot.AgreesWithDirectEvaluation .....................................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.8658276Z         Start   9: UnitRoot.GeneratorIsBitIdenticalToDirectEvaluation
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.9228916Z   9/269 Test   #9: UnitRoot.GeneratorIsBitIdenticalToDirectEvaluation ......................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.9231149Z         Start  10: UnitRoot.PiOverFourIsExactlySqrtHalfOnEveryLibm
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.9809048Z  10/269 Test  #10: UnitRoot.PiOverFourIsExactlySqrtHalfOnEveryLibm .........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:39.9813476Z         Start  11: Dft.ImpulseGivesFlatSpectrumExactly<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.0291575Z  11/269 Test  #11: Dft.ImpulseGivesFlatSpectrumExactly<float> ..............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.0299789Z         Start  12: Dft.ComplexExponentialLocalizesToOneBin<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.0956079Z  12/269 Test  #12: Dft.ComplexExponentialLocalizesToOneBin<float> ..........................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.0981133Z         Start  13: Dft.RealInputGivesExactlyHermitianSpectrum<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.1445691Z  13/269 Test  #13: Dft.RealInputGivesExactlyHermitianSpectrum<float> .......................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.1471018Z         Start  14: Dft.RoundTripRecoversInput<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.2037454Z  14/269 Test  #14: Dft.RoundTripRecoversInput<float> .......................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.2038691Z         Start  15: Dft.NormalizationModesScaleConsistently<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.2648721Z  15/269 Test  #15: Dft.NormalizationModesScaleConsistently<float> ..........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.2658247Z         Start  16: Dft.RejectsInvalidArguments<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.3248632Z  16/269 Test  #16: Dft.RejectsInvalidArguments<float> ......................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.3268128Z         Start  17: Dft.ImpulseGivesFlatSpectrumExactly<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.3800930Z  17/269 Test  #17: Dft.ImpulseGivesFlatSpectrumExactly<double> .............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.3820867Z         Start  18: Dft.ComplexExponentialLocalizesToOneBin<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.4457548Z  18/269 Test  #18: Dft.ComplexExponentialLocalizesToOneBin<double> .........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.4470739Z         Start  19: Dft.RealInputGivesExactlyHermitianSpectrum<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.4958545Z  19/269 Test  #19: Dft.RealInputGivesExactlyHermitianSpectrum<double> ......................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.4959175Z         Start  20: Dft.RoundTripRecoversInput<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.5526323Z  20/269 Test  #20: Dft.RoundTripRecoversInput<double> ......................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.5527628Z         Start  21: Dft.NormalizationModesScaleConsistently<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.6126589Z  21/269 Test  #21: Dft.NormalizationModesScaleConsistently<double> .........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.6139129Z         Start  22: Dft.RejectsInvalidArguments<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.6694337Z  22/269 Test  #22: Dft.RejectsInvalidArguments<double> .....................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.6718938Z         Start  23: Fft.RejectsInvalidSizes<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.7299373Z  23/269 Test  #23: Fft.RejectsInvalidSizes<float> ..........................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.7319078Z         Start  24: Fft.SizeOneIsIdentity<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.7965731Z  24/269 Test  #24: Fft.SizeOneIsIdentity<float> ............................................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.7994424Z         Start  25: Fft.ImpulseGivesFlatSpectrumExactly<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.8893393Z  25/269 Test  #25: Fft.ImpulseGivesFlatSpectrumExactly<float> ..............................   Passed    0.09 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.8918202Z         Start  26: Fft.DelayedImpulseGivesLinearPhase<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.9540187Z  26/269 Test  #26: Fft.DelayedImpulseGivesLinearPhase<float> ...............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:40.9541225Z         Start  27: Fft.ComplexExponentialLocalizesToOneBin<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:41.0560303Z  27/269 Test  #27: Fft.ComplexExponentialLocalizesToOneBin<float> ..........................   Passed    0.10 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:41.0564783Z         Start  28: Fft.AgreesWithDirectDft<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:41.1518797Z  28/269 Test  #28: Fft.AgreesWithDirectDft<float> ..........................................   Passed    0.09 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:41.1557908Z         Start  29: Fft.RoundTripRecoversInput<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:41.4984364Z  29/269 Test  #29: Fft.RoundTripRecoversInput<float> .......................................   Passed    0.35 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:41.4991538Z         Start  30: Fft.ParsevalIdentityHolds<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:41.5761407Z  30/269 Test  #30: Fft.ParsevalIdentityHolds<float> ........................................   Passed    0.08 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:41.5778132Z         Start  31: Fft.TraversalsAreBitIdentical<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:42.0327905Z  31/269 Test  #31: Fft.TraversalsAreBitIdentical<float> ....................................   Passed    0.46 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:42.0335962Z         Start  32: Fft.InPlaceMatchesOutOfPlaceBitwise<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.1178393Z  32/269 Test  #32: Fft.InPlaceMatchesOutOfPlaceBitwise<float> ..............................   Passed    1.09 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.1179257Z         Start  33: Fft.NormalizationsDifferOnlyByFinalScale<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.1680858Z  33/269 Test  #33: Fft.NormalizationsDifferOnlyByFinalScale<float> .........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.1681829Z         Start  34: Fft.RejectsMismatchedOrOverlappingSpans<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.2179971Z  34/269 Test  #34: Fft.RejectsMismatchedOrOverlappingSpans<float> ..........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.2208181Z         Start  35: Fft.NonFiniteInputReachesEveryBin<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.2683527Z  35/269 Test  #35: Fft.NonFiniteInputReachesEveryBin<float> ................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.2684377Z         Start  36: Fft.RepeatedAndCopiedPlansAreDeterministic<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.3364020Z  36/269 Test  #36: Fft.RepeatedAndCopiedPlansAreDeterministic<float> .......................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.3396936Z         Start  37: Fft.ConcurrentExecutionIsSafe<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.7147651Z  37/269 Test  #37: Fft.ConcurrentExecutionIsSafe<float> ....................................   Passed    0.38 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.7148481Z         Start  38: Fft.ConvenienceFunctionsMatchPlan<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.7727404Z  38/269 Test  #38: Fft.ConvenienceFunctionsMatchPlan<float> ................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.7728647Z         Start  39: Fft.RejectsInvalidSizes<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.8270833Z  39/269 Test  #39: Fft.RejectsInvalidSizes<double> .........................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.8271866Z         Start  40: Fft.SizeOneIsIdentity<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.8998817Z  40/269 Test  #40: Fft.SizeOneIsIdentity<double> ...........................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.9073995Z         Start  41: Fft.ImpulseGivesFlatSpectrumExactly<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.9404515Z  41/269 Test  #41: Fft.ImpulseGivesFlatSpectrumExactly<double> .............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:43.9427968Z         Start  42: Fft.DelayedImpulseGivesLinearPhase<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:44.0049167Z  42/269 Test  #42: Fft.DelayedImpulseGivesLinearPhase<double> ..............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:44.0184375Z         Start  43: Fft.ComplexExponentialLocalizesToOneBin<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:44.1009364Z  43/269 Test  #43: Fft.ComplexExponentialLocalizesToOneBin<double> .........................   Passed    0.09 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:44.1027978Z         Start  44: Fft.AgreesWithDirectDft<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:44.2029122Z  44/269 Test  #44: Fft.AgreesWithDirectDft<double> .........................................   Passed    0.09 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:44.2030081Z         Start  45: Fft.RoundTripRecoversInput<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:44.5557937Z  45/269 Test  #45: Fft.RoundTripRecoversInput<double> ......................................   Passed    0.37 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:44.5563230Z         Start  46: Fft.ParsevalIdentityHolds<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:44.6451298Z  46/269 Test  #46: Fft.ParsevalIdentityHolds<double> .......................................   Passed    0.09 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:44.6453888Z         Start  47: Fft.TraversalsAreBitIdentical<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:45.1126835Z  47/269 Test  #47: Fft.TraversalsAreBitIdentical<double> ...................................   Passed    0.47 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:45.1132332Z         Start  48: Fft.InPlaceMatchesOutOfPlaceBitwise<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:46.4767159Z  48/269 Test  #48: Fft.InPlaceMatchesOutOfPlaceBitwise<double> .............................   Passed    1.36 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:46.4768275Z         Start  49: Fft.NormalizationsDifferOnlyByFinalScale<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:46.5314166Z  49/269 Test  #49: Fft.NormalizationsDifferOnlyByFinalScale<double> ........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:46.5315010Z         Start  50: Fft.RejectsMismatchedOrOverlappingSpans<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:46.5886266Z  50/269 Test  #50: Fft.RejectsMismatchedOrOverlappingSpans<double> .........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:46.5921796Z         Start  51: Fft.NonFiniteInputReachesEveryBin<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:46.6458920Z  51/269 Test  #51: Fft.NonFiniteInputReachesEveryBin<double> ...............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:46.6494239Z         Start  52: Fft.RepeatedAndCopiedPlansAreDeterministic<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:46.7160293Z  52/269 Test  #52: Fft.RepeatedAndCopiedPlansAreDeterministic<double> ......................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:46.7181963Z         Start  53: Fft.ConcurrentExecutionIsSafe<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.1313496Z  53/269 Test  #53: Fft.ConcurrentExecutionIsSafe<double> ...................................   Passed    0.41 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.1314385Z         Start  54: Fft.ConvenienceFunctionsMatchPlan<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.1845841Z  54/269 Test  #54: Fft.ConvenienceFunctionsMatchPlan<double> ...............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.1871248Z         Start  55: FftAccuracy.FloatAgreesWithDoubleWithinErrorBounds
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.3784337Z  55/269 Test  #55: FftAccuracy.FloatAgreesWithDoubleWithinErrorBounds ......................   Passed    0.19 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.3785546Z         Start  56: RealFft.SmallCasesAreExact<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.4303754Z  56/269 Test  #56: RealFft.SmallCasesAreExact<float> .......................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.4331186Z         Start  57: RealFft.MatchesComplexFftWithinBound<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.5778707Z  57/269 Test  #57: RealFft.MatchesComplexFftWithinBound<float> .............................   Passed    0.15 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.5779589Z         Start  58: RealFft.RoundTripRecoversInput<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.7845118Z  58/269 Test  #58: RealFft.RoundTripRecoversInput<float> ...................................   Passed    0.21 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.7846041Z         Start  59: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.8431425Z  59/269 Test  #59: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<float> ......................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.8448154Z         Start  60: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.8926278Z  60/269 Test  #60: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<float> ...............   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.8948343Z         Start  61: RealFft.RejectsInvalidArguments<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.9438698Z  61/269 Test  #61: RealFft.RejectsInvalidArguments<float> ..................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.9477876Z         Start  62: RealFft.SmallCasesAreExact<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.9934078Z  62/269 Test  #62: RealFft.SmallCasesAreExact<double> ......................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:47.9939566Z         Start  63: RealFft.MatchesComplexFftWithinBound<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.1456173Z  63/269 Test  #63: RealFft.MatchesComplexFftWithinBound<double> ............................   Passed    0.15 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.1463412Z         Start  64: RealFft.RoundTripRecoversInput<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.3559588Z  64/269 Test  #64: RealFft.RoundTripRecoversInput<double> ..................................   Passed    0.21 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.3560512Z         Start  65: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.4073841Z  65/269 Test  #65: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<double> .....................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.4098295Z         Start  66: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.4628260Z  66/269 Test  #66: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<double> ..............   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.4635263Z         Start  67: RealFft.RejectsInvalidArguments<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.5180519Z  67/269 Test  #67: RealFft.RejectsInvalidArguments<double> .................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.5204599Z         Start  68: Windows.SymmetricWindowsAreExactlySymmetric<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.5939681Z  68/269 Test  #68: Windows.SymmetricWindowsAreExactlySymmetric<float> ......................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.5949092Z         Start  69: Windows.PeriodicIsTruncatedSymmetric<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.6468613Z  69/269 Test  #69: Windows.PeriodicIsTruncatedSymmetric<float> .............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.6469627Z         Start  70: Windows.HannHasExactZerosAndPeak<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.6940846Z  70/269 Test  #70: Windows.HannHasExactZerosAndPeak<float> .................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.6947942Z         Start  71: Windows.EquivalentNoiseBandwidthMatchesTheory<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.7481272Z  71/269 Test  #71: Windows.EquivalentNoiseBandwidthMatchesTheory<float> ....................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.7483469Z         Start  72: Windows.KaiserLimitsAndValidation<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.7997521Z  72/269 Test  #72: Windows.KaiserLimitsAndValidation<float> ................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.7998902Z         Start  73: Windows.SymmetricWindowsAreExactlySymmetric<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.8648717Z  73/269 Test  #73: Windows.SymmetricWindowsAreExactlySymmetric<double> .....................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.8668001Z         Start  74: Windows.PeriodicIsTruncatedSymmetric<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.9138800Z  74/269 Test  #74: Windows.PeriodicIsTruncatedSymmetric<double> ............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.9167903Z         Start  75: Windows.HannHasExactZerosAndPeak<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.9643075Z  75/269 Test  #75: Windows.HannHasExactZerosAndPeak<double> ................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:48.9644221Z         Start  76: Windows.EquivalentNoiseBandwidthMatchesTheory<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.0229025Z  76/269 Test  #76: Windows.EquivalentNoiseBandwidthMatchesTheory<double> ...................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.0248056Z         Start  77: Windows.KaiserLimitsAndValidation<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.0822684Z  77/269 Test  #77: Windows.KaiserLimitsAndValidation<double> ...............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.0823577Z         Start  78: BesselI0.MatchesHighPrecisionValues
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.1408840Z  78/269 Test  #78: BesselI0.MatchesHighPrecisionValues .....................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.1427939Z         Start  79: Convolution.DirectIsExactForSmallIntegers<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.1955873Z  79/269 Test  #79: Convolution.DirectIsExactForSmallIntegers<float> ........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.1990973Z         Start  80: Convolution.FftMethodWithinErrorBound<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.6098840Z  80/269 Test  #80: Convolution.FftMethodWithinErrorBound<float> ............................   Passed    0.41 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.6099764Z         Start  81: Convolution.DirectWithinInnerProductBound<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.6740766Z  81/269 Test  #81: Convolution.DirectWithinInnerProductBound<float> ........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.6758126Z         Start  82: Convolution.CircularConvolutionShiftsByImpulse<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.7471597Z  82/269 Test  #82: Convolution.CircularConvolutionShiftsByImpulse<float> ...................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.7486641Z         Start  83: Convolution.CorrelationMatchesDefinition<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.8084537Z  83/269 Test  #83: Convolution.CorrelationMatchesDefinition<float> .........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.8108106Z         Start  84: Convolution.AutomaticChoiceIsOneOfTheMethods<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.8681500Z  84/269 Test  #84: Convolution.AutomaticChoiceIsOneOfTheMethods<float> .....................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.8700753Z         Start  85: Convolution.RejectsInvalidArguments<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.9142997Z  85/269 Test  #85: Convolution.RejectsInvalidArguments<float> ..............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.9150203Z         Start  86: Convolution.DirectIsExactForSmallIntegers<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.9687827Z  86/269 Test  #86: Convolution.DirectIsExactForSmallIntegers<double> .......................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:49.9695035Z         Start  87: Convolution.FftMethodWithinErrorBound<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.3816997Z  87/269 Test  #87: Convolution.FftMethodWithinErrorBound<double> ...........................   Passed    0.41 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.3824283Z         Start  88: Convolution.DirectWithinInnerProductBound<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.4428591Z  88/269 Test  #88: Convolution.DirectWithinInnerProductBound<double> .......................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.4433899Z         Start  89: Convolution.CircularConvolutionShiftsByImpulse<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.4928718Z  89/269 Test  #89: Convolution.CircularConvolutionShiftsByImpulse<double> ..................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.4931954Z         Start  90: Convolution.CorrelationMatchesDefinition<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.5432972Z  90/269 Test  #90: Convolution.CorrelationMatchesDefinition<double> ........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.5448279Z         Start  91: Convolution.AutomaticChoiceIsOneOfTheMethods<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.5908521Z  91/269 Test  #91: Convolution.AutomaticChoiceIsOneOfTheMethods<double> ....................   Passed    0.04 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.5928086Z         Start  92: Convolution.RejectsInvalidArguments<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.6445469Z  92/269 Test  #92: Convolution.RejectsInvalidArguments<double> .............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.6468238Z         Start  93: StftTest.FrameArithmetic<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.6916188Z  93/269 Test  #93: StftTest.FrameArithmetic<float> .........................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.6923126Z         Start  94: StftTest.RowsAreRealFftsOfWindowedFrames<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.7478117Z  94/269 Test  #94: StftTest.RowsAreRealFftsOfWindowedFrames<float> .........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.7500449Z         Start  95: StftTest.SynthesisInvertsAnalysis<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.8335118Z  95/269 Test  #95: StftTest.SynthesisInvertsAnalysis<float> ................................   Passed    0.08 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.8358117Z         Start  96: StftTest.UnrecoverableSamplesAreZero<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.8788663Z  96/269 Test  #96: StftTest.UnrecoverableSamplesAreZero<float> .............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.8807842Z         Start  97: StftTest.ColaAndNolaConditions<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.9258435Z  97/269 Test  #97: StftTest.ColaAndNolaConditions<float> ...................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.9278102Z         Start  98: StftTest.RejectsInvalidArguments<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.9753067Z  98/269 Test  #98: StftTest.RejectsInvalidArguments<float> .................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:50.9759269Z         Start  99: StftTest.FrameArithmetic<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.0482641Z  99/269 Test  #99: StftTest.FrameArithmetic<double> ........................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.0487763Z         Start 100: StftTest.RowsAreRealFftsOfWindowedFrames<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.0895369Z 100/269 Test #100: StftTest.RowsAreRealFftsOfWindowedFrames<double> ........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.0899538Z         Start 101: StftTest.SynthesisInvertsAnalysis<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.1944622Z 101/269 Test #101: StftTest.SynthesisInvertsAnalysis<double> ...............................   Passed    0.09 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.1945289Z         Start 102: StftTest.UnrecoverableSamplesAreZero<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.2478677Z 102/269 Test #102: StftTest.UnrecoverableSamplesAreZero<double> ............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.2487942Z         Start 103: StftTest.ColaAndNolaConditions<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.2995074Z 103/269 Test #103: StftTest.ColaAndNolaConditions<double> ..................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.3008108Z         Start 104: StftTest.RejectsInvalidArguments<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.3438695Z 104/269 Test #104: StftTest.RejectsInvalidArguments<double> ................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.3458076Z         Start 105: Filters.FirImpulseResponseIsTheTaps<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.4158901Z 105/269 Test #105: Filters.FirImpulseResponseIsTheTaps<float> ..............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.4159953Z         Start 106: Filters.SosMatchesThePlainRecursionBitForBit<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.4619323Z 106/269 Test #106: Filters.SosMatchesThePlainRecursionBitForBit<float> .....................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.4620604Z         Start 107: Filters.BlockProcessingIsBitIdentical<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.5249282Z 107/269 Test #107: Filters.BlockProcessingIsBitIdentical<float> ............................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.5257905Z         Start 108: Filters.FirstOrderRecursionIsExact<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.5929249Z 108/269 Test #108: Filters.FirstOrderRecursionIsExact<float> ...............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.5932072Z         Start 109: Filters.RejectsInvalidCoefficients<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.6272831Z 109/269 Test #109: Filters.RejectsInvalidCoefficients<float> ...............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.6273819Z         Start 110: Filters.FirImpulseResponseIsTheTaps<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.6919237Z 110/269 Test #110: Filters.FirImpulseResponseIsTheTaps<double> .............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.6938009Z         Start 111: Filters.SosMatchesThePlainRecursionBitForBit<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.7429467Z 111/269 Test #111: Filters.SosMatchesThePlainRecursionBitForBit<double> ....................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.7430521Z         Start 112: Filters.BlockProcessingIsBitIdentical<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.8119429Z 112/269 Test #112: Filters.BlockProcessingIsBitIdentical<double> ...........................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.8147837Z         Start 113: Filters.FirstOrderRecursionIsExact<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.8649238Z 113/269 Test #113: Filters.FirstOrderRecursionIsExact<double> ..............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.8650839Z         Start 114: Filters.RejectsInvalidCoefficients<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.8981481Z 114/269 Test #114: Filters.RejectsInvalidCoefficients<double> ..............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.9008186Z         Start 115: FilterDesignAudit.ZpkToSosKeepsZerosAtInfinityAndMatchesPairsOneToOne
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.9508809Z 115/269 Test #115: FilterDesignAudit.ZpkToSosKeepsZerosAtInfinityAndMatchesPairsOneToOne ...   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:51.9509881Z         Start 116: FilterDesign.ButterworthIsThreeDecibelsDownAtTheEdges
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.0163038Z 116/269 Test #116: FilterDesign.ButterworthIsThreeDecibelsDownAtTheEdges ...................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.0164399Z         Start 117: FilterDesign.RippleLevelsMatchSpecification
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.2026190Z 117/269 Test #117: FilterDesign.RippleLevelsMatchSpecification .............................   Passed    0.20 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.2027105Z         Start 118: FilterDesign.EllipticStopbandIsEquiripple
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.3670181Z 118/269 Test #118: FilterDesign.EllipticStopbandIsEquiripple ...............................   Passed    0.16 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.3671033Z         Start 119: FilterDesign.SharpEllipticMeetsSpecification
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.6009388Z 119/269 Test #119: FilterDesign.SharpEllipticMeetsSpecification ............................   Passed    0.23 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.6010361Z         Start 120: FilterDesign.SosResponseEqualsZpkResponse
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.7202827Z 120/269 Test #120: FilterDesign.SosResponseEqualsZpkResponse ...............................   Passed    0.12 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.7203720Z         Start 121: FilterDesign.FirWindowMethod
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.7776192Z 121/269 Test #121: FilterDesign.FirWindowMethod ............................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.7797900Z         Start 122: FilterDesign.RejectsInvalidSpecifications
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.8358563Z 122/269 Test #122: FilterDesign.RejectsInvalidSpecifications ...............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.8364731Z         Start 123: FilterAnalysis.PolynomialRoots
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.8929127Z 123/269 Test #123: FilterAnalysis.PolynomialRoots ..........................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.8929805Z         Start 124: FilterAnalysis.StabilityTests
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.9441353Z 124/269 Test #124: FilterAnalysis.StabilityTests ...........................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:52.9450839Z         Start 125: SosFilterFloat.RunsInDoubleArithmetic
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.0231450Z 125/269 Test #125: SosFilterFloat.RunsInDoubleArithmetic ...................................   Passed    0.08 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.0232581Z         Start 126: SosFilterFloat.NarrowBandLowpassKeepsItsDcGain
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.0993183Z 126/269 Test #126: SosFilterFloat.NarrowBandLowpassKeepsItsDcGain ..........................   Passed    0.08 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.1008852Z         Start 127: Spectral.PeriodogramSatisfiesParseval<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.1560815Z 127/269 Test #127: Spectral.PeriodogramSatisfiesParseval<float> ............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.1576807Z         Start 128: Spectral.CentredSinusoidReadsItsPower<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.2178937Z 128/269 Test #128: Spectral.CentredSinusoidReadsItsPower<float> ............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.2198282Z         Start 129: Spectral.WelchIsCrossSpectrumOfSignalWithItself<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.2778997Z 129/269 Test #129: Spectral.WelchIsCrossSpectrumOfSignalWithItself<float> ..................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.2787833Z         Start 130: Spectral.WelchAveragesSegmentPeriodograms<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.3378488Z 130/269 Test #130: Spectral.WelchAveragesSegmentPeriodograms<float> ........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.3397935Z         Start 131: Spectral.CoherenceOfScaledCopyIsOne<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.4021290Z 131/269 Test #131: Spectral.CoherenceOfScaledCopyIsOne<float> ..............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.4048149Z         Start 132: Spectral.RejectsInvalidArguments<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.4495299Z 132/269 Test #132: Spectral.RejectsInvalidArguments<float> .................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.4520956Z         Start 133: Spectral.PeriodogramSatisfiesParseval<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.5080499Z 133/269 Test #133: Spectral.PeriodogramSatisfiesParseval<double> ...........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.5128225Z         Start 134: Spectral.CentredSinusoidReadsItsPower<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.5697651Z 134/269 Test #134: Spectral.CentredSinusoidReadsItsPower<double> ...........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.5698614Z         Start 135: Spectral.WelchIsCrossSpectrumOfSignalWithItself<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.6288970Z 135/269 Test #135: Spectral.WelchIsCrossSpectrumOfSignalWithItself<double> .................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.6292829Z         Start 136: Spectral.WelchAveragesSegmentPeriodograms<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.6771489Z 136/269 Test #136: Spectral.WelchAveragesSegmentPeriodograms<double> .......................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.6798427Z         Start 137: Spectral.CoherenceOfScaledCopyIsOne<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.7339833Z 137/269 Test #137: Spectral.CoherenceOfScaledCopyIsOne<double> .............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.7348663Z         Start 138: Spectral.RejectsInvalidArguments<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.7938736Z 138/269 Test #138: Spectral.RejectsInvalidArguments<double> ................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.7962492Z         Start 139: FftAnyLength.ChoosesAlgorithmBySize
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.8518639Z 139/269 Test #139: FftAnyLength.ChoosesAlgorithmBySize .....................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:53.8519481Z         Start 140: FftAnyLength.MatchesDirectDftForEveryLength<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:54.1756456Z 140/269 Test #140: FftAnyLength.MatchesDirectDftForEveryLength<float> ......................   Passed    0.32 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:54.1757548Z         Start 141: FftAnyLength.LargeSizesFloatAgreesWithDouble<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:55.4449216Z 141/269 Test #141: FftAnyLength.LargeSizesFloatAgreesWithDouble<float> .....................   Passed    1.27 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:55.4450255Z         Start 142: FftAnyLength.RoundTripAndNormalizations<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:55.5290046Z 142/269 Test #142: FftAnyLength.RoundTripAndNormalizations<float> ..........................   Passed    0.08 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:55.5301086Z         Start 143: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:55.5958917Z 143/269 Test #143: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<float> ..........   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:55.5991196Z         Start 144: FftAnyLength.MixedRadixImpulseIsExact<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:55.6431171Z 144/269 Test #144: FftAnyLength.MixedRadixImpulseIsExact<float> ............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:55.6450458Z         Start 145: FftAnyLength.RealFftForAnyLength<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:55.7241424Z 145/269 Test #145: FftAnyLength.RealFftForAnyLength<float> .................................   Passed    0.08 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:55.7265916Z         Start 146: FftAnyLength.MatchesDirectDftForEveryLength<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:56.0496791Z 146/269 Test #146: FftAnyLength.MatchesDirectDftForEveryLength<double> .....................   Passed    0.33 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:56.0497945Z         Start 147: FftAnyLength.LargeSizesFloatAgreesWithDouble<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.3375216Z 147/269 Test #147: FftAnyLength.LargeSizesFloatAgreesWithDouble<double> ....................   Passed    1.29 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.3376116Z         Start 148: FftAnyLength.RoundTripAndNormalizations<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.4128770Z 148/269 Test #148: FftAnyLength.RoundTripAndNormalizations<double> .........................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.4148032Z         Start 149: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.4691061Z 149/269 Test #149: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<double> .........   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.4710702Z         Start 150: FftAnyLength.MixedRadixImpulseIsExact<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.5239780Z 150/269 Test #150: FftAnyLength.MixedRadixImpulseIsExact<double> ...........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.5260808Z         Start 151: FftAnyLength.RealFftForAnyLength<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.6055758Z 151/269 Test #151: FftAnyLength.RealFftForAnyLength<double> ................................   Passed    0.08 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.6067976Z         Start 152: Generate.SinePhaseDoesNotDrift
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.9222426Z 152/269 Test #152: Generate.SinePhaseDoesNotDrift ..........................................   Passed    0.32 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.9224189Z         Start 153: Generate.PeriodicWaveformsMatchTheirDefinitions
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.9893155Z 153/269 Test #153: Generate.PeriodicWaveformsMatchTheirDefinitions .........................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:57.9901940Z         Start 154: Generate.DegenerateChirpIsACosine
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:58.0446307Z 154/269 Test #154: Generate.DegenerateChirpIsACosine .......................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:58.0472195Z         Start 155: Generate.WhiteNoiseIsDeterministicWithCorrectMoments
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:58.2873954Z 155/269 Test #155: Generate.WhiteNoiseIsDeterministicWithCorrectMoments ....................   Passed    0.24 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:58.2874852Z         Start 156: Generate.PinkNoiseHasOneOverFSpectrum
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:58.7035547Z 156/269 Test #156: Generate.PinkNoiseHasOneOverFSpectrum ...................................   Passed    0.42 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:58.7040014Z         Start 157: Phase3.DctMatchesDefinitionAndInverts<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:58.8230969Z 157/269 Test #157: Phase3.DctMatchesDefinitionAndInverts<float> ............................   Passed    0.12 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:58.8234969Z         Start 158: Phase3.AnalyticSignalOfCosineIsComplexExponential<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:58.8792101Z 158/269 Test #158: Phase3.AnalyticSignalOfCosineIsComplexExponential<float> ................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:58.8801435Z         Start 159: Phase3.GoertzelMatchesDftBin<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:58.9356544Z 159/269 Test #159: Phase3.GoertzelMatchesDftBin<float> .....................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:58.9378077Z         Start 160: Phase3.DctMatchesDefinitionAndInverts<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.0706143Z 160/269 Test #160: Phase3.DctMatchesDefinitionAndInverts<double> ...........................   Passed    0.13 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.0710318Z         Start 161: Phase3.AnalyticSignalOfCosineIsComplexExponential<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.1238746Z 161/269 Test #161: Phase3.AnalyticSignalOfCosineIsComplexExponential<double> ...............   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.1271998Z         Start 162: Phase3.GoertzelMatchesDftBin<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.1782349Z 162/269 Test #162: Phase3.GoertzelMatchesDftBin<double> ....................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.1800806Z         Start 163: SpscRingBuffer.PartialWritesAndReadsSignalBackpressure
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.2367076Z 163/269 Test #163: SpscRingBuffer.PartialWritesAndReadsSignalBackpressure ..................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.2387986Z         Start 164: SpscRingBuffer.TwoThreadsTransferEveryItemInOrder
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.5226465Z 164/269 Test #164: SpscRingBuffer.TwoThreadsTransferEveryItemInOrder .......................   Passed    0.29 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.5227658Z         Start 165: FftFirFilter.ChoosesThePowerOfTwoAboveBlockPlusTaps
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.5790209Z 165/269 Test #165: FftFirFilter.ChoosesThePowerOfTwoAboveBlockPlusTaps .....................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.5793223Z         Start 166: FftFir.MatchesDirectFirWithinBound<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.7248898Z 166/269 Test #166: FftFir.MatchesDirectFirWithinBound<float> ...............................   Passed    0.15 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.7249761Z         Start 167: FftFir.BlockInvariantInPlaceAndValidated<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.7913259Z 167/269 Test #167: FftFir.BlockInvariantInPlaceAndValidated<float> .........................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.7939017Z         Start 168: FftFir.MatchesDirectFirWithinBound<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.9301530Z 168/269 Test #168: FftFir.MatchesDirectFirWithinBound<double> ..............................   Passed    0.14 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.9302378Z         Start 169: FftFir.BlockInvariantInPlaceAndValidated<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.9998980Z 169/269 Test #169: FftFir.BlockInvariantInPlaceAndValidated<double> ........................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:19:59.9999789Z         Start 170: Audio.MelScalesMatchDefinitions
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.0547718Z 170/269 Test #170: Audio.MelScalesMatchDefinitions .........................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.0549108Z         Start 171: Audio.LinearFilterbankIsPartitionOfUnity
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.1121100Z 171/269 Test #171: Audio.LinearFilterbankIsPartitionOfUnity ................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.1158180Z         Start 172: Audio.FilterBankProductEqualsTheFullSumExactly
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.1819239Z 172/269 Test #172: Audio.FilterBankProductEqualsTheFullSumExactly ..........................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.1851079Z         Start 173: Audio.PlansMatchAllocatingFunctionsExactly
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.2811273Z 173/269 Test #173: Audio.PlansMatchAllocatingFunctionsExactly ..............................   Passed    0.10 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.2830663Z         Start 174: Audio.FrameCountRejectsZeroHopAndZeroLength
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.3388997Z 174/269 Test #174: Audio.FrameCountRejectsZeroHopAndZeroLength .............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.3398575Z         Start 175: Audio.YinFindsFundamentalOfHarmonicSignal
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.4738635Z 175/269 Test #175: Audio.YinFindsFundamentalOfHarmonicSignal ...............................   Passed    0.13 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.4739561Z         Start 176: Audio.YinMarksNoiseUnvoiced
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.5660696Z 176/269 Test #176: Audio.YinMarksNoiseUnvoiced .............................................   Passed    0.09 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.5666868Z         Start 177: Audio.VoiceActivityFindsBursts
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.6498915Z 177/269 Test #177: Audio.VoiceActivityFindsBursts ..........................................   Passed    0.08 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.6518011Z         Start 178: Resample.StreamingMatchesUpfirdnAndIsBlockInvariant
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.7490189Z 178/269 Test #178: Resample.StreamingMatchesUpfirdnAndIsBlockInvariant .....................   Passed    0.10 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.7529181Z         Start 179: Resample.PolyMatchesNaiveScipyDefinitionOverTheWholeOutput
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.8499633Z 179/269 Test #179: Resample.PolyMatchesNaiveScipyDefinitionOverTheWholeOutput ..............   Passed    0.10 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.8525753Z         Start 180: Adaptive.FiltersIdentifyAnUnknownSystem
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.9312327Z 180/269 Test #180: Adaptive.FiltersIdentifyAnUnknownSystem .................................   Passed    0.08 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:00.9338349Z         Start 181: Adaptive.RlsConvergesForQuietInputs
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.2194791Z 181/269 Test #181: Adaptive.RlsConvergesForQuietInputs .....................................   Passed    0.29 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.2199042Z         Start 182: Adaptive.EchoCancellerReachesThirtyDbErle
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.3659418Z 182/269 Test #182: Adaptive.EchoCancellerReachesThirtyDbErle ...............................   Passed    0.15 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.3660694Z         Start 183: Adaptive.KalmanRejectsWronglySizedMatrices
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.4211967Z 183/269 Test #183: Adaptive.KalmanRejectsWronglySizedMatrices ..............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.4215108Z         Start 184: Adaptive.KalmanTracksConstantVelocity
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.5544858Z 184/269 Test #184: Adaptive.KalmanTracksConstantVelocity ...................................   Passed    0.13 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.5545774Z         Start 185: Adaptive.LevinsonAndWienerSolveTheNormalEquations
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.6668718Z 185/269 Test #185: Adaptive.LevinsonAndWienerSolveTheNormalEquations .......................   Passed    0.11 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.6670164Z         Start 186: Adaptive.KalmanUpdateMatchesClosedForm
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.7087742Z 186/269 Test #186: Adaptive.KalmanUpdateMatchesClosedForm ..................................   Passed    0.04 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.7111131Z         Start 187: Simd.AutomaticPicksASupportedLevel
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.7568648Z 187/269 Test #187: Simd.AutomaticPicksASupportedLevel ......................................   Passed    0.04 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.7588000Z         Start 188: Simd.AArch64SelectsNeon
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.8057642Z 188/269 Test #188: Simd.AArch64SelectsNeon .................................................***Skipped   0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:01.8079231Z         Start 189: Simd.AllLevelsAreBitIdenticalToScalar<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:03.3455037Z 189/269 Test #189: Simd.AllLevelsAreBitIdenticalToScalar<float> ............................   Passed    1.54 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:03.3463228Z         Start 190: Simd.BluesteinIsBitIdenticalAcrossLevels<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:03.4598497Z 190/269 Test #190: Simd.BluesteinIsBitIdenticalAcrossLevels<float> .........................   Passed    0.11 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:03.4599824Z         Start 191: Simd.FirKernelsAreBitIdentical<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:03.6258841Z 191/269 Test #191: Simd.FirKernelsAreBitIdentical<float> ...................................   Passed    0.17 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:03.6259796Z         Start 192: Simd.AllLevelsAreBitIdenticalToScalar<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:05.5522650Z 192/269 Test #192: Simd.AllLevelsAreBitIdenticalToScalar<double> ...........................   Passed    1.93 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:05.5530248Z         Start 193: Simd.BluesteinIsBitIdenticalAcrossLevels<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:05.7375045Z 193/269 Test #193: Simd.BluesteinIsBitIdenticalAcrossLevels<double> ........................   Passed    0.18 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:05.7398607Z         Start 194: Simd.FirKernelsAreBitIdentical<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:05.9839445Z 194/269 Test #194: Simd.FirKernelsAreBitIdentical<double> ..................................   Passed    0.25 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:05.9868284Z         Start 195: SimdSubnormal.KernelsAgreeOnSubnormalData<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:06.0649009Z 195/269 Test #195: SimdSubnormal.KernelsAgreeOnSubnormalData<float> ........................   Passed    0.08 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:06.0659844Z         Start 196: SimdSubnormal.KernelsAgreeOnSubnormalData<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:06.1271289Z 196/269 Test #196: SimdSubnormal.KernelsAgreeOnSubnormalData<double> .......................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:06.1287414Z         Start 197: ThreadPool.VisitsEveryIndexExactlyOnce
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:06.1798437Z 197/269 Test #197: ThreadPool.VisitsEveryIndexExactlyOnce ..................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:06.1818160Z         Start 198: ThreadPool.PropagatesExceptionsAndRunsNestedCallsSerially
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:06.2460445Z 198/269 Test #198: ThreadPool.PropagatesExceptionsAndRunsNestedCallsSerially ...............   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:06.2461563Z         Start 199: ThreadPool.ParallelFftSplitCoversEveryStageForAnyPoolSize
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:06.3064580Z 199/269 Test #199: ThreadPool.ParallelFftSplitCoversEveryStageForAnyPoolSize ...............   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:06.3088148Z         Start 200: ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:08.1452209Z 200/269 Test #200: ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial .............   Passed    1.84 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:08.1453056Z         Start 201: Threads.ParallelTransformIsBitIdenticalToSerial<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:11.2051570Z 201/269 Test #201: Threads.ParallelTransformIsBitIdenticalToSerial<float> ..................   Passed    3.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:11.2062121Z         Start 202: Threads.BatchIsBitIdenticalToRowByRow<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:11.6467806Z 202/269 Test #202: Threads.BatchIsBitIdenticalToRowByRow<float> ............................   Passed    0.44 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:11.6468739Z         Start 203: Threads.ParallelTransformIsBitIdenticalToSerial<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:14.9455664Z 203/269 Test #203: Threads.ParallelTransformIsBitIdenticalToSerial<double> .................   Passed    3.30 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:14.9458838Z         Start 204: Threads.BatchIsBitIdenticalToRowByRow<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.4286669Z 204/269 Test #204: Threads.BatchIsBitIdenticalToRowByRow<double> ...........................   Passed    0.48 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.4287762Z         Start 205: Cuda.ReportsDevice
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.4818832Z 205/269 Test #205: Cuda.ReportsDevice ......................................................***Skipped   0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.4848718Z         Start 206: Cuda.RejectsInvalidArguments
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.5288750Z 206/269 Test #206: Cuda.RejectsInvalidArguments ............................................***Skipped   0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.5308025Z         Start 207: Cuda.ReportsMissingBackendCleanly
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.5818817Z 207/269 Test #207: Cuda.ReportsMissingBackendCleanly .......................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.5819810Z         Start 208: Cuda.DeviceGuardRestoresThePreviousDevice
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.6376437Z 208/269 Test #208: Cuda.DeviceGuardRestoresThePreviousDevice ...............................***Skipped   0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.6408452Z         Start 209: Cuda.CpuOnlyBuildThrowsFromEveryEntryPoint
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.6914364Z 209/269 Test #209: Cuda.CpuOnlyBuildThrowsFromEveryEntryPoint ..............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.6915322Z         Start 210: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.7508381Z 210/269 Test #210: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float> ......................***Skipped   0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.7509277Z         Start 211: CudaFft.DeviceBuffersStreamsAndLargeBatches<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.8055224Z 211/269 Test #211: CudaFft.DeviceBuffersStreamsAndLargeBatches<float> ......................***Skipped   0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.8073819Z         Start 212: CudaFft.BitIdenticalOnSubnormalData<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.8657842Z 212/269 Test #212: CudaFft.BitIdenticalOnSubnormalData<float> ..............................***Skipped   0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.8664669Z         Start 213: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.9213029Z 213/269 Test #213: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double> .....................***Skipped   0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.9238333Z         Start 214: CudaFft.DeviceBuffersStreamsAndLargeBatches<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.9728813Z 214/269 Test #214: CudaFft.DeviceBuffersStreamsAndLargeBatches<double> .....................***Skipped   0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:15.9747892Z         Start 215: CudaFft.BitIdenticalOnSubnormalData<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.0292308Z 215/269 Test #215: CudaFft.BitIdenticalOnSubnormalData<double> .............................***Skipped   0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.0295896Z         Start 216: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.0869287Z 216/269 Test #216: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<float> .............   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.0898002Z         Start 217: GraphTest.FusionDoesNotChangeTheOutput<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.1478562Z 217/269 Test #217: GraphTest.FusionDoesNotChangeTheOutput<float> ...........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.1508107Z         Start 218: GraphTest.DiamondWithTwoInputsAndOutputs<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.2019862Z 218/269 Test #218: GraphTest.DiamondWithTwoInputsAndOutputs<float> .........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.2052239Z         Start 219: GraphTest.ResetRestoresTheInitialState<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.2588722Z 219/269 Test #219: GraphTest.ResetRestoresTheInitialState<float> ...........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.2589780Z         Start 220: GraphTest.ProfilesEveryStep<float>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.3143516Z 220/269 Test #220: GraphTest.ProfilesEveryStep<float> ......................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.3148978Z         Start 221: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.3726505Z 221/269 Test #221: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<double> ............   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.3728175Z         Start 222: GraphTest.FusionDoesNotChangeTheOutput<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.4258875Z 222/269 Test #222: GraphTest.FusionDoesNotChangeTheOutput<double> ..........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.4270851Z         Start 223: GraphTest.DiamondWithTwoInputsAndOutputs<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.4768747Z 223/269 Test #223: GraphTest.DiamondWithTwoInputsAndOutputs<double> ........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.4788133Z         Start 224: GraphTest.ResetRestoresTheInitialState<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.5288520Z 224/269 Test #224: GraphTest.ResetRestoresTheInitialState<double> ..........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.5308046Z         Start 225: GraphTest.ProfilesEveryStep<double>
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.5809916Z 225/269 Test #225: GraphTest.ProfilesEveryStep<double> .....................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.5827995Z         Start 226: Graph.RejectsInvalidUse
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.6308707Z 226/269 Test #226: Graph.RejectsInvalidUse .................................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.6327932Z         Start 227: Graph.FirMethodChoiceFollowsTheBuiltinCostModel
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.6838891Z 227/269 Test #227: Graph.FirMethodChoiceFollowsTheBuiltinCostModel .........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.6887981Z         Start 228: RowView.RejectsOverlappingRowsAndNullData
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.7364450Z 228/269 Test #228: RowView.RejectsOverlappingRowsAndNullData ...............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.7388382Z         Start 229: RowView.OverlapRulesAllowOnlyExactInPlaceOrDisjoint
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.8014374Z 229/269 Test #229: RowView.OverlapRulesAllowOnlyExactInPlaceOrDisjoint .....................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.8038310Z         Start 230: RowView.ReadOnlyRowsMayOverlapWritableRowsMayNot
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.8563071Z 230/269 Test #230: RowView.ReadOnlyRowsMayOverlapWritableRowsMayNot ........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.8594742Z         Start 231: RowView.RejectsExtentsThatOverflowTheAddressSpace
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.9091565Z 231/269 Test #231: RowView.RejectsExtentsThatOverflowTheAddressSpace .......................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.9092368Z         Start 232: RowView.EmptyRowsNeverOffsetANullPointer
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.9598734Z 232/269 Test #232: RowView.EmptyRowsNeverOffsetANullPointer ................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:16.9608058Z         Start 233: RowView.InPlaceMustMatchTypeLengthAndStride
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.0156205Z 233/269 Test #233: RowView.InPlaceMustMatchTypeLengthAndStride .............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.0181610Z         Start 234: ForEachRow.VisitsEveryRowOnceSeriallyAndOnAPool
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.0747133Z 234/269 Test #234: ForEachRow.VisitsEveryRowOnceSeriallyAndOnAPool .........................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.0759567Z         Start 235: FilterBank.StridedBlocksEqualPerChannelFiltersExactly
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.1288891Z 235/269 Test #235: FilterBank.StridedBlocksEqualPerChannelFiltersExactly ...................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.1318130Z         Start 236: FilterBank.InPlaceEqualsOutOfPlaceAndChannelsAreIndependent
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.1822124Z 236/269 Test #236: FilterBank.InPlaceEqualsOutOfPlaceAndChannelsAreIndependent .............   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.1878312Z         Start 237: FilterBank.ValidatesShapesAndOverlap
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.2398696Z 237/269 Test #237: FilterBank.ValidatesShapesAndOverlap ....................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.2399590Z         Start 238: FilterBank.ConcurrentBanksOnDistinctThreads
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.3040823Z 238/269 Test #238: FilterBank.ConcurrentBanksOnDistinctThreads .............................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.3068289Z         Start 239: Phase92.ThreadPoolRunsEveryItemOnEveryPath
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.3575779Z 239/269 Test #239: Phase92.ThreadPoolRunsEveryItemOnEveryPath ..............................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.3599358Z         Start 240: Phase92.MovedFromGraphIsEmptyAndThrows
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.4142727Z 240/269 Test #240: Phase92.MovedFromGraphIsEmptyAndThrows ..................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.4188001Z         Start 241: Phase92.OverlappingWorkspacesAndOutputsAreRejected
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.4674293Z 241/269 Test #241: Phase92.OverlappingWorkspacesAndOutputsAreRejected ......................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.4698485Z         Start 242: Phase92.PlanSizesAreValidatedBeforeInnerPlans
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.5179091Z 242/269 Test #242: Phase92.PlanSizesAreValidatedBeforeInnerPlans ...........................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.5198038Z         Start 243: Phase92.FftPlanReportsWhatItRuns
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.5758587Z 243/269 Test #243: Phase92.FftPlanReportsWhatItRuns ........................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.5770121Z         Start 244: Phase92.CudaWorkspaceSizeDoesNotWrap
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.6275889Z 244/269 Test #244: Phase92.CudaWorkspaceSizeDoesNotWrap ....................................***Skipped   0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.6378527Z         Start 245: Phase92.SpectrogramBankNeedsFilters
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.6898607Z 245/269 Test #245: Phase92.SpectrogramBankNeedsFilters .....................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.6899705Z         Start 246: Phase92.ResampleRejectsAbsurdRatiosAndPadsInClosedForm
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.9786407Z 246/269 Test #246: Phase92.ResampleRejectsAbsurdRatiosAndPadsInClosedForm ..................   Passed    0.30 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:17.9802966Z         Start 247: Phase92.NextSmoothSizeTerminates
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:18.0423679Z 247/269 Test #247: Phase92.NextSmoothSizeTerminates ........................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:18.0425421Z         Start 248: Concurrency.SharedFftPlanWithPrivateWorkspaces
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:18.4738380Z 248/269 Test #248: Concurrency.SharedFftPlanWithPrivateWorkspaces ..........................   Passed    0.43 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:18.4739351Z         Start 249: Concurrency.SharedRealFftAndStftPlans
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:18.9880929Z 249/269 Test #249: Concurrency.SharedRealFftAndStftPlans ...................................   Passed    0.51 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:18.9882219Z         Start 250: Concurrency.OnePoolUsedFromSeveralThreadsAndNested
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.1864145Z 250/269 Test #250: Concurrency.OnePoolUsedFromSeveralThreadsAndNested ......................   Passed    0.20 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.1865926Z         Start 251: Allocations.FftPlanExecute
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.2338952Z 251/269 Test #251: Allocations.FftPlanExecute ..............................................   Passed    0.04 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.2366372Z         Start 252: Allocations.FftPlanWithThreadPool
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.2843160Z 252/269 Test #252: Allocations.FftPlanWithThreadPool .......................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.2859115Z         Start 253: Allocations.RealFftAndDctWithWorkspace
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.3209299Z 253/269 Test #253: Allocations.RealFftAndDctWithWorkspace ..................................   Passed    0.04 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.3228197Z         Start 254: Allocations.StreamingFilters
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.3744479Z 254/269 Test #254: Allocations.StreamingFilters ............................................   Passed    0.05 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.3771446Z         Start 255: Allocations.AdaptiveAndResampler
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.4482004Z 255/269 Test #255: Allocations.AdaptiveAndResampler ........................................   Passed    0.07 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.4500746Z         Start 256: Allocations.FeaturePlansWithWorkspace
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.5026808Z 256/269 Test #256: Allocations.FeaturePlansWithWorkspace ...................................   Passed    0.06 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.5049239Z         Start 257: Allocations.GraphProcess
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.5343052Z 257/269 Test #257: Allocations.GraphProcess ................................................   Passed    0.03 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.5398372Z         Start 258: AllocationInstrumentation.ReportsItsBackend
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.5712259Z 258/269 Test #258: AllocationInstrumentation.ReportsItsBackend .............................   Passed    0.03 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.5731199Z         Start 259: AllocationInstrumentation.EveryAllocationFormIsCountedOnce
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.5986103Z 259/269 Test #259: AllocationInstrumentation.EveryAllocationFormIsCountedOnce ..............   Passed    0.03 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.6012121Z         Start 260: AllocationInstrumentation.NewExpressionsAreCountedOnce
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.6285601Z 260/269 Test #260: AllocationInstrumentation.NewExpressionsAreCountedOnce ..................   Passed    0.03 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.6308634Z         Start 261: AllocationInstrumentation.UnescapedNewExpressionsMayBeOmitted
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.6558698Z 261/269 Test #261: AllocationInstrumentation.UnescapedNewExpressionsMayBeOmitted ...........   Passed    0.03 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.6582362Z         Start 262: AllocationInstrumentation.PositiveControlsAreCounted
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.6973144Z 262/269 Test #262: AllocationInstrumentation.PositiveControlsAreCounted ....................   Passed    0.04 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.6991246Z         Start 263: AllocationInstrumentation.NegativeControlsCountZero
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.7338578Z 263/269 Test #263: AllocationInstrumentation.NegativeControlsCountZero .....................   Passed    0.03 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:19.7348093Z         Start 264: AllocationInstrumentation.StandardLibraryNothrowAllocationsAreCounted
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.1276347Z 264/269 Test #264: AllocationInstrumentation.StandardLibraryNothrowAllocationsAreCounted ...   Passed    0.39 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.1277823Z         Start 265: AllocationInstrumentation.ZeroSizeAllocationsAreDistinctAndNonNull
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.1571605Z 265/269 Test #265: AllocationInstrumentation.ZeroSizeAllocationsAreDistinctAndNonNull ......   Passed    0.03 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.1589397Z         Start 266: AllocationInstrumentation.ExtendedAlignmentIsHonoured
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.1829213Z 266/269 Test #266: AllocationInstrumentation.ExtendedAlignmentIsHonoured ...................   Passed    0.03 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.1848437Z         Start 267: AllocationInstrumentation.FailureThrowsOrReturnsNull
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.2088552Z 267/269 Test #267: AllocationInstrumentation.FailureThrowsOrReturnsNull ....................   Passed    0.03 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.2116596Z         Start 268: ThreadPoolResources.ConstructorFailureAtEveryAllocationIsClean
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3411150Z 268/269 Test #268: ThreadPoolResources.ConstructorFailureAtEveryAllocationIsClean ..........   Passed    0.13 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3412239Z         Start 269: ThreadPoolResources.ImpossibleSizeFailsBeforeStartingThreads
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3728682Z 269/269 Test #269: ThreadPoolResources.ImpossibleSizeFailsBeforeStartingThreads ............   Passed    0.03 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3740575Z 
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3749840Z 100% tests passed, 0 tests failed out of 269
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3750310Z 
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3750594Z Total Test time (real) =  41.08 sec
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3750869Z 
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3751065Z The following tests did not run:
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3751425Z 	188 - Simd.AArch64SelectsNeon (Skipped)
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3751788Z 	205 - Cuda.ReportsDevice (Skipped)
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3752162Z 	206 - Cuda.RejectsInvalidArguments (Skipped)
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3752598Z 	208 - Cuda.DeviceGuardRestoresThePreviousDevice (Skipped)
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3753095Z 	210 - CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float> (Skipped)
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3753613Z 	211 - CudaFft.DeviceBuffersStreamsAndLargeBatches<float> (Skipped)
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3754138Z 	212 - CudaFft.BitIdenticalOnSubnormalData<float> (Skipped)
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3754628Z 	213 - CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double> (Skipped)
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3755159Z 	214 - CudaFft.DeviceBuffersStreamsAndLargeBatches<double> (Skipped)
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3755650Z 	215 - CudaFft.BitIdenticalOnSubnormalData<double> (Skipped)
+C++ ubuntu-24.04 gcc-asan Debug	Test	2026-12-17T13:20:20.3756101Z 	244 - Phase92.CudaWorkspaceSizeDoesNotWrap (Skipped)
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	﻿2026-12-17T13:20:20.4173634Z ##[group]Run bash tools/alloc-elision-probe.sh "$CXX" -O3
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.4173921Z ^[[36;1mbash tools/alloc-elision-probe.sh "$CXX" -O3^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.4208177Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.4208415Z env:
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.4208537Z   CXX: g++-13
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.4208662Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.4344103Z compiler: g++-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0; target: x86_64-linux-gnu; -O3
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.4344956Z   probe                       object   asm   ir
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.5066804Z   probe_scalar_unescaped           0     0    -
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.5795408Z   probe_array_unescaped            0     0    -
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.6484752Z   probe_aligned_unescaped          0     0    -
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.7189360Z   probe_nothrow_unescaped          1     1    -
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.8143873Z   probe_scalar_escaped             1     1    -
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.8855329Z   probe_array_escaped              1     1    -
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:20.9590096Z   probe_aligned_escaped            1     1    -
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:21.0304641Z   probe_nothrow_escaped            1     1    -
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:21.0305585Z allocation references in the escaped scalar probe's assembly:
+C++ ubuntu-24.04 gcc-asan Debug	Allocation elision probe	2026-12-17T13:20:21.0330518Z     13:	call	_Znwm@PLT
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	﻿2026-12-17T13:20:21.0385344Z ##[group]Run exe=build/tests/unit/opendsp_unit_tests
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0385752Z ^[[36;1mexe=build/tests/unit/opendsp_unit_tests^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0386072Z ^[[36;1mif [ -f "$exe.exe" ]; then exe="$exe.exe"; fi^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0386618Z ^[[36;1m"$exe" --gtest_filter='Simd.AutomaticPicksASupportedLevel:Simd.AArch64SelectsNeon:Simd.FirKernelsAreBitIdentical*'^[[0m
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0436465Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0436807Z ##[endgroup]
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0908481Z Running main() from /home/runner/work/OpenDSP/OpenDSP/build/_deps/googletest-src/googletest/src/gtest_main.cc
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0909552Z Note: Google Test filter = Simd.AutomaticPicksASupportedLevel:Simd.AArch64SelectsNeon:Simd.FirKernelsAreBitIdentical*
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0927867Z [==========] Running 2 tests from 1 test suite.
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0942901Z [----------] Global test environment set-up.
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0943367Z [----------] 2 tests from Simd
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0943837Z [ RUN      ] Simd.AutomaticPicksASupportedLevel
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0944315Z [ info ] SIMD levels available: scalar, avx2, avx512; automatic chooses 2
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0944808Z [       OK ] Simd.AutomaticPicksASupportedLevel (0 ms)
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0945222Z [ RUN      ] Simd.AArch64SelectsNeon
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0945669Z /home/runner/work/OpenDSP/OpenDSP/tests/unit/test_simd.cpp:51: Skipped
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0946556Z not an AArch64 processor
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0946801Z 
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0947026Z [  SKIPPED ] Simd.AArch64SelectsNeon (0 ms)
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0947667Z [----------] 2 tests from Simd (0 ms total)
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0947953Z 
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0948166Z [----------] Global test environment tear-down
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0948555Z [==========] 2 tests from 1 test suite ran. (0 ms total)
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0948955Z [  PASSED  ] 1 test.
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0949271Z [  SKIPPED ] 1 test, listed below:
+C++ ubuntu-24.04 gcc-asan Debug	SIMD level selected on this processor	2026-12-17T13:20:21.0949624Z [  SKIPPED ] Simd.AArch64SelectsNeon
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	﻿2026-12-17T13:20:21.1316225Z Post job cleanup.
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.2084939Z [command]/usr/bin/git version
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.2162306Z git version 2.56.1
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.2225307Z Temporarily overriding HOME='/home/runner/work/_temp/e658ba34-6319-452e-8deb-0990c937b44f' before making global git config changes
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.2226127Z Adding repository directory to the temporary git global config as a safe directory
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.2226826Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.2313422Z Removing SSH command configuration
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.2326089Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.2386780Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.2691260Z Removing HTTP extra header
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.2691853Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.2827117Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3085677Z Removing includeIf entries pointing to credentials config files
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3093525Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3134213Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3134863Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3135357Z includeif.gitdir:/github/workspace/.git.path
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3135734Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3142099Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3179403Z /home/runner/work/_temp/git-credentials-f324ea57-6c30-470c-b202-a90a0b124608.config
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3186948Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-f324ea57\-6c30\-470c\-b202\-a90a0b124608\.config
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3235627Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3318241Z /home/runner/work/_temp/git-credentials-f324ea57-6c30-470c-b202-a90a0b124608.config
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3358426Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-f324ea57\-6c30\-470c\-b202\-a90a0b124608\.config
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3395511Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3437258Z /github/runner_temp/git-credentials-f324ea57-6c30-470c-b202-a90a0b124608.config
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3459934Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-f324ea57\-6c30\-470c\-b202\-a90a0b124608\.config
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3527931Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3535527Z /github/runner_temp/git-credentials-f324ea57-6c30-470c-b202-a90a0b124608.config
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3578533Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-f324ea57\-6c30\-470c\-b202\-a90a0b124608\.config
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3618883Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+C++ ubuntu-24.04 gcc-asan Debug	Post Run actions/checkout@v7	2026-12-17T13:20:21.3888655Z Removing credentials config '/home/runner/work/_temp/git-credentials-f324ea57-6c30-470c-b202-a90a0b124608.config'
+C++ ubuntu-24.04 gcc-asan Debug	Complete job	﻿2026-12-17T13:20:21.4029588Z Cleaning up orphan processes

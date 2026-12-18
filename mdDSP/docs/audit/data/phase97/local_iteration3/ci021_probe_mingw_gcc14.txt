@@ -1,0 +1,26 @@
+compiler: g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r2) 14.2.0; target: x86_64-w64-mingw32; -O3
+  probe                       object   asm   ir
+  probe_scalar_unescaped           0     0    -
+  probe_array_unescaped            0     0    -
+  probe_aligned_unescaped          0     0    -
+  probe_nothrow_unescaped          1     1    -
+  probe_scalar_escaped             1     1    -
+  probe_array_escaped              1     1    -
+  probe_aligned_escaped            1     1    -
+  probe_nothrow_escaped            1     1    -
+allocation references in the escaped scalar probe's assembly:
+    13:	call	_Znwy
+exit=0
+compiler: g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r2) 14.2.0; target: x86_64-w64-mingw32; -O0
+  probe                       object   asm   ir
+  probe_scalar_unescaped           1     1    -
+  probe_array_unescaped            1     1    -
+  probe_aligned_unescaped          1     1    -
+  probe_nothrow_unescaped          1     1    -
+  probe_scalar_escaped             1     1    -
+  probe_array_escaped              1     1    -
+  probe_aligned_escaped            1     1    -
+  probe_nothrow_escaped            1     1    -
+allocation references in the escaped scalar probe's assembly:
+    17:	call	_Znwy
+exit=0

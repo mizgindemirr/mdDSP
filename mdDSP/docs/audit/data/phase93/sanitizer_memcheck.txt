@@ -1,0 +1,46 @@
+========= COMPUTE-SANITIZER
+Running main() from <repo>\build\audit-msvc\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = CudaFft*:Cuda.*
+[==========] Running 9 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 3 tests from Cuda
+[ RUN      ] Cuda.ReportsDevice
+[ info ] NVIDIA GeForce RTX 5070, compute 12.0, 48 SMs, 11.9 GiB, driver 13030, runtime 13030
+[       OK ] Cuda.ReportsDevice (2002 ms)
+[ RUN      ] Cuda.RejectsInvalidArguments
+========= Error: Failed to initialize WDDM debugger interface. Please run EnableDebuggerInterface.bat as an administrator
+========= 
+========= Error: Device not supported. Please refer to the "Supported Devices" section of the sanitizer documentation
+========= 
+[       OK ] Cuda.RejectsInvalidArguments (108 ms)
+[ RUN      ] Cuda.ReportsMissingBackendCleanly
+<repo>\tests\unit\test_cuda.cpp(116): Skipped
+backend present
+
+[  SKIPPED ] Cuda.ReportsMissingBackendCleanly (1 ms)
+[----------] 3 tests from Cuda (2112 ms total)
+
+[----------] 3 tests from CudaFft/0, where TypeParam = float
+[ RUN      ] CudaFft/0.BitIdenticalToCpuForEveryPowerOfTwo
+[       OK ] CudaFft/0.BitIdenticalToCpuForEveryPowerOfTwo (1076 ms)
+[ RUN      ] CudaFft/0.DeviceBuffersStreamsAndLargeBatches
+[       OK ] CudaFft/0.DeviceBuffersStreamsAndLargeBatches (928 ms)
+[ RUN      ] CudaFft/0.BitIdenticalOnSubnormalData
+[       OK ] CudaFft/0.BitIdenticalOnSubnormalData (1 ms)
+[----------] 3 tests from CudaFft/0 (2006 ms total)
+
+[----------] 3 tests from CudaFft/1, where TypeParam = double
+[ RUN      ] CudaFft/1.BitIdenticalToCpuForEveryPowerOfTwo
+[       OK ] CudaFft/1.BitIdenticalToCpuForEveryPowerOfTwo (2227 ms)
+[ RUN      ] CudaFft/1.DeviceBuffersStreamsAndLargeBatches
+[       OK ] CudaFft/1.DeviceBuffersStreamsAndLargeBatches (1297 ms)
+[ RUN      ] CudaFft/1.BitIdenticalOnSubnormalData
+[       OK ] CudaFft/1.BitIdenticalOnSubnormalData (2 ms)
+[----------] 3 tests from CudaFft/1 (3527 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 3 test suites ran. (7646 ms total)
+[  PASSED  ] 8 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] Cuda.ReportsMissingBackendCleanly
+========= ERROR SUMMARY: 2 errors

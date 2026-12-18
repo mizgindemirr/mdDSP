@@ -1,0 +1,49 @@
+Running main() from <repo>\build\msvc-asan\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = Phase98.GeneratorPhaseStaysBelowOne
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Phase98
+[ RUN      ] Phase98.GeneratorPhaseStaysBelowOne
+<repo>\tests\unit\test_phase98.cpp(138): error: Value of: std::isfinite(v)
+  Actual: false
+Expected: true
+-nan(ind)
+
+<repo>\tests\unit\test_phase98.cpp(138): error: Value of: std::isfinite(v)
+  Actual: false
+Expected: true
+-nan(ind)
+
+<repo>\tests\unit\test_phase98.cpp(138): error: Value of: std::isfinite(v)
+  Actual: false
+Expected: true
+-nan(ind)
+
+<repo>\tests\unit\test_phase98.cpp(141): error: Expected equality of these values:
+  v
+    Which is: -1
+  1.0
+    Which is: 1
+
+<repo>\tests\unit\test_phase98.cpp(141): error: Expected equality of these values:
+  v
+    Which is: -1
+  1.0
+    Which is: 1
+
+<repo>\tests\unit\test_phase98.cpp(141): error: Expected equality of these values:
+  v
+    Which is: -1
+  1.0
+    Which is: 1
+
+[  FAILED  ] Phase98.GeneratorPhaseStaysBelowOne (2 ms)
+[----------] 1 test from Phase98 (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Phase98.GeneratorPhaseStaysBelowOne
+
+ 1 FAILED TEST

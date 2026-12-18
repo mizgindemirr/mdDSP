@@ -1,0 +1,224 @@
+Python ubuntu-24.04-arm	UNKNOWN STEP	﻿2026-12-17T07:10:01.1102154Z Current runner version: '2.338.2'
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1154206Z ##[group]Runner Image Provisioner
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1155140Z Hosted Compute Agent
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1155978Z Version: 20261207.648
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1156677Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1157481Z Build Date: 2026-12-07T12:11:09Z
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1158461Z Worker ID: {f4282855-9c0b-4066-a4ba-516a7a0a5ebd}
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1159203Z Region: northcentralus
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1159931Z Cloud: Azure
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1160523Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1162093Z ##[group]Operating System
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1162936Z Ubuntu
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1163524Z 24.04.5
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1164159Z LTS
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1164701Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1165312Z ##[group]Runner Image
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1166070Z Image: ubuntu-24.04-arm
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1166686Z Version: 20261207.207.1
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1173779Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24-arm64/20261207.207/images/ubuntu/Ubuntu2404-Arm64-Readme.md
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1175490Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24-arm64%2F20261207.207
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1176628Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1178067Z ##[group]GITHUB_TOKEN Permissions
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1180687Z Contents: read
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1181368Z Metadata: read
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1182358Z Packages: read
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1182994Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1185601Z Secret source: Actions
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1186692Z Cache mode: write
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1188066Z Prepare workflow directory
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1591669Z Prepare all required actions
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.1738834Z Getting action download info
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.4800172Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.6036132Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.8227071Z Complete job name: Python ubuntu-24.04-arm
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9121371Z ##[group]Run actions/checkout@v4
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9122681Z with:
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9123551Z   repository: mizgin8240/OpenDSP
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9127150Z   token: ***
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9128012Z   ssh-strict: true
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9128615Z   ssh-user: git
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9129247Z   persist-credentials: true
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9129897Z   clean: true
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9130610Z   sparse-checkout-cone-mode: true
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9131337Z   fetch-depth: 1
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9131915Z   fetch-tags: false
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9132554Z   show-progress: true
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9133197Z   lfs: false
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9133733Z   submodules: false
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9134381Z   set-safe-directory: true
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9135045Z   allow-unsafe-pr-checkout: false
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:01.9136175Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0295297Z Syncing repository: mizgin8240/OpenDSP
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0298096Z ##[group]Getting Git version info
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0300840Z Working directory is '/home/runner/work/OpenDSP/OpenDSP'
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0315548Z [command]/usr/bin/git version
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0320608Z git version 2.56.1
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0329081Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0338684Z Temporarily overriding HOME='/home/runner/work/_temp/46f5163a-3c24-437d-bc62-d4b947c3a48b' before making global git config changes
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0340436Z Adding repository directory to the temporary git global config as a safe directory
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0341834Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0344480Z Deleting the contents of '/home/runner/work/OpenDSP/OpenDSP'
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0346186Z ##[group]Initializing the repository
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0364249Z [command]/usr/bin/git init /home/runner/work/OpenDSP/OpenDSP
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0456278Z hint: Using 'master' as the name for the initial branch. This default branch name
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0481217Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0487258Z hint: to use in all of your new repositories, which will suppress this warning,
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0489133Z hint: call:
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0490293Z hint:
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0491453Z hint: 	git config --global init.defaultBranch <name>
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0492522Z hint:
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0496622Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0508811Z hint: 'development'. The just-created branch can be renamed via this command:
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0528596Z hint:
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0541264Z hint: 	git branch -m <name>
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0561010Z hint:
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0582510Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0584232Z Initialized empty Git repository in /home/runner/work/OpenDSP/OpenDSP/.git/
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0587154Z [command]/usr/bin/git remote add origin https://github.com/mizgin8240/OpenDSP
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0594244Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0595576Z ##[group]Disabling automatic garbage collection
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0596740Z [command]/usr/bin/git config --local gc.auto 0
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0599770Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0600870Z ##[group]Setting up auth
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0612877Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.0662463Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.1150230Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.1177039Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.1791612Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.1795160Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.1798327Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.1801175Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.1802349Z ##[group]Fetching the repository
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.1804134Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +54be897c983f64183d370663e97ac199d3bd5817:refs/remotes/origin/main
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.7978273Z From https://github.com/mizgin8240/OpenDSP
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.7989081Z  * [new ref]         54be897c983f64183d370663e97ac199d3bd5817 -> origin/main
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.7994425Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.7999088Z ##[group]Determining the checkout info
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.8001330Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.8002896Z [command]/usr/bin/git sparse-checkout disable
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.8021591Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.8050876Z ##[group]Checking out the ref
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.8053474Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.8842220Z Switched to a new branch 'main'
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.8861486Z branch 'main' set up to track 'origin/main'.
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.8866146Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.8900247Z [command]/usr/bin/git log -1 --format=%H
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.8928988Z 54be897c983f64183d370663e97ac199d3bd5817
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.9294429Z ##[group]Run actions/setup-python@v5
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.9295641Z with:
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.9296531Z   python-version: 3.12
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.9297411Z   check-latest: false
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.9304698Z   token: ***
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.9305568Z   update-environment: true
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.9306540Z   allow-prereleases: false
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.9308120Z   freethreaded: false
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:02.9308980Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0469180Z ##[group]Installed versions
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0580729Z (node:2062) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0582957Z Successfully set up CPython (3.12.16)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0589349Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0623651Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0795176Z ##[group]Run python -m pip install ".[test]"
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0796550Z ^[[36;1mpython -m pip install ".[test]"^[[0m
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0873893Z shell: /usr/bin/bash -e {0}
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0874946Z env:
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0876060Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0877538Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0879268Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0880816Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0882197Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0883642Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0884932Z   SKBUILD_CMAKE_DEFINE: OPENDSP_ENABLE_CUDA=OFF
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.0885940Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.7189308Z Processing ./.
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:03.7200357Z   Installing build dependencies: started
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:04.3419888Z   Installing build dependencies: finished with status 'done'
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:04.3427724Z   Getting requirements to build wheel: started
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:05.6829317Z   Getting requirements to build wheel: finished with status 'done'
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:05.6830837Z   Preparing metadata (pyproject.toml): started
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:05.9459773Z   Preparing metadata (pyproject.toml): finished with status 'done'
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.1630595Z Collecting numpy>=1.22 (from opendsp==0.9.0)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.2091451Z   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (6.6 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.2308298Z Collecting pytest>=7 (from opendsp==0.9.0)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.2332785Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.3196821Z Collecting scipy>=1.10 (from opendsp==0.9.0)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.3227710Z   Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (62 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.3525250Z Collecting mpmath>=1.3 (from opendsp==0.9.0)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.3556488Z   Downloading mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.3670135Z Collecting iniconfig>=2 (from pytest>=7->opendsp==0.9.0)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.3698947Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.3788758Z Collecting packaging>=24 (from pytest>=7->opendsp==0.9.0)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.3789772Z   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.3902698Z Collecting pluggy<2,>=1.6 (from pytest>=7->opendsp==0.9.0)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.3931371Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.4068814Z Collecting pygments>=2.15 (from pytest>=7->opendsp==0.9.0)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.4097213Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.4186686Z Downloading mpmath-1.4.1-py3-none-any.whl (567 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.4289181Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 567.8/567.8 kB 59.4 MB/s  0:00:00
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.4324294Z Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (15.3 MB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.5719521Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.3/15.3 MB 109.7 MB/s  0:00:00
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.5758847Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.5856250Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.5903793Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.5933249Z Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.5963137Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.6088623Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 91.8 MB/s  0:00:00
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.6149526Z Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (34.0 MB)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:06.9406797Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 34.0/34.0 MB 104.6 MB/s  0:00:00
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:07.0085436Z Building wheels for collected packages: opendsp
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:07.0096431Z   Building wheel for opendsp (pyproject.toml): started
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:57.6496870Z   Building wheel for opendsp (pyproject.toml): finished with status 'done'
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:57.6508750Z   Created wheel for opendsp: filename=opendsp-0.9.0-cp312-cp312-linux_aarch64.whl size=700235 sha256=e3c8bcde6d73c2ba120c47de4c09a985a608de300ff30a180eaae0d47d802f31
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:57.6510222Z   Stored in directory: /tmp/pip-ephem-wheel-cache-2s8nhaas/wheels/f3/c7/54/3ed87e23c841cb0255b0e673a9e18b466776931aaf60a55530
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:57.6526661Z Successfully built opendsp
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:10:57.6938775Z Installing collected packages: pygments, pluggy, packaging, numpy, mpmath, iniconfig, scipy, pytest, opendsp
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.8167961Z 
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.8179167Z Successfully installed iniconfig-2.3.1 mpmath-1.4.1 numpy-2.5.5 opendsp-0.9.0 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 scipy-1.18.1
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.8186056Z 
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.8199034Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.8200011Z [notice] To update, run: pip install --upgrade pip
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.9146018Z ##[group]Run python -m pytest -q
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.9146462Z ^[[36;1mpython -m pytest -q^[[0m
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.9189961Z shell: /usr/bin/bash -e {0}
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.9190368Z env:
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.9190682Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/arm64
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.9191130Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib/pkgconfig
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.9191761Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.9192176Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.9192643Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/arm64
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.9193065Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/arm64/lib
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:03.9193408Z ##[endgroup]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:05.4808947Z ........................................................................ [  7%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:05.5804229Z ...................................ssss.................ssssssssssssssss [ 15%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:07.0526693Z sss.............................s....s............................s..... [ 23%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:07.1353043Z ........................................................................ [ 31%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:07.2164127Z ........................................................................ [ 38%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:07.2814634Z ........................................................................ [ 46%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:07.6949246Z ....................................................................s... [ 54%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:08.0246587Z ........................................................................ [ 62%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:08.3688544Z ................................s....................................... [ 70%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:09.0871715Z ............sssssssssss..........s...........................s.........s [ 77%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:09.1994566Z s..sss.........ssssssssssssssssssssssssssssssssssss....s................ [ 85%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:12.6635659Z ........................................................................ [ 93%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:30.7825727Z ............................................................             [100%]
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:30.7828442Z 841 passed, 87 skipped in 26.62s
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:30.8973082Z Post job cleanup.
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:30.9997492Z (node:2604) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:30.9999290Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.0252107Z Post job cleanup.
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.1078709Z [command]/usr/bin/git version
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.1115935Z git version 2.56.1
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.1189118Z Temporarily overriding HOME='/home/runner/work/_temp/6ad5f6fc-b9fb-4129-adf6-e94f4775f124' before making global git config changes
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.1190175Z Adding repository directory to the temporary git global config as a safe directory
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.1208906Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.1268567Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.1297264Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.1560935Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.1582060Z http.https://github.com/.extraheader
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.1600202Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.1676214Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.1979818Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.2041044Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.2362367Z Cleaning up orphan processes
+Python ubuntu-24.04-arm	UNKNOWN STEP	2026-12-17T07:11:31.2733484Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

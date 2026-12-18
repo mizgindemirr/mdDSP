@@ -1,0 +1,47 @@
+# hardware threads: 24
+# allocations: heap allocations per call (after one warm-up call)
+operation length allocations
+sosfilt_row(prototype_copy+process) 48000 2
+fir_row(prototype_copy+process) 48000 3
+mel_spectrogram_row 48000 16
+cepstral_row(94x128->40) 12032 202
+resample_poly_row(147/160) 48000 9
+FilterBank::process(32ch,160) 5120 0
+
+# overhead: FilterBank::process vs a hand-written loop over the same filters (ns per call)
+channels block loop_ns bank_ns ratio
+1 1 9.3 12.0 1.295
+1 16 42.0 46.5 1.108
+1 160 505.5 510.8 1.011
+1 1024 3225.0 3231.8 1.002
+6 1 59.1 55.7 0.944
+6 16 220.7 230.2 1.043
+6 160 2997.5 3007.5 1.003
+6 1024 19342.2 19354.7 1.001
+32 1 290.7 288.0 0.991
+32 16 1178.3 1182.9 1.004
+32 160 15994.9 16018.0 1.001
+32 1024 103081.2 103100.0 1.000
+
+# scaling: (rows x 48000) float32 sosfilt via FilterBank, serial and on a pool (ms per batch)
+rows threads ms speedup
+1 1 0.151 1.00
+1 2 0.151 1.00
+1 4 0.151 1.00
+1 8 0.151 1.00
+1 24 0.151 1.00
+8 1 1.216 1.00
+8 2 0.609 2.00
+8 4 0.315 3.86
+8 8 0.156 7.77
+8 24 0.161 7.56
+32 1 4.846 1.00
+32 2 2.434 1.99
+32 4 1.231 3.94
+32 8 0.561 8.64
+32 24 0.338 14.32
+128 1 19.474 1.00
+128 2 9.756 2.00
+128 4 4.920 3.96
+128 8 2.237 8.71
+128 24 1.020 19.09

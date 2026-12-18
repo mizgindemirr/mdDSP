@@ -1,0 +1,62 @@
+﻿cmd : 'vswhere.exe' is not recognized as an internal or external command,
+At line:1 char:665
++ ... chpad\p97"; cmd /c "$S\cpuonly.bat" "$S\baseline" "$S\b_base_rel" Rel ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('vswhere.exe' i...ternal command,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+operable program or batch file.
+-- The CXX compiler identification is MSVC 19.44.35229.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- The C compiler identification is MSVC 19.44.35229.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- Configuring done (2.9s)
+-- Generating done (0.1s)
+-- Build files have been written to: <scratch>/p97/b_base_rel
+[1/25] Building CXX object src\CMakeFiles\opendsp.dir\filters\fir_kernels_avx2.cpp.obj
+[2/25] Building CXX object src\CMakeFiles\opendsp.dir\core\thread_pool.cpp.obj
+[3/25] Building CXX object src\CMakeFiles\opendsp.dir\backends\cuda.cpp.obj
+FAILED: src/CMakeFiles/opendsp.dir/backends/cuda.cpp.obj 
+C:\PROGRA~2\MICROS~2\2022\BUILDT~1\VC\Tools\MSVC\1444~1.352\bin\Hostx64\x64\cl.exe  /nologo /TP  -I<scratch>\p97\baseline\include -I<scratch>\p97\baseline\src /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++20 -MD /W4 /permissive- /utf-8 /fp:precise /Zc:__cplusplus /WX /showIncludes /Fosrc\CMakeFiles\opendsp.dir\backends\cuda.cpp.obj /Fdsrc\CMakeFiles\opendsp.dir\opendsp.pdb /FS -c <scratch>\p97\baseline\src\backends\cuda.cpp
+<scratch>\p97\baseline\src\backends\cuda.cpp(559): error C2220: şu uyarı bir hata olarak değerlendirildi
+<scratch>\p97\baseline\src\backends\cuda.cpp(559): warning C4661: 'void opendsp::cuda::FftPlan<float>::launch(const std::complex<float> *,std::complex<float> *,size_t,opendsp::Direction,opendsp::Normalization,std::complex<float> *,void *) const' : açık şablon örneği oluşturma isteği için uygun bir tanım sağlanmadı
+<scratch>\p97\baseline\include\opendsp/backends/cuda.hpp(231): note: 'opendsp::cuda::FftPlan<float>::launch' bildirimine bakın
+<scratch>\p97\baseline\src\backends\cuda.cpp(560): warning C4661: 'void opendsp::cuda::FftPlan<double>::launch(const std::complex<double> *,std::complex<double> *,size_t,opendsp::Direction,opendsp::Normalization,std::complex<double> *,void *) const' : açık şablon örneği oluşturma isteği için uygun bir tanım sağlanmadı
+<scratch>\p97\baseline\include\opendsp/backends/cuda.hpp(231): note: 'opendsp::cuda::FftPlan<double>::launch' bildirimine bakın
+[4/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\kernels_avx512.cpp.obj
+[5/25] Building CXX object src\CMakeFiles\opendsp.dir\mathematics\windows.cpp.obj
+[6/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\kernels_avx2.cpp.obj
+[7/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\dft.cpp.obj
+[8/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\kernels_scalar.cpp.obj
+[9/25] Building CXX object src\CMakeFiles\opendsp.dir\audio\resample.cpp.obj
+[10/25] Building CXX object src\CMakeFiles\opendsp.dir\mathematics\generate.cpp.obj
+[11/25] Building CXX object src\CMakeFiles\opendsp.dir\spectral\psd.cpp.obj
+[12/25] Building CXX object src\CMakeFiles\opendsp.dir\filters\analysis.cpp.obj
+[13/25] Building CXX object src\CMakeFiles\opendsp.dir\filters\fft_filter.cpp.obj
+[14/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\dct.cpp.obj
+[15/25] Building CXX object src\CMakeFiles\opendsp.dir\filters\design.cpp.obj
+[16/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\real_fft.cpp.obj
+[17/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\stft.cpp.obj
+[18/25] Building CXX object src\CMakeFiles\opendsp.dir\adaptive\adaptive.cpp.obj
+[19/25] Building CXX object src\CMakeFiles\opendsp.dir\filters\filter.cpp.obj
+[20/25] Building CXX object src\CMakeFiles\opendsp.dir\mathematics\convolution.cpp.obj
+[21/25] Building CXX object src\CMakeFiles\opendsp.dir\audio\features.cpp.obj
+[22/25] Building CXX object src\CMakeFiles\opendsp.dir\transforms\fft.cpp.obj
+[23/25] Building CXX object src\CMakeFiles\opendsp.dir\tuning\fft_cost_model.cpp.obj
+[24/25] Building CXX object src\CMakeFiles\opendsp.dir\graph\graph.cpp.obj
+ninja: build stopped: subcommand failed.

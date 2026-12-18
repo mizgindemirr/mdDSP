@@ -1,0 +1,58 @@
+# CMake install + external find_package(OpenDSP) consumer (tests/package/consumer), outside the source tree
+
+## MSVC 19.44, Release, CUDA OFF
+installed files: 43
+
+## MinGW-w64 GCC 14.2, Release, CUDA OFF
+installed files: 43
+
+## MSVC 19.44 + nvcc 13.5, Release, CUDA ON
+installed files: 43
+
+## consumer runs (expected: bin1000=24000, bin999 < 1e-6, exit 0)
+consumer-build: bin1000=24000.000000 bin999=2.458e-09
+ exit 0
+cuda-consumer: bin1000=24000.000000 bin999=2.458e-09
+ exit 0
+gcc-consumer: bin1000=24000.000000 bin999=2.458e-09
+ exit 0
+
+## installed tree (MSVC)
+./include/opendsp/adaptive/adaptive.hpp
+./include/opendsp/audio/features.hpp
+./include/opendsp/audio/resample.hpp
+./include/opendsp/backends/cuda.hpp
+./include/opendsp/core/aligned_allocator.hpp
+./include/opendsp/core/rows.hpp
+./include/opendsp/core/thread_pool.hpp
+./include/opendsp/core/types.hpp
+./include/opendsp/filters/analysis.hpp
+./include/opendsp/filters/design.hpp
+./include/opendsp/filters/fft_filter.hpp
+./include/opendsp/filters/filter.hpp
+./include/opendsp/filters/filter_bank.hpp
+./include/opendsp/graph/graph.hpp
+./include/opendsp/mathematics/convolution.hpp
+./include/opendsp/mathematics/generate.hpp
+./include/opendsp/mathematics/windows.hpp
+./include/opendsp/opendsp.hpp
+./include/opendsp/spectral/psd.hpp
+./include/opendsp/streaming/ring_buffer.hpp
+./include/opendsp/transforms/dct.hpp
+./include/opendsp/transforms/dft.hpp
+./include/opendsp/transforms/fft.hpp
+./include/opendsp/transforms/real_fft.hpp
+./include/opendsp/transforms/stft.hpp
+./include/opendsp/tuning/fft_cost_model.hpp
+./lib/cmake/OpenDSP/OpenDSPConfig.cmake
+./lib/cmake/OpenDSP/OpenDSPConfigVersion.cmake
+./lib/cmake/OpenDSP/OpenDSPTargets-release.cmake
+./lib/cmake/OpenDSP/OpenDSPTargets.cmake
+./lib/opendsp.lib
+./share/doc/opendsp/LICENSE
+./share/doc/opendsp/THIRD_PARTY_NOTICES.md
+
+## Re-run with the final source tree (MSVC, CUDA OFF), 22:33
+installed files: 45
+consumer: bin1000=24000.000000 bin999=2.458e-09
+ exit 0

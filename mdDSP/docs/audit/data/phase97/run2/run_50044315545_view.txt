@@ -1,0 +1,89 @@
+
+X main CI · 50044315545
+Triggered via push about 46 minutes ago
+
+JOBS
+✓ Documentation in 2m34s (ID 154274271048)
+✓ Packaging windows-2022 in 4m10s (ID 154274271611)
+✓ Python + PyTorch (CPU) ubuntu-24.04 in 2m59s (ID 154274271758)
+✓ Python + PyTorch (CPU) windows-2022 in 5m8s (ID 154274271790)
+✓ Packaging ubuntu-24.04 in 2m42s (ID 154274271793)
+✓ C++ windows-2022 mingw-gcc Release in 3m14s (ID 154274271810)
+✓ Python ubuntu-24.04-arm in 1m40s (ID 154274271811)
+✓ Python ubuntu-24.04 in 1m40s (ID 154274271816)
+X Python macos-26 in 1m3s (ID 154274271873)
+  ✓ Set up job
+  ✓ Run actions/checkout@v7
+  ✓ Run actions/setup-python@v7
+  ✓ Install
+  ✓ Interpreter architecture
+  X Test
+  - Post Run actions/setup-python@v7
+  ✓ Post Run actions/checkout@v7
+  ✓ Complete job
+✓ C++ ubuntu-24.04 gcc-asan Debug in 2m44s (ID 154274271880)
+✓ Python windows-2022 in 3m38s (ID 154274271904)
+✓ C++ ubuntu-24.04 gcc Release in 1m43s (ID 154274272030)
+X C++ ubuntu-24.04 clang-tsan RelWithDebInfo in 1m43s (ID 154274272064)
+  ✓ Set up job
+  ✓ Run actions/checkout@v7
+  - MSVC environment
+  ✓ Runner and compiler architecture
+  ✓ Install Ninja
+  ✓ Configure
+  X Build
+  - Test
+  - SIMD level selected on this processor
+  ✓ Post Run actions/checkout@v7
+  ✓ Complete job
+X C++ ubuntu-24.04 clang Release in 1m25s (ID 154274272137)
+  ✓ Set up job
+  ✓ Run actions/checkout@v7
+  - MSVC environment
+  ✓ Runner and compiler architecture
+  ✓ Install Ninja
+  ✓ Configure
+  ✓ Build
+  X Test
+  - SIMD level selected on this processor
+  ✓ Post Run actions/checkout@v7
+  ✓ Complete job
+✓ C++ ubuntu-24.04-arm gcc Release in 1m29s (ID 154274272169)
+✓ C++ windows-2022 mingw-gcc-ubsan Debug in 3m8s (ID 154274272174)
+✓ C++ windows-2022 msvc Release in 2m22s (ID 154274272193)
+✓ C++ windows-2022 msvc Debug in 3m10s (ID 154274272255)
+X C++ macos-26 apple-clang Release in 34s (ID 154274272399)
+  ✓ Set up job
+  ✓ Run actions/checkout@v7
+  - MSVC environment
+  ✓ Runner and compiler architecture
+  ✓ Install Ninja
+  ✓ Configure
+  ✓ Build
+  X Test
+  - SIMD level selected on this processor
+  ✓ Post Run actions/checkout@v7
+  ✓ Complete job
+
+ANNOTATIONS
+X Process completed with exit code 1.
+Python macos-26: .github#62
+
+- Due to capacity constraints, jobs targeting macOS arm64 runners may experience longer queue times.
+Python macos-26: .github#1
+
+X Process completed with exit code 1.
+C++ ubuntu-24.04 clang-tsan RelWithDebInfo: .github#142
+
+X Process completed with exit code 8.
+C++ ubuntu-24.04 clang Release: .github#611
+
+X Process completed with exit code 8.
+C++ macos-26 apple-clang Release: .github#630
+
+- Due to capacity constraints, jobs targeting macOS arm64 runners may experience longer queue times.
+C++ macos-26 apple-clang Release: .github#1
+
+
+To see what failed, try: gh run view 50044315545 --log-failed
+View this run on GitHub: https://github.com/mizgin8240/OpenDSP/actions/runs/50044315545

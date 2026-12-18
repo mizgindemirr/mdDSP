@@ -1,0 +1,18 @@
+system load samples (%): 3 34 73 23 11
+# build: Release, flags: /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG; 15 batches of >= 2.0 ms
+
+## FFT time per point around N = 2^13, float32 (interleaved rounds, min and median)
+N = 2^11   min   5.98 ns/point   median   6.12 ns/point
+N = 2^12   min   6.61 ns/point   median   6.72 ns/point
+N = 2^13   min   7.75 ns/point   median   7.93 ns/point
+N = 2^14   min   9.74 ns/point   median   9.98 ns/point
+N = 2^15   min  11.90 ns/point   median  12.34 ns/point
+
+## FFT time per point around N = 2^13, float64 (interleaved rounds, min and median)
+N = 2^11   min   6.02 ns/point   median   6.44 ns/point
+N = 2^12   min   7.14 ns/point   median   7.70 ns/point
+N = 2^13   min   9.02 ns/point   median   9.65 ns/point
+N = 2^14   min  11.20 ns/point   median  12.14 ns/point
+N = 2^15   min  12.24 ns/point   median  13.42 ns/point
+# sink (ignore): 0
+system load samples (%): 6 4 49 5 37

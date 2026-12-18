@@ -1,0 +1,28 @@
+# Final regression, Phase 9 (2026-12-16). Per build: build result, warnings, ctest summary
+start 22:25:44
+audit build 0 warnings: 0
+gcc-ubsan build 0 warnings: 0
+gcc-ubsan: 100% tests passed, 0 tests failed out of 253
+start 22:25:54
+msvc-debug build 0 warnings: 0
+msvc-asan build 0 warnings: 0
+gcc build 0 warnings: 0
+audit-msvc: 100% tests passed, 0 tests failed out of 253
+msvc-debug: 100% tests passed, 0 tests failed out of 255
+msvc-asan: 100% tests passed, 0 tests failed out of 253
+gcc: 100% tests passed, 0 tests failed out of 253
+=========================== short test summary info ===========================
+SKIPPED [1] tests\python\test_phase3_api.py:125: CUDA backend present
+SKIPPED [1] tests\python\test_torch_integration.py:415: needs two CUDA devices
+1168 passed, 2 skipped in 48.99s
+done 22:27:32
+
+## msvc-release (CUDA, OPENDSP_WARNINGS_AS_ERRORS=ON) rebuilt after the research runs
+build warnings: 0
+100% tests passed, 0 tests failed out of 253
+ctest_release_final: 1 skipped
+ctest_audit-msvc: 1 skipped
+ctest_msvc-debug: 1 skipped
+ctest_msvc-asan: 1 skipped
+ctest_gcc: 9 skipped
+ctest_ubsan: 9 skipped

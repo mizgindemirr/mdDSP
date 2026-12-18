@@ -1,0 +1,494 @@
+Packaging ubuntu-24.04	Set up job	﻿2026-12-17T12:47:41.9604739Z Current runner version: '2.338.2'
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9683926Z ##[group]Runner Image Provisioner
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9705715Z Hosted Compute Agent
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9706904Z Version: 20261111.635
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9708016Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9709901Z Build Date: 2026-11-11T01:49:01Z
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9711203Z Worker ID: {d45743b5-4e9d-4bfd-b034-817d072a4279}
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9712443Z Region: northcentralus
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9713596Z Cloud: Azure
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9714542Z ##[endgroup]
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9737406Z ##[group]Operating System
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9738705Z Ubuntu
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9739707Z 24.04.5
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9740677Z LTS
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9741605Z ##[endgroup]
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9742594Z ##[group]Runner Image
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9743795Z Image: ubuntu-24.04
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9745137Z Version: 20261129.29.1
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9747271Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9750472Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9752520Z ##[endgroup]
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9754600Z ##[group]GITHUB_TOKEN Permissions
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9778594Z Contents: read
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9779715Z Metadata: read
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9780762Z ##[endgroup]
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9784103Z Secret source: Actions
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9786422Z Cache mode: write
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:41.9788087Z Prepare workflow directory
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:42.0677913Z Prepare all required actions
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:42.0849400Z Getting action download info
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:42.4470484Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:42.5862501Z Download action repository 'actions/setup-python@v7' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+Packaging ubuntu-24.04	Set up job	2026-12-17T12:47:42.7886103Z Complete job name: Packaging ubuntu-24.04
+Packaging ubuntu-24.04	Run actions/checkout@v7	﻿2026-12-17T12:47:42.8910902Z ##[group]Run actions/checkout@v7
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8912467Z with:
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8913373Z   repository: mizgin8240/OpenDSP
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8921681Z   token: ***
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8922620Z   ssh-strict: true
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8923606Z   ssh-user: git
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8924565Z   persist-credentials: true
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8925807Z   clean: true
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8926797Z   sparse-checkout-cone-mode: true
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8927876Z   fetch-depth: 1
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8928831Z   fetch-tags: false
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8929870Z   show-progress: true
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8930889Z   lfs: false
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8931736Z   submodules: false
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8932620Z   set-safe-directory: true
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8933633Z   allow-unsafe-pr-checkout: false
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:42.8935508Z ##[endgroup]
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3713694Z Syncing repository: mizgin8240/OpenDSP
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3718223Z ##[group]Getting Git version info
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3720329Z Working directory is '/home/runner/work/OpenDSP/OpenDSP'
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3723648Z [command]/usr/bin/git version
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3725617Z git version 2.56.1
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3731631Z ##[endgroup]
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3741482Z Temporarily overriding HOME='/home/runner/work/_temp/f39a3d8e-d7a9-4483-adf7-5d47739dec4c' before making global git config changes
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3746685Z Adding repository directory to the temporary git global config as a safe directory
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3751169Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3757553Z Deleting the contents of '/home/runner/work/OpenDSP/OpenDSP'
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3761627Z ##[group]Determining repository object format
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3765143Z ##[endgroup]
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3767975Z ##[group]Initializing the repository
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3770553Z [command]/usr/bin/git init /home/runner/work/OpenDSP/OpenDSP
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3774037Z hint: Using 'master' as the name for the initial branch. This default branch name
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3778501Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3782412Z hint: to use in all of your new repositories, which will suppress this warning,
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3785827Z hint: call:
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3787668Z hint:
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3789642Z hint: 	git config --global init.defaultBranch <name>
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3792109Z hint:
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3794584Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3802052Z hint: 'development'. The just-created branch can be renamed via this command:
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3805520Z hint:
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3807364Z hint: 	git branch -m <name>
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3809169Z hint:
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3811564Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3819109Z Initialized empty Git repository in /home/runner/work/OpenDSP/OpenDSP/.git/
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3825189Z [command]/usr/bin/git remote add origin https://github.com/mizgin8240/OpenDSP
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3831349Z ##[endgroup]
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3834080Z ##[group]Disabling automatic garbage collection
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3851216Z [command]/usr/bin/git config --local gc.auto 0
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3856626Z ##[endgroup]
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3859273Z ##[group]Setting up auth
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3861080Z Removing SSH command configuration
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3863862Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.3872285Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.4285714Z Removing HTTP extra header
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.4291718Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.4361712Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.4658508Z Removing includeIf entries pointing to credentials config files
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.4662685Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.4700795Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.5115798Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-244850a2-2df7-4922-8afc-86e2b563fac2.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.5129031Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path /home/runner/work/_temp/git-credentials-244850a2-2df7-4922-8afc-86e2b563fac2.config
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.5142740Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-244850a2-2df7-4922-8afc-86e2b563fac2.config
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.5183972Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-244850a2-2df7-4922-8afc-86e2b563fac2.config
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.5236762Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-244850a2-2df7-4922-8afc-86e2b563fac2.config
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.5288192Z ##[endgroup]
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.5293045Z ##[group]Fetching the repository
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:43.5299161Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +a37d63577c32ecce09a407943a72a91fee7b5fe0:refs/remotes/origin/main
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2545439Z From https://github.com/mizgin8240/OpenDSP
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2549227Z  * [new ref]         a37d63577c32ecce09a407943a72a91fee7b5fe0 -> origin/main
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2557932Z [command]/usr/bin/git branch --list --remote origin/main
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2610752Z   origin/main
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2620421Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2664182Z a37d63577c32ecce09a407943a72a91fee7b5fe0
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2674642Z ##[endgroup]
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2677916Z ##[group]Determining the checkout info
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2680716Z ##[endgroup]
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2682873Z [command]/usr/bin/git sparse-checkout disable
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2761739Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2818591Z ##[group]Checking out the ref
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.2822320Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.4092412Z Switched to a new branch 'main'
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.4113068Z branch 'main' set up to track 'origin/main'.
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.4128302Z ##[endgroup]
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.4177906Z [command]/usr/bin/git log -1 --format=%H
+Packaging ubuntu-24.04	Run actions/checkout@v7	2026-12-17T12:47:44.4222255Z a37d63577c32ecce09a407943a72a91fee7b5fe0
+Packaging ubuntu-24.04	Run actions/setup-python@v7	﻿2026-12-17T12:47:44.4671009Z ##[group]Run actions/setup-python@v7
+Packaging ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T12:47:44.4672274Z with:
+Packaging ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T12:47:44.4673133Z   python-version: 3.12
+Packaging ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T12:47:44.4674122Z   check-latest: false
+Packaging ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T12:47:44.4683970Z   token: ***
+Packaging ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T12:47:44.4685426Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+Packaging ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T12:47:44.4687090Z   update-environment: true
+Packaging ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T12:47:44.4688144Z   allow-prereleases: false
+Packaging ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T12:47:44.4689178Z   freethreaded: false
+Packaging ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T12:47:44.4690129Z ##[endgroup]
+Packaging ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T12:47:44.5993257Z ##[group]Installed versions
+Packaging ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T12:47:44.6081019Z Successfully set up CPython (3.12.16)
+Packaging ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T12:47:44.6084536Z ##[endgroup]
+Packaging ubuntu-24.04	Build sdist and wheel	﻿2026-12-17T12:47:44.6692357Z ##[group]Run python -m pip install build ninja
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:44.6694696Z ^[[36;1mpython -m pip install build ninja^[[0m
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:44.6697022Z ^[[36;1mpython -m build --outdir dist .^[[0m
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:44.6814688Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:44.6817173Z env:
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:44.6818863Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:44.6821751Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:44.6824648Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:44.6827416Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:44.6830080Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:44.6832755Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:44.6835357Z   SKBUILD_CMAKE_DEFINE: OPENDSP_ENABLE_CUDA=OFF
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:44.6837365Z ##[endgroup]
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:45.7489775Z Collecting build
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:45.7998378Z   Downloading build-1.6.1-py3-none-any.whl.metadata (5.6 kB)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:45.8406643Z Collecting ninja
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:45.8453312Z   Downloading ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.4 kB)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:45.8609000Z Collecting packaging>=24.0 (from build)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:45.8645381Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:45.8772624Z Collecting pyproject_hooks (from build)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:45.8812301Z   Downloading pyproject_hooks-1.3.3-py3-none-any.whl.metadata (1.3 kB)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:45.8889938Z Downloading build-1.6.1-py3-none-any.whl (31 kB)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:45.8975138Z Downloading ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (183 kB)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:45.9102761Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:45.9172814Z Downloading pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:46.0029820Z Installing collected packages: pyproject_hooks, packaging, ninja, build
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:46.2051159Z 
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:46.2078625Z Successfully installed build-1.6.1 ninja-1.13.2 packaging-26.4 pyproject_hooks-1.3.3
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:46.2095196Z 
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:46.2121331Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:46.2129328Z [notice] To update, run: pip install --upgrade pip
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:46.4292416Z * Creating isolated environment: venv+pip...
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:46.4410945Z * Installing packages in isolated environment:
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:46.4412043Z   - pybind11>=2.12
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:46.4413116Z   - scikit-build-core>=0.11
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:47.2479872Z * Getting build dependencies for sdist...
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:47.5425582Z * Installed build dependency versions:
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:47.5431569Z   - pybind11==3.1.0
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:47.5432257Z   - scikit-build-core==1.2.0
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:47.5433116Z * Building sdist...
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:47.8418899Z *** scikit-build-core 1.2.0 (sdist)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:48.5969860Z * Building wheel from sdist
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:48.6209994Z * Creating isolated environment: venv+pip...
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:48.6255272Z * Installing packages in isolated environment:
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:48.6265714Z   - pybind11>=2.12
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:48.6285619Z   - scikit-build-core>=0.11
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:49.2975369Z * Getting build dependencies for wheel...
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:50.0818536Z * Installed build dependency versions:
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:50.0825873Z   - pybind11==3.1.0
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:50.0826539Z   - scikit-build-core==1.2.0
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:50.0827287Z * Building wheel...
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:50.3735697Z *** scikit-build-core 1.2.0 using CMake 3.31.6 (wheel)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:50.3789983Z *** Configuring CMake...
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:50.4248187Z loading initial cache file /tmp/tmp27z6q0sa/build/CMakeInit.txt
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:51.9511662Z -- The CXX compiler identification is GNU 13.3.0
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:52.0676622Z -- Detecting CXX compiler ABI info
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:52.3173436Z -- Detecting CXX compiler ABI info - done
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:52.3362305Z -- Check for working CXX compiler: /usr/bin/g++ - skipped
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:52.3416728Z -- Detecting CXX compile features
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:52.3467556Z -- Detecting CXX compile features - done
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:52.5646802Z -- Found Python: /tmp/build-env-0exblt97/bin/python (found suitable version "3.12.16", minimum required is "3.9") found components: Interpreter Development.Module
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:52.6174136Z -- Performing Test HAS_FLTO_AUTO
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:53.3396231Z -- Performing Test HAS_FLTO_AUTO - Success
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:53.3401633Z -- Found pybind11: /tmp/build-env-0exblt97/lib/python3.12/site-packages/pybind11/include (found version "3.1.0")
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:53.3404742Z -- Configuring done (2.9s)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:53.3488017Z -- Generating done (0.0s)
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:53.3652943Z -- Build files have been written to: /tmp/tmp27z6q0sa/build
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:53.3789591Z *** Building project with Ninja...
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:55.9976140Z [1/28] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_scalar.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:56.3636218Z [2/28] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dft.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:58.0241368Z [3/28] Building CXX object src/CMakeFiles/opendsp.dir/core/thread_pool.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:47:59.8046075Z [4/28] Building CXX object src/CMakeFiles/opendsp.dir/transforms/real_fft.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:01.5776180Z [5/28] Building CXX object src/CMakeFiles/opendsp.dir/transforms/fft.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:01.5993046Z [6/28] Building CXX object src/CMakeFiles/opendsp.dir/transforms/stft.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:03.4556204Z [7/28] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/windows.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:03.7756024Z [8/28] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dct.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:04.9840535Z [9/28] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/convolution.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:06.2930186Z [10/28] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/generate.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:09.1078466Z [11/28] Building CXX object src/CMakeFiles/opendsp.dir/filters/filter.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:09.9286080Z [12/28] Building CXX object src/CMakeFiles/opendsp.dir/filters/analysis.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:11.0365986Z [13/28] Building CXX object src/CMakeFiles/opendsp.dir/filters/design.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:11.5286335Z [14/28] Building CXX object src/CMakeFiles/opendsp.dir/filters/fir_kernels_avx2.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:12.6190894Z [15/28] Building CXX object src/CMakeFiles/opendsp.dir/filters/fft_filter.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:14.2290377Z [16/28] Building CXX object src/CMakeFiles/opendsp.dir/spectral/psd.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:15.2986080Z [17/28] Building CXX object src/CMakeFiles/opendsp.dir/audio/resample.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:17.2482679Z [18/28] Building CXX object src/CMakeFiles/opendsp.dir/backends/cuda.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:17.6986139Z [19/28] Building CXX object src/CMakeFiles/opendsp.dir/audio/features.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:18.2846241Z [20/28] Building CXX object src/CMakeFiles/opendsp.dir/adaptive/adaptive.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:21.6021339Z [21/28] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_avx2.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:25.1687304Z [22/28] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_avx512.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:26.1561307Z [23/28] Building CXX object src/CMakeFiles/opendsp.dir/tuning/fft_cost_model.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:27.6709449Z [24/28] Building CXX object src/CMakeFiles/opendsp.dir/graph/graph.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:36.0625945Z [25/28] Linking CXX static library src/libopendsp.a
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4498336Z [26/28] Building CXX object python/CMakeFiles/_opendsp.dir/bindings/batch.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4500185Z /tmp/build-via-sdist-ik47tv__/opendsp-0.9.0/python/bindings/batch.cpp: In lambda function:
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4502895Z /tmp/build-via-sdist-ik47tv__/opendsp-0.9.0/python/bindings/batch.cpp:438:20: warning: declaration of ‘double m’ shadows a parameter [-Wshadow]
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4504614Z   438 |             double m = 1.0, scaled = s;
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4506024Z       |                    ^
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4507247Z /tmp/build-via-sdist-ik47tv__/opendsp-0.9.0/python/bindings/batch.cpp:123:29: note: shadowed declaration is here
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4508757Z   123 | void bind_type(py::module_& m, const char* type_suffix) {
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4509761Z       |                ~~~~~~~~~~~~~^
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4511878Z /tmp/build-via-sdist-ik47tv__/opendsp-0.9.0/python/bindings/batch.cpp: In instantiation of ‘void {anonymous}::bind_type(pybind11::module_&, const char*) [with T = float]’:
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4513882Z /tmp/build-via-sdist-ik47tv__/opendsp-0.9.0/python/bindings/batch.cpp:575:21:   required from here
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4516188Z /tmp/build-via-sdist-ik47tv__/opendsp-0.9.0/python/bindings/batch.cpp:438:20: warning: declaration of ‘double m’ shadows a parameter [-Wshadow]
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4517643Z   438 |             double m = 1.0, scaled = s;
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4518356Z       |                    ^
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4519510Z /tmp/build-via-sdist-ik47tv__/opendsp-0.9.0/python/bindings/batch.cpp:123:29: note: shadowed declaration is here
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4520877Z   123 | void bind_type(py::module_& m, const char* type_suffix) {
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4521725Z       |                ~~~~~~~~~~~~~^
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4523626Z /tmp/build-via-sdist-ik47tv__/opendsp-0.9.0/python/bindings/batch.cpp: In instantiation of ‘void {anonymous}::bind_type(pybind11::module_&, const char*) [with T = double]’:
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4526081Z /tmp/build-via-sdist-ik47tv__/opendsp-0.9.0/python/bindings/batch.cpp:576:22:   required from here
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4528028Z /tmp/build-via-sdist-ik47tv__/opendsp-0.9.0/python/bindings/batch.cpp:438:20: warning: declaration of ‘double m’ shadows a parameter [-Wshadow]
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4529392Z   438 |             double m = 1.0, scaled = s;
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4530102Z       |                    ^
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4531161Z /tmp/build-via-sdist-ik47tv__/opendsp-0.9.0/python/bindings/batch.cpp:123:29: note: shadowed declaration is here
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4532513Z   123 | void bind_type(py::module_& m, const char* type_suffix) {
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:40.4533328Z       |                ~~~~~~~~~~~~~^
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:48:52.7171750Z [27/28] Building CXX object python/CMakeFiles/_opendsp.dir/bindings/module.cpp.o
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:49:11.5283557Z [28/28] Linking CXX shared module python/_opendsp.cpython-312-x86_64-linux-gnu.so
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:49:11.5300929Z *** Installing project into wheel...
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:49:11.5321485Z -- Install configuration: "Release"
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:49:11.5328130Z -- Installing: /tmp/tmp27z6q0sa/wheel/platlib/opendsp/_opendsp.cpython-312-x86_64-linux-gnu.so
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:49:11.5425412Z *** Making wheel...
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:49:11.6776655Z *** Created opendsp-0.9.0-cp312-cp312-linux_x86_64.whl
+Packaging ubuntu-24.04	Build sdist and wheel	2026-12-17T12:49:11.7892979Z Successfully built opendsp-0.9.0.tar.gz and opendsp-0.9.0-cp312-cp312-linux_x86_64.whl
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	﻿2026-12-17T12:49:11.8120213Z ##[group]Run python -m venv "$RUNNER_TEMP/venv"
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8120664Z ^[[36;1mpython -m venv "$RUNNER_TEMP/venv"^[[0m
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8121235Z ^[[36;1mif [ "$RUNNER_OS" = Windows ]; then PY="$RUNNER_TEMP/venv/Scripts/python"; else PY="$RUNNER_TEMP/venv/bin/python"; fi^[[0m
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8121840Z ^[[36;1m"$PY" -m pip install "$(ls dist/*.whl)[test]"^[[0m
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8122424Z ^[[36;1m"$PY" -c "import sys, opendsp; assert 'torch' not in sys.modules and 'jax' not in sys.modules; print(opendsp.__version__)"^[[0m
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8123205Z ^[[36;1mcd "$RUNNER_TEMP" && cp -r "$GITHUB_WORKSPACE/tests" tests && "$PY" -m pytest -q -rs tests/python tests/numerical^[[0m
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8166204Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8166554Z env:
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8166818Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8167253Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8167682Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8168135Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8168541Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8168935Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:11.8169278Z ##[endgroup]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:14.7946549Z Processing ./dist/opendsp-0.9.0-cp312-cp312-linux_x86_64.whl (from opendsp==0.9.0)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.0419996Z Collecting numpy>=1.22 (from opendsp==0.9.0->opendsp==0.9.0)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.0768362Z   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.1165965Z Collecting pytest>=7 (from opendsp==0.9.0->opendsp==0.9.0)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.1202928Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.2346263Z Collecting scipy>=1.10 (from opendsp==0.9.0->opendsp==0.9.0)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.2384191Z   Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.2714117Z Collecting mpmath>=1.3 (from opendsp==0.9.0->opendsp==0.9.0)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.2747965Z   Downloading mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.2894263Z Collecting iniconfig>=2 (from pytest>=7->opendsp==0.9.0->opendsp==0.9.0)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.2927496Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.3089688Z Collecting packaging>=24 (from pytest>=7->opendsp==0.9.0->opendsp==0.9.0)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.3101859Z   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.3207852Z Collecting pluggy<2,>=1.6 (from pytest>=7->opendsp==0.9.0->opendsp==0.9.0)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.3241390Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.3446477Z Collecting pygments>=2.15 (from pytest>=7->opendsp==0.9.0->opendsp==0.9.0)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.3480838Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.3682071Z Downloading mpmath-1.4.1-py3-none-any.whl (567 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.3841198Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 567.8/567.8 kB 41.2 MB/s eta 0:00:00
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.3876854Z Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.4875745Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 166.4 MB/s eta 0:00:00
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.4912848Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.4981514Z Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.6118293Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 315.9 MB/s eta 0:00:00
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.6158096Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.6189694Z Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.6223883Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.6281473Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.6352939Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 235.1 MB/s eta 0:00:00
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:15.7323706Z Installing collected packages: pygments, pluggy, packaging, numpy, mpmath, iniconfig, scipy, pytest, opendsp
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:23.7016419Z Successfully installed iniconfig-2.3.1 mpmath-1.4.1 numpy-2.5.5 opendsp-0.9.0 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 scipy-1.18.1
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:23.7821458Z 
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:23.7822199Z [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:23.7831915Z [notice] To update, run: python -m pip install --upgrade pip
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:23.9535747Z 0.9.0
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:26.0246400Z ........................................................................ [  7%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:26.1609524Z ...................................ssss.................ssssssssssssssss [ 15%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:27.8345869Z sss.............................s....s............................s..... [ 23%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:27.9351926Z ........................................................................ [ 31%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:28.0332091Z ........................................................................ [ 38%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:28.1109271Z ........................................................................ [ 46%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:28.7294095Z .....................................................................s.. [ 54%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:29.0859280Z ........................................................................ [ 62%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:29.4705872Z .................................s...................................... [ 70%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:30.2933523Z .............sssssssssss..........s...........................s......... [ 77%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:30.4725016Z ss..sss.........ssssssssssssssssssssssssssssssssssss....s............... [ 85%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:35.1089969Z ........................................................................ [ 93%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8794202Z .............................................................            [100%]
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8798072Z =========================== short test summary info ============================
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8799395Z SKIPPED [1] tests/python/test_torch_autograd.py:26: could not import 'torch': No module named 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8800892Z SKIPPED [1] tests/python/test_torch_examples.py:20: could not import 'torch': No module named 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8802203Z SKIPPED [1] tests/python/test_torch_integration.py:19: could not import 'torch': No module named 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8803519Z SKIPPED [1] tests/python/test_torch_numerics.py:34: could not import 'torch': No module named 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8804956Z SKIPPED [4] tests/python/test_audit_phase9_fixes.py:39: could not import 'torch': No module named 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8806355Z SKIPPED [9] tests/python/test_audit_phase9_fixes.py:150: could not import 'torch': No module named 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8807866Z SKIPPED [11] tests/python/test_audit_phase9_fixes.py:186: could not import 'torch': No module named 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8809084Z SKIPPED [1] tests/python/test_audit_phase9_fixes.py:586: no CUDA backend
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8821392Z SKIPPED [1] tests/python/test_docs_examples.py:45: no CUDA backend or device
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8822884Z SKIPPED [1] tests/python/test_phase3_api.py:103: no CUDA backend or device
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8823805Z SKIPPED [1] tests/python/test_phase7_batch.py:398: no CUDA device
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8825118Z SKIPPED [13] tests/python/test_phase92_regressions.py:17: could not import 'torch': No module named 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8826424Z SKIPPED [1] tests/python/test_phase93_memory.py:80: could not import 'torch': No module named 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8827672Z SKIPPED [1] tests/python/test_phase93_memory.py:95: could not import 'torch': No module named 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8828903Z SKIPPED [3] tests/python/test_phase93_memory.py:147: could not import 'torch': No module named 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8830437Z SKIPPED [3] tests/python/test_phase95_coverage.py:135: could not import 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8831503Z SKIPPED [2] tests/python/test_phase95_coverage.py:149: could not import 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8832565Z SKIPPED [1] tests/python/test_phase95_coverage.py:163: could not import 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8833512Z SKIPPED [1] tests/python/test_phase95_coverage.py:181: no CUDA
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8834378Z SKIPPED [1] tests/python/test_phase96_api.py:23: could not import 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8835552Z SKIPPED [1] tests/python/test_phase96_api.py:34: could not import 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8836485Z SKIPPED [1] tests/python/test_phase96_api.py:41: could not import 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8837422Z SKIPPED [5] tests/python/test_phase96_api.py:49: could not import 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8838350Z SKIPPED [1] tests/python/test_phase96_api.py:62: could not import 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8839295Z SKIPPED [2] tests/python/test_phase96_api.py:73: could not import 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8840249Z SKIPPED [14] tests/python/test_phase96_api.py:88: could not import 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8841120Z SKIPPED [4] tests/python/test_phase96_api.py:101: no CUDA
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8841972Z SKIPPED [1] tests/python/test_phase96_api.py:143: could not import 'torch'
+Packaging ubuntu-24.04	Clean install and test (no PyTorch)	2026-12-17T12:49:56.8842772Z 842 passed, 87 skipped in 32.60s
+Packaging ubuntu-24.04	CMake install and external consumer	﻿2026-12-17T12:49:56.9927095Z ##[group]Run cmake -S . -B build-lib -G Ninja -DCMAKE_BUILD_TYPE=Release -DOPENDSP_ENABLE_CUDA=OFF \
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9927822Z ^[[36;1mcmake -S . -B build-lib -G Ninja -DCMAKE_BUILD_TYPE=Release -DOPENDSP_ENABLE_CUDA=OFF \^[[0m
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9928489Z ^[[36;1m  -DOPENDSP_BUILD_TESTS=OFF -DOPENDSP_BUILD_PYTHON=OFF -DCMAKE_INSTALL_PREFIX="$RUNNER_TEMP/prefix"^[[0m
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9928995Z ^[[36;1mcmake --build build-lib^[[0m
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9929261Z ^[[36;1mcmake --install build-lib^[[0m
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9929710Z ^[[36;1mcmake -S tests/package/consumer -B build-consumer -G Ninja -DCMAKE_BUILD_TYPE=Release \^[[0m
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9930207Z ^[[36;1m  -DCMAKE_PREFIX_PATH="$RUNNER_TEMP/prefix"^[[0m
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9930527Z ^[[36;1mcmake --build build-consumer^[[0m
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9930811Z ^[[36;1m./build-consumer/consumer^[[0m
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9972835Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9973191Z env:
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9973465Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9973947Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9974378Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9974970Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9975418Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9975809Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:56.9976134Z ##[endgroup]
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:57.0732774Z -- The CXX compiler identification is GNU 13.3.0
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:57.0816843Z -- Detecting CXX compiler ABI info
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:57.1456362Z -- Detecting CXX compiler ABI info - done
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:57.1621375Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:57.1625711Z -- Detecting CXX compile features
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:57.1633994Z -- Detecting CXX compile features - done
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:57.2055362Z -- Configuring done (0.2s)
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:57.2221151Z -- Generating done (0.0s)
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:57.2236034Z -- Build files have been written to: /home/runner/work/OpenDSP/OpenDSP/build-lib
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:58.9029349Z [1/25] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_scalar.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:49:59.2515998Z [2/25] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dft.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:00.7946075Z [3/25] Building CXX object src/CMakeFiles/opendsp.dir/core/thread_pool.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:02.8965999Z [4/25] Building CXX object src/CMakeFiles/opendsp.dir/transforms/real_fft.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:04.7526024Z [5/25] Building CXX object src/CMakeFiles/opendsp.dir/transforms/stft.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:04.9893307Z [6/25] Building CXX object src/CMakeFiles/opendsp.dir/transforms/fft.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:06.6919213Z [7/25] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/windows.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:07.0057117Z [8/25] Building CXX object src/CMakeFiles/opendsp.dir/transforms/dct.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:08.5575601Z [9/25] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/convolution.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:09.4869935Z [10/25] Building CXX object src/CMakeFiles/opendsp.dir/mathematics/generate.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:10.4695922Z [11/25] Building CXX object src/CMakeFiles/opendsp.dir/filters/filter.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:11.9970080Z [12/25] Building CXX object src/CMakeFiles/opendsp.dir/filters/analysis.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:12.9846255Z [13/25] Building CXX object src/CMakeFiles/opendsp.dir/filters/design.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:13.4256149Z [14/25] Building CXX object src/CMakeFiles/opendsp.dir/filters/fir_kernels_avx2.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:13.8586280Z [15/25] Building CXX object src/CMakeFiles/opendsp.dir/filters/fft_filter.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:16.3411652Z [16/25] Building CXX object src/CMakeFiles/opendsp.dir/audio/resample.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:16.7719660Z [17/25] Building CXX object src/CMakeFiles/opendsp.dir/spectral/psd.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:18.3585972Z [18/25] Building CXX object src/CMakeFiles/opendsp.dir/backends/cuda.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:18.7087378Z [19/25] Building CXX object src/CMakeFiles/opendsp.dir/audio/features.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:20.7901430Z [20/25] Building CXX object src/CMakeFiles/opendsp.dir/adaptive/adaptive.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:24.1256346Z [21/25] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_avx2.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:26.9864021Z [22/25] Building CXX object src/CMakeFiles/opendsp.dir/transforms/kernels_avx512.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:27.2858981Z [23/25] Building CXX object src/CMakeFiles/opendsp.dir/tuning/fft_cost_model.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.0036355Z [24/25] Building CXX object src/CMakeFiles/opendsp.dir/graph/graph.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1136015Z [25/25] Linking CXX static library src/libopendsp.a
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1170895Z -- Install configuration: "Release"
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1175515Z -- Installing: /home/runner/work/_temp/prefix/lib/libopendsp.a
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1194160Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1195969Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/adaptive
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1228909Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/adaptive/adaptive.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1246030Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/audio
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1247237Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/audio/features.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1248580Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/audio/resample.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1249831Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/spectral
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1251029Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/spectral/psd.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1252222Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/filters
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1253686Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/filters/filter.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1255118Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/filters/design.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1256520Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/filters/filter_bank.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1257830Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/filters/analysis.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1259113Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/filters/fft_filter.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1260384Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/tuning
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1261503Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/tuning/fft_cost_model.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1262620Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/core
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1263635Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/core/types.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1264739Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/core/thread_pool.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1266144Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/core/aligned_allocator.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1267351Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/core/rows.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1271025Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/opendsp.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1271983Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/graph
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1273078Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/graph/graph.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1274266Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/mathematics
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1275841Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/mathematics/generate.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1277171Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/mathematics/windows.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1278464Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/mathematics/convolution.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1279661Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/backends
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1280778Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/backends/cuda.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1282187Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/streaming
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1283345Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/streaming/ring_buffer.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1284518Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/transforms
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1285894Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/transforms/dft.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1287135Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/transforms/dct.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1288340Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/transforms/fft.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1289549Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/transforms/real_fft.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1290768Z -- Installing: /home/runner/work/_temp/prefix/include/opendsp/transforms/stft.hpp
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1292078Z -- Installing: /home/runner/work/_temp/prefix/lib/cmake/OpenDSP/OpenDSPTargets.cmake
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1293432Z -- Installing: /home/runner/work/_temp/prefix/lib/cmake/OpenDSP/OpenDSPTargets-release.cmake
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1294686Z -- Installing: /home/runner/work/_temp/prefix/share/doc/opendsp/LICENSE
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1296151Z -- Installing: /home/runner/work/_temp/prefix/share/doc/opendsp/THIRD_PARTY_NOTICES.md
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1297419Z -- Installing: /home/runner/work/_temp/prefix/lib/cmake/OpenDSP/OpenDSPConfig.cmake
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1298654Z -- Installing: /home/runner/work/_temp/prefix/lib/cmake/OpenDSP/OpenDSPConfigVersion.cmake
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1874611Z -- The CXX compiler identification is GNU 13.3.0
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.1961732Z -- Detecting CXX compiler ABI info
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.2587464Z -- Detecting CXX compiler ABI info - done
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.2762165Z -- Check for working CXX compiler: /usr/bin/c++ - skipped
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.2766532Z -- Detecting CXX compile features
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.2775058Z -- Detecting CXX compile features - done
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.2897461Z -- Configuring done (0.2s)
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.2939841Z -- Generating done (0.0s)
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:28.2943840Z -- Build files have been written to: /home/runner/work/OpenDSP/OpenDSP/build-consumer
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:29.2071516Z [1/2] Building CXX object CMakeFiles/consumer.dir/main.cpp.o
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:29.2613364Z [2/2] Linking CXX executable consumer
+Packaging ubuntu-24.04	CMake install and external consumer	2026-12-17T12:50:29.2681967Z bin1000=24000.000000 bin999=2.458e-09
+Packaging ubuntu-24.04	Post Run actions/setup-python@v7	﻿2026-12-17T12:50:29.2806957Z Post job cleanup.
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	﻿2026-12-17T12:50:29.4346549Z Post job cleanup.
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.5663983Z [command]/usr/bin/git version
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.5735780Z git version 2.56.1
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.5856239Z Temporarily overriding HOME='/home/runner/work/_temp/cb378c10-a31b-442a-b8f1-30c054c2dd42' before making global git config changes
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.5873324Z Adding repository directory to the temporary git global config as a safe directory
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.5915869Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.6063856Z Removing SSH command configuration
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.6116604Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.6188716Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.6844023Z Removing HTTP extra header
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.6851347Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.6926472Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.7717131Z Removing includeIf entries pointing to credentials config files
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.7726158Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.7822779Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.7863341Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.7866611Z includeif.gitdir:/github/workspace/.git.path
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.7867446Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.7869485Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.7952133Z /home/runner/work/_temp/git-credentials-244850a2-2df7-4922-8afc-86e2b563fac2.config
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.8026376Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-244850a2\-2df7\-4922\-8afc\-86e2b563fac2\.config
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.8089278Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.8126756Z /home/runner/work/_temp/git-credentials-244850a2-2df7-4922-8afc-86e2b563fac2.config
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.8139107Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-244850a2\-2df7\-4922\-8afc\-86e2b563fac2\.config
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.8254731Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.8275525Z /github/runner_temp/git-credentials-244850a2-2df7-4922-8afc-86e2b563fac2.config
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.8330190Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-244850a2\-2df7\-4922\-8afc\-86e2b563fac2\.config
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.8375663Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.8426989Z /github/runner_temp/git-credentials-244850a2-2df7-4922-8afc-86e2b563fac2.config
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.8506495Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-244850a2\-2df7\-4922\-8afc\-86e2b563fac2\.config
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.8510918Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Packaging ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T12:50:29.8946439Z Removing credentials config '/home/runner/work/_temp/git-credentials-244850a2-2df7-4922-8afc-86e2b563fac2.config'
+Packaging ubuntu-24.04	Complete job	﻿2026-12-17T12:50:29.9150569Z Cleaning up orphan processes

@@ -1,0 +1,263 @@
+Python ubuntu-24.04	Set up job	﻿2026-12-17T11:41:39.1372115Z Current runner version: '2.338.2'
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1400071Z ##[group]Runner Image Provisioner
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1401162Z Hosted Compute Agent
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1401739Z Version: 20261111.635
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1402423Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1403189Z Build Date: 2026-11-11T01:49:01Z
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1404176Z Worker ID: {dc2e56a8-670d-40b2-83c0-b28bad87d12a}
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1405000Z Region: us-west-2
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1405549Z Cloud: AWS
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1406078Z ##[endgroup]
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1407713Z ##[group]Operating System
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1408322Z Ubuntu
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1408884Z 24.04.5
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1409483Z LTS
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1409994Z ##[endgroup]
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1410564Z ##[group]Runner Image
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1411131Z Image: ubuntu-24.04
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1411689Z Version: 20261129.29.1
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1412810Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1415236Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1416276Z ##[endgroup]
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1417482Z ##[group]GITHUB_TOKEN Permissions
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1419698Z Contents: read
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1420316Z Metadata: read
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1420870Z ##[endgroup]
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1423235Z Secret source: Actions
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1424587Z Cache mode: write
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1425300Z Prepare workflow directory
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1831750Z Prepare all required actions
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.1970007Z Getting action download info
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:39.6729415Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:40.4480362Z Download action repository 'actions/setup-python@v7' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+Python ubuntu-24.04	Set up job	2026-12-17T11:41:40.7828852Z Complete job name: Python ubuntu-24.04
+Python ubuntu-24.04	Run actions/checkout@v7	﻿2026-12-17T11:41:40.8600284Z ##[group]Run actions/checkout@v7
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8601669Z with:
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8602457Z   repository: mizgin8240/OpenDSP
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8609796Z   token: ***
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8610565Z   ssh-strict: true
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8611351Z   ssh-user: git
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8612127Z   persist-credentials: true
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8612951Z   clean: true
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8613904Z   sparse-checkout-cone-mode: true
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8614868Z   fetch-depth: 1
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8615650Z   fetch-tags: false
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8616411Z   show-progress: true
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8617192Z   lfs: false
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8617938Z   submodules: false
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8618733Z   set-safe-directory: true
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8619628Z   allow-unsafe-pr-checkout: false
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:40.8620719Z ##[endgroup]
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6026940Z Syncing repository: mizgin8240/OpenDSP
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6029119Z ##[group]Getting Git version info
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6029635Z Working directory is '/home/runner/work/OpenDSP/OpenDSP'
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6127270Z [command]/usr/bin/git version
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6392340Z git version 2.56.1
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6396897Z ##[endgroup]
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6448541Z Temporarily overriding HOME='/home/runner/work/_temp/371be9f8-6f89-41bc-b2d3-ec5bd042a685' before making global git config changes
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6449638Z Adding repository directory to the temporary git global config as a safe directory
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6450484Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6559863Z Deleting the contents of '/home/runner/work/OpenDSP/OpenDSP'
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6561233Z ##[group]Determining repository object format
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6562435Z ##[endgroup]
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6563248Z ##[group]Initializing the repository
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.6564467Z [command]/usr/bin/git init /home/runner/work/OpenDSP/OpenDSP
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7404024Z hint: Using 'master' as the name for the initial branch. This default branch name
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7405617Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7406319Z hint: to use in all of your new repositories, which will suppress this warning,
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7406720Z hint: call:
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7407011Z hint:
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7407355Z hint: 	git config --global init.defaultBranch <name>
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7407703Z hint:
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7408079Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7408576Z hint: 'development'. The just-created branch can be renamed via this command:
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7408967Z hint:
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7409292Z hint: 	git branch -m <name>
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7409626Z hint:
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7410031Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7421608Z Initialized empty Git repository in /home/runner/work/OpenDSP/OpenDSP/.git/
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7428409Z [command]/usr/bin/git remote add origin https://github.com/mizgin8240/OpenDSP
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7493172Z ##[endgroup]
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7494534Z ##[group]Disabling automatic garbage collection
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7495840Z [command]/usr/bin/git config --local gc.auto 0
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7522238Z ##[endgroup]
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7530094Z ##[group]Setting up auth
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7531042Z Removing SSH command configuration
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7532122Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.7562199Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9411204Z Removing HTTP extra header
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9412085Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9428991Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9585335Z Removing includeIf entries pointing to credentials config files
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9586520Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9607827Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9751693Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-7bc8db14-cc85-4a82-ba6f-d0f23da63b99.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9778796Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path /home/runner/work/_temp/git-credentials-7bc8db14-cc85-4a82-ba6f-d0f23da63b99.config
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9802107Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-7bc8db14-cc85-4a82-ba6f-d0f23da63b99.config
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9825437Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-7bc8db14-cc85-4a82-ba6f-d0f23da63b99.config
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9849601Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-7bc8db14-cc85-4a82-ba6f-d0f23da63b99.config
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9878031Z ##[endgroup]
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9878841Z ##[group]Fetching the repository
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:41.9880040Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +c97e8619345cf92dffb267a1cb3bdc841f1e5314:refs/remotes/origin/main
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.5959959Z From https://github.com/mizgin8240/OpenDSP
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.5961229Z  * [new ref]         c97e8619345cf92dffb267a1cb3bdc841f1e5314 -> origin/main
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.5975088Z [command]/usr/bin/git branch --list --remote origin/main
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.6013295Z   origin/main
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.6022207Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.6041852Z c97e8619345cf92dffb267a1cb3bdc841f1e5314
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.6046207Z ##[endgroup]
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.6047014Z ##[group]Determining the checkout info
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.6047900Z ##[endgroup]
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.6050365Z [command]/usr/bin/git sparse-checkout disable
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.6145143Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.6187107Z ##[group]Checking out the ref
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.6188057Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.7338519Z Switched to a new branch 'main'
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.7349697Z branch 'main' set up to track 'origin/main'.
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.7400066Z ##[endgroup]
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.7434852Z [command]/usr/bin/git log -1 --format=%H
+Python ubuntu-24.04	Run actions/checkout@v7	2026-12-17T11:41:42.7463949Z c97e8619345cf92dffb267a1cb3bdc841f1e5314
+Python ubuntu-24.04	Run actions/setup-python@v7	﻿2026-12-17T11:41:42.7679856Z ##[group]Run actions/setup-python@v7
+Python ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:41:42.7680139Z with:
+Python ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:41:42.7680355Z   python-version: 3.12
+Python ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:41:42.7680609Z   check-latest: false
+Python ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:41:42.7682587Z   token: ***
+Python ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:41:42.7682911Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+Python ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:41:42.7683288Z   update-environment: true
+Python ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:41:42.7683548Z   allow-prereleases: false
+Python ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:41:42.7684095Z   freethreaded: false
+Python ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:41:42.7684323Z ##[endgroup]
+Python ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:41:42.8574182Z ##[group]Installed versions
+Python ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:41:42.9656759Z Successfully set up CPython (3.12.16)
+Python ubuntu-24.04	Run actions/setup-python@v7	2026-12-17T11:41:42.9657931Z ##[endgroup]
+Python ubuntu-24.04	Install	﻿2026-12-17T11:41:42.9894248Z ##[group]Run python -m pip install ".[test]"
+Python ubuntu-24.04	Install	2026-12-17T11:41:42.9894995Z ^[[36;1mpython -m pip install ".[test]"^[[0m
+Python ubuntu-24.04	Install	2026-12-17T11:41:43.2074678Z shell: /usr/bin/bash -e {0}
+Python ubuntu-24.04	Install	2026-12-17T11:41:43.2075091Z env:
+Python ubuntu-24.04	Install	2026-12-17T11:41:43.2075396Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Python ubuntu-24.04	Install	2026-12-17T11:41:43.2075818Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Python ubuntu-24.04	Install	2026-12-17T11:41:43.2076213Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python ubuntu-24.04	Install	2026-12-17T11:41:43.2076602Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python ubuntu-24.04	Install	2026-12-17T11:41:43.2076985Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python ubuntu-24.04	Install	2026-12-17T11:41:43.2077311Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Python ubuntu-24.04	Install	2026-12-17T11:41:43.2077654Z   SKBUILD_CMAKE_DEFINE: OPENDSP_ENABLE_CUDA=OFF
+Python ubuntu-24.04	Install	2026-12-17T11:41:43.2077973Z ##[endgroup]
+Python ubuntu-24.04	Install	2026-12-17T11:41:46.7365322Z Processing ./.
+Python ubuntu-24.04	Install	2026-12-17T11:41:46.7378543Z   Installing build dependencies: started
+Python ubuntu-24.04	Install	2026-12-17T11:41:48.1181561Z   Installing build dependencies: finished with status 'done'
+Python ubuntu-24.04	Install	2026-12-17T11:41:48.1186593Z   Getting requirements to build wheel: started
+Python ubuntu-24.04	Install	2026-12-17T11:41:48.5244299Z   Getting requirements to build wheel: finished with status 'done'
+Python ubuntu-24.04	Install	2026-12-17T11:41:48.5246037Z   Preparing metadata (pyproject.toml): started
+Python ubuntu-24.04	Install	2026-12-17T11:41:48.8615477Z   Preparing metadata (pyproject.toml): finished with status 'done'
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.1334015Z Collecting numpy>=1.22 (from opendsp==0.9.0)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.1943969Z   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.2249395Z Collecting pytest>=7 (from opendsp==0.9.0)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.2339310Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.3519475Z Collecting scipy>=1.10 (from opendsp==0.9.0)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.3606880Z   Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.3962036Z Collecting mpmath>=1.3 (from opendsp==0.9.0)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.4041134Z   Downloading mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.4186293Z Collecting iniconfig>=2 (from pytest>=7->opendsp==0.9.0)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.4270164Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.4339864Z Collecting packaging>=24 (from pytest>=7->opendsp==0.9.0)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.4349880Z   Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.4508340Z Collecting pluggy<2,>=1.6 (from pytest>=7->opendsp==0.9.0)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.4595210Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.4780323Z Collecting pygments>=2.15 (from pytest>=7->opendsp==0.9.0)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.4865565Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.5024525Z Downloading mpmath-1.4.1-py3-none-any.whl (567 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.5537345Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 567.8/567.8 kB 12.6 MB/s  0:00:00
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.5623187Z Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.8983407Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 48.7 MB/s  0:00:00
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.9071192Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.9193221Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.9290518Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.9311226Z Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.9397374Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.9520194Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 97.3 MB/s  0:00:00
+Python ubuntu-24.04	Install	2026-12-17T11:41:49.9603777Z Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+Python ubuntu-24.04	Install	2026-12-17T11:41:50.1395411Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 201.4 MB/s  0:00:00
+Python ubuntu-24.04	Install	2026-12-17T11:41:50.2050686Z Building wheels for collected packages: opendsp
+Python ubuntu-24.04	Install	2026-12-17T11:41:50.2067752Z   Building wheel for opendsp (pyproject.toml): started
+Python ubuntu-24.04	Install	2026-12-17T11:42:48.7495212Z   Building wheel for opendsp (pyproject.toml): finished with status 'done'
+Python ubuntu-24.04	Install	2026-12-17T11:42:48.7497360Z   Created wheel for opendsp: filename=opendsp-0.9.0-cp312-cp312-linux_x86_64.whl size=777915 sha256=de56d269e39ab89baba9cd8816ac95d6019a18c0ccf63b4a433c3f02d01cdfc3
+Python ubuntu-24.04	Install	2026-12-17T11:42:48.7498398Z   Stored in directory: /tmp/pip-ephem-wheel-cache-d3dhq03q/wheels/f3/c7/54/3ed87e23c841cb0255b0e673a9e18b466776931aaf60a55530
+Python ubuntu-24.04	Install	2026-12-17T11:42:48.7514417Z Successfully built opendsp
+Python ubuntu-24.04	Install	2026-12-17T11:42:48.7855182Z Installing collected packages: pygments, pluggy, packaging, numpy, mpmath, iniconfig, scipy, pytest, opendsp
+Python ubuntu-24.04	Install	2026-12-17T11:42:54.2564146Z 
+Python ubuntu-24.04	Install	2026-12-17T11:42:54.2565305Z Successfully installed iniconfig-2.3.1 mpmath-1.4.1 numpy-2.5.5 opendsp-0.9.0 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 scipy-1.18.1
+Python ubuntu-24.04	Install	2026-12-17T11:42:54.2567418Z 
+Python ubuntu-24.04	Install	2026-12-17T11:42:54.2567848Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+Python ubuntu-24.04	Install	2026-12-17T11:42:54.2568424Z [notice] To update, run: pip install --upgrade pip
+Python ubuntu-24.04	Interpreter architecture	﻿2026-12-17T11:42:54.3338254Z ##[group]Run python -c "import platform, sys; print(sys.version); print(platform.system(), platform.machine())"
+Python ubuntu-24.04	Interpreter architecture	2026-12-17T11:42:54.3338908Z ^[[36;1mpython -c "import platform, sys; print(sys.version); print(platform.system(), platform.machine())"^[[0m
+Python ubuntu-24.04	Interpreter architecture	2026-12-17T11:42:54.3368798Z shell: /usr/bin/bash -e {0}
+Python ubuntu-24.04	Interpreter architecture	2026-12-17T11:42:54.3369087Z env:
+Python ubuntu-24.04	Interpreter architecture	2026-12-17T11:42:54.3369410Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Python ubuntu-24.04	Interpreter architecture	2026-12-17T11:42:54.3369826Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Python ubuntu-24.04	Interpreter architecture	2026-12-17T11:42:54.3370210Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python ubuntu-24.04	Interpreter architecture	2026-12-17T11:42:54.3370556Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python ubuntu-24.04	Interpreter architecture	2026-12-17T11:42:54.3370885Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python ubuntu-24.04	Interpreter architecture	2026-12-17T11:42:54.3371227Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Python ubuntu-24.04	Interpreter architecture	2026-12-17T11:42:54.3371514Z ##[endgroup]
+Python ubuntu-24.04	Interpreter architecture	2026-12-17T11:42:54.3544994Z 3.12.16 (main, Oct 26 2026, 02:50:49) [GCC 13.3.0]
+Python ubuntu-24.04	Interpreter architecture	2026-12-17T11:42:54.3545821Z Linux x86_64
+Python ubuntu-24.04	Test	﻿2026-12-17T11:42:54.3585507Z ##[group]Run python -m pytest -q
+Python ubuntu-24.04	Test	2026-12-17T11:42:54.3585935Z ^[[36;1mpython -m pytest -q^[[0m
+Python ubuntu-24.04	Test	2026-12-17T11:42:54.3610804Z shell: /usr/bin/bash -e {0}
+Python ubuntu-24.04	Test	2026-12-17T11:42:54.3611067Z env:
+Python ubuntu-24.04	Test	2026-12-17T11:42:54.3611333Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Python ubuntu-24.04	Test	2026-12-17T11:42:54.3611724Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Python ubuntu-24.04	Test	2026-12-17T11:42:54.3612082Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python ubuntu-24.04	Test	2026-12-17T11:42:54.3612425Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python ubuntu-24.04	Test	2026-12-17T11:42:54.3612734Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Python ubuntu-24.04	Test	2026-12-17T11:42:54.3613054Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Python ubuntu-24.04	Test	2026-12-17T11:42:54.3613336Z ##[endgroup]
+Python ubuntu-24.04	Test	2026-12-17T11:42:56.0935215Z ........................................................................ [  7%]
+Python ubuntu-24.04	Test	2026-12-17T11:42:56.1835226Z ...................................ssss.................ssssssssssssssss [ 15%]
+Python ubuntu-24.04	Test	2026-12-17T11:42:57.3151116Z sss.............................s....s............................s..... [ 23%]
+Python ubuntu-24.04	Test	2026-12-17T11:42:57.3809296Z ........................................................................ [ 31%]
+Python ubuntu-24.04	Test	2026-12-17T11:42:57.4466281Z ........................................................................ [ 38%]
+Python ubuntu-24.04	Test	2026-12-17T11:42:57.4925312Z ........................................................................ [ 46%]
+Python ubuntu-24.04	Test	2026-12-17T11:42:57.8243777Z ....................................................................s... [ 54%]
+Python ubuntu-24.04	Test	2026-12-17T11:42:58.1007836Z ........................................................................ [ 62%]
+Python ubuntu-24.04	Test	2026-12-17T11:42:58.4125622Z ................................s....................................... [ 70%]
+Python ubuntu-24.04	Test	2026-12-17T11:42:59.0136123Z ............sssssssssss..........s...........................s.........s [ 77%]
+Python ubuntu-24.04	Test	2026-12-17T11:42:59.1335316Z s..sss.........ssssssssssssssssssssssssssssssssssss....s................ [ 85%]
+Python ubuntu-24.04	Test	2026-12-17T11:43:01.9168765Z ........................................................................ [ 93%]
+Python ubuntu-24.04	Test	2026-12-17T11:43:15.3720523Z ............................................................             [100%]
+Python ubuntu-24.04	Test	2026-12-17T11:43:15.3722037Z 841 passed, 87 skipped in 20.56s
+Python ubuntu-24.04	Post Run actions/setup-python@v7	﻿2026-12-17T11:43:15.4921113Z Post job cleanup.
+Python ubuntu-24.04	Post Run actions/checkout@v7	﻿2026-12-17T11:43:15.6039741Z Post job cleanup.
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.6835046Z [command]/usr/bin/git version
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.6894992Z git version 2.56.1
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7014309Z Temporarily overriding HOME='/home/runner/work/_temp/eb1e1154-0aec-4f92-bc75-02205fe80572' before making global git config changes
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7016228Z Adding repository directory to the temporary git global config as a safe directory
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7044710Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/OpenDSP/OpenDSP
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7048252Z Removing SSH command configuration
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7048901Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7050452Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7245277Z Removing HTTP extra header
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7259761Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7345047Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7594707Z Removing includeIf entries pointing to credentials config files
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7604768Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7654576Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7658306Z includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7658930Z includeif.gitdir:/github/workspace/.git.path
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7659824Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7661214Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7702938Z /home/runner/work/_temp/git-credentials-7bc8db14-cc85-4a82-ba6f-d0f23da63b99.config
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7713148Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-7bc8db14\-cc85\-4a82\-ba6f\-d0f23da63b99\.config
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7763373Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7804985Z /home/runner/work/_temp/git-credentials-7bc8db14-cc85-4a82-ba6f-d0f23da63b99.config
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7826020Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/OpenDSP/OpenDSP/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-7bc8db14\-cc85\-4a82\-ba6f\-d0f23da63b99\.config
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7935079Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7936085Z /github/runner_temp/git-credentials-7bc8db14-cc85-4a82-ba6f-d0f23da63b99.config
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7937677Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-7bc8db14\-cc85\-4a82\-ba6f\-d0f23da63b99\.config
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7966859Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7981938Z /github/runner_temp/git-credentials-7bc8db14-cc85-4a82-ba6f-d0f23da63b99.config
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.7988443Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-7bc8db14\-cc85\-4a82\-ba6f\-d0f23da63b99\.config
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.8013355Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Python ubuntu-24.04	Post Run actions/checkout@v7	2026-12-17T11:43:15.8157009Z Removing credentials config '/home/runner/work/_temp/git-credentials-7bc8db14-cc85-4a82-ba6f-d0f23da63b99.config'
+Python ubuntu-24.04	Complete job	﻿2026-12-17T11:43:15.8272806Z Cleaning up orphan processes

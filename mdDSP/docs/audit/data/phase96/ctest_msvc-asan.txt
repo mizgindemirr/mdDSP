@@ -1,0 +1,517 @@
+'vswhere.exe' is not recognized as an internal or external command,
+operable program or batch file.
+Internal ctest changing into directory: <repo>/build/msvc-asan
+Test project <repo>/build/msvc-asan
+        Start 209: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double>
+        Start 206: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float>
+        Start 210: CudaFft.DeviceBuffersStreamsAndLargeBatches<double>
+        Start 201: Threads.ParallelTransformIsBitIdenticalToSerial<double>
+        Start 207: CudaFft.DeviceBuffersStreamsAndLargeBatches<float>
+        Start 199: Threads.ParallelTransformIsBitIdenticalToSerial<float>
+        Start  48: Fft.InPlaceMatchesOutOfPlaceBitwise<double>
+        Start 191: Simd.AllLevelsAreBitIdenticalToScalar<double>
+  1/253 Test #191: Simd.AllLevelsAreBitIdenticalToScalar<double> ...........................   Passed    2.05 sec
+        Start 188: Simd.AllLevelsAreBitIdenticalToScalar<float>
+  2/253 Test  #48: Fft.InPlaceMatchesOutOfPlaceBitwise<double> .............................   Passed    2.25 sec
+        Start  32: Fft.InPlaceMatchesOutOfPlaceBitwise<float>
+  3/253 Test #199: Threads.ParallelTransformIsBitIdenticalToSerial<float> ..................   Passed    3.29 sec
+        Start 141: FftAnyLength.LargeSizesFloatAgreesWithDouble<float>
+  4/253 Test  #32: Fft.InPlaceMatchesOutOfPlaceBitwise<float> ..............................   Passed    1.31 sec
+        Start 147: FftAnyLength.LargeSizesFloatAgreesWithDouble<double>
+  5/253 Test #188: Simd.AllLevelsAreBitIdenticalToScalar<float> ............................   Passed    1.68 sec
+        Start 198: ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial
+  6/253 Test #207: CudaFft.DeviceBuffersStreamsAndLargeBatches<float> ......................   Passed    4.45 sec
+        Start  47: Fft.TraversalsAreBitIdentical<double>
+  7/253 Test #201: Threads.ParallelTransformIsBitIdenticalToSerial<double> .................   Passed    4.93 sec
+        Start 156: Generate.PinkNoiseHasOneOverFSpectrum
+  8/253 Test #141: FftAnyLength.LargeSizesFloatAgreesWithDouble<float> .....................   Passed    1.63 sec
+        Start  45: Fft.RoundTripRecoversInput<double>
+  9/253 Test #210: CudaFft.DeviceBuffersStreamsAndLargeBatches<double> .....................   Passed    5.14 sec
+        Start  31: Fft.TraversalsAreBitIdentical<float>
+ 10/253 Test #198: ThreadPool.ParallelFftWithMorePiecesThanValuesMatchesSerial .............   Passed    1.42 sec
+        Start 202: Threads.BatchIsBitIdenticalToRowByRow<double>
+ 11/253 Test #147: FftAnyLength.LargeSizesFloatAgreesWithDouble<double> ....................   Passed    1.69 sec
+        Start 240: Phase92.CudaWorkspaceSizeDoesNotWrap
+ 12/253 Test  #47: Fft.TraversalsAreBitIdentical<double> ...................................   Passed    0.83 sec
+        Start  29: Fft.RoundTripRecoversInput<float>
+ 13/253 Test #156: Generate.PinkNoiseHasOneOverFSpectrum ...................................   Passed    0.51 sec
+        Start 211: CudaFft.BitIdenticalOnSubnormalData<double>
+ 14/253 Test  #45: Fft.RoundTripRecoversInput<double> ......................................   Passed    0.50 sec
+        Start 208: CudaFft.BitIdenticalOnSubnormalData<float>
+ 15/253 Test  #31: Fft.TraversalsAreBitIdentical<float> ....................................   Passed    0.45 sec
+        Start 200: Threads.BatchIsBitIdenticalToRowByRow<float>
+ 16/253 Test #240: Phase92.CudaWorkspaceSizeDoesNotWrap ....................................   Passed    0.33 sec
+        Start 204: Cuda.RejectsInvalidArguments
+ 17/253 Test  #29: Fft.RoundTripRecoversInput<float> .......................................   Passed    0.33 sec
+        Start  53: Fft.ConcurrentExecutionIsSafe<double>
+ 18/253 Test #202: Threads.BatchIsBitIdenticalToRowByRow<double> ...........................   Passed    0.44 sec
+        Start 244: Concurrency.SharedFftPlanWithPrivateWorkspaces
+ 19/253 Test #208: CudaFft.BitIdenticalOnSubnormalData<float> ..............................   Passed    0.44 sec
+        Start 184: Adaptive.KalmanTracksConstantVelocity
+ 20/253 Test #211: CudaFft.BitIdenticalOnSubnormalData<double> .............................   Passed    0.45 sec
+        Start 246: Concurrency.OnePoolUsedFromSeveralThreadsAndNested
+ 21/253 Test #244: Concurrency.SharedFftPlanWithPrivateWorkspaces ..........................   Passed    0.27 sec
+        Start 146: FftAnyLength.MatchesDirectDftForEveryLength<double>
+ 22/253 Test #204: Cuda.RejectsInvalidArguments ............................................   Passed    0.38 sec
+        Start 245: Concurrency.SharedRealFftAndStftPlans
+ 23/253 Test  #53: Fft.ConcurrentExecutionIsSafe<double> ...................................   Passed    0.38 sec
+        Start  37: Fft.ConcurrentExecutionIsSafe<float>
+ 24/253 Test #200: Threads.BatchIsBitIdenticalToRowByRow<float> ............................   Passed    0.46 sec
+        Start 119: FilterDesign.SharpEllipticMeetsSpecification
+ 25/253 Test #246: Concurrency.OnePoolUsedFromSeveralThreadsAndNested ......................   Passed    0.27 sec
+        Start 140: FftAnyLength.MatchesDirectDftForEveryLength<float>
+ 26/253 Test #245: Concurrency.SharedRealFftAndStftPlans ...................................   Passed    0.21 sec
+        Start 117: FilterDesign.RippleLevelsMatchSpecification
+ 27/253 Test #146: FftAnyLength.MatchesDirectDftForEveryLength<double> .....................   Passed    0.34 sec
+        Start  64: RealFft.RoundTripRecoversInput<double>
+ 28/253 Test #184: Adaptive.KalmanTracksConstantVelocity ...................................   Passed    0.38 sec
+ 29/253 Test  #37: Fft.ConcurrentExecutionIsSafe<float> ....................................   Passed    0.26 sec
+        Start  55: FftAccuracy.FloatAgreesWithDoubleWithinErrorBounds
+        Start 242: Phase92.ResampleRejectsAbsurdRatiosAndPadsInClosedForm
+ 30/253 Test #119: FilterDesign.SharpEllipticMeetsSpecification ............................   Passed    0.25 sec
+        Start  87: Convolution.FftMethodWithinErrorBound<double>
+ 31/253 Test #140: FftAnyLength.MatchesDirectDftForEveryLength<float> ......................   Passed    0.21 sec
+        Start 118: FilterDesign.EllipticStopbandIsEquiripple
+ 32/253 Test #117: FilterDesign.RippleLevelsMatchSpecification .............................   Passed    0.20 sec
+        Start  80: Convolution.FftMethodWithinErrorBound<float>
+ 33/253 Test #242: Phase92.ResampleRejectsAbsurdRatiosAndPadsInClosedForm ..................   Passed    0.14 sec
+        Start 181: Adaptive.RlsConvergesForQuietInputs
+ 34/253 Test  #55: FftAccuracy.FloatAgreesWithDoubleWithinErrorBounds ......................   Passed    0.15 sec
+        Start 152: Generate.SinePhaseDoesNotDrift
+ 35/253 Test  #64: RealFft.RoundTripRecoversInput<double> ..................................   Passed    0.17 sec
+        Start  58: RealFft.RoundTripRecoversInput<float>
+ 36/253 Test  #87: Convolution.FftMethodWithinErrorBound<double> ...........................   Passed    0.15 sec
+        Start 193: Simd.FirKernelsAreBitIdentical<double>
+ 37/253 Test #118: FilterDesign.EllipticStopbandIsEquiripple ...............................   Passed    0.14 sec
+        Start 182: Adaptive.EchoCancellerReachesThirtyDbErle
+ 38/253 Test  #80: Convolution.FftMethodWithinErrorBound<float> ............................   Passed    0.13 sec
+        Start  63: RealFft.MatchesComplexFftWithinBound<double>
+ 39/253 Test #181: Adaptive.RlsConvergesForQuietInputs .....................................   Passed    0.13 sec
+        Start  57: RealFft.MatchesComplexFftWithinBound<float>
+ 40/253 Test #152: Generate.SinePhaseDoesNotDrift ..........................................   Passed    0.13 sec
+        Start 203: Cuda.ReportsDevice
+ 41/253 Test  #58: RealFft.RoundTripRecoversInput<float> ...................................   Passed    0.13 sec
+        Start 155: Generate.WhiteNoiseIsDeterministicWithCorrectMoments
+ 42/253 Test #193: Simd.FirKernelsAreBitIdentical<double> ..................................   Passed    0.13 sec
+        Start 192: Simd.BluesteinIsBitIdenticalAcrossLevels<double>
+ 43/253 Test #182: Adaptive.EchoCancellerReachesThirtyDbErle ...............................   Passed    0.13 sec
+        Start 164: SpscRingBuffer.TwoThreadsTransferEveryItemInOrder
+ 44/253 Test  #63: RealFft.MatchesComplexFftWithinBound<double> ............................   Passed    0.12 sec
+        Start 190: Simd.FirKernelsAreBitIdentical<float>
+ 45/253 Test  #57: RealFft.MatchesComplexFftWithinBound<float> .............................   Passed    0.11 sec
+        Start 189: Simd.BluesteinIsBitIdenticalAcrossLevels<float>
+ 46/253 Test #203: Cuda.ReportsDevice ......................................................   Passed    0.11 sec
+ 47/253 Test #155: Generate.WhiteNoiseIsDeterministicWithCorrectMoments ....................   Passed    0.10 sec
+        Start 175: Audio.YinFindsFundamentalOfHarmonicSignal
+        Start 250: Allocations.StreamingFilters
+ 48/253 Test #192: Simd.BluesteinIsBitIdenticalAcrossLevels<double> ........................   Passed    0.11 sec
+        Start 168: FftFir.MatchesDirectFirWithinBound<double>
+ 49/253 Test #164: SpscRingBuffer.TwoThreadsTransferEveryItemInOrder .......................   Passed    0.09 sec
+        Start 166: FftFir.MatchesDirectFirWithinBound<float>
+ 50/253 Test #190: Simd.FirKernelsAreBitIdentical<float> ...................................   Passed    0.09 sec
+        Start 120: FilterDesign.SosResponseEqualsZpkResponse
+ 51/253 Test #250: Allocations.StreamingFilters ............................................   Passed    0.07 sec
+        Start 248: Allocations.FftPlanWithThreadPool
+ 52/253 Test #189: Simd.BluesteinIsBitIdenticalAcrossLevels<float> .........................   Passed    0.10 sec
+        Start  43: Fft.ComplexExponentialLocalizesToOneBin<double>
+ 53/253 Test #175: Audio.YinFindsFundamentalOfHarmonicSignal ...............................   Passed    0.09 sec
+        Start 173: Audio.PlansMatchAllocatingFunctionsExactly
+ 54/253 Test #168: FftFir.MatchesDirectFirWithinBound<double> ..............................   Passed    0.09 sec
+        Start 142: FftAnyLength.RoundTripAndNormalizations<float>
+ 55/253 Test #248: Allocations.FftPlanWithThreadPool .......................................   Passed    0.06 sec
+        Start  27: Fft.ComplexExponentialLocalizesToOneBin<float>
+ 56/253 Test #166: FftFir.MatchesDirectFirWithinBound<float> ...............................   Passed    0.10 sec
+        Start 125: SosFilterFloat.RunsInDoubleArithmetic
+ 57/253 Test  #43: Fft.ComplexExponentialLocalizesToOneBin<double> .........................   Passed    0.08 sec
+        Start 252: Allocations.FeaturePlansWithWorkspace
+ 58/253 Test #120: FilterDesign.SosResponseEqualsZpkResponse ...............................   Passed    0.10 sec
+        Start 247: Allocations.FftPlanExecute
+ 59/253 Test #142: FftAnyLength.RoundTripAndNormalizations<float> ..........................   Passed    0.08 sec
+        Start 151: FftAnyLength.RealFftForAnyLength<double>
+ 60/253 Test #173: Audio.PlansMatchAllocatingFunctionsExactly ..............................   Passed    0.10 sec
+        Start 126: SosFilterFloat.NarrowBandLowpassKeepsItsDcGain
+ 61/253 Test #125: SosFilterFloat.RunsInDoubleArithmetic ...................................   Passed    0.05 sec
+        Start  52: Fft.RepeatedAndCopiedPlansAreDeterministic<double>
+ 62/253 Test #252: Allocations.FeaturePlansWithWorkspace ...................................   Passed    0.06 sec
+        Start 148: FftAnyLength.RoundTripAndNormalizations<double>
+ 63/253 Test  #27: Fft.ComplexExponentialLocalizesToOneBin<float> ..........................   Passed    0.09 sec
+        Start 145: FftAnyLength.RealFftForAnyLength<float>
+ 64/253 Test #247: Allocations.FftPlanExecute ..............................................   Passed    0.07 sec
+        Start 239: Phase92.FftPlanReportsWhatItRuns
+ 65/253 Test #151: FftAnyLength.RealFftForAnyLength<double> ................................   Passed    0.07 sec
+        Start 160: Phase3.DctMatchesDefinitionAndInverts<double>
+ 66/253 Test #126: SosFilterFloat.NarrowBandLowpassKeepsItsDcGain ..........................   Passed    0.06 sec
+        Start 241: Phase92.SpectrogramBankNeedsFilters
+ 67/253 Test  #52: Fft.RepeatedAndCopiedPlansAreDeterministic<double> ......................   Passed    0.08 sec
+        Start  46: Fft.ParsevalIdentityHolds<double>
+ 68/253 Test #239: Phase92.FftPlanReportsWhatItRuns ........................................   Passed    0.06 sec
+ 69/253 Test #148: FftAnyLength.RoundTripAndNormalizations<double> .........................   Passed    0.07 sec
+        Start  36: Fft.RepeatedAndCopiedPlansAreDeterministic<float>
+        Start 169: FftFir.BlockInvariantInPlaceAndValidated<double>
+ 70/253 Test #145: FftAnyLength.RealFftForAnyLength<float> .................................   Passed    0.08 sec
+        Start 157: Phase3.DctMatchesDefinitionAndInverts<float>
+ 71/253 Test #241: Phase92.SpectrogramBankNeedsFilters .....................................   Passed    0.06 sec
+ 72/253 Test #160: Phase3.DctMatchesDefinitionAndInverts<double> ...........................   Passed    0.07 sec
+        Start 101: StftTest.SynthesisInvertsAnalysis<double>
+        Start  30: Fft.ParsevalIdentityHolds<float>
+ 73/253 Test  #46: Fft.ParsevalIdentityHolds<double> .......................................   Passed    0.07 sec
+        Start 251: Allocations.AdaptiveAndResampler
+ 74/253 Test  #36: Fft.RepeatedAndCopiedPlansAreDeterministic<float> .......................   Passed    0.07 sec
+        Start  95: StftTest.SynthesisInvertsAnalysis<float>
+ 75/253 Test #169: FftFir.BlockInvariantInPlaceAndValidated<double> ........................   Passed    0.07 sec
+        Start  28: Fft.AgreesWithDirectDft<float>
+ 76/253 Test #157: Phase3.DctMatchesDefinitionAndInverts<float> ............................   Passed    0.07 sec
+        Start 235: Phase92.ThreadPoolRunsEveryItemOnEveryPath
+ 77/253 Test #101: StftTest.SynthesisInvertsAnalysis<double> ...............................   Passed    0.07 sec
+        Start  44: Fft.AgreesWithDirectDft<double>
+ 78/253 Test  #30: Fft.ParsevalIdentityHolds<float> ........................................   Passed    0.07 sec
+        Start 178: Resample.StreamingMatchesUpfirdnAndIsBlockInvariant
+ 79/253 Test #251: Allocations.AdaptiveAndResampler ........................................   Passed    0.06 sec
+        Start 107: Filters.BlockProcessingIsBitIdentical<float>
+ 80/253 Test  #95: StftTest.SynthesisInvertsAnalysis<float> ................................   Passed    0.06 sec
+        Start 112: Filters.BlockProcessingIsBitIdentical<double>
+ 81/253 Test #235: Phase92.ThreadPoolRunsEveryItemOnEveryPath ..............................   Passed    0.06 sec
+ 82/253 Test  #28: Fft.AgreesWithDirectDft<float> ..........................................   Passed    0.06 sec
+        Start 238: Phase92.PlanSizesAreValidatedBeforeInnerPlans
+        Start 243: Phase92.NextSmoothSizeTerminates
+ 83/253 Test  #44: Fft.AgreesWithDirectDft<double> .........................................   Passed    0.06 sec
+        Start 237: Phase92.OverlappingWorkspacesAndOutputsAreRejected
+ 84/253 Test #178: Resample.StreamingMatchesUpfirdnAndIsBlockInvariant .....................   Passed    0.06 sec
+        Start 183: Adaptive.KalmanRejectsWronglySizedMatrices
+ 85/253 Test #107: Filters.BlockProcessingIsBitIdentical<float> ............................   Passed    0.06 sec
+        Start 167: FftFir.BlockInvariantInPlaceAndValidated<float>
+ 86/253 Test #112: Filters.BlockProcessingIsBitIdentical<double> ...........................   Passed    0.06 sec
+        Start  41: Fft.ImpulseGivesFlatSpectrumExactly<double>
+ 87/253 Test #238: Phase92.PlanSizesAreValidatedBeforeInnerPlans ...........................   Passed    0.06 sec
+ 88/253 Test #243: Phase92.NextSmoothSizeTerminates ........................................   Passed    0.05 sec
+        Start 236: Phase92.MovedFromGraphIsEmptyAndThrows
+        Start 176: Audio.YinMarksNoiseUnvoiced
+ 89/253 Test #237: Phase92.OverlappingWorkspacesAndOutputsAreRejected ......................   Passed    0.06 sec
+ 90/253 Test #183: Adaptive.KalmanRejectsWronglySizedMatrices ..............................   Passed    0.05 sec
+        Start 158: Phase3.AnalyticSignalOfCosineIsComplexExponential<float>
+        Start 185: Adaptive.LevinsonAndWienerSolveTheNormalEquations
+ 91/253 Test #167: FftFir.BlockInvariantInPlaceAndValidated<float> .........................   Passed    0.06 sec
+        Start 143: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<float>
+ 92/253 Test  #41: Fft.ImpulseGivesFlatSpectrumExactly<double> .............................   Passed    0.06 sec
+        Start 180: Adaptive.FiltersIdentifyAnUnknownSystem
+ 93/253 Test #236: Phase92.MovedFromGraphIsEmptyAndThrows ..................................   Passed    0.06 sec
+        Start 149: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<double>
+ 94/253 Test #176: Audio.YinMarksNoiseUnvoiced .............................................   Passed    0.06 sec
+        Start 172: Audio.FilterBankProductEqualsTheFullSumExactly
+ 95/253 Test #158: Phase3.AnalyticSignalOfCosineIsComplexExponential<float> ................   Passed    0.06 sec
+        Start 196: ThreadPool.VisitsEveryIndexExactlyOnce
+ 96/253 Test #185: Adaptive.LevinsonAndWienerSolveTheNormalEquations .......................   Passed    0.06 sec
+        Start 224: RowView.RejectsOverlappingRowsAndNullData
+ 97/253 Test #143: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<float> ..........   Passed    0.06 sec
+        Start  26: Fft.DelayedImpulseGivesLinearPhase<float>
+ 98/253 Test #180: Adaptive.FiltersIdentifyAnUnknownSystem .................................   Passed    0.06 sec
+        Start 234: FilterBank.ConcurrentBanksOnDistinctThreads
+ 99/253 Test #149: FftAnyLength.InPlaceAndWorkspaceVariantsAreBitIdentical<double> .........   Passed    0.06 sec
+        Start 170: Audio.MelScalesMatchDefinitions
+100/253 Test #172: Audio.FilterBankProductEqualsTheFullSumExactly ..........................   Passed    0.06 sec
+        Start  12: Dft.ComplexExponentialLocalizesToOneBin<float>
+101/253 Test #196: ThreadPool.VisitsEveryIndexExactlyOnce ..................................   Passed    0.06 sec
+        Start 223: Graph.FirMethodChoiceFollowsTheBuiltinCostModel
+102/253 Test #224: RowView.RejectsOverlappingRowsAndNullData ...............................   Passed    0.06 sec
+        Start 114: Filters.RejectsInvalidCoefficients<double>
+103/253 Test  #26: Fft.DelayedImpulseGivesLinearPhase<float> ...............................   Passed    0.06 sec
+        Start 174: Audio.FrameCountRejectsZeroHopAndZeroLength
+104/253 Test #234: FilterBank.ConcurrentBanksOnDistinctThreads .............................   Passed    0.06 sec
+105/253 Test #170: Audio.MelScalesMatchDefinitions .........................................   Passed    0.06 sec
+        Start 133: Spectral.PeriodogramSatisfiesParseval<double>
+        Start   9: UnitRoot.GeneratorIsBitIdenticalToDirectEvaluation
+106/253 Test  #12: Dft.ComplexExponentialLocalizesToOneBin<float> ..........................   Passed    0.06 sec
+107/253 Test #223: Graph.FirMethodChoiceFollowsTheBuiltinCostModel .........................   Passed    0.05 sec
+        Start 135: Spectral.WelchIsCrossSpectrumOfSignalWithItself<double>
+        Start 130: Spectral.WelchAveragesSegmentPeriodograms<float>
+108/253 Test #114: Filters.RejectsInvalidCoefficients<double> ..............................   Passed    0.06 sec
+        Start  14: Dft.RoundTripRecoversInput<float>
+109/253 Test #174: Audio.FrameCountRejectsZeroHopAndZeroLength .............................   Passed    0.06 sec
+        Start 129: Spectral.WelchIsCrossSpectrumOfSignalWithItself<float>
+110/253 Test #133: Spectral.PeriodogramSatisfiesParseval<double> ...........................   Passed    0.05 sec
+        Start 154: Generate.DegenerateChirpIsACosine
+111/253 Test   #9: UnitRoot.GeneratorIsBitIdenticalToDirectEvaluation ......................   Passed    0.05 sec
+        Start  20: Dft.RoundTripRecoversInput<double>
+112/253 Test #135: Spectral.WelchIsCrossSpectrumOfSignalWithItself<double> .................   Passed    0.05 sec
+        Start 179: Resample.PolyMatchesNaiveScipyDefinitionOverTheWholeOutput
+113/253 Test #130: Spectral.WelchAveragesSegmentPeriodograms<float> ........................   Passed    0.05 sec
+        Start 139: FftAnyLength.ChoosesAlgorithmBySize
+114/253 Test  #14: Dft.RoundTripRecoversInput<float> .......................................   Passed    0.05 sec
+        Start  65: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<double>
+115/253 Test #129: Spectral.WelchIsCrossSpectrumOfSignalWithItself<float> ..................   Passed    0.06 sec
+        Start  75: Windows.HannHasExactZerosAndPeak<double>
+116/253 Test #154: Generate.DegenerateChirpIsACosine .......................................   Passed    0.05 sec
+        Start  69: Windows.PeriodicIsTruncatedSymmetric<float>
+117/253 Test  #20: Dft.RoundTripRecoversInput<double> ......................................   Passed    0.05 sec
+        Start  56: RealFft.SmallCasesAreExact<float>
+118/253 Test #179: Resample.PolyMatchesNaiveScipyDefinitionOverTheWholeOutput ..............   Passed    0.05 sec
+        Start 212: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<float>
+119/253 Test #139: FftAnyLength.ChoosesAlgorithmBySize .....................................   Passed    0.05 sec
+        Start 249: Allocations.RealFftAndDctWithWorkspace
+120/253 Test  #65: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<double> .....................   Passed    0.05 sec
+        Start 144: FftAnyLength.MixedRadixImpulseIsExact<float>
+121/253 Test  #75: Windows.HannHasExactZerosAndPeak<double> ................................   Passed    0.05 sec
+        Start  17: Dft.ImpulseGivesFlatSpectrumExactly<double>
+122/253 Test  #69: Windows.PeriodicIsTruncatedSymmetric<float> .............................   Passed    0.05 sec
+        Start   8: UnitRoot.AgreesWithDirectEvaluation
+123/253 Test  #56: RealFft.SmallCasesAreExact<float> .......................................   Passed    0.06 sec
+        Start  68: Windows.SymmetricWindowsAreExactlySymmetric<float>
+124/253 Test #212: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<float> .............   Passed    0.05 sec
+125/253 Test #249: Allocations.RealFftAndDctWithWorkspace ..................................   Passed    0.05 sec
+        Start 116: FilterDesign.ButterworthIsThreeDecibelsDownAtTheEdges
+        Start 150: FftAnyLength.MixedRadixImpulseIsExact<double>
+126/253 Test #144: FftAnyLength.MixedRadixImpulseIsExact<float> ............................   Passed    0.06 sec
+        Start  25: Fft.ImpulseGivesFlatSpectrumExactly<float>
+127/253 Test  #17: Dft.ImpulseGivesFlatSpectrumExactly<double> .............................   Passed    0.06 sec
+        Start  59: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<float>
+128/253 Test   #8: UnitRoot.AgreesWithDirectEvaluation .....................................   Passed    0.06 sec
+        Start   6: UnitRoot.ExactSymmetries
+129/253 Test  #68: Windows.SymmetricWindowsAreExactlySymmetric<float> ......................   Passed    0.06 sec
+        Start   1: AlignedAllocator.DataIsAlignedForEverySize
+130/253 Test #116: FilterDesign.ButterworthIsThreeDecibelsDownAtTheEdges ...................   Passed    0.06 sec
+        Start  42: Fft.DelayedImpulseGivesLinearPhase<double>
+131/253 Test #150: FftAnyLength.MixedRadixImpulseIsExact<double> ...........................   Passed    0.06 sec
+        Start  99: StftTest.FrameArithmetic<double>
+132/253 Test  #25: Fft.ImpulseGivesFlatSpectrumExactly<float> ..............................   Passed    0.06 sec
+        Start  40: Fft.SizeOneIsIdentity<double>
+133/253 Test  #59: RealFft.InPlaceModeMatchesOutOfPlaceBitwise<float> ......................   Passed    0.05 sec
+        Start  62: RealFft.SmallCasesAreExact<double>
+134/253 Test   #6: UnitRoot.ExactSymmetries ................................................   Passed    0.06 sec
+        Start  88: Convolution.DirectWithinInnerProductBound<double>
+135/253 Test   #1: AlignedAllocator.DataIsAlignedForEverySize ..............................   Passed    0.05 sec
+        Start 195: SimdSubnormal.KernelsAgreeOnSubnormalData<double>
+136/253 Test  #42: Fft.DelayedImpulseGivesLinearPhase<double> ..............................   Passed    0.06 sec
+        Start 194: SimdSubnormal.KernelsAgreeOnSubnormalData<float>
+137/253 Test  #99: StftTest.FrameArithmetic<double> ........................................   Passed    0.06 sec
+        Start 113: Filters.FirstOrderRecursionIsExact<double>
+138/253 Test  #40: Fft.SizeOneIsIdentity<double> ...........................................   Passed    0.06 sec
+        Start 222: Graph.RejectsInvalidUse
+139/253 Test  #62: RealFft.SmallCasesAreExact<double> ......................................   Passed    0.06 sec
+        Start 214: GraphTest.DiamondWithTwoInputsAndOutputs<float>
+140/253 Test  #88: Convolution.DirectWithinInnerProductBound<double> .......................   Passed    0.06 sec
+        Start  90: Convolution.CorrelationMatchesDefinition<double>
+141/253 Test #195: SimdSubnormal.KernelsAgreeOnSubnormalData<double> .......................   Passed    0.06 sec
+        Start 213: GraphTest.FusionDoesNotChangeTheOutput<float>
+142/253 Test #194: SimdSubnormal.KernelsAgreeOnSubnormalData<float> ........................   Passed    0.05 sec
+        Start 100: StftTest.RowsAreRealFftsOfWindowedFrames<double>
+143/253 Test #113: Filters.FirstOrderRecursionIsExact<double> ..............................   Passed    0.05 sec
+        Start  13: Dft.RealInputGivesExactlyHermitianSpectrum<float>
+144/253 Test #222: Graph.RejectsInvalidUse .................................................   Passed    0.05 sec
+        Start  77: Windows.KaiserLimitsAndValidation<double>
+145/253 Test #214: GraphTest.DiamondWithTwoInputsAndOutputs<float> .........................   Passed    0.05 sec
+        Start 221: GraphTest.ProfilesEveryStep<double>
+146/253 Test  #90: Convolution.CorrelationMatchesDefinition<double> ........................   Passed    0.05 sec
+        Start 226: RowView.ReadOnlyRowsMayOverlapWritableRowsMayNot
+147/253 Test #213: GraphTest.FusionDoesNotChangeTheOutput<float> ...........................   Passed    0.05 sec
+        Start  76: Windows.EquivalentNoiseBandwidthMatchesTheory<double>
+148/253 Test #100: StftTest.RowsAreRealFftsOfWindowedFrames<double> ........................   Passed    0.05 sec
+        Start 137: Spectral.CoherenceOfScaledCopyIsOne<double>
+149/253 Test  #13: Dft.RealInputGivesExactlyHermitianSpectrum<float> .......................   Passed    0.05 sec
+        Start  11: Dft.ImpulseGivesFlatSpectrumExactly<float>
+150/253 Test  #77: Windows.KaiserLimitsAndValidation<double> ...............................   Passed    0.05 sec
+        Start  10: UnitRoot.PiOverFourIsExactlySqrtHalfOnEveryLibm
+151/253 Test #221: GraphTest.ProfilesEveryStep<double> .....................................   Passed    0.05 sec
+        Start 231: FilterBank.StridedBlocksEqualPerChannelFiltersExactly
+152/253 Test #226: RowView.ReadOnlyRowsMayOverlapWritableRowsMayNot ........................   Passed    0.05 sec
+        Start 233: FilterBank.ValidatesShapesAndOverlap
+153/253 Test  #76: Windows.EquivalentNoiseBandwidthMatchesTheory<double> ...................   Passed    0.05 sec
+        Start  34: Fft.RejectsMismatchedOrOverlappingSpans<float>
+154/253 Test #137: Spectral.CoherenceOfScaledCopyIsOne<double> .............................   Passed    0.06 sec
+        Start 127: Spectral.PeriodogramSatisfiesParseval<float>
+155/253 Test  #11: Dft.ImpulseGivesFlatSpectrumExactly<float> ..............................   Passed    0.06 sec
+        Start  98: StftTest.RejectsInvalidArguments<float>
+156/253 Test  #10: UnitRoot.PiOverFourIsExactlySqrtHalfOnEveryLibm .........................   Passed    0.05 sec
+        Start 104: StftTest.RejectsInvalidArguments<double>
+157/253 Test #231: FilterBank.StridedBlocksEqualPerChannelFiltersExactly ...................   Passed    0.05 sec
+        Start 217: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<double>
+158/253 Test #233: FilterBank.ValidatesShapesAndOverlap ....................................   Passed    0.05 sec
+        Start   5: UnitRoot.ExactAtQuadrantPoints
+159/253 Test  #34: Fft.RejectsMismatchedOrOverlappingSpans<float> ..........................   Passed    0.05 sec
+        Start  18: Dft.ComplexExponentialLocalizesToOneBin<double>
+160/253 Test #127: Spectral.PeriodogramSatisfiesParseval<float> ............................   Passed    0.05 sec
+        Start 106: Filters.SosMatchesThePlainRecursionBitForBit<float>
+161/253 Test  #98: StftTest.RejectsInvalidArguments<float> .................................   Passed    0.05 sec
+        Start 111: Filters.SosMatchesThePlainRecursionBitForBit<double>
+162/253 Test #104: StftTest.RejectsInvalidArguments<double> ................................   Passed    0.05 sec
+        Start  23: Fft.RejectsInvalidSizes<float>
+163/253 Test   #5: UnitRoot.ExactAtQuadrantPoints ..........................................   Passed    0.05 sec
+        Start  81: Convolution.DirectWithinInnerProductBound<float>
+164/253 Test #217: GraphTest.ChainMatchesHandWrittenProcessorsBitForBit<double> ............   Passed    0.07 sec
+        Start   4: AlignedAllocator.RejectsOverflowingRequest
+165/253 Test  #18: Dft.ComplexExponentialLocalizesToOneBin<double> .........................   Passed    0.06 sec
+        Start  97: StftTest.ColaAndNolaConditions<float>
+166/253 Test #106: Filters.SosMatchesThePlainRecursionBitForBit<float> .....................   Passed    0.06 sec
+        Start  78: BesselI0.MatchesHighPrecisionValues
+167/253 Test #111: Filters.SosMatchesThePlainRecursionBitForBit<double> ....................   Passed    0.06 sec
+168/253 Test  #23: Fft.RejectsInvalidSizes<float> ..........................................   Passed    0.05 sec
+        Start 161: Phase3.AnalyticSignalOfCosineIsComplexExponential<double>
+        Start 123: FilterAnalysis.PolynomialRoots
+169/253 Test  #81: Convolution.DirectWithinInnerProductBound<float> ........................   Passed    0.06 sec
+        Start  33: Fft.NormalizationsDifferOnlyByFinalScale<float>
+170/253 Test   #4: AlignedAllocator.RejectsOverflowingRequest ..............................   Passed    0.06 sec
+        Start  73: Windows.SymmetricWindowsAreExactlySymmetric<double>
+171/253 Test  #97: StftTest.ColaAndNolaConditions<float> ...................................   Passed    0.06 sec
+        Start  85: Convolution.RejectsInvalidArguments<float>
+172/253 Test  #78: BesselI0.MatchesHighPrecisionValues .....................................   Passed    0.06 sec
+        Start 225: RowView.OverlapRulesAllowOnlyExactInPlaceOrDisjoint
+173/253 Test #161: Phase3.AnalyticSignalOfCosineIsComplexExponential<double> ...............   Passed    0.06 sec
+        Start   3: AlignedAllocator.MoveTransfersOwnershipWithoutCopy
+174/253 Test #123: FilterAnalysis.PolynomialRoots ..........................................   Passed    0.06 sec
+        Start 177: Audio.VoiceActivityFindsBursts
+175/253 Test  #33: Fft.NormalizationsDifferOnlyByFinalScale<float> .........................   Passed    0.06 sec
+        Start 108: Filters.FirstOrderRecursionIsExact<float>
+176/253 Test  #73: Windows.SymmetricWindowsAreExactlySymmetric<double> .....................   Passed    0.06 sec
+        Start 115: FilterDesignAudit.ZpkToSosKeepsZerosAtInfinityAndMatchesPairsOneToOne
+177/253 Test  #85: Convolution.RejectsInvalidArguments<float> ..............................   Passed    0.07 sec
+        Start  35: Fft.NonFiniteInputReachesEveryBin<float>
+178/253 Test #225: RowView.OverlapRulesAllowOnlyExactInPlaceOrDisjoint .....................   Passed    0.07 sec
+179/253 Test   #3: AlignedAllocator.MoveTransfersOwnershipWithoutCopy ......................   Passed    0.06 sec
+        Start  61: RealFft.RejectsInvalidArguments<float>
+        Start 230: ForEachRow.VisitsEveryRowOnceSeriallyAndOnAPool
+180/253 Test #108: Filters.FirstOrderRecursionIsExact<float> ...............................   Passed    0.06 sec
+181/253 Test #177: Audio.VoiceActivityFindsBursts ..........................................   Passed    0.07 sec
+182/253 Test #115: FilterDesignAudit.ZpkToSosKeepsZerosAtInfinityAndMatchesPairsOneToOne ...   Passed    0.05 sec
+        Start  19: Dft.RealInputGivesExactlyHermitianSpectrum<double>
+        Start   2: AlignedAllocator.StaysAlignedAfterGrowth
+        Start 105: Filters.FirImpulseResponseIsTheTaps<float>
+183/253 Test  #35: Fft.NonFiniteInputReachesEveryBin<float> ................................   Passed    0.05 sec
+        Start 136: Spectral.WelchAveragesSegmentPeriodograms<double>
+184/253 Test  #61: RealFft.RejectsInvalidArguments<float> ..................................   Passed    0.05 sec
+        Start  39: Fft.RejectsInvalidSizes<double>
+185/253 Test #230: ForEachRow.VisitsEveryRowOnceSeriallyAndOnAPool .........................   Passed    0.05 sec
+        Start  94: StftTest.RowsAreRealFftsOfWindowedFrames<float>
+186/253 Test  #19: Dft.RealInputGivesExactlyHermitianSpectrum<double> ......................   Passed    0.05 sec
+        Start  74: Windows.PeriodicIsTruncatedSymmetric<double>
+187/253 Test   #2: AlignedAllocator.StaysAlignedAfterGrowth ................................   Passed    0.05 sec
+        Start 162: Phase3.GoertzelMatchesDftBin<double>
+188/253 Test #105: Filters.FirImpulseResponseIsTheTaps<float> ..............................   Passed    0.05 sec
+        Start 232: FilterBank.InPlaceEqualsOutOfPlaceAndChannelsAreIndependent
+189/253 Test #136: Spectral.WelchAveragesSegmentPeriodograms<double> .......................   Passed    0.05 sec
+        Start 103: StftTest.ColaAndNolaConditions<double>
+190/253 Test  #39: Fft.RejectsInvalidSizes<double> .........................................   Passed    0.05 sec
+        Start  72: Windows.KaiserLimitsAndValidation<float>
+191/253 Test  #94: StftTest.RowsAreRealFftsOfWindowedFrames<float> .........................   Passed    0.05 sec
+        Start  82: Convolution.CircularConvolutionShiftsByImpulse<float>
+192/253 Test  #74: Windows.PeriodicIsTruncatedSymmetric<double> ............................   Passed    0.05 sec
+        Start  22: Dft.RejectsInvalidArguments<double>
+193/253 Test #162: Phase3.GoertzelMatchesDftBin<double> ....................................   Passed    0.05 sec
+        Start   7: UnitRoot.ReducesIndexModuloN
+194/253 Test #232: FilterBank.InPlaceEqualsOutOfPlaceAndChannelsAreIndependent .............   Passed    0.05 sec
+        Start 124: FilterAnalysis.StabilityTests
+195/253 Test #103: StftTest.ColaAndNolaConditions<double> ..................................   Passed    0.06 sec
+        Start  84: Convolution.AutomaticChoiceIsOneOfTheMethods<float>
+196/253 Test  #72: Windows.KaiserLimitsAndValidation<float> ................................   Passed    0.06 sec
+197/253 Test  #82: Convolution.CircularConvolutionShiftsByImpulse<float> ...................   Passed    0.05 sec
+        Start 134: Spectral.CentredSinusoidReadsItsPower<double>
+        Start 220: GraphTest.ResetRestoresTheInitialState<double>
+198/253 Test   #7: UnitRoot.ReducesIndexModuloN ............................................   Passed    0.05 sec
+        Start 186: Adaptive.KalmanUpdateMatchesClosedForm
+199/253 Test  #22: Dft.RejectsInvalidArguments<double> .....................................   Passed    0.06 sec
+        Start 131: Spectral.CoherenceOfScaledCopyIsOne<float>
+200/253 Test #124: FilterAnalysis.StabilityTests ...........................................   Passed    0.05 sec
+        Start  16: Dft.RejectsInvalidArguments<float>
+201/253 Test  #84: Convolution.AutomaticChoiceIsOneOfTheMethods<float> .....................   Passed    0.05 sec
+        Start 132: Spectral.RejectsInvalidArguments<float>
+202/253 Test #134: Spectral.CentredSinusoidReadsItsPower<double> ...........................   Passed    0.05 sec
+        Start  79: Convolution.DirectIsExactForSmallIntegers<float>
+203/253 Test #220: GraphTest.ResetRestoresTheInitialState<double> ..........................   Passed    0.05 sec
+        Start  15: Dft.NormalizationModesScaleConsistently<float>
+204/253 Test #186: Adaptive.KalmanUpdateMatchesClosedForm ..................................   Passed    0.05 sec
+        Start  24: Fft.SizeOneIsIdentity<float>
+205/253 Test #131: Spectral.CoherenceOfScaledCopyIsOne<float> ..............................   Passed    0.05 sec
+        Start  92: Convolution.RejectsInvalidArguments<double>
+206/253 Test  #16: Dft.RejectsInvalidArguments<float> ......................................   Passed    0.06 sec
+        Start 218: GraphTest.FusionDoesNotChangeTheOutput<double>
+207/253 Test  #79: Convolution.DirectIsExactForSmallIntegers<float> ........................   Passed    0.05 sec
+        Start 159: Phase3.GoertzelMatchesDftBin<float>
+208/253 Test  #15: Dft.NormalizationModesScaleConsistently<float> ..........................   Passed    0.05 sec
+        Start  66: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<double>
+209/253 Test #132: Spectral.RejectsInvalidArguments<float> .................................   Passed    0.08 sec
+210/253 Test  #24: Fft.SizeOneIsIdentity<float> ............................................   Passed    0.05 sec
+        Start  83: Convolution.CorrelationMatchesDefinition<float>
+        Start 122: FilterDesign.RejectsInvalidSpecifications
+211/253 Test  #92: Convolution.RejectsInvalidArguments<double> .............................   Passed    0.07 sec
+        Start 121: FilterDesign.FirWindowMethod
+212/253 Test #218: GraphTest.FusionDoesNotChangeTheOutput<double> ..........................   Passed    0.06 sec
+213/253 Test #159: Phase3.GoertzelMatchesDftBin<float> .....................................   Passed    0.06 sec
+        Start  89: Convolution.CircularConvolutionShiftsByImpulse<double>
+        Start 109: Filters.RejectsInvalidCoefficients<float>
+214/253 Test  #66: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<double> ..............   Passed    0.06 sec
+        Start  54: Fft.ConvenienceFunctionsMatchPlan<double>
+215/253 Test  #83: Convolution.CorrelationMatchesDefinition<float> .........................   Passed    0.05 sec
+        Start 216: GraphTest.ProfilesEveryStep<float>
+216/253 Test #122: FilterDesign.RejectsInvalidSpecifications ...............................   Passed    0.05 sec
+        Start  86: Convolution.DirectIsExactForSmallIntegers<double>
+217/253 Test #121: FilterDesign.FirWindowMethod ............................................   Passed    0.05 sec
+        Start  96: StftTest.UnrecoverableSamplesAreZero<float>
+218/253 Test  #89: Convolution.CircularConvolutionShiftsByImpulse<double> ..................   Passed    0.05 sec
+        Start  71: Windows.EquivalentNoiseBandwidthMatchesTheory<float>
+219/253 Test #109: Filters.RejectsInvalidCoefficients<float> ...............................   Passed    0.05 sec
+        Start 153: Generate.PeriodicWaveformsMatchTheirDefinitions
+220/253 Test  #54: Fft.ConvenienceFunctionsMatchPlan<double> ...............................   Passed    0.05 sec
+        Start 165: FftFirFilter.ChoosesThePowerOfTwoAboveBlockPlusTaps
+221/253 Test #216: GraphTest.ProfilesEveryStep<float> ......................................   Passed    0.05 sec
+        Start  38: Fft.ConvenienceFunctionsMatchPlan<float>
+222/253 Test  #86: Convolution.DirectIsExactForSmallIntegers<double> .......................   Passed    0.05 sec
+        Start 110: Filters.FirImpulseResponseIsTheTaps<double>
+223/253 Test  #96: StftTest.UnrecoverableSamplesAreZero<float> .............................   Passed    0.05 sec
+        Start 219: GraphTest.DiamondWithTwoInputsAndOutputs<double>
+224/253 Test  #71: Windows.EquivalentNoiseBandwidthMatchesTheory<float> ....................   Passed    0.05 sec
+        Start 228: RowView.EmptyRowsNeverOffsetANullPointer
+225/253 Test #153: Generate.PeriodicWaveformsMatchTheirDefinitions .........................   Passed    0.05 sec
+        Start  51: Fft.NonFiniteInputReachesEveryBin<double>
+226/253 Test #165: FftFirFilter.ChoosesThePowerOfTwoAboveBlockPlusTaps .....................   Passed    0.05 sec
+        Start 253: Allocations.GraphProcess
+227/253 Test  #38: Fft.ConvenienceFunctionsMatchPlan<float> ................................   Passed    0.05 sec
+        Start 229: RowView.InPlaceMustMatchTypeLengthAndStride
+228/253 Test #110: Filters.FirImpulseResponseIsTheTaps<double> .............................   Passed    0.05 sec
+        Start 102: StftTest.UnrecoverableSamplesAreZero<double>
+229/253 Test #219: GraphTest.DiamondWithTwoInputsAndOutputs<double> ........................   Passed    0.05 sec
+        Start 227: RowView.RejectsExtentsThatOverflowTheAddressSpace
+230/253 Test #228: RowView.EmptyRowsNeverOffsetANullPointer ................................   Passed    0.05 sec
+        Start 171: Audio.LinearFilterbankIsPartitionOfUnity
+231/253 Test  #51: Fft.NonFiniteInputReachesEveryBin<double> ...............................   Passed    0.05 sec
+232/253 Test #253: Allocations.GraphProcess ................................................   Passed    0.05 sec
+        Start 138: Spectral.RejectsInvalidArguments<double>
+        Start  93: StftTest.FrameArithmetic<float>
+233/253 Test #229: RowView.InPlaceMustMatchTypeLengthAndStride .............................   Passed    0.06 sec
+        Start  67: RealFft.RejectsInvalidArguments<double>
+234/253 Test #102: StftTest.UnrecoverableSamplesAreZero<double> ............................   Passed    0.06 sec
+        Start  60: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<float>
+235/253 Test #227: RowView.RejectsExtentsThatOverflowTheAddressSpace .......................   Passed    0.06 sec
+        Start 197: ThreadPool.PropagatesExceptionsAndRunsNestedCallsSerially
+236/253 Test #171: Audio.LinearFilterbankIsPartitionOfUnity ................................   Passed    0.05 sec
+        Start  50: Fft.RejectsMismatchedOrOverlappingSpans<double>
+237/253 Test #138: Spectral.RejectsInvalidArguments<double> ................................   Passed    0.05 sec
+        Start 128: Spectral.CentredSinusoidReadsItsPower<float>
+238/253 Test  #93: StftTest.FrameArithmetic<float> .........................................   Passed    0.05 sec
+        Start  91: Convolution.AutomaticChoiceIsOneOfTheMethods<double>
+239/253 Test  #60: RealFft.InverseIgnoresImaginaryPartsOfDcAndNyquist<float> ...............   Passed    0.05 sec
+        Start 215: GraphTest.ResetRestoresTheInitialState<float>
+240/253 Test  #67: RealFft.RejectsInvalidArguments<double> .................................   Passed    0.07 sec
+        Start  21: Dft.NormalizationModesScaleConsistently<double>
+241/253 Test #197: ThreadPool.PropagatesExceptionsAndRunsNestedCallsSerially ...............   Passed    0.06 sec
+242/253 Test  #50: Fft.RejectsMismatchedOrOverlappingSpans<double> .........................   Passed    0.05 sec
+        Start  70: Windows.HannHasExactZerosAndPeak<float>
+        Start  49: Fft.NormalizationsDifferOnlyByFinalScale<double>
+243/253 Test #128: Spectral.CentredSinusoidReadsItsPower<float> ............................   Passed    0.06 sec
+244/253 Test  #91: Convolution.AutomaticChoiceIsOneOfTheMethods<double> ....................   Passed    0.05 sec
+        Start 187: Simd.AutomaticPicksASupportedLevel
+        Start 163: SpscRingBuffer.PartialWritesAndReadsSignalBackpressure
+245/253 Test #215: GraphTest.ResetRestoresTheInitialState<float> ...........................   Passed    0.05 sec
+        Start 205: Cuda.ReportsMissingBackendCleanly
+246/253 Test  #21: Dft.NormalizationModesScaleConsistently<double> .........................   Passed    0.05 sec
+247/253 Test  #70: Windows.HannHasExactZerosAndPeak<float> .................................   Passed    0.05 sec
+248/253 Test  #49: Fft.NormalizationsDifferOnlyByFinalScale<double> ........................   Passed    0.05 sec
+249/253 Test #187: Simd.AutomaticPicksASupportedLevel ......................................   Passed    0.05 sec
+250/253 Test #163: SpscRingBuffer.PartialWritesAndReadsSignalBackpressure ..................   Passed    0.05 sec
+251/253 Test #205: Cuda.ReportsMissingBackendCleanly .......................................***Skipped   0.12 sec
+252/253 Test #206: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<float> ......................   Passed   16.56 sec
+253/253 Test #209: CudaFft.BitIdenticalToCpuForEveryPowerOfTwo<double> .....................   Passed   23.32 sec
+
+100% tests passed, 0 tests failed out of 253
+
+Total Test time (real) =  23.35 sec
+
+The following tests did not run:
+	205 - Cuda.ReportsMissingBackendCleanly (Skipped)

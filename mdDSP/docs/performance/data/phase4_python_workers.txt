@@ -1,0 +1,13 @@
+# load before: 1%; numpy 2.5.5, scipy 1.18.1, opendsp 0.3.0.dev0
+# min over 7 repeats of 20 calls each; candidates interleaved per repeat; ms per call
+batch 1024 x 1024 complex64    workers=  1  opendsp    3.268  scipy    2.116  ratio  1.54
+batch 1024 x 1024 complex64    workers=  2  opendsp    1.947  scipy    2.095  ratio  0.93
+batch 1024 x 1024 complex64    workers=  4  opendsp    1.145  scipy    2.105  ratio  0.54
+batch 1024 x 1024 complex64    workers=  8  opendsp    1.141  scipy    2.119  ratio  0.54
+batch 1024 x 1024 complex64    workers= -1  opendsp    2.237  scipy    2.122  ratio  1.05
+single 2^20 complex128         workers=  1  opendsp   12.599  scipy   13.401  ratio  0.94
+single 2^20 complex128         workers=  2  opendsp    9.072  scipy   13.505  ratio  0.67
+single 2^20 complex128         workers=  4  opendsp    7.404  scipy   13.489  ratio  0.55
+single 2^20 complex128         workers=  8  opendsp    7.877  scipy   13.334  ratio  0.59
+single 2^20 complex128         workers= -1  opendsp    7.374  scipy   13.362  ratio  0.55
+# load after: 0%

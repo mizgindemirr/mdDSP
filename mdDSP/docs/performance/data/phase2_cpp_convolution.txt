@@ -1,0 +1,63 @@
+# build: Release, flags: /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG; 7 batches of >= 2.0 ms
+
+## convolution (double): direct vs FFT, and the automatic choice
+     na      nb        direct           fft   faster  automatic   regret
+     16       4        0.03 us        0.58 us   direct     direct    1.00x
+     16       8        0.05 us        0.59 us   direct     direct    1.00x
+     16      16        0.08 us        0.58 us   direct     direct    1.00x
+     64       4        0.11 us        1.55 us   direct     direct    1.00x
+     64       8        0.15 us        1.55 us   direct     direct    1.00x
+     64      16        0.24 us        1.56 us   direct     direct    1.00x
+     64      32        0.56 us        1.53 us   direct     direct    1.00x
+     64      64        1.24 us        1.57 us   direct     direct    1.00x
+    256       4        0.43 us        5.99 us   direct     direct    1.00x
+    256       8        0.58 us        6.12 us   direct     direct    1.00x
+    256      16        0.94 us        6.11 us   direct     direct    1.00x
+    256      32        2.27 us        6.02 us   direct     direct    1.00x
+    256      64        5.72 us        5.95 us   direct     direct    1.00x
+    256     128       11.74 us        6.10 us      fft        fft    1.00x
+    256     256       27.86 us        5.91 us      fft        fft    1.00x
+   1024       4        1.60 us       40.88 us   direct     direct    1.00x
+   1024       8        2.13 us       39.26 us   direct     direct    1.00x
+   1024      16        3.60 us       43.90 us   direct     direct    1.00x
+   1024      32        8.43 us       33.19 us   direct     direct    1.00x
+   1024      64       22.65 us       32.75 us   direct     direct    1.00x
+   1024     128       50.08 us       32.10 us      fft        fft    1.00x
+   1024     256      123.60 us       31.66 us      fft        fft    1.00x
+   1024     512      269.81 us       31.42 us      fft        fft    1.00x
+   1024    1024      577.58 us       31.87 us      fft        fft    1.00x
+   4096       4        6.56 us      213.12 us   direct     direct    1.00x
+   4096       8        9.10 us      192.35 us   direct     direct    1.00x
+   4096      16       14.18 us      168.64 us   direct     direct    1.00x
+   4096      32       36.27 us      153.88 us   direct     direct    1.00x
+   4096      64       92.54 us      147.46 us   direct     direct    1.00x
+   4096     128      196.14 us      152.77 us      fft        fft    1.00x
+   4096     256      501.77 us      148.79 us      fft        fft    1.00x
+   4096     512     1117.55 us      146.94 us      fft        fft    1.00x
+   4096    1024     2330.30 us      140.68 us      fft        fft    1.00x
+   4096    4096     9917.40 us      141.72 us      fft        fft    1.00x
+  16384       4       26.52 us      797.45 us   direct     direct    1.00x
+  16384       8       38.08 us      774.95 us   direct     direct    1.00x
+  16384      16       57.54 us      770.73 us   direct     direct    1.00x
+  16384      32      144.43 us      786.73 us   direct     direct    1.00x
+  16384      64      374.62 us      780.95 us   direct     direct    1.00x
+  16384     128      798.27 us      768.88 us      fft        fft    1.00x
+  16384     256     1954.70 us      772.90 us      fft        fft    1.00x
+  16384     512     4445.90 us      747.15 us      fft        fft    1.00x
+  16384    1024     9355.20 us      738.55 us      fft        fft    1.00x
+  16384    4096    39032.40 us      750.65 us      fft        fft    1.00x
+  16384   16384   165849.60 us      967.60 us      fft        fft    1.00x
+  65536       4      180.42 us     6030.10 us   direct     direct    1.00x
+  65536       8      236.55 us     6326.70 us   direct     direct    1.00x
+  65536      16      393.80 us     4197.40 us   direct     direct    1.00x
+  65536      32     1163.35 us     6753.50 us   direct     direct    1.00x
+  65536      64     2174.35 us     7559.80 us   direct     direct    1.00x
+  65536     128     4716.20 us     7047.20 us   direct     direct    1.00x
+  65536     256    10829.50 us     5344.50 us      fft        fft    1.00x
+  65536     512    21091.50 us     7701.50 us      fft        fft    1.00x
+  65536    1024    43153.10 us     7635.00 us      fft        fft    1.00x
+  65536    4096   174189.90 us     4981.80 us      fft        fft    1.00x
+  65536   16384   706305.80 us     4985.40 us      fft        fft    1.00x
+  65536   65536         inf us     7050.80 us      fft        fft    1.00x
+worst regret of the automatic choice: 1.00x
+# sink (ignore): 0

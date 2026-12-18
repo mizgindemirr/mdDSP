@@ -1,0 +1,13 @@
+# build: Release, flags: /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG
+
+## mixed-radix FFT, complex double, out of place (ns per point; plan construction in us)
+       N factors                 total   gather   stages  gather%   ns/NlogN    plan (us)
+    1000 4 2 5 5 5               10.46     1.02     9.44     9.7%      1.049         17.0
+    1024 radix-2                  2.10     0.00     2.10     0.0%      0.210          2.5
+    4096 radix-2                  2.41     0.00     2.41     0.0%      0.200         38.5
+    6000 4 4 3 5 5 5             12.54     1.10    11.44     8.8%      0.999        143.0
+   44100 4 3 3 5 5 7 7           27.60     1.54    26.06     5.6%      1.789       1279.5
+   48000 4 4 4 2 3 5 5 5         16.94     1.54    15.40     9.1%      1.089       1290.0
+   65536 radix-2                  3.34     0.00     3.34     0.0%      0.209        318.3
+ 1000000 4 4 4 5 5 5 5 5 5       27.11     2.73    24.37    10.1%      1.360      38135.0
+ 1048576 radix-2                  5.84     0.00     5.84     0.0%      0.292       7132.4

@@ -1,0 +1,32 @@
+load: 4 1 0
+# build: Release, flags: /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG
+
+## audio chain (FIR 128 taps -> 4 SOS -> gain -> clip; |x|^2 -> SOS -> offset; product; mix), float32, ns per sample
+  block hand-written        graph      unfused   g/hand  buffers
+     64        9.546       10.554       11.875     1.11        2
+    256        9.227        9.659       10.535     1.05        2
+   1024        9.215        9.459       10.383     1.03        2
+   4096        9.310        9.428       10.316     1.01        2
+
+## schedule and profile, block 256
+fir(direct, 128 taps): in0 -> buf0
+sos(4 sections): buf0 -> buf0
+abs+square: in0 -> buf1
+sos(1 sections): buf1 -> buf1
+gain+clip+offset+product+mix: buf0, buf1, in0 -> out0
+fir(direct, 128 taps)                           1024.8 ns/call   39.9 %
+sos(4 sections)                                  761.3 ns/call   29.6 %
+abs+square                                        44.2 ns/call    1.7 %
+sos(1 sections)                                  639.7 ns/call   24.9 %
+gain+clip+offset+product+mix                      98.1 ns/call    3.8 %
+
+## graph latency per block (us), 20000 blocks, float32, 48 kHz period
+ block      p50      p99    p99.9      max    period   p99/per
+    64     0.70     0.80     1.40     4.70    1333.3    0.060%
+   256     2.50     2.60     5.00     6.60    5333.3    0.049%
+  1024     9.70    11.90    13.90    20.80   21333.3    0.056%
+
+## long run: 2000000 blocks of 64 samples (44.4 min of audio at 48 kHz), float32 audio chain, us
+mean 0.698  p50 0.70  p95 0.70  p99 0.80  p99.9 1.40  p99.99 3.60  max 265.8  period 1333.3
+blocks over the period: 0; over 10% of the period: 1
+load: 0 4 6

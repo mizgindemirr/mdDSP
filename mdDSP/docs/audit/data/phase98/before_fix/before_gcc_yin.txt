@@ -1,0 +1,24 @@
+Running main() from <repo>/build/gcc14-release/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Phase98.Yin*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Phase98
+[ RUN      ] Phase98.YinRejectsALagRangeLargerThanTheFrame
+<repo>/tests/unit/test_phase98.cpp:28: Failure
+Expected: static_cast<void>(audio::yin(x, 48000.0, 1e-16, 1000.0, 2048, 512, 0.1)) throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+<repo>/tests/unit/test_phase98.cpp:29: Failure
+Expected: static_cast<void>(audio::yin(x, 48000.0, 1e-300, 1000.0, 2048, 512, 0.1)) throws an exception of type std::invalid_argument.
+  Actual: it throws nothing.
+
+[  FAILED  ] Phase98.YinRejectsALagRangeLargerThanTheFrame (4 ms)
+[----------] 1 test from Phase98 (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Phase98.YinRejectsALagRangeLargerThanTheFrame
+
+ 1 FAILED TEST
