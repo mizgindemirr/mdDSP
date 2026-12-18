@@ -27,7 +27,7 @@ jobs:
       # cibuildwheel is kept at v2.23: moving to the current major (v4) changes
       # its supported Python versions and build defaults and needs its own
       # validated run of this workflow (Phase 9.7, CI-006 remaining risk).
-      - uses: pypa/cibuildwheel@v2.23
+      - uses: pypa/cibuildwheel@v4.4
         env:
           CIBW_BUILD: "cp39-* cp310-* cp311-* cp312-* cp313-*"
       - uses: actions/upload-artifact@v7
